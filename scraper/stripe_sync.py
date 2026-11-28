@@ -38,6 +38,12 @@ def norm(u):
 
 
 def main():
+    if SK and PLINK:
+        try:
+            n = len(stripe("checkout/sessions", {"payment_link": PLINK, "limit": 1})["data"])
+            print(f"stripe key OK (read access works, {n} session(s) on the first page)")
+        except Exception as e:  # noqa: BLE001
+            print(f"stripe key check failed: {e}")
     if not all([SK, PLINK, TG, CHAT]):
         print("stripe_sync: not configured, skipping")
         return
