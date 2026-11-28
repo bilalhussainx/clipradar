@@ -131,8 +131,23 @@ def from_payload(text):
             continue
         if not isinstance(d, dict):
             continue
-        if not found and os.environ.get("CLIPRADAR_DEBUG_KEYS", "1") == "1":
+        if not found and os.environ.get("CLIPRADAR_DEBUG_KEYS", "0") == "1":
             print("sample campaign object:", json.dumps(d)[:3000], file=sys.stderr)
+        if "budgetTotalRaw" in d:  # Content Rewards discover schema (seen Nov 28, 2026)
+            launched = d.get("launchedAtMs")
+            found[cid] = {
+                "id": cid, "title": (d.get("title") or "").strip(), "brand": d.get("brand"),
+                "type": d.get("type"), "category": d.get("category"),
+                "rate_per_1k": d.get("payoutSortRaw") if d.get("payoutSortRaw") is not None else money(d.get("ratePer1kLabel")),
+                "budget_total": d.get("budgetTotalRaw"), "budget_spent": d.get("budgetSpentRaw"),
+                "budget_left": d.get("availableBudgetRaw"), "creators": d.get("creatorCountRaw"),
+                "submissions": d.get("submissionCountRaw"),
+                "max_payout": (d["maxPayoutCents"] / 100) if d.get("maxPayoutCents") else None,
+                "platforms": d.get("platforms"), "requires_application": d.get("requiresApplication"),
+                "verified": d.get("isVerified"),
+                "launched_at": datetime.fromtimestamp(launched / 1000, timezone.utc).isoformat(timespec="seconds") if launched else None,
+            }
+            continue
         rate = pick(d, r"reward.*(1k|thousand|per)", r"cpm", r"rate")
         total = pick(d, r"total.*budget", r"^budget$", r"budget.*total")
         if rate is None and total is None:

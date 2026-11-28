@@ -87,7 +87,7 @@ def main():
     burns = burn_rates(now)
     camps = snap["campaigns"]
     for c in camps:
-        fs = parse_t(c.get("first_seen", "")) or now
+        fs = parse_t(c.get("launched_at") or "") or parse_t(c.get("first_seen", "")) or now
         c["age_h"] = round((now - fs).total_seconds() / 3600, 1)
         b = burns.get(c["id"])
         c["burn_per_h"] = round(b, 2) if b is not None else None
@@ -112,7 +112,8 @@ def main():
         return (f'<tr data-rate="{c.get("rate_per_1k") or 0}" data-left="{c.get("budget_left") or 0}" '
                 f'data-pc="{c.get("per_clipper_left") or 0}" data-score="{c["score"]}" data-age="{c["age_h"]}">'
                 f'<td>{i}</td><td><a href="{e(c["url"])}" target="_blank" rel="noopener">{e(c.get("title") or "Untitled")}</a>'
-                f'<div class="sub">{e(c.get("brand") or "")} {e(c.get("type") or "")} {e(plat)}</div></td>'
+                f'<div class="sub">{e(c.get("brand") or "")} · {e(c.get("category") or c.get("type") or "")} · {e(plat)}'
+                f'{" · max " + fmt_money(c["max_payout"]) + "/post" if c.get("max_payout") else ""}</div></td>'
                 f'<td>{fmt_money(c.get("rate_per_1k"))}</td><td>{fmt_money(c.get("budget_left"))}</td>'
                 f'<td>{c.get("creators") if c.get("creators") is not None else "?"}</td>'
                 f'<td>{fmt_money(c.get("per_clipper_left"))}</td><td>{runway}</td><td><b>{c["score"]}</b></td></tr>')
