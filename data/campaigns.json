@@ -1,6 +1,6 @@
 {
- "scraped_at": "2026-11-28T20:39:45+00:00",
- "count": 224,
+ "scraped_at": "2026-11-28T20:43:49+00:00",
+ "count": 225,
  "campaigns": [
   {
    "id": "127a28fc-a45f-44a7-b68f-f16fe15ef962",
@@ -15,13 +15,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/127a28fc-a45f-44a7-b68f-f16fe15ef962",
    "budget_left": 11200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2f4e4a26-0643-449f-80da-db22d0755d21",
@@ -37,13 +37,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2f4e4a26-0643-449f-80da-db22d0755d21",
    "budget_left": 36900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "cc01471a-0dd5-471d-95b7-90955b037974",
@@ -59,13 +59,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/cc01471a-0dd5-471d-95b7-90955b037974",
    "budget_left": 19400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
@@ -81,13 +81,13 @@
     "tiktok",
     "x"
    ],
-   "funded_at": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "5d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
    "budget_left": 12560.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "0123c725-0bb8-49fc-b60a-5affd894b66d",
@@ -103,17 +103,17 @@
     "tiktok",
     "x"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0123c725-0bb8-49fc-b60a-5affd894b66d",
    "budget_left": 8900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bb66f9eb-b90e-4dd0-8cee-9f3cd566c9a0",
-   "card_text": "> | Launch Clipping | \u00b7 | 1w | BenDaDonnn x Puffco GTA 6 | $3K | / | $10K | 174 | $1 | /1K",
+   "card_text": "> | Launch Clipping | \u00b7 | 1w | BenDaDonnn x Puffco GTA 6 | $3K | / | $10K | 176 | $1 | /1K",
    "title": "BenDaDonnn x Puffco GTA 6",
    "brand": "Launch Clipping",
    "type": "cpm",
@@ -127,13 +127,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bb66f9eb-b90e-4dd0-8cee-9f3cd566c9a0",
    "budget_left": 7000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -148,13 +148,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
    "budget_left": 4712.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "dd617572-f0f7-4754-8df5-4c0deb81763a",
@@ -168,13 +168,13 @@
    "platforms": [
     "instagram"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/dd617572-f0f7-4754-8df5-4c0deb81763a",
    "budget_left": 4387.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8a23aeae-4bde-477c-9787-8e7b0ef0f455",
@@ -188,13 +188,13 @@
    "platforms": [
     "instagram"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8a23aeae-4bde-477c-9787-8e7b0ef0f455",
    "budget_left": 3600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "f0b0fbac-c754-45e5-96f6-aef8796dac91",
@@ -211,13 +211,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f0b0fbac-c754-45e5-96f6-aef8796dac91",
    "budget_left": 3600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d5d8b659-68ac-41d5-9e53-ab89545f437d",
@@ -232,13 +232,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d5d8b659-68ac-41d5-9e53-ab89545f437d",
    "budget_left": 2975.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "9dedcdfc-7e4d-4e56-8036-846bfdbdc676",
@@ -253,13 +253,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9dedcdfc-7e4d-4e56-8036-846bfdbdc676",
    "budget_left": 2000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6c7baa32-18e4-4901-b14a-cc8eb471f4a7",
@@ -275,13 +275,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "5d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6c7baa32-18e4-4901-b14a-cc8eb471f4a7",
    "budget_left": 1500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "40046522-56d9-45ad-9198-faea8eca90c6",
@@ -296,13 +296,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
    "budget_left": 1401.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d07b29fe-1e8a-4c81-a6fb-97cbf392544e",
@@ -316,13 +316,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d07b29fe-1e8a-4c81-a6fb-97cbf392544e",
    "budget_left": 1263.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "eac1cd1a-0c1d-4d59-9a4c-3e70ce4f8bd8",
@@ -337,13 +337,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/eac1cd1a-0c1d-4d59-9a4c-3e70ce4f8bd8",
    "budget_left": 1123.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "40562c73-8031-45a7-9c82-566b98c5f65f",
@@ -359,13 +359,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/40562c73-8031-45a7-9c82-566b98c5f65f",
    "budget_left": 1000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2e5951c8-a46b-404a-b88b-79fbac7ce6e4",
@@ -383,13 +383,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2e5951c8-a46b-404a-b88b-79fbac7ce6e4",
    "budget_left": 998.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "9044579d-fef2-4de7-aded-b86ac8e4f5bd",
@@ -404,13 +404,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9044579d-fef2-4de7-aded-b86ac8e4f5bd",
    "budget_left": 996.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d2f9dcd2-6d37-4207-8422-a42a3c156f31",
@@ -426,13 +426,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d2f9dcd2-6d37-4207-8422-a42a3c156f31",
    "budget_left": 963.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "de2b2ee3-bb22-453e-ae1a-c07bf89c5ef4",
@@ -447,13 +447,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "6d:eyJkYXlzIjo2LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "6d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/de2b2ee3-bb22-453e-ae1a-c07bf89c5ef4",
    "budget_left": 958.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "7be0bc4d-a46f-4baa-b0f8-3202c9c9e203",
@@ -469,13 +469,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7be0bc4d-a46f-4baa-b0f8-3202c9c9e203",
    "budget_left": 870.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
@@ -491,13 +491,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "budget_left": 775.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
@@ -513,13 +513,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
    "budget_left": 700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6d896f33-152f-42a9-92f4-662199228349",
@@ -536,13 +536,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6d896f33-152f-42a9-92f4-662199228349",
    "budget_left": 359.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "15078d54-8a1d-4805-84ec-e25d4cc0e4dc",
@@ -558,13 +558,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "5d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/15078d54-8a1d-4805-84ec-e25d4cc0e4dc",
    "budget_left": 324.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "686f6547-172e-4b76-99be-c26eabd5a2cf",
@@ -579,13 +579,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/686f6547-172e-4b76-99be-c26eabd5a2cf",
    "budget_left": 119.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "051002dd-5c46-43d0-a446-43f2957ba3a9",
@@ -600,13 +600,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9",
    "budget_left": 104.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
@@ -622,13 +622,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "6mo:eyJtb250aHMiOjYsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "6mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1db63081-715e-4e04-9b11-fbc1d4e8e700",
    "budget_left": 25999.99999999997,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
@@ -644,13 +644,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26",
    "budget_left": 10500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "91c5082d-7c89-4359-8653-db87a4ca01d5",
@@ -666,13 +666,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/91c5082d-7c89-4359-8653-db87a4ca01d5",
    "budget_left": 2900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e4a9465f-d415-4e30-bf53-e46014958bc6",
@@ -689,13 +689,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e4a9465f-d415-4e30-bf53-e46014958bc6",
    "budget_left": 9509.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "200ea21b-be80-4db8-b552-8e32b148604e",
@@ -712,13 +712,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/200ea21b-be80-4db8-b552-8e32b148604e",
    "budget_left": 5000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2886f500-f062-48dd-a9b4-9de5725f8186",
@@ -734,13 +734,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2886f500-f062-48dd-a9b4-9de5725f8186",
    "budget_left": 25000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "816157c7-7b7f-4970-9f5c-ef83e469189c",
@@ -755,13 +755,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/816157c7-7b7f-4970-9f5c-ef83e469189c",
    "budget_left": 1251.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "72dee9ef-6d23-46b4-b3d7-f5ff07e0a741",
@@ -778,13 +778,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/72dee9ef-6d23-46b4-b3d7-f5ff07e0a741",
    "budget_left": 9092.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "05d59f1d-6035-4d76-a779-00a332808f96",
@@ -800,13 +800,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/05d59f1d-6035-4d76-a779-00a332808f96",
    "budget_left": 1383.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b",
@@ -823,13 +823,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b",
    "budget_left": 4400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
@@ -845,13 +845,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/214bf1e1-be34-4cb0-be20-2fff2e2c9c35",
    "budget_left": 9969.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ea074c0b-cd24-4860-ba33-0df5c99a8f10",
@@ -866,13 +866,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ea074c0b-cd24-4860-ba33-0df5c99a8f10",
    "budget_left": 1645.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "817a6422-c541-4d42-a19d-063ddb7873ee",
@@ -886,13 +886,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/817a6422-c541-4d42-a19d-063ddb7873ee",
    "budget_left": 1799.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "0b178e3c-fbd3-4294-8ded-394e3da9c62f",
@@ -908,13 +908,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "4w:eyJ3ZWVrcyI6NCwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "4w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0b178e3c-fbd3-4294-8ded-394e3da9c62f",
    "budget_left": 9000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "3d9ef19f-1256-47ca-b630-e33e2c923969",
@@ -930,13 +930,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/3d9ef19f-1256-47ca-b630-e33e2c923969",
    "budget_left": 2370.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "5b5a37cc-66d7-4581-b3cd-3cb17aff63c3",
@@ -950,13 +950,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5b5a37cc-66d7-4581-b3cd-3cb17aff63c3",
    "budget_left": 901.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c3e0abdc-c0d9-46bf-ad79-c6800cd7d4e3",
@@ -972,13 +972,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c3e0abdc-c0d9-46bf-ad79-c6800cd7d4e3",
    "budget_left": 3918.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "4c7d1ede-2fca-406a-971d-f651880168aa",
@@ -993,13 +993,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4c7d1ede-2fca-406a-971d-f651880168aa",
    "budget_left": 1072.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ac91f9d8-146d-4450-a78c-2c275eedd8f9",
@@ -1014,34 +1014,34 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ac91f9d8-146d-4450-a78c-2c275eedd8f9",
    "budget_left": 940.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "9f03e708-da0c-4ef6-992f-0c05cb56111f",
-   "card_text": "> | Artist Influence | \u00b7 | 3w | The Weeknd - Hong Kong | MV Edits | $376 | / | $1.5K | 9 | $1.50 | /1K",
+   "card_text": "> | Artist Influence | \u00b7 | 3w | The Weeknd - Hong Kong | MV Edits | $377 | / | $1.5K | 9 | $1.50 | /1K",
    "title": "The Weeknd - Hong Kong | MV Edits",
    "brand": "Artist Influence",
    "type": "cpm",
    "rate_per_1k": 1.5,
    "budget_total": 1500.0,
-   "budget_spent": 376.0,
+   "budget_spent": 377.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9f03e708-da0c-4ef6-992f-0c05cb56111f",
-   "budget_left": 1124.0,
+   "budget_left": 1123.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2c1875a7-4ac7-4f73-a263-859c39072628",
@@ -1056,13 +1056,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2c1875a7-4ac7-4f73-a263-859c39072628",
    "budget_left": 1463.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b25afad5-4bb6-4f26-a54b-af7e7c753782",
@@ -1077,13 +1077,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b25afad5-4bb6-4f26-a54b-af7e7c753782",
    "budget_left": 1000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "14f743b2-c5ca-4f3e-8c0d-3010c485005d",
@@ -1100,17 +1100,17 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "12mo:eyJtb250aHMiOjEyLCIkX3NvdXJjZSI6Inttb250aHN9bW8iLCIkX2hhc2giOiIyNTQxNWYwM2U0NGU4M2VkIn0=",
+   "funded_at": "12mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/14f743b2-c5ca-4f3e-8c0d-3010c485005d",
    "budget_left": 2100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "0d3ec947-b74d-47bc-98b3-b420caba97a4",
-   "card_text": "> | ClipScales | \u00b7 | 4d | Podcast Clipping | Patricia AI App | $403 | / | $1K | 58 | $1.50 | /1K",
+   "card_text": "> | ClipScales | \u00b7 | 4d | Podcast Clipping | Patricia AI App | $403 | / | $1K | 59 | $1.50 | /1K",
    "title": "Podcast Clipping | Patricia AI App",
    "brand": "ClipScales",
    "type": "cpm",
@@ -1124,13 +1124,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0d3ec947-b74d-47bc-98b3-b420caba97a4",
    "budget_left": 597.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c8bda3e4-2635-40a1-a21a-d034accc016a",
@@ -1144,13 +1144,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1d:eyJkYXlzIjoxLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "1d",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c8bda3e4-2635-40a1-a21a-d034accc016a",
    "budget_left": 582.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "098c2c7a-a338-4638-a53f-3de82008151c",
@@ -1166,13 +1166,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/098c2c7a-a338-4638-a53f-3de82008151c",
    "budget_left": 2083.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e509f6d0-13bf-42bc-8450-09e12c216c33",
@@ -1188,13 +1188,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "5mo:eyJtb250aHMiOjUsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "5mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e509f6d0-13bf-42bc-8450-09e12c216c33",
    "budget_left": 2800.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
@@ -1212,13 +1212,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "4mo:eyJtb250aHMiOjQsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "4mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
    "budget_left": 145600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bd74e532-4a7c-4da7-9d25-76a99142b79b",
@@ -1234,13 +1234,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bd74e532-4a7c-4da7-9d25-76a99142b79b",
    "budget_left": 871.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "28e95189-4b8d-4ef7-9329-14b45dc3dc2d",
@@ -1255,13 +1255,13 @@
     "instagram",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/28e95189-4b8d-4ef7-9329-14b45dc3dc2d",
    "budget_left": 326.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
@@ -1276,17 +1276,17 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "9mo:eyJtb250aHMiOjksIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "9mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
    "budget_left": 600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
-   "card_text": "> | Reach | \u00b7 | 6d | $30,000 LACY CLIPPING CAMPAIGN | 898 | \u2066$30K\u2069 pool",
+   "card_text": "> | Reach | \u00b7 | 6d | $30,000 LACY CLIPPING CAMPAIGN | 899 | \u2066$30K\u2069 pool",
    "title": "$$30,000 LACY CLIPPING CAMPAIGN",
    "brand": "Reach",
    "type": "pool",
@@ -1298,13 +1298,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "6d:eyJkYXlzIjo2LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "6d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
    "budget_left": 30000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "0afd04db-e183-4411-9957-0b890ef272b5",
@@ -1320,13 +1320,13 @@
     "tiktok",
     "x"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0afd04db-e183-4411-9957-0b890ef272b5",
    "budget_left": 11100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
@@ -1342,13 +1342,13 @@
     "tiktok",
     "x"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
    "budget_left": 6300.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "463491d6-3df2-4dd2-ae32-1d1d5d8b1735",
@@ -1364,13 +1364,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/463491d6-3df2-4dd2-ae32-1d1d5d8b1735",
    "budget_left": 7100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
@@ -1388,34 +1388,34 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/86842687-ba2b-4638-a024-995dcf3d25a3",
    "budget_left": 3100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "207e5f31-b800-4b65-a9ba-c63609ac26c0",
-   "card_text": "> | Clip Influence | \u00b7 | 2d | [VIRAL] Slime Mart V3 Clipping | $4.8K | / | $20K | 64 | $1.50 | /1K",
+   "card_text": "> | Clip Influence | \u00b7 | 2d | [VIRAL] Slime Mart V3 Clipping | $5K | / | $20K | 64 | $1.50 | /1K",
    "title": "[VIRAL] Slime Mart V3 Clipping ",
    "brand": "Clip Influence",
    "type": "cpm",
    "rate_per_1k": 1.5,
    "budget_total": 20000.0,
-   "budget_spent": 4800.0,
+   "budget_spent": 5000.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/207e5f31-b800-4b65-a9ba-c63609ac26c0",
-   "budget_left": 15200.0,
+   "budget_left": 15000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6e8cb2c6-7724-44a4-83da-66697acb20af",
@@ -1432,13 +1432,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "6mo:eyJtb250aHMiOjYsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "6mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6e8cb2c6-7724-44a4-83da-66697acb20af",
    "budget_left": 3800.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "565184e8-b802-4b36-8508-dd9b82949e23",
@@ -1454,13 +1454,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/565184e8-b802-4b36-8508-dd9b82949e23",
    "budget_left": 543.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "816b45a1-dc3f-42b5-b41e-81a1ebf8360e",
@@ -1475,13 +1475,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "4mo:eyJtb250aHMiOjQsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "4mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/816b45a1-dc3f-42b5-b41e-81a1ebf8360e",
    "budget_left": 800.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62",
@@ -1497,13 +1497,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62",
    "budget_left": 6500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "705f6e21-38af-408c-9e55-c77e4611bf09",
@@ -1519,13 +1519,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/705f6e21-38af-408c-9e55-c77e4611bf09",
    "budget_left": 4800.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8700b527-9026-4364-a857-7ee8944843a2",
@@ -1539,13 +1539,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8700b527-9026-4364-a857-7ee8944843a2",
    "budget_left": 4000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "488d8a64-6c64-446d-8038-b74001934705",
@@ -1563,13 +1563,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/488d8a64-6c64-446d-8038-b74001934705",
    "budget_left": 600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "401f9458-d426-47fb-9f8f-83002a162cb5",
@@ -1586,13 +1586,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5",
    "budget_left": 2600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c18192ea-dbc2-4ba0-8138-cd3667ea18d5",
@@ -1606,13 +1606,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c18192ea-dbc2-4ba0-8138-cd3667ea18d5",
    "budget_left": 1500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -1628,13 +1628,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
    "budget_left": 8700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c9617009-53cb-4885-8ffc-b655f7c128b3",
@@ -1648,13 +1648,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c9617009-53cb-4885-8ffc-b655f7c128b3",
    "budget_left": 3000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "796d5d55-c4ae-4172-9670-4afd85668a4d",
@@ -1671,13 +1671,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/796d5d55-c4ae-4172-9670-4afd85668a4d",
    "budget_left": 900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "23022f84-5715-4ba5-a647-abc4baf4f0f8",
@@ -1692,13 +1692,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/23022f84-5715-4ba5-a647-abc4baf4f0f8",
    "budget_left": 3200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6fe4c1aa-c8ca-4836-836b-01ab2540b337",
@@ -1714,13 +1714,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4mo:eyJtb250aHMiOjQsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "4mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6fe4c1aa-c8ca-4836-836b-01ab2540b337",
    "budget_left": 1000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2549ea0b-bead-4e60-aeab-78c351446dfc",
@@ -1734,13 +1734,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2549ea0b-bead-4e60-aeab-78c351446dfc",
    "budget_left": 500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "76893dce-b122-4a37-8042-c8d7229d086d",
@@ -1758,13 +1758,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/76893dce-b122-4a37-8042-c8d7229d086d",
    "budget_left": 700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "7610267f-aa08-45b4-9975-6acf0faeca1a",
@@ -1780,13 +1780,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7610267f-aa08-45b4-9975-6acf0faeca1a",
    "budget_left": 2000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bcd2f999-814a-4056-ae7e-c7c8012fab0b",
@@ -1802,13 +1802,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bcd2f999-814a-4056-ae7e-c7c8012fab0b",
    "budget_left": 9125.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "0a58a063-f14d-4de9-98ba-d5215209a666",
@@ -1821,34 +1821,13 @@
    "platforms": [
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0a58a063-f14d-4de9-98ba-d5215209a666",
    "budget_left": 2360.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
-  },
-  {
-   "id": "2064cdb1-4357-4380-b99c-119c5b320d31",
-   "title": "YourRAGE $7,500 Pool Campaign",
-   "brand": "Reach",
-   "type": "pool",
-   "budget_total": 7500.0,
-   "budget_spent": 0.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "funded_at": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
-   "requires_application": false,
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/2064cdb1-4357-4380-b99c-119c5b320d31",
-   "budget_left": 7500.0,
-   "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "60e19a6d-066c-4090-8728-02eb6bd789ef",
@@ -1863,14 +1842,14 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/60e19a6d-066c-4090-8728-02eb6bd789ef",
    "card_text": "> | Hype Media | \u00b7 | 1mo | Hoodrich Clipping | $1.00 CPM | $586 | / | $5K | 15 | $1 | /1K",
    "budget_left": 4414.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6a83676b-e4eb-412e-9a09-a1ff5c391228",
@@ -1884,13 +1863,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "7mo:eyJtb250aHMiOjcsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "7mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6a83676b-e4eb-412e-9a09-a1ff5c391228",
    "budget_left": 1087.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d8f10d9f-5207-4268-8069-b6da45a23b67",
@@ -1906,13 +1885,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d8f10d9f-5207-4268-8069-b6da45a23b67",
    "budget_left": 1915.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
@@ -1927,14 +1906,14 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4",
    "card_text": "> | Gorka Studio | \u00b7 | 1mo | Stylit AI Outfit App | Up to $1,000 per Video | $1.5K | / | $4.9K | 25 | $3 | /1K",
    "budget_left": 3400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "afeca1a0-f44c-46ad-8194-09d62b56589e",
@@ -1949,13 +1928,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/afeca1a0-f44c-46ad-8194-09d62b56589e",
    "budget_left": 7258.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "94a42668-3fd9-43a2-ad83-d1644cef6b81",
@@ -1964,21 +1943,21 @@
    "type": "cpm",
    "rate_per_1k": 0.4,
    "budget_total": 4000.0,
-   "budget_spent": 800.0,
+   "budget_spent": 803.0,
    "platforms": [
     "facebook",
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/94a42668-3fd9-43a2-ad83-d1644cef6b81",
-   "card_text": "> | Coin Group Media | \u00b7 | 1w | CoinPoker | Poker Highlights Only | $800 | / | $4K | 21 | $0.40 | /1K",
-   "budget_left": 3200.0,
+   "card_text": "> | Coin Group Media | \u00b7 | 1w | CoinPoker | Poker Highlights Only | $803 | / | $4K | 21 | $0.40 | /1K",
+   "budget_left": 3197.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
@@ -1991,13 +1970,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "6d:eyJkYXlzIjo2LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "6d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
    "budget_left": 4552.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "71e3d612-5b75-4b30-941b-afb7e0cac36d",
@@ -2012,13 +1991,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/71e3d612-5b75-4b30-941b-afb7e0cac36d",
    "budget_left": 9500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b72e2f31-eaff-4240-915a-e5f9847a4fe3",
@@ -2034,13 +2013,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "6d:eyJkYXlzIjo2LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "6d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b72e2f31-eaff-4240-915a-e5f9847a4fe3",
    "budget_left": 3200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "3b30ef83-f6ec-4d93-b734-b4f90fb703a4",
@@ -2055,14 +2034,14 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/3b30ef83-f6ec-4d93-b734-b4f90fb703a4",
    "card_text": "> | BloxClips | \u00b7 | 3d | Dreamscape | $1.8K | / | $3.2K | 80 | Up to $1.30 per 1K views, by viewer country | Up to | $1.30 | /1K",
    "budget_left": 1400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "f79c592a-f908-4c5e-bf52-802b895fd189",
@@ -2077,35 +2056,14 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f79c592a-f908-4c5e-bf52-802b895fd189",
    "card_text": "> | BloxClips | \u00b7 | 3d | Superhero Multiverse | $468 | / | $3K | 8 | Up to $1.30 per 1K views, by viewer country | Up to | $1.30 | /1K",
    "budget_left": 2532.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
-  },
-  {
-   "id": "6d11ea9e-b814-494a-a135-30dcbcc39645",
-   "card_text": "> | Clip Influence | \u00b7 | 1mo | Mini Brands \u2014 Ulta Beauty Clipping | $4.5K | / | $10K | 62 | \u2066$1.50\u2013$1.75\u2069 | /1K",
-   "title": "Mini Brands \u2014 Ulta Beauty Clipping",
-   "brand": "Clip Influence",
-   "type": "cpm",
-   "rate_per_1k": 1.5,
-   "budget_total": 10000.0,
-   "budget_spent": 4500.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
-   "requires_application": false,
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/6d11ea9e-b814-494a-a135-30dcbcc39645",
-   "budget_left": 5500.0,
-   "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bc8f7d6a-3a31-4a4a-88ea-bb88245e418e",
@@ -2120,13 +2078,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bc8f7d6a-3a31-4a4a-88ea-bb88245e418e",
    "budget_left": 600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
@@ -2142,13 +2100,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2ade1fa0-ef91-40c6-af02-6ec52d2f5685",
    "budget_left": 1900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
@@ -2164,13 +2122,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "6mo:eyJtb250aHMiOjYsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "6mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
    "budget_left": 1700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
@@ -2186,13 +2144,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
    "budget_left": 1600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "19d077ab-9fe1-4687-aa2e-f016328d462b",
@@ -2208,13 +2166,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/19d077ab-9fe1-4687-aa2e-f016328d462b",
    "budget_left": 1500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c62ae0ca-97b7-4038-9c20-d0016add93cc",
@@ -2229,13 +2187,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
    "budget_left": 495.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "19859ab5-057c-4cff-847c-93155c896827",
@@ -2251,13 +2209,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/19859ab5-057c-4cff-847c-93155c896827",
    "budget_left": 1300.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "07d35069-c63d-4382-bf14-0a70921f7693",
@@ -2272,13 +2230,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/07d35069-c63d-4382-bf14-0a70921f7693",
    "budget_left": 300.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8",
@@ -2294,13 +2252,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8",
    "budget_left": 1368.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1e8549b7-3b37-4d61-9bcb-22ae1c5005f6",
@@ -2316,13 +2274,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1e8549b7-3b37-4d61-9bcb-22ae1c5005f6",
    "budget_left": 500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "722616d3-c98e-4821-810c-f2d88c0edee5",
@@ -2336,13 +2294,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/722616d3-c98e-4821-810c-f2d88c0edee5",
    "budget_left": 700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "207a3da1-3aae-4cfb-a263-c8503c687134",
@@ -2360,13 +2318,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/207a3da1-3aae-4cfb-a263-c8503c687134",
    "budget_left": 200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "586210f7-cf29-438c-886d-66f18f73839a",
@@ -2381,13 +2339,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/586210f7-cf29-438c-886d-66f18f73839a",
    "budget_left": 600.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ebc7dd27-5d08-4d06-86d5-659706286077",
@@ -2402,13 +2360,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "5mo:eyJtb250aHMiOjUsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "5mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ebc7dd27-5d08-4d06-86d5-659706286077",
    "budget_left": 900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6590957d-cd29-4135-8483-0cda5f6ed6a8",
@@ -2424,13 +2382,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6590957d-cd29-4135-8483-0cda5f6ed6a8",
    "budget_left": 400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
@@ -2446,13 +2404,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4w:eyJ3ZWVrcyI6NCwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "4w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
    "budget_left": 892.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "5354eab8-c428-483f-9d34-09c8db7fc324",
@@ -2468,13 +2426,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4w:eyJ3ZWVrcyI6NCwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "4w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5354eab8-c428-483f-9d34-09c8db7fc324",
    "budget_left": 400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "45508e74-e67d-4922-b89d-53dafe4cf70d",
@@ -2489,13 +2447,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/45508e74-e67d-4922-b89d-53dafe4cf70d",
    "budget_left": 703.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "16a7f214-3e58-40e6-b4b1-b337a8dc71fc",
@@ -2511,13 +2469,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "8mo:eyJtb250aHMiOjgsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "8mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/16a7f214-3e58-40e6-b4b1-b337a8dc71fc",
    "budget_left": 722.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e0f945c8-43f5-4901-99dc-a6a8238a7fb3",
@@ -2533,13 +2491,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e0f945c8-43f5-4901-99dc-a6a8238a7fb3",
    "budget_left": 664.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b4eb73f4-8fcf-48ef-a80c-f35472764f14",
@@ -2555,13 +2513,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4mo:eyJtb250aHMiOjQsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "4mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b4eb73f4-8fcf-48ef-a80c-f35472764f14",
    "budget_left": 400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "cef221f8-63ce-46b6-b27b-e4145d110b62",
@@ -2577,13 +2535,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/cef221f8-63ce-46b6-b27b-e4145d110b62",
    "budget_left": 467.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "06b0dba7-cb5f-409b-a5e6-2e64824de464",
@@ -2599,13 +2557,13 @@
     "tiktok",
     "x"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/06b0dba7-cb5f-409b-a5e6-2e64824de464",
    "budget_left": 215.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "a708a408-035f-4cdc-8ec5-67edbf5709f8",
@@ -2622,13 +2580,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "5d:eyJkYXlzIjo1LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "5d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a708a408-035f-4cdc-8ec5-67edbf5709f8",
    "budget_left": 302.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e5b1e838-31d8-4a4e-9584-841c01456638",
@@ -2643,13 +2601,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e5b1e838-31d8-4a4e-9584-841c01456638",
    "budget_left": 363.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "9efb4281-815f-49ed-85a7-de73c1fb87d8",
@@ -2666,13 +2624,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9efb4281-815f-49ed-85a7-de73c1fb87d8",
    "budget_left": 184.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "407756b7-fee5-406b-b116-1c8eafcfac69",
@@ -2686,13 +2644,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/407756b7-fee5-406b-b116-1c8eafcfac69",
    "budget_left": 733.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ab5d3166-40cc-466e-ab4c-82d525624918",
@@ -2708,13 +2666,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ab5d3166-40cc-466e-ab4c-82d525624918",
    "budget_left": 425.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6e79148f-eac9-4ba0-8794-ea50f423a8bc",
@@ -2728,13 +2686,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6e79148f-eac9-4ba0-8794-ea50f423a8bc",
    "budget_left": 650.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "98afe516-3a9d-405d-a76a-67375d3120a7",
@@ -2750,13 +2708,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/98afe516-3a9d-405d-a76a-67375d3120a7",
    "budget_left": 4704.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "4a70ba91-44be-4dc8-946c-47e45a2403ea",
@@ -2770,13 +2728,13 @@
    "platforms": [
     "instagram"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4a70ba91-44be-4dc8-946c-47e45a2403ea",
    "budget_left": 6500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e27ebc99-3cf6-43a2-be45-3ad152386247",
@@ -2793,13 +2751,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e27ebc99-3cf6-43a2-be45-3ad152386247",
    "budget_left": 285.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
@@ -2815,13 +2773,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
    "budget_left": 438.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e9962d08-d9d3-4ae4-a81e-1bb85819ead3",
@@ -2836,13 +2794,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e9962d08-d9d3-4ae4-a81e-1bb85819ead3",
    "budget_left": 200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d6c42071-e0b9-4faf-8918-3b730cdfcd2d",
@@ -2859,13 +2817,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d6c42071-e0b9-4faf-8918-3b730cdfcd2d",
    "budget_left": 574.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b237ddaf-6320-48da-b7d7-a8d8791eb30e",
@@ -2881,13 +2839,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b237ddaf-6320-48da-b7d7-a8d8791eb30e",
    "budget_left": 500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "a696e6af-18aa-4320-a61e-32e3bcf40a44",
@@ -2904,13 +2862,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a696e6af-18aa-4320-a61e-32e3bcf40a44",
    "budget_left": 200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "93b81d7f-211f-4961-95c7-93b2b78f087d",
@@ -2928,13 +2886,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/93b81d7f-211f-4961-95c7-93b2b78f087d",
    "budget_left": 3000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4",
@@ -2950,13 +2908,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4",
    "budget_left": 2000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "311ba494-5f1f-40d7-ade1-92607ba1df06",
@@ -2971,13 +2929,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/311ba494-5f1f-40d7-ade1-92607ba1df06",
    "budget_left": 270.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c086ab13-a4d6-496e-aec3-309ec6cd4817",
@@ -2994,13 +2952,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c086ab13-a4d6-496e-aec3-309ec6cd4817",
    "budget_left": 1512.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1077608b-3026-4535-9cf4-7990aa95d64f",
@@ -3015,13 +2973,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "8mo:eyJtb250aHMiOjgsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "8mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1077608b-3026-4535-9cf4-7990aa95d64f",
    "budget_left": 100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8a7a2555-6081-4910-8ab6-97995354a5ee",
@@ -3039,13 +2997,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8a7a2555-6081-4910-8ab6-97995354a5ee",
    "budget_left": 455.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bb11120c-865b-4d12-911f-aec4e701767c",
@@ -3060,13 +3018,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bb11120c-865b-4d12-911f-aec4e701767c",
    "budget_left": 721.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "cdf6dc09-a0ba-4fe8-8c6d-114773714557",
@@ -3082,13 +3040,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/cdf6dc09-a0ba-4fe8-8c6d-114773714557",
    "budget_left": 1676.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8e776e0c-9225-4ec0-8dce-2beba746435b",
@@ -3104,13 +3062,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8e776e0c-9225-4ec0-8dce-2beba746435b",
    "budget_left": 568.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "fb4b6ff1-4f22-446e-82d8-6bc9e2ba6278",
@@ -3126,13 +3084,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fb4b6ff1-4f22-446e-82d8-6bc9e2ba6278",
    "budget_left": 1700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e621e0b4-fca8-4ff8-a655-d7a580568459",
@@ -3147,13 +3105,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e621e0b4-fca8-4ff8-a655-d7a580568459",
    "budget_left": 1200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2e7ca35e-4cff-4755-bae8-8f9f5d727c0b",
@@ -3168,13 +3126,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2e7ca35e-4cff-4755-bae8-8f9f5d727c0b",
    "budget_left": 7000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "3c7da3d0-38f6-4c95-b4e3-fec07e1a3b2e",
@@ -3191,13 +3149,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/3c7da3d0-38f6-4c95-b4e3-fec07e1a3b2e",
    "budget_left": 553.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "319cc15a-bf2d-477f-bb04-c64a243aa681",
@@ -3213,13 +3171,36 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/319cc15a-bf2d-477f-bb04-c64a243aa681",
    "budget_left": 4100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
+  },
+  {
+   "id": "f410a2da-2434-490a-b26d-c9821d811d78",
+   "card_text": "> | VertTV | \u00b7 | 2d | Checking Inn for Christmas | Lifetime Sat 10/9c | $350 | / | $1K | 67 | $1.50 | /1K",
+   "title": "Checking Inn for Christmas | Lifetime Sat 10/9c",
+   "brand": "VertTV",
+   "type": "cpm",
+   "rate_per_1k": 1.5,
+   "budget_total": 1000.0,
+   "budget_spent": 350.0,
+   "platforms": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "funded_at": "2d",
+   "requires_application": false,
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/f410a2da-2434-490a-b26d-c9821d811d78",
+   "budget_left": 650.0,
+   "first_seen": "2026-11-28T20:43:49+00:00",
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "4e1d0f2e-5f82-4f88-8358-49d9b7950066",
@@ -3236,34 +3217,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "8mo:eyJtb250aHMiOjgsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "8mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4e1d0f2e-5f82-4f88-8358-49d9b7950066",
    "budget_left": 300.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
-  },
-  {
-   "id": "69298fea-0dba-48ae-bf86-0a47b6a87971",
-   "card_text": "> | Artist Influence | \u00b7 | 2w | Goddard - Lilies | Anime | $788 | / | $1K | 24 | $1 | /1K",
-   "title": " Goddard - Lilies | Anime",
-   "brand": "Artist Influence",
-   "type": "cpm",
-   "rate_per_1k": 1.0,
-   "budget_total": 1000.0,
-   "budget_spent": 788.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
-   "requires_application": false,
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/69298fea-0dba-48ae-bf86-0a47b6a87971",
-   "budget_left": 212.0,
-   "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "54fd7854-67e9-47be-a9be-dda02a9d1dca",
@@ -3277,13 +3237,13 @@
    "platforms": [
     "x"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/54fd7854-67e9-47be-a9be-dda02a9d1dca",
    "budget_left": 813.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8394d4b8-3c0d-4362-bfec-39ac48da131a",
@@ -3300,13 +3260,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "5mo:eyJtb250aHMiOjUsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "5mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8394d4b8-3c0d-4362-bfec-39ac48da131a",
    "budget_left": 6000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "33788a7c-1680-49f3-9af2-61c68064b749",
@@ -3321,13 +3281,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/33788a7c-1680-49f3-9af2-61c68064b749",
    "budget_left": 200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "79062f0f-8b13-447e-9be3-651e5e37b452",
@@ -3342,13 +3302,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/79062f0f-8b13-447e-9be3-651e5e37b452",
    "budget_left": 1385.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "eea49495-08bb-4c10-94fe-a93f1c201df4",
@@ -3363,13 +3323,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/eea49495-08bb-4c10-94fe-a93f1c201df4",
    "budget_left": 297.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "f54cf10e-8308-4fb6-a62c-8e8cb8dc09b8",
@@ -3385,13 +3345,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f54cf10e-8308-4fb6-a62c-8e8cb8dc09b8",
    "budget_left": 1800.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "068fa456-02b8-43ba-a982-f24f479fbe03",
@@ -3408,13 +3368,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/068fa456-02b8-43ba-a982-f24f479fbe03",
    "budget_left": 267.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2033c62a-d8b3-4c35-ad95-c6a51e03c1e2",
@@ -3430,13 +3390,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2033c62a-d8b3-4c35-ad95-c6a51e03c1e2",
    "budget_left": 735.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ba257cd1-07f2-4688-8e24-ca9989c7f14d",
@@ -3451,13 +3411,34 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ba257cd1-07f2-4688-8e24-ca9989c7f14d",
    "budget_left": 751.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
+  },
+  {
+   "id": "6d11ea9e-b814-494a-a135-30dcbcc39645",
+   "card_text": "> | Clip Influence | \u00b7 | 1mo | Mini Brands \u2014 Ulta Beauty Clipping | $4.5K | / | $10K | 62 | \u2066$1.50\u2013$1.75\u2069 | /1K",
+   "title": "Mini Brands \u2014 Ulta Beauty Clipping",
+   "brand": "Clip Influence",
+   "type": "cpm",
+   "rate_per_1k": 1.5,
+   "budget_total": 10000.0,
+   "budget_spent": 4500.0,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "funded_at": "1mo",
+   "requires_application": false,
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/6d11ea9e-b814-494a-a135-30dcbcc39645",
+   "budget_left": 5500.0,
+   "first_seen": "2026-11-21T20:39:52+00:00",
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "f1b86935-38b6-438b-8ef7-c4934e8c137d",
@@ -3473,13 +3454,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f1b86935-38b6-438b-8ef7-c4934e8c137d",
    "budget_left": 481.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "a291ff43-760d-46a5-8e7b-53e4298df3fd",
@@ -3495,13 +3476,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a291ff43-760d-46a5-8e7b-53e4298df3fd",
    "budget_left": 300.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "6441e520-ad18-4f7f-83bf-01139f38c63a",
@@ -3518,13 +3499,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6441e520-ad18-4f7f-83bf-01139f38c63a",
    "budget_left": 1391.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "a84628a5-18cb-4184-b20b-8883f8021b08",
@@ -3538,13 +3519,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a84628a5-18cb-4184-b20b-8883f8021b08",
    "budget_left": 390.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "93b43ff0-91d5-496b-97fc-42a77b7802c0",
@@ -3558,13 +3539,13 @@
    "platforms": [
     "instagram"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/93b43ff0-91d5-496b-97fc-42a77b7802c0",
    "budget_left": 3200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "17af2dd7-d179-4c74-9040-8e4aba1f0c51",
@@ -3579,13 +3560,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/17af2dd7-d179-4c74-9040-8e4aba1f0c51",
    "budget_left": 6100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e7e25ca8-6773-4ae5-a853-8bc52d7b125b",
@@ -3599,13 +3580,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e7e25ca8-6773-4ae5-a853-8bc52d7b125b",
    "budget_left": 960.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "61d2c454-a193-44b7-8ab8-9529db4d6f23",
@@ -3622,13 +3603,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/61d2c454-a193-44b7-8ab8-9529db4d6f23",
    "budget_left": 2500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "89cfefd6-e5d7-4695-8514-3da768603c89",
@@ -3642,13 +3623,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/89cfefd6-e5d7-4695-8514-3da768603c89",
    "budget_left": 656.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "76bc9a8f-320a-4642-a713-2f708c9df5e3",
@@ -3663,13 +3644,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/76bc9a8f-320a-4642-a713-2f708c9df5e3",
    "budget_left": 875.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "fc313988-7398-4e67-ac3e-1c6417dfa41f",
@@ -3686,13 +3667,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fc313988-7398-4e67-ac3e-1c6417dfa41f",
    "budget_left": 370.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b28baabb-f5a8-41cf-a101-a797c6ffaa40",
@@ -3706,13 +3687,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b28baabb-f5a8-41cf-a101-a797c6ffaa40",
    "budget_left": 859.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ec435568-738a-4aeb-85af-cc4ef281d29d",
@@ -3729,13 +3710,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ec435568-738a-4aeb-85af-cc4ef281d29d",
    "budget_left": 633.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c4b74c37-de44-4d45-bbdd-b7cf7f98fe02",
@@ -3751,13 +3732,34 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c4b74c37-de44-4d45-bbdd-b7cf7f98fe02",
    "budget_left": 680.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
+  },
+  {
+   "id": "69298fea-0dba-48ae-bf86-0a47b6a87971",
+   "card_text": "> | Artist Influence | \u00b7 | 2w | Goddard - Lilies | Anime | $788 | / | $1K | 24 | $1 | /1K",
+   "title": " Goddard - Lilies | Anime",
+   "brand": "Artist Influence",
+   "type": "cpm",
+   "rate_per_1k": 1.0,
+   "budget_total": 1000.0,
+   "budget_spent": 788.0,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "funded_at": "2w",
+   "requires_application": false,
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/69298fea-0dba-48ae-bf86-0a47b6a87971",
+   "budget_left": 212.0,
+   "first_seen": "2026-11-21T20:39:52+00:00",
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b5d20b02-babf-4598-98cc-30e64ee015ce",
@@ -3774,13 +3776,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b5d20b02-babf-4598-98cc-30e64ee015ce",
    "budget_left": 1100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e71f41a8-2b00-408d-b228-fc2dad43e31e",
@@ -3796,13 +3798,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e71f41a8-2b00-408d-b228-fc2dad43e31e",
    "budget_left": 573.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1d55eb2a-a5ed-48c4-a6ac-28030d6c1a11",
@@ -3816,13 +3818,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1d55eb2a-a5ed-48c4-a6ac-28030d6c1a11",
    "budget_left": 134.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "2c7a7114-6f64-4e84-a969-af8a93c947c9",
@@ -3839,13 +3841,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2c7a7114-6f64-4e84-a969-af8a93c947c9",
    "budget_left": 942.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "91425ed7-9f78-4c5e-a215-43f30a051095",
@@ -3861,13 +3863,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/91425ed7-9f78-4c5e-a215-43f30a051095",
    "budget_left": 994.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "5e0bfe07-9c05-4055-8fd1-4916b7967b6c",
@@ -3883,34 +3885,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5e0bfe07-9c05-4055-8fd1-4916b7967b6c",
    "budget_left": 772.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
-  },
-  {
-   "id": "9d651427-07eb-43d5-8808-e9d6ed16248c",
-   "card_text": "> | Dealify | \u00b7 | 1w | Pokemon Drop Videos: $1 per 1K views | $11 | / | $2K | 17 | $1 | /1K",
-   "title": "Pokemon Drop Videos: $1 per 1K views",
-   "brand": "Dealify",
-   "type": "cpm",
-   "rate_per_1k": 1.0,
-   "budget_total": 2000.0,
-   "budget_spent": 11.0,
-   "platforms": [
-    "facebook",
-    "instagram"
-   ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
-   "requires_application": false,
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/9d651427-07eb-43d5-8808-e9d6ed16248c",
-   "budget_left": 1989.0,
-   "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1c9e763a-0db9-494c-8c84-c6d81f9e4973",
@@ -3925,13 +3906,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1c9e763a-0db9-494c-8c84-c6d81f9e4973",
    "budget_left": 906.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "db26adee-c362-48fb-abb7-1a0dbdd10947",
@@ -3946,13 +3927,34 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/db26adee-c362-48fb-abb7-1a0dbdd10947",
    "budget_left": 200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
+  },
+  {
+   "id": "9d651427-07eb-43d5-8808-e9d6ed16248c",
+   "card_text": "> | Dealify | \u00b7 | 1w | Pokemon Drop Videos: $1 per 1K views | $11 | / | $2K | 17 | $1 | /1K",
+   "title": "Pokemon Drop Videos: $1 per 1K views",
+   "brand": "Dealify",
+   "type": "cpm",
+   "rate_per_1k": 1.0,
+   "budget_total": 2000.0,
+   "budget_spent": 11.0,
+   "platforms": [
+    "facebook",
+    "instagram"
+   ],
+   "funded_at": "1w",
+   "requires_application": false,
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/9d651427-07eb-43d5-8808-e9d6ed16248c",
+   "budget_left": 1989.0,
+   "first_seen": "2026-11-21T20:39:52+00:00",
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "434933d4-51c7-407f-9518-58aec98d1c74",
@@ -3966,13 +3968,13 @@
    "platforms": [
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/434933d4-51c7-407f-9518-58aec98d1c74",
    "budget_left": 1000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "b1919394-22e9-4908-9bb9-403c8f1f239a",
@@ -3986,13 +3988,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b1919394-22e9-4908-9bb9-403c8f1f239a",
    "budget_left": 894.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d64ae266-62a8-457e-b210-3ca465d59d3c",
@@ -4007,13 +4009,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d64ae266-62a8-457e-b210-3ca465d59d3c",
    "budget_left": 2700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "965a3557-eb30-495d-86dd-db251b32362a",
@@ -4028,13 +4030,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/965a3557-eb30-495d-86dd-db251b32362a",
    "budget_left": 3982.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "fa2bacc6-693d-4e47-9c76-3dd481763335",
@@ -4050,13 +4052,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fa2bacc6-693d-4e47-9c76-3dd481763335",
    "budget_left": 724.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "e0bbfc86-8965-46ce-a83b-cf6cb08fb903",
@@ -4070,13 +4072,13 @@
    "platforms": [
     "youtube"
    ],
-   "funded_at": "5mo:eyJtb250aHMiOjUsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "5mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e0bbfc86-8965-46ce-a83b-cf6cb08fb903",
    "budget_left": 3900.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "db84de19-97c0-4eaa-a36b-0e7a377f5e92",
@@ -4098,7 +4100,7 @@
    "url": "https://contentrewards.com/c/campaigns/db84de19-97c0-4eaa-a36b-0e7a377f5e92",
    "budget_left": 1000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "54ebc760-2745-422c-a8b5-821069e73c34",
@@ -4114,13 +4116,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/54ebc760-2745-422c-a8b5-821069e73c34",
    "budget_left": 886.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "eb493c51-e548-44c4-a78a-3db1fb1c34bc",
@@ -4135,13 +4137,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/eb493c51-e548-44c4-a78a-3db1fb1c34bc",
    "budget_left": 708.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "7611c0c1-0e2d-4eb5-aac2-460d626c832c",
@@ -4164,7 +4166,7 @@
    "url": "https://contentrewards.com/c/campaigns/7611c0c1-0e2d-4eb5-aac2-460d626c832c",
    "budget_left": 1700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "8946f6e8-f822-4c76-b99d-234b2e414454",
@@ -4181,13 +4183,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8946f6e8-f822-4c76-b99d-234b2e414454",
    "budget_left": 898.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "4a8718e5-73e7-478b-93c9-6a345cbe6ebb",
@@ -4204,13 +4206,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4a8718e5-73e7-478b-93c9-6a345cbe6ebb",
    "budget_left": 100.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "18e2b161-311e-4ce9-b647-ba009dcc2d43",
@@ -4227,13 +4229,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/18e2b161-311e-4ce9-b647-ba009dcc2d43",
    "budget_left": 1518.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ca1165d7-29ad-44d0-911f-9125795f37bd",
@@ -4250,13 +4252,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ca1165d7-29ad-44d0-911f-9125795f37bd",
    "budget_left": 906.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "0530a28a-a1c8-40c5-a579-d03438a84f12",
@@ -4271,13 +4273,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0530a28a-a1c8-40c5-a579-d03438a84f12",
    "budget_left": 1097.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "c59348b1-f63b-4d1b-b7d7-79833e8608eb",
@@ -4291,13 +4293,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c59348b1-f63b-4d1b-b7d7-79833e8608eb",
    "budget_left": 738.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "a4565f77-4a9e-4d0b-b895-1b51749f1f87",
@@ -4312,13 +4314,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a4565f77-4a9e-4d0b-b895-1b51749f1f87",
    "budget_left": 815.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "16414b53-8d98-4398-85b3-8022dc3c6614",
@@ -4333,13 +4335,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "4w:eyJ3ZWVrcyI6NCwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "4w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/16414b53-8d98-4398-85b3-8022dc3c6614",
    "budget_left": 700.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d962ceae-572e-411a-9f6b-79731448fd13",
@@ -4354,13 +4356,13 @@
     "instagram",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d962ceae-572e-411a-9f6b-79731448fd13",
    "budget_left": 575.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "d3cfe3bd-17d9-46dc-9389-82db5bdfa768",
@@ -4375,13 +4377,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "4w:eyJ3ZWVrcyI6NCwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "4w",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d3cfe3bd-17d9-46dc-9389-82db5bdfa768",
    "budget_left": 855.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1de7733c-ecc3-4669-8877-fd990789031b",
@@ -4395,13 +4397,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1de7733c-ecc3-4669-8877-fd990789031b",
    "budget_left": 975.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bc93e2a5-5fc0-4aef-8932-fe33cb847ab1",
@@ -4415,13 +4417,13 @@
    "platforms": [
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bc93e2a5-5fc0-4aef-8932-fe33cb847ab1",
    "budget_left": 1825.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "05d0636f-677b-4fde-9527-334f510d3dc6",
@@ -4438,13 +4440,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/05d0636f-677b-4fde-9527-334f510d3dc6",
    "budget_left": 728.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "f583b744-e25a-441c-b6b3-b03ee33497a6",
@@ -4459,13 +4461,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3mo:eyJtb250aHMiOjMsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "3mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f583b744-e25a-441c-b6b3-b03ee33497a6",
    "budget_left": 512.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "4ecf3e49-0085-4b6d-82b0-51ff79e73c0d",
@@ -4480,13 +4482,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3d:eyJkYXlzIjozLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "3d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4ecf3e49-0085-4b6d-82b0-51ff79e73c0d",
    "budget_left": 9000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "35a3997c-2dce-43ea-a0df-8141419f088a",
@@ -4501,13 +4503,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/35a3997c-2dce-43ea-a0df-8141419f088a",
    "budget_left": 906.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "403544ad-44e2-4265-b070-3575abdb613c",
@@ -4522,13 +4524,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/403544ad-44e2-4265-b070-3575abdb613c",
    "budget_left": 851.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "27b35828-1b54-455f-9d70-4f80de9c7ef5",
@@ -4543,13 +4545,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2w:eyJ3ZWVrcyI6MiwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "2w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/27b35828-1b54-455f-9d70-4f80de9c7ef5",
    "budget_left": 677.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "ce20e0f1-3031-448b-8a39-e09eb809cc4d",
@@ -4565,13 +4567,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "1w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ce20e0f1-3031-448b-8a39-e09eb809cc4d",
    "budget_left": 988.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "bec622f6-681c-4243-a60d-d3463c7c746d",
@@ -4587,13 +4589,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": true,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bec622f6-681c-4243-a60d-d3463c7c746d",
    "budget_left": 5000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "cbd94178-810e-42ff-bfd3-fe42d2f046b5",
@@ -4607,13 +4609,13 @@
    "platforms": [
     "instagram"
    ],
-   "funded_at": "1d:eyJkYXlzIjoxLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "1d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/cbd94178-810e-42ff-bfd3-fe42d2f046b5",
    "budget_left": 999.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "269c4afe-47e4-47b7-9293-60de06fc2469",
@@ -4628,13 +4630,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/269c4afe-47e4-47b7-9293-60de06fc2469",
    "budget_left": 263.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "4dbdb86a-b9d6-4973-bb48-ddcb77587674",
@@ -4650,13 +4652,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4dbdb86a-b9d6-4973-bb48-ddcb77587674",
    "budget_left": 990.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "64606928-3097-4f1c-912a-41c3a349eb97",
@@ -4671,13 +4673,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/64606928-3097-4f1c-912a-41c3a349eb97",
    "budget_left": 1500.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "428f871a-47f6-482a-8573-4fa27527e133",
@@ -4692,13 +4694,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "3w:eyJ3ZWVrcyI6MywiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
+   "funded_at": "3w",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/428f871a-47f6-482a-8573-4fa27527e133",
    "budget_left": 2224.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "85317ee3-cfe7-4f9b-9ba5-d67701e50b93",
@@ -4714,34 +4716,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "2mo:eyJtb250aHMiOjIsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "2mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/85317ee3-cfe7-4f9b-9ba5-d67701e50b93",
    "budget_left": 400.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
-  },
-  {
-   "id": "a10ea3b7-fb1e-48f9-bf42-10fa676ac1f1",
-   "card_text": "> | Artist Influence | \u00b7 | 1w | XG - Depends | K-Pop/MV/Tour Edits | $2 | / | $2.5K | 4 | $1 | /1K",
-   "title": "XG - Depends | K-Pop/MV/Tour Edits",
-   "brand": "Artist Influence",
-   "type": "cpm",
-   "rate_per_1k": 1.0,
-   "budget_total": 2500.0,
-   "budget_spent": 2.0,
-   "platforms": [
-    "instagram",
-    "tiktok"
-   ],
-   "funded_at": "1w:eyJ3ZWVrcyI6MSwiJF9zb3VyY2UiOiJ7d2Vla3N9dyIsIiRfaGFzaCI6IjUyMTJmNTk3Njk4NDg3MTUifQ==",
-   "requires_application": false,
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/a10ea3b7-fb1e-48f9-bf42-10fa676ac1f1",
-   "budget_left": 2498.0,
-   "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "349269c9-977c-4544-aba1-71491eb22e50",
@@ -4756,13 +4737,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/349269c9-977c-4544-aba1-71491eb22e50",
    "budget_left": 932.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "1ac16fd4-1149-4f53-8960-3c4d693e3221",
@@ -4777,13 +4758,13 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "1mo:eyJtb250aHMiOjEsIiRfc291cmNlIjoie21vbnRoc31tbyIsIiRfaGFzaCI6IjI1NDE1ZjAzZTQ0ZTgzZWQifQ==",
+   "funded_at": "1mo",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1ac16fd4-1149-4f53-8960-3c4d693e3221",
    "budget_left": 1663.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "428697a3-f64a-446f-b156-a326726bd377",
@@ -4801,13 +4782,13 @@
     "x",
     "youtube"
    ],
-   "funded_at": "1d:eyJkYXlzIjoxLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "1d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/428697a3-f64a-446f-b156-a326726bd377",
    "budget_left": 1000.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "7659f49e-0000-4910-9ab5-2a2b96c9f666",
@@ -4822,13 +4803,13 @@
     "instagram",
     "tiktok"
    ],
-   "funded_at": "2d:eyJkYXlzIjoyLCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "2d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7659f49e-0000-4910-9ab5-2a2b96c9f666",
    "budget_left": 3856.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
   },
   {
    "id": "570a4648-547f-4677-9991-c7a2a4084692",
@@ -4844,13 +4825,55 @@
     "tiktok",
     "youtube"
    ],
-   "funded_at": "4d:eyJkYXlzIjo0LCIkX3NvdXJjZSI6IntkYXlzfWQiLCIkX2hhc2giOiIxYzcyNTRhZTExYmY3Y2RjIn0=",
+   "funded_at": "4d",
    "requires_application": false,
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/570a4648-547f-4677-9991-c7a2a4084692",
    "budget_left": 1200.0,
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-11-28T20:39:45+00:00"
+   "last_seen": "2026-11-28T20:43:49+00:00"
+  },
+  {
+   "id": "05fbc525-8510-4c9d-b0c2-557a3668a5fe",
+   "rate_per_1k": 4.0,
+   "card_text": "> | OHAYO Global | \u00b7 | 3mo | OHAYO global - $4/1k Reaction UGC - Trading | $147 | / | $3K | 2 | $4 | /1K",
+   "title": "OHAYO global - $4/1k Reaction UGC - Trading",
+   "brand": "OHAYO Global",
+   "type": "cpm",
+   "budget_total": 3000.0,
+   "budget_spent": 147.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "funded_at": "3mo",
+   "requires_application": false,
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/05fbc525-8510-4c9d-b0c2-557a3668a5fe",
+   "budget_left": 2853.0,
+   "first_seen": "2026-11-28T20:43:49+00:00",
+   "last_seen": "2026-11-28T20:43:49+00:00"
+  },
+  {
+   "id": "784b385d-4d38-4fff-9f38-2aaeef81e47c",
+   "card_text": "> | AIG | \u00b7 | 2mo | Paint & Powder - Willa Outlaw | $14 | / | $1K | 7 | $2 | /1K",
+   "title": "Paint & Powder - Willa Outlaw",
+   "brand": "AIG",
+   "type": "cpm",
+   "rate_per_1k": 2.0,
+   "budget_total": 1000.0,
+   "budget_spent": 14.0,
+   "platforms": [
+    "youtube"
+   ],
+   "funded_at": "2mo",
+   "requires_application": false,
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/784b385d-4d38-4fff-9f38-2aaeef81e47c",
+   "budget_left": 986.0,
+   "first_seen": "2026-11-28T20:43:49+00:00",
+   "last_seen": "2026-11-28T20:43:49+00:00"
   }
  ]
 }
