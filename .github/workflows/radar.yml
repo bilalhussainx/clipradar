@@ -1,0 +1,63 @@
+name: radar
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: radar
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      PRO_CHAT_ID: ${{ secrets.PRO_CHAT_ID }}
+      FREE_CHAT_ID: ${{ secrets.FREE_CHAT_ID }}
+      CLIPRADAR_PRO_URL: ${{ vars.CLIPRADAR_PRO_URL }}
+      CLIPRADAR_SITE_URL: ${{ vars.CLIPRADAR_SITE_URL }}
+      CLIPRADAR_PRO_JOIN_URL: ${{ vars.CLIPRADAR_PRO_JOIN_URL }}
+      STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+      STRIPE_PAYMENT_LINK_ID: ${{ vars.STRIPE_PAYMENT_LINK_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Restore private state
+        uses: actions/cache/restore@v4
+        with: { path: state/, key: "state-${{ github.run_id }}", restore-keys: "state-" }
+      - name: Stripe to Telegram access
+        run: python scraper/stripe_sync.py
+        continue-on-error: true
+      - name: Save private state
+        if: always()
+        uses: actions/cache/save@v4
+        with: { path: state/, key: "state-${{ github.run_id }}" }
+      - name: Scrape
+        run: python scraper/scrape.py
+      - name: Rank and build site
+        run: python scraper/build.py
+      - name: Alerts
+        run: python scraper/alerts.py
+      - name: Social drafts
+        run: python scraper/social.py
+      - name: Save debug HTML
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: debug-html, path: debug/, retention-days: 3 }
+      - name: Commit data
+        run: |
+          git config user.name "clipradar-bot"
+          git config user.email "clipradar-bot@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "data: $(date -u +%FT%TZ)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - uses: actions/deploy-pages@v4
