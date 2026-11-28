@@ -131,6 +131,8 @@ def from_payload(text):
             continue
         if not isinstance(d, dict):
             continue
+        if not found and os.environ.get("CLIPRADAR_DEBUG_KEYS", "1") == "1":
+            print("sample campaign object:", json.dumps(d)[:3000], file=sys.stderr)
         rate = pick(d, r"reward.*(1k|thousand|per)", r"cpm", r"rate")
         total = pick(d, r"total.*budget", r"^budget$", r"budget.*total")
         if rate is None and total is None:
@@ -144,10 +146,10 @@ def from_payload(text):
             "budget_total": money(total),
             "budget_spent": money(pick(d, r"spent", r"used")),
             "budget_left": money(pick(d, r"left", r"remaining")),
-            "creators": pick(d, r"creators?(count|_count)?$", r"participants", r"submitters", kind=(int, float)),
+            "creators": pick(d, r"creators?_?(count)?$", r"participant", r"submitter", r"clipper", r"member", r"applicant", kind=(int, float)),
             "success_rate": pick(d, r"success", r"approv", kind=(int, float)),
             "platforms": pick(d, r"platform", kind=(list, str)),
-            "funded_at": pick(d, r"funded", r"created", r"started", kind=str),
+            "funded_at": (pick(d, r"funded", r"created", r"started", kind=str) or "").split(":")[0] or None,
             "requires_application": next((v for k, v in d.items() if "applic" in k.lower() and isinstance(v, bool)), None),
         }
         prev = found.get(cid)

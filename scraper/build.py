@@ -55,8 +55,12 @@ def score(c):
     rate = c.get("rate_per_1k") or 0
     left = c.get("budget_left") or 0
     creators = c.get("creators") or 0
-    per_clipper = left / max(creators, 1)
-    c["per_clipper_left"] = round(per_clipper, 2)
+    if c.get("creators") is None:  # unknown crowding: rank on budget left instead
+        per_clipper = left / 25
+        c["per_clipper_left"] = None
+    else:
+        per_clipper = left / max(creators, 1)
+        c["per_clipper_left"] = round(per_clipper, 2)
     runway = c.get("hours_to_empty")
     runway_s = 1.0 if runway is None else min(runway / 72, 1.0)
     age_h = c.get("age_h") or 999
@@ -116,10 +120,13 @@ def main():
     rows = "\n".join(row(c, i + 1) for i, c in enumerate(visible))
     lock_rows = "\n".join(
         f'<tr class="locked"><td>🔒</td><td colspan="7">New campaign, {fmt_money(c.get("rate_per_1k"))}/1K, '
-        f'found {c["age_h"]:.0f}h ago. <a href="{PRO_URL}">Pro members got it instantly</a></td></tr>'
+        f'found {c["age_h"]:.0f}h ago. Unlocks on the free board after {int(PRO_DELAY_H)}h.</td></tr>'
         for c in locked)
     updated = now.strftime("%b %d, %Y %H:%M UTC")
-    page = TEMPLATE.format(rows=rows, lock_rows=lock_rows, updated=updated, n=len(live), new=len(locked),
+    pro_live = bool(os.environ.get("CLIPRADAR_PRO_JOIN_URL"))
+    cta = (f'<a class="cta" href="{PRO_URL}">Get new campaigns the minute they launch, $5/mo</a>' if pro_live
+           else '<span class="cta" style="opacity:.6">Instant alerts for new campaigns: launching this week</span>')
+    page = TEMPLATE.format(cta=cta, rows=rows, lock_rows=lock_rows, updated=updated, n=len(live), new=len(locked),
                            total_left=fmt_money(total_left), pro=PRO_URL, delay=int(PRO_DELAY_H),
                            canonical=f'<link rel="canonical" href="{SITE_URL}">' if SITE_URL else "")
     with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as f:
@@ -164,7 +171,7 @@ details{{margin:24px 0}} footer{{margin:32px 0;color:var(--mut);font-size:13px}}
 <div class="stat"><b>{total_left}</b>budget left to earn</div>
 <div class="stat"><b>{new}</b>new in the last {delay}h</div>
 </div>
-<p><a class="cta" href="{pro}">Get new campaigns the minute they launch, $5/mo</a>
+<p>{cta}
 <span class="mut"> Budgets are first come, first served. Free board shows campaigns after {delay}h.</span></p>
 <div class="wrap"><table id="t"><thead><tr>
 <th>#</th><th>Campaign</th><th data-k="rate">$/1K views</th><th data-k="left">Budget left</th><th>Clippers</th>

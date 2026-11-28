@@ -13,17 +13,15 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
     env:
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       PRO_CHAT_ID: ${{ secrets.PRO_CHAT_ID }}
       FREE_CHAT_ID: ${{ secrets.FREE_CHAT_ID }}
-      CLIPRADAR_PRO_URL: ${{ vars.CLIPRADAR_PRO_URL }}
-      CLIPRADAR_SITE_URL: ${{ vars.CLIPRADAR_SITE_URL }}
+      CLIPRADAR_PRO_URL: ${{ vars.CLIPRADAR_PRO_URL || 'https://buy.stripe.com/fZu3cucEYgPn5uraxw6oo00' }}
+      CLIPRADAR_SITE_URL: ${{ vars.CLIPRADAR_SITE_URL || 'https://bilalhussainx.github.io/clipradar/' }}
       CLIPRADAR_PRO_JOIN_URL: ${{ vars.CLIPRADAR_PRO_JOIN_URL }}
       STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
-      STRIPE_PAYMENT_LINK_ID: ${{ vars.STRIPE_PAYMENT_LINK_ID }}
+      STRIPE_PAYMENT_LINK_ID: ${{ vars.STRIPE_PAYMENT_LINK_ID || 'plink_1UgsRuCvx3JX9BYYkmQ2KmSO' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -60,4 +58,12 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
-      - uses: actions/deploy-pages@v4
+  deploy:
+    needs: run
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.d.outputs.page_url }}
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4

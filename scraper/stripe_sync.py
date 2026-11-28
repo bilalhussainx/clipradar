@@ -49,7 +49,7 @@ def main():
         page = stripe("checkout/sessions", params)
         for s in page["data"]:
             fields = {f["key"]: (f.get("text") or {}).get("value") for f in s.get("custom_fields", [])}
-            user = norm(fields.get("telegram"))
+            user = norm(next((v for k, v in fields.items() if "telegram" in k.lower()), None))
             sub = s.get("subscription") or {}
             status = sub.get("status") if isinstance(sub, dict) else "active"
             if user and status in ("active", "trialing", "past_due"):
