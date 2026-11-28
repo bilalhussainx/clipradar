@@ -124,9 +124,14 @@ def main():
         f'found {c["age_h"]:.0f}h ago. Unlocks on the free board after {int(PRO_DELAY_H)}h.</td></tr>'
         for c in locked)
     updated = now.strftime("%b %d, %Y %H:%M UTC")
-    pro_live = bool(os.environ.get("CLIPRADAR_PRO_JOIN_URL"))
+    tgp = os.path.join(DATA, "telegram.json")
+    tgd = json.load(open(tgp)) if os.path.exists(tgp) else {}
+    join = os.environ.get("CLIPRADAR_PRO_JOIN_URL") or tgd.get("pro_join_url", "")
+    pro_live = bool(join)
+    free_link = (f' <a href="{tgd["free_url"]}">Free daily top 5 on Telegram</a>' if tgd.get("free_url") else "")
     cta = (f'<a class="cta" href="{PRO_URL}">Get new campaigns the minute they launch, $5/mo</a>' if pro_live
            else '<span class="cta" style="opacity:.6">Instant alerts for new campaigns: launching this week</span>')
+    cta += free_link
     page = TEMPLATE.format(cta=cta, rows=rows, lock_rows=lock_rows, updated=updated, n=len(live), new=len(locked),
                            total_left=fmt_money(total_left), pro=PRO_URL, delay=int(PRO_DELAY_H),
                            canonical=f'<link rel="canonical" href="{SITE_URL}">' if SITE_URL else "")
@@ -136,7 +141,6 @@ def main():
         json.dump({"updated": snap["scraped_at"], "campaigns": [
             {k: c.get(k) for k in ("title", "brand", "rate_per_1k", "budget_left", "creators", "score", "url")}
             for c in visible[:25]]}, f)
-    join = os.environ.get("CLIPRADAR_PRO_JOIN_URL", "")
     with open(os.path.join(SITE, "pro-welcome.html"), "w", encoding="utf-8") as f:
         f.write(WELCOME.format(join=join))
     print(f"built site: {len(visible)} visible, {len(locked)} locked")

@@ -15,7 +15,9 @@ import base64, json, os, sys, time, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE_P = os.path.join(ROOT, "state", "pro.json")
 SK, PLINK = os.environ.get("STRIPE_KEY"), os.environ.get("STRIPE_PAYMENT_LINK_ID")
-TG, CHAT = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("PRO_CHAT_ID")
+TG = os.environ.get("TELEGRAM_BOT_TOKEN")
+_pub = os.path.join(ROOT, "data", "telegram.json")
+CHAT = os.environ.get("PRO_CHAT_ID") or (json.load(open(_pub)).get("pro_chat_id") if os.path.exists(_pub) else None)
 
 
 def stripe(path, params=None):
@@ -40,7 +42,8 @@ def main():
         print("stripe_sync: not configured, skipping")
         return
     os.makedirs(os.path.dirname(STATE_P), exist_ok=True)
-    st = json.load(open(STATE_P)) if os.path.exists(STATE_P) else {"offset": 0, "pending": {}, "members": {}}
+    st = json.load(open(STATE_P)) if os.path.exists(STATE_P) else {}
+    st.setdefault("offset", 0); st.setdefault("pending", {}); st.setdefault("members", {})
 
     # 1. who has paid: completed checkout sessions from our payment link, subscription still active
     active = {}
@@ -58,13 +61,7 @@ def main():
             break
         params["starting_after"] = page["data"][-1]["id"]
 
-    # 2. new join requests since last run
-    ups = tg("getUpdates", offset=st["offset"], allowed_updates=["chat_join_request"], timeout=0).get("result", [])
-    for u in ups:
-        st["offset"] = u["update_id"] + 1
-        jr = u.get("chat_join_request")
-        if jr and str(jr["chat"]["id"]) == str(CHAT):
-            st["pending"][norm(jr["from"].get("username"))] = jr["from"]["id"]
+    # 2. join requests were queued in state by telegram_setup.py
 
     # 3. approve paid requests
     for user, uid in list(st["pending"].items()):

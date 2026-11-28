@@ -10,7 +10,10 @@ from datetime import datetime, timezone
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
-PRO, FREE = os.environ.get("PRO_CHAT_ID"), os.environ.get("FREE_CHAT_ID")
+_pub_p = os.path.join(DATA, "telegram.json")
+_pub = json.load(open(_pub_p)) if os.path.exists(_pub_p) else {}
+PRO = os.environ.get("PRO_CHAT_ID") or _pub.get("pro_chat_id")
+FREE = os.environ.get("FREE_CHAT_ID") or _pub.get("free_chat_id")
 PRO_URL = os.environ.get("CLIPRADAR_PRO_URL", "")
 SITE_URL = os.environ.get("CLIPRADAR_SITE_URL", "")
 
