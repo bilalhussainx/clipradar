@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thank you – Funder Finder Canada</title><meta name="description" content="Your Funder Prospect Report is being prepared."><meta name="robots" content="noindex"><link rel="canonical" href="https://bilalhussain.dev/funders/thanks/">
+<meta property="og:title" content="Thank you – Funder Finder Canada"><meta property="og:description" content="Your Funder Prospect Report is being prepared."><meta property="og:type" content="website"><meta property="og:url" content="https://bilalhussain.dev/funders/thanks/">
+<link rel="stylesheet" href="/funders/s.css?v=1"></head><body>
+<header><a class="logo" href="/funders/">Funder<span>Finder</span> Canada</a><nav><a href="/funders/#lookup">Free lookup</a><a href="/funders/causes/">By cause</a><a href="/funders/#report">Report</a></nav></header>
+<main><h1>Thank you. Your report is on its way.</h1><div class="card"><p id="st">Checking…</p><p id="link" class="small"></p></div>
+<p class="muted small">Nothing happening after an hour? Email <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a> and we will send it by hand.</p><script>
+const s=new URLSearchParams(location.search).get('s')||'';const st=document.getElementById('st');
+async function h(x){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(x));return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('').slice(0,24)}
+(async()=>{if(!s.startsWith('cs_')){st.textContent='We could not read your order number. Your report will arrive by email within 24 hours.';return}
+ const id=await h(s);const url='../r/'+id+'/';let n=0;
+ document.getElementById('link').innerHTML=`Your report's permanent address: <a href="${url}">${location.origin}/funders/r/${id}/</a> (bookmark it).`;
+ async function poll(){n++;try{const r=await fetch(url+'?t='+Date.now(),{cache:'no-store'});if(r.ok){location.href=url;return}}catch(e){}
+  st.textContent=n<4?'Building your report… this usually takes 10 to 30 minutes.':'Still working. You can close this page: the link below will work as soon as it is ready, and we will also email it to you.';
+  if(n<120)setTimeout(poll,30000)}poll()})();</script></main>
+<footer><p>Grant data comes from charities' own T3010 returns, published by the Canada Revenue Agency as open data. Contains information licensed under the
+<a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Figures are what each charity reported; the newest year may be incomplete while the CRA processes returns.
+Not affiliated with the CRA. Questions: <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a>. Built in Toronto by Bilal Hussain.</p></footer>
+</body></html>
