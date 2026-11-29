@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your flight claim pack | Flight Claim Kit</title>
+<meta name="description" content="Your APPR claim letters.">
+<link rel="canonical" href="https://bilalhussain.dev/flight-claim/pack/">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../style.css?v=202611290706">
+
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="../">Flight Claim Kit</a><span class="tag">Canadian flight delay compensation, done yourself</span></div></header>
+<main class="wrap">
+
+<h1>Your flight claim pack</h1>
+<div id="notPaid" hidden class="card"><p>This page opens after checkout. <a href="../">Start with the free check</a>.</p></div>
+<div id="paidIntro" hidden>
+<p class="lead">Thanks for your purchase. Check the details below (fix anything), press <strong>Write my letters</strong>, then copy each letter. Bookmark this page: it keeps your answers on this device.</p>
+<div id="pack" hidden></div>
+<h2>Your details</h2>
+<form id="packForm" class="card">
+<div class="grid">
+<div><label for="airline">Airline</label><select id="airline" name="airline" required></select></div>
+<div><label for="flightDate">Date of the flight</label><input type="date" id="flightDate" name="flightDate" required></div>
+<div><label for="what">What happened?</label><select id="what" name="what" required><option value="delay">My flight was delayed</option><option value="cancel">My flight was cancelled</option><option value="denied">I was denied boarding (bumped)</option></select></div><div><label for="hours">How late did you arrive at your final destination?</label><select id="hours" name="hours" required><option value="2">Less than 3 hours</option><option value="3">3 to under 6 hours</option><option value="6">6 to under 9 hours</option><option value="9">9 hours or more</option><option value="0">I didn&#x27;t travel (refund)</option></select></div><div><label for="notice">When were you told?</label><select id="notice" name="notice" required><option value="late">14 days or less before departure (or at the airport)</option><option value="early">More than 14 days before departure</option></select></div><div><label for="reason">What reason did the airline give?</label><select id="reason" name="reason" required><option value="control">Something in its control (crew, maintenance, IT, overbooking) or no clear reason</option><option value="safety">It said &quot;safety&quot; or &quot;required for safety&quot;</option><option value="outside">Weather, air traffic control, airport problem, strike, medical</option></select></div><div><label for="refunded">Did you take a refund instead of travelling?</label><select id="refunded" name="refunded" required><option value="no">No, I travelled (or was rebooked)</option><option value="yes">Yes, I took a refund</option></select></div>
+<div><label for="pax">Passengers</label><input type="number" id="pax" name="pax" min="1" max="9" value="1"></div>
+<div><label for="names">Passenger names <span class="hint">(one per line; first is the sender)</span></label><textarea id="names" name="names"></textarea></div>
+<div><label for="email">Your email</label><input type="email" id="email" name="email"></div>
+<div><label for="phone">Phone <span class="hint">(optional)</span></label><input id="phone" name="phone"></div>
+<div><label for="flightNo">Flight number</label><input id="flightNo" name="flightNo"></div>
+<div><label for="booking">Booking reference</label><input id="booking" name="booking"></div>
+<div><label for="from">From</label><input id="from" name="from"></div>
+<div><label for="to">To (final destination)</label><input id="to" name="to"></div>
+<div><label for="schedArr">Scheduled arrival</label><input id="schedArr" name="schedArr"></div>
+<div><label for="actualArr">Actual arrival</label><input id="actualArr" name="actualArr"></div>
+<div><label for="sentDate">Date you'll send the claim</label><input type="date" id="sentDate" name="sentDate"></div>
+</div>
+<label for="reasonText">The reason the airline gave, in its words</label><input id="reasonText" name="reasonText">
+<label for="expenses">Expenses you paid yourself (meals, hotel, taxis)</label><input id="expenses" name="expenses">
+<p><button class="btn" type="submit">Write my letters</button> <button class="btn ghost" type="button" onclick="window.print()">Print or save as PDF</button></p>
+</form>
+</div>
+
+
+</main>
+<footer><div class="wrap">
+<p>Flight Claim Kit is a self-help letter tool made by Bilal Hussain, a software developer in Toronto. It is not a law firm and does not give legal advice; it turns the rules in the Air Passenger Protection Regulations (SOR/2019-150) and your own facts into letters you send yourself. We are not affiliated with any airline or the Canadian Transportation Agency. Your answers stay in your browser; only Stripe sees your payment details.</p>
+<p>Questions or refunds: <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a>. Rules last checked November 29, 2026. <a href="../guides/">All guides</a></p>
+</div></footer>
+<script src="../app.js?v=202611290706"></script>
+</body>
+</html>

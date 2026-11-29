@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flight Delay Compensation Canada: Free APPR Check and $19 Claim Letters</title>
+<meta name="description" content="Delayed or cancelled flight in Canada? Check in one minute if you&#x27;re owed $400 to $1,000 per passenger under the APPR, then get your claim letter and follow-ups for a flat $19.">
+<link rel="canonical" href="https://bilalhussain.dev/flight-claim/">
+
+<link rel="stylesheet" href="style.css?v=202611290706">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much compensation can I get for a delayed flight in Canada?", "acceptedAnswer": {"@type": "Answer", "text": "On a large airline such as Air Canada, WestJet, Porter, Air Transat or Flair, the Air Passenger Protection Regulations set $400 for arriving 3 to under 6 hours late, $700 for 6 to under 9 hours and $1,000 for 9 hours or more, per passenger. Small airlines pay $125, $250 and $500. It applies when the cause was within the airline's control and not required for safety, and you were told 14 days or less before departure."}}, {"@type": "Question", "name": "How long do I have to claim?", "acceptedAnswer": {"@type": "Answer", "text": "Your request must reach the airline before the first anniversary of the delay or cancellation (section 19(3)). The airline then has 30 days to pay or explain why not (section 19(4))."}}, {"@type": "Question", "name": "Why pay $19 when I could write the letter myself?", "acceptedAnswer": {"@type": "Answer", "text": "You can, and the free check above tells you what you're owed. The pack saves the hour of reading the regulation and gives you the follow-up letters most people need when the airline says no or goes quiet. Claim agencies that handle flights elsewhere take 25 to 50 percent of the payout; this is a flat $19 for the whole booking."}}, {"@type": "Question", "name": "Is this legal advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. Flight Claim Kit is a self-help tool. It applies the published rules to the facts you enter and writes letters you review and send yourself. For advice about your situation, speak to a lawyer or licensed paralegal."}}, {"@type": "Question", "name": "What if the airline says the delay was for safety reasons?", "acceptedAnswer": {"@type": "Answer", "text": "Delays required for safety purposes don't carry compensation, but the regulation's definition excludes scheduled maintenance done to meet legal requirements. The pack includes a reply asking the airline for the specific cause, which is where many refusals are challenged."}}, {"@type": "Question", "name": "Does it work for flights to or from Canada on foreign airlines?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The regulations apply to flights to, from and within Canada, including foreign airlines on those routes."}}, {"@type": "Question", "name": "Do I get my money back if it doesn't help?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Email collaboration@bilalhussain.dev within 30 days for a full refund."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="./">Flight Claim Kit</a><span class="tag">Canadian flight delay compensation, done yourself</span></div></header>
+<main class="wrap">
+
+<h1>Flight delayed or cancelled in Canada? You may be owed up to $1,000 per passenger.</h1>
+<p class="lead">Check in one minute what the Air Passenger Protection Regulations say you're owed. Then get the claim letter and every follow-up letter written for you, for a flat $19. No percentage of your payout.</p>
+
+<div class="card" id="check">
+<h2 style="margin-top:0">Free check: are you owed compensation?</h2>
+<form id="checkForm">
+<div class="grid">
+<div><label for="airline">Airline</label><select id="airline" name="airline" required></select></div>
+<div><label for="flightDate">Date of the flight</label><input type="date" id="flightDate" name="flightDate" required></div>
+<div><label for="what">What happened?</label><select id="what" name="what" required><option value="delay">My flight was delayed</option><option value="cancel">My flight was cancelled</option><option value="denied">I was denied boarding (bumped)</option></select></div>
+<div><label for="hours">How late did you arrive at your final destination?</label><select id="hours" name="hours" required><option value="2">Less than 3 hours</option><option value="3">3 to under 6 hours</option><option value="6">6 to under 9 hours</option><option value="9">9 hours or more</option><option value="0">I didn&#x27;t travel (refund)</option></select></div>
+<div><label for="notice">When were you told?</label><select id="notice" name="notice" required><option value="late">14 days or less before departure (or at the airport)</option><option value="early">More than 14 days before departure</option></select></div>
+<div><label for="reason">What reason did the airline give?</label><select id="reason" name="reason" required><option value="control">Something in its control (crew, maintenance, IT, overbooking) or no clear reason</option><option value="safety">It said &quot;safety&quot; or &quot;required for safety&quot;</option><option value="outside">Weather, air traffic control, airport problem, strike, medical</option></select></div>
+<div><label for="refunded">Did you take a refund instead of travelling?</label><select id="refunded" name="refunded" required><option value="no">No, I travelled (or was rebooked)</option><option value="yes">Yes, I took a refund</option></select></div>
+<div><label for="pax">Passengers on the booking</label><input type="number" id="pax" name="pax" min="1" max="9" value="1"></div>
+</div>
+<p><button class="btn" type="submit">Check my flight</button></p>
+</form>
+<div id="result" hidden aria-live="polite"></div>
+</div>
+<div class="card" id="buyBox" hidden>
+<h2 style="margin-top:0">Get your claim pack: <span class="price">$19 CAD</span> <span class="small">per booking, all passengers</span></h2>
+<p>Four letters written from your answers and the regulation, ready to paste into the airline's claim form: the claim letter, a 30-day second request, a reply for when the airline blames "safety" or weather, and the text for a Canadian Transportation Agency complaint. Plus your dated timeline and calendar reminders. Shown instantly after payment.</p>
+<form id="detailsForm">
+<div class="grid">
+<div><label for="names">Passenger names <span class="hint">(one per line)</span></label><textarea id="names" name="names"></textarea></div>
+<div><label for="email">Your email <span class="hint">(for the receipt)</span></label><input type="email" id="email" name="email"></div>
+<div><label for="flightNo">Flight number</label><input id="flightNo" name="flightNo" placeholder="AC 123"></div>
+<div><label for="booking">Booking reference</label><input id="booking" name="booking"></div>
+<div><label for="from">From</label><input id="from" name="from" placeholder="Toronto (YYZ)"></div>
+<div><label for="to">To <span class="hint">(final destination)</span></label><input id="to" name="to" placeholder="Vancouver (YVR)"></div>
+<div><label for="schedArr">Scheduled arrival</label><input id="schedArr" name="schedArr" placeholder="Dec 20, 9:15 PM"></div>
+<div><label for="actualArr">Actual arrival</label><input id="actualArr" name="actualArr" placeholder="Dec 21, 4:40 AM"></div>
+</div>
+<label for="reasonText">The reason the airline gave, in its words <span class="hint">(optional)</span></label><input id="reasonText" name="reasonText">
+<label for="expenses">Meals, hotel or taxis you paid for yourself <span class="hint">(optional, e.g. "Hotel $189, dinner $42")</span></label><input id="expenses" name="expenses">
+<p><button class="btn" type="submit">Pay $19 and get my letters</button></p>
+<p class="small">You can edit everything on the next page. Not happy? Email us within 30 days for a full refund.</p>
+</form>
+</div>
+
+<h2>What's in the $19 claim pack</h2>
+<ul>
+<li><strong>Claim letter</strong> citing the exact section and amount, with your flight facts and every passenger listed.</li>
+<li><strong>Second request</strong> for day 31, when the 30-day deadline in section 19(4) has passed without payment.</li>
+<li><strong>Reply to a refusal</strong> when the airline says "safety" or "outside our control", asking for the specific cause.</li>
+<li><strong>Canadian Transportation Agency complaint text</strong>, ready to paste into the Agency's online form.</li>
+<li><strong>Your timeline</strong> with the real dates, and calendar reminders so you don't miss a step.</li>
+</ul>
+<h2>Compensation amounts (section 19)</h2>
+<table><tr><th>Arrival delay at final destination</th><th>Large airline</th><th>Small airline</th></tr>
+<tr><td>3 to under 6 hours</td><td>$400</td><td>$125</td></tr>
+<tr><td>6 to under 9 hours</td><td>$700</td><td>$250</td></tr>
+<tr><td>9 hours or more</td><td>$1,000</td><td>$500</td></tr>
+<tr><td>Cancelled and you took a refund</td><td>$400</td><td>$125</td></tr></table>
+<p class="small">Denied boarding (bumping) within the airline's control: $900, $1,800 or $2,400 depending on arrival delay, from any airline, due within 48 hours (section 20).</p>
+
+<h2>Questions</h2><details><summary>How much compensation can I get for a delayed flight in Canada?</summary><p>On a large airline such as Air Canada, WestJet, Porter, Air Transat or Flair, the Air Passenger Protection Regulations set $400 for arriving 3 to under 6 hours late, $700 for 6 to under 9 hours and $1,000 for 9 hours or more, per passenger. Small airlines pay $125, $250 and $500. It applies when the cause was within the airline&#x27;s control and not required for safety, and you were told 14 days or less before departure.</p></details><details><summary>How long do I have to claim?</summary><p>Your request must reach the airline before the first anniversary of the delay or cancellation (section 19(3)). The airline then has 30 days to pay or explain why not (section 19(4)).</p></details><details><summary>Why pay $19 when I could write the letter myself?</summary><p>You can, and the free check above tells you what you&#x27;re owed. The pack saves the hour of reading the regulation and gives you the follow-up letters most people need when the airline says no or goes quiet. Claim agencies that handle flights elsewhere take 25 to 50 percent of the payout; this is a flat $19 for the whole booking.</p></details><details><summary>Is this legal advice?</summary><p>No. Flight Claim Kit is a self-help tool. It applies the published rules to the facts you enter and writes letters you review and send yourself. For advice about your situation, speak to a lawyer or licensed paralegal.</p></details><details><summary>What if the airline says the delay was for safety reasons?</summary><p>Delays required for safety purposes don&#x27;t carry compensation, but the regulation&#x27;s definition excludes scheduled maintenance done to meet legal requirements. The pack includes a reply asking the airline for the specific cause, which is where many refusals are challenged.</p></details><details><summary>Does it work for flights to or from Canada on foreign airlines?</summary><p>Yes. The regulations apply to flights to, from and within Canada, including foreign airlines on those routes.</p></details><details><summary>Do I get my money back if it doesn&#x27;t help?</summary><p>Yes. Email collaboration@bilalhussain.dev within 30 days for a full refund.</p></details>
+</main>
+<footer><div class="wrap">
+<p>Flight Claim Kit is a self-help letter tool made by Bilal Hussain, a software developer in Toronto. It is not a law firm and does not give legal advice; it turns the rules in the Air Passenger Protection Regulations (SOR/2019-150) and your own facts into letters you send yourself. We are not affiliated with any airline or the Canadian Transportation Agency. Your answers stay in your browser; only Stripe sees your payment details.</p>
+<p>Questions or refunds: <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a>. Rules last checked November 29, 2026. <a href="guides/">All guides</a></p>
+</div></footer>
+<script src="app.js?v=202611290706"></script>
+</body>
+</html>

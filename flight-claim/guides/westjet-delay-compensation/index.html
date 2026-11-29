@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WestJet Delay Compensation: How to Claim $400 to $1,000 (APPR)</title>
+<meta name="description" content="Delayed or cancelled on WestJet? How much the APPR says WestJet owes per passenger, the deadlines, what to do when WestJet says &#x27;safety&#x27;, and a ready-to-send claim letter.">
+<link rel="canonical" href="https://bilalhussain.dev/flight-claim/guides/westjet-delay-compensation/">
+
+<link rel="stylesheet" href="../../style.css?v=202611290706">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does WestJet pay for a 3 hour delay?", "acceptedAnswer": {"@type": "Answer", "text": "If the delay was within WestJet's control and not safety-related, and WestJet counts as a large carrier, the minimum is $400 per passenger for arriving 3 to under 6 hours late."}}, {"@type": "Question", "name": "How long does WestJet have to answer my claim?", "acceptedAnswer": {"@type": "Answer", "text": "Thirty days from receiving your request, under section 19(4) of the Air Passenger Protection Regulations."}}, {"@type": "Question", "name": "Can I claim if I took a refund from WestJet?", "acceptedAnswer": {"@type": "Answer", "text": "If the flight was cancelled within the airline's control and you took a refund instead of travelling, the minimum compensation is $400 from a large carrier (section 19(2))."}}]}</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="../../">Flight Claim Kit</a><span class="tag">Canadian flight delay compensation, done yourself</span></div></header>
+<main class="wrap">
+<h1>WestJet flight delay and cancellation compensation</h1>
+<p class="lead">If WestJet delayed or cancelled your flight for a reason within its control, the Air Passenger Protection Regulations set a minimum payment per passenger. WestJet is a large carrier, so the higher amounts apply. Sunwing flights now operated by WestJet are claimed the same way.</p><table><tr><th>Arrival delay</th><th>Large airline</th><th>Small airline</th></tr><tr><td>3 to under 6 hours</td><td>$400</td><td>$125</td></tr><tr><td>6 to under 9 hours</td><td>$700</td><td>$250</td></tr><tr><td>9 hours or more</td><td>$1,000</td><td>$500</td></tr></table><p>Compensation is owed when you arrive at the final destination on your original ticket 3 hours or more late, you were told 14 days or less before departure, and the cause was within the airline's control and not required for safety (section 12). Weather, air traffic control instructions, airport problems and labour disruptions are treated as outside its control (section 10).</p><h2>How to claim, step by step</h2><ol><li>Collect your itinerary, boarding passes, the delay or cancellation notice and the actual arrival time at your final destination.</li><li>Send a written compensation request to the airline, through its online claim form or customer relations, before the first anniversary of the flight (section 19(3)).</li><li>The airline has 30 days to pay or explain why it won't (section 19(4)).</li><li>If it refuses or doesn't answer, reply asking for the specific cause, then file a complaint with the Canadian Transportation Agency.</li></ol><h2>When WestJet says the delay was for safety</h2><p>Disruptions "required for safety purposes" don't carry compensation. The definition in section 1(1) excludes scheduled maintenance done to comply with legal requirements, and the airline must tell you the reason (section 13(1)). Ask for the specific cause in writing; the claim pack includes that reply letter.</p>
+<h2>Check your flight now</h2>
+<div class="card" id="check">
+<h2 style="margin-top:0">Free check: are you owed compensation?</h2>
+<form id="checkForm">
+<div class="grid">
+<div><label for="airline">Airline</label><select id="airline" name="airline" required></select></div>
+<div><label for="flightDate">Date of the flight</label><input type="date" id="flightDate" name="flightDate" required></div>
+<div><label for="what">What happened?</label><select id="what" name="what" required><option value="delay">My flight was delayed</option><option value="cancel">My flight was cancelled</option><option value="denied">I was denied boarding (bumped)</option></select></div>
+<div><label for="hours">How late did you arrive at your final destination?</label><select id="hours" name="hours" required><option value="2">Less than 3 hours</option><option value="3">3 to under 6 hours</option><option value="6">6 to under 9 hours</option><option value="9">9 hours or more</option><option value="0">I didn&#x27;t travel (refund)</option></select></div>
+<div><label for="notice">When were you told?</label><select id="notice" name="notice" required><option value="late">14 days or less before departure (or at the airport)</option><option value="early">More than 14 days before departure</option></select></div>
+<div><label for="reason">What reason did the airline give?</label><select id="reason" name="reason" required><option value="control">Something in its control (crew, maintenance, IT, overbooking) or no clear reason</option><option value="safety">It said &quot;safety&quot; or &quot;required for safety&quot;</option><option value="outside">Weather, air traffic control, airport problem, strike, medical</option></select></div>
+<div><label for="refunded">Did you take a refund instead of travelling?</label><select id="refunded" name="refunded" required><option value="no">No, I travelled (or was rebooked)</option><option value="yes">Yes, I took a refund</option></select></div>
+<div><label for="pax">Passengers on the booking</label><input type="number" id="pax" name="pax" min="1" max="9" value="1"></div>
+</div>
+<p><button class="btn" type="submit">Check my flight</button></p>
+</form>
+<div id="result" hidden aria-live="polite"></div>
+</div>
+<div class="card" id="buyBox" hidden>
+<h2 style="margin-top:0">Get your claim pack: <span class="price">$19 CAD</span> <span class="small">per booking, all passengers</span></h2>
+<p>Four letters written from your answers and the regulation, ready to paste into the airline's claim form: the claim letter, a 30-day second request, a reply for when the airline blames "safety" or weather, and the text for a Canadian Transportation Agency complaint. Plus your dated timeline and calendar reminders. Shown instantly after payment.</p>
+<form id="detailsForm">
+<div class="grid">
+<div><label for="names">Passenger names <span class="hint">(one per line)</span></label><textarea id="names" name="names"></textarea></div>
+<div><label for="email">Your email <span class="hint">(for the receipt)</span></label><input type="email" id="email" name="email"></div>
+<div><label for="flightNo">Flight number</label><input id="flightNo" name="flightNo" placeholder="AC 123"></div>
+<div><label for="booking">Booking reference</label><input id="booking" name="booking"></div>
+<div><label for="from">From</label><input id="from" name="from" placeholder="Toronto (YYZ)"></div>
+<div><label for="to">To <span class="hint">(final destination)</span></label><input id="to" name="to" placeholder="Vancouver (YVR)"></div>
+<div><label for="schedArr">Scheduled arrival</label><input id="schedArr" name="schedArr" placeholder="Dec 20, 9:15 PM"></div>
+<div><label for="actualArr">Actual arrival</label><input id="actualArr" name="actualArr" placeholder="Dec 21, 4:40 AM"></div>
+</div>
+<label for="reasonText">The reason the airline gave, in its words <span class="hint">(optional)</span></label><input id="reasonText" name="reasonText">
+<label for="expenses">Meals, hotel or taxis you paid for yourself <span class="hint">(optional, e.g. "Hotel $189, dinner $42")</span></label><input id="expenses" name="expenses">
+<p><button class="btn" type="submit">Pay $19 and get my letters</button></p>
+<p class="small">You can edit everything on the next page. Not happy? Email us within 30 days for a full refund.</p>
+</form>
+</div>
+
+<h2>Questions</h2><details><summary>How much does WestJet pay for a 3 hour delay?</summary><p>If the delay was within WestJet&#x27;s control and not safety-related, and WestJet counts as a large carrier, the minimum is $400 per passenger for arriving 3 to under 6 hours late.</p></details><details><summary>How long does WestJet have to answer my claim?</summary><p>Thirty days from receiving your request, under section 19(4) of the Air Passenger Protection Regulations.</p></details><details><summary>Can I claim if I took a refund from WestJet?</summary><p>If the flight was cancelled within the airline&#x27;s control and you took a refund instead of travelling, the minimum compensation is $400 from a large carrier (section 19(2)).</p></details>
+</main>
+<footer><div class="wrap">
+<p>Flight Claim Kit is a self-help letter tool made by Bilal Hussain, a software developer in Toronto. It is not a law firm and does not give legal advice; it turns the rules in the Air Passenger Protection Regulations (SOR/2019-150) and your own facts into letters you send yourself. We are not affiliated with any airline or the Canadian Transportation Agency. Your answers stay in your browser; only Stripe sees your payment details.</p>
+<p>Questions or refunds: <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a>. Rules last checked November 29, 2026. <a href="../../guides/">All guides</a></p>
+</div></footer>
+<script src="../../app.js?v=202611290706"></script>
+</body>
+</html>
