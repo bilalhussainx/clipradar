@@ -31,18 +31,25 @@ def main():
     st.setdefault("offset", 0); st.setdefault("pending", {}); st.setdefault("members", {})
 
     ups = tg("getUpdates", offset=st["offset"], timeout=0,
-             allowed_updates=["my_chat_member", "chat_join_request", "channel_post"]).get("result", [])
+             allowed_updates=["my_chat_member", "chat_join_request", "channel_post", "message"]).get("result", [])
     for u in ups:
         st["offset"] = u["update_id"] + 1
         mcm = u.get("my_chat_member")
-        if mcm and mcm["chat"].get("type") in ("channel", "supergroup"):
+        if mcm and mcm["chat"].get("type") in ("channel", "supergroup", "group"):
             chat, status = mcm["chat"], mcm["new_chat_member"]["status"]
             key = "pro_chat_id" if "pro" in (chat.get("title") or "").lower() else "free_chat_id"
-            if status == "administrator":
+            print(f"bot status in {chat.get('type')} '{chat.get('title')}': {status}")
+            if status in ("administrator", "member"):
                 pub[key] = chat["id"]
                 if key == "free_chat_id" and chat.get("username"):
                     pub["free_url"] = f"https://t.me/{chat['username']}"
                 print(f"bot is admin of {key}: {chat.get('title')}")
+        msg = u.get("message") or {}
+        if msg.get("chat", {}).get("type") in ("group", "supergroup") and msg.get("migrate_to_chat_id"):
+            old = msg["chat"]["id"]
+            for k in ("pro_chat_id", "free_chat_id"):
+                if pub.get(k) == old:
+                    pub[k] = msg["migrate_to_chat_id"]
         cp = u.get("channel_post")
         if cp and "pro" not in (cp["chat"].get("title") or "").lower() and "free_chat_id" not in pub:
             pub["free_chat_id"] = cp["chat"]["id"]
@@ -68,7 +75,7 @@ def main():
     os.makedirs(os.path.dirname(PUB_P), exist_ok=True)
     json.dump(pub, open(PUB_P, "w"), indent=1)
     json.dump(st, open(STATE_P, "w"))
-    print(f"telegram_setup: {pub}")
+    print(f"telegram_setup: {len(ups)} updates, found: {sorted(k for k in pub)}")
 
 
 if __name__ == "__main__":
