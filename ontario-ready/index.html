@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AODA 2026 Compliance Report: Free Readiness Check | Ontario Ready</title>
+<meta name="description" content="Ontario businesses with 20+ employees must file an AODA accessibility compliance report by December 31, 2026. Check in 3 minutes what applies to you and get your policies, plan and filing answers ready today.">
+<link rel="canonical" href="https://bilalhussain.dev/ontario-ready/">
+<style>
+:root{--bg:#ffffff;--fg:#1a1a1a;--muted:#4a4a4a;--line:#d6d6d6;--brand:#0b5394;--brand-ink:#ffffff;--ok:#1e6b34;--warn:#8a4b00;--soft:#f3f6fa}
+@media (prefers-color-scheme:dark){:root{--bg:#121417;--fg:#f1f1f1;--muted:#c4c4c4;--line:#3a3f45;--brand:#8ab8ff;--brand-ink:#0b1a2e;--ok:#7fd99a;--warn:#ffc27a;--soft:#1b2027}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line);padding:14px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:700;text-decoration:none;color:var(--fg)}
+.deadline{font-size:15px;color:var(--warn);font-weight:600}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.2;margin:32px 0 12px}
+h2{font-size:24px;margin:40px 0 12px}
+.lead{font-size:19px;color:var(--muted)}
+.btn{display:inline-block;background:var(--brand);color:var(--brand-ink);border:0;border-radius:8px;padding:12px 20px;font-family:inherit;font-weight:600;font-size:17px;line-height:1.2;text-decoration:none;cursor:pointer}
+.btn:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--warn);outline-offset:2px}
+.card{border:1px solid var(--line);border-radius:12px;padding:20px;margin:16px 0;background:var(--soft)}
+fieldset{border:0;padding:0;margin:0 0 18px;min-width:0}
+legend,label.q{font-weight:600;display:block;margin-bottom:6px}
+.opts label{display:block;padding:6px 0}
+input[type=number],select{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);max-width:100%}
+#result{display:none}
+#result ul{padding-left:20px}
+.need{color:var(--warn);font-weight:600}
+.have{color:var(--ok);font-weight:600}
+.tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.price{font-size:32px;font-weight:700}
+.small{font-size:14px;color:var(--muted)}
+details{border-top:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<a href="#check" class="small" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'">Skip to the readiness check</a>
+<header><div class="wrap"><a class="logo" href="./">Ontario Ready</a><span class="deadline" id="countdown">AODA compliance report due December 31, 2026</span></div></header>
+<main class="wrap">
+<h1>Your AODA compliance report is due December 31. Be ready to sign it.</h1>
+<p class="lead">Every Ontario business and non-profit with 20 or more employees must file an accessibility compliance report this year, and a director or senior officer has to certify it is accurate. Find out in 3 minutes what applies to you and what is missing.</p>
+<p><a class="btn" href="#check">Start the free readiness check</a></p>
+
+<section id="check" class="card" aria-labelledby="check-h">
+<h2 id="check-h" style="margin-top:0">Free readiness check</h2>
+<p class="small">Runs in your browser. Nothing you enter is sent or stored.</p>
+<form id="f">
+<fieldset><label class="q" for="emp">How many people work for you in Ontario? (full-time, part-time, seasonal and contract)</label>
+<input id="emp" type="number" min="1" max="100000" required inputmode="numeric"></fieldset>
+<fieldset><label class="q" for="sector">What best describes you?</label>
+<select id="sector"><option value="restaurant">Restaurant or food service</option><option value="retail">Retail store</option><option value="healthcare">Health or wellness clinic</option><option value="professional">Professional services (law, accounting, consulting)</option><option value="trades">Construction or trades</option><option value="nonprofit">Non-profit</option><option value="office" selected>Other office-based business</option></select></fieldset>
+<fieldset><legend>Which of these do you already have? (tick all that apply)</legend><div class="opts">
+<label><input type="checkbox" name="h" value="policy"> A written accessibility policy</label>
+<label><input type="checkbox" name="h" value="commit"> A public statement of commitment to accessibility</label>
+<label><input type="checkbox" name="h" value="plan"> A multi-year accessibility plan posted on your website</label>
+<label><input type="checkbox" name="h" value="cs"> An accessible customer service policy (assistive devices, service animals, support persons, disruption notices)</label>
+<label><input type="checkbox" name="h" value="training"> Staff trained on the AODA and the Human Rights Code</label>
+<label><input type="checkbox" name="h" value="records"> Records of who was trained and when</label>
+<label><input type="checkbox" name="h" value="feedback"> An accessible way for customers to give feedback</label>
+<label><input type="checkbox" name="h" value="hiring"> Job postings that say accommodations are available</label>
+<label><input type="checkbox" name="h" value="iap"> Documented individual accommodation plans and a return-to-work process</label>
+<label><input type="checkbox" name="h" value="web"> A website tested against WCAG 2.0 Level AA</label>
+</div></fieldset>
+<button class="btn" type="submit">Show my results</button>
+</form>
+<div id="result" role="region" aria-live="polite" tabindex="-1"></div>
+</section>
+
+<h2 id="packs">Get everything done today</h2>
+<p>Ontario publishes generic templates. Our packs are written for your size and sector, and they come with your filing answers ready. They arrive by email within 24 hours, usually much sooner.</p>
+<div class="tiers">
+<div class="card"><h3>Starter Pack</h3><p class="small">For 20 to 49 employees</p><p class="price">$149 <span class="small">CAD</span></p>
+<ul><li>Accessibility policy for your sector</li><li>Accessible customer service policy</li><li>Accessible employment practices</li><li>Staff training module, quiz and sign-off log</li><li>Step-by-step filing walkthrough with your answers</li></ul>
+<a class="btn" id="buy149" href="https://buy.stripe.com/7sY6oG7kEfLjf513546oo03">Get the Starter Pack</a></div>
+<div class="card"><h3>Complete Pack</h3><p class="small">For 50 or more employees</p><p class="price">$299 <span class="small">CAD</span></p>
+<ul><li>Everything in Starter</li><li>Statement of commitment</li><li>Multi-year accessibility plan, ready to post</li><li>Accommodation plan and return-to-work templates</li><li>Automated scan of your website against WCAG 2.0 AA with a plain-English fix list</li></ul>
+<a class="btn" id="buy299" href="https://buy.stripe.com/28E5kCbAU1Ut4qneNM6oo04">Get the Complete Pack</a></div>
+</div>
+<p class="small">14-day refund if the pack misses a requirement that applies to you. A compliance aid, not legal advice. Every rule is cited to Ontario's Integrated Accessibility Standards (Ontario Regulation 191/11).</p>
+
+<h2>Questions</h2>
+<details><summary>Who has to file the 2026 report?</summary><p>Private businesses and non-profits with 20 or more employees in Ontario, every three years. Count full-time, part-time, seasonal and contract staff in Ontario. Volunteers, independent contractors and staff outside Ontario do not count. Under 20 employees: no report, but the accessibility rules still apply.</p></details>
+<details><summary>Where do I file, and does it cost anything?</summary><p>Online, on the Government of Ontario's Accessibility Compliance Reporting Portal. You need your legal name, 9-digit Business Number, employee count and the name of a director or senior officer who certifies the report.</p></details>
+<details><summary>What if I'm not fully compliant yet?</summary><p>File honestly. The report asks whether each requirement is in place. The pack puts the written pieces in place the same day; training and website fixes take a little longer.</p></details>
+<details><summary>What happens if we don't file?</summary><p>The province audits organizations and can take enforcement action, which can include administrative monetary penalties.</p></details>
+<details><summary>Who is behind this?</summary><p>Ontario Ready is built by <a href="https://bilalhussain.dev">Bilal Hussain</a>, a Toronto software engineer. Website fixes for 50+ employers are done in-house.</p></details>
+</main>
+<footer><div class="wrap">Ontario Ready, Toronto, Ontario. Not affiliated with the Government of Ontario. Information summarised from ontario.ca, November 2026. This site is a compliance aid, not legal advice.</div></footer>
+<script>
+(function(){
+  var LINKS={s149:"https://buy.stripe.com/7sY6oG7kEfLjf513546oo03",s299:"https://buy.stripe.com/28E5kCbAU1Ut4qneNM6oo04"};
+  document.getElementById('buy149').href=LINKS.s149;document.getElementById('buy299').href=LINKS.s299;
+  try{var d=Math.ceil((new Date('2026-12-31T23:59:00-05:00')-new Date())/864e5);if(d>0)document.getElementById('countdown').textContent=d+' days left to file your AODA compliance report (Dec 31)';}catch(e){}
+  var REQ=[
+    {k:'policy',t:'Accessibility policy',min:1,w:'written and public (50+); recommended in writing for everyone'},
+    {k:'commit',t:'Statement of commitment',min:50},
+    {k:'plan',t:'Multi-year accessibility plan, posted on your website',min:50},
+    {k:'cs',t:'Accessible customer service policy',min:1},
+    {k:'training',t:'Staff and volunteer training (AODA and Human Rights Code)',min:1},
+    {k:'records',t:'Training records (dates and number trained)',min:50},
+    {k:'feedback',t:'Accessible feedback process',min:1},
+    {k:'hiring',t:'Accommodation notices in recruitment and hiring',min:1},
+    {k:'iap',t:'Individual accommodation plans and return-to-work process',min:50},
+    {k:'web',t:'Website meets WCAG 2.0 Level AA',min:50}
+  ];
+  document.getElementById('f').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=parseInt(document.getElementById('emp').value,10)||0;
+    var have={};document.querySelectorAll('input[name=h]:checked').forEach(function(c){have[c.value]=1});
+    var apply=REQ.filter(function(r){return n>=r.min});
+    var missing=apply.filter(function(r){return !have[r.k]});
+    var mustFile=n>=20;
+    var h='<h3>Your results</h3>';
+    h+= mustFile?'<p><strong>You must file the AODA compliance report by December 31, 2026</strong> ('+n+' Ontario employees). A director or senior officer certifies it.</p>'
+               :'<p><strong>You do not need to file a report</strong> (under 20 employees), but the rules below still apply to you.</p>';
+    h+='<p>'+apply.length+' requirements apply to you. ';
+    h+= missing.length?'<span class="need">'+missing.length+' look missing:</span></p><ul>'+missing.map(function(r){return '<li>'+r.t+'</li>'}).join('')+'</ul>':'<span class="have">You appear to have them all in place.</span></p>';
+    if(missing.length&&mustFile){
+      var tier=n>=50?'Complete Pack ($299)':'Starter Pack ($149)';var id=n>=50?'buy299':'buy149';
+      h+='<p>The <strong>'+tier+'</strong> covers every missing item and gives you the filing answers. <a class="btn" href="'+document.getElementById(id).href+'">Get it now</a></p>';
+    }
+    var r=document.getElementById('result');r.innerHTML=h;r.style.display='block';r.focus();
+  });
+})();
+</script>
+</body>
+</html>
