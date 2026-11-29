@@ -4,6 +4,7 @@ on:
     - cron: "*/30 * * * *"
   workflow_dispatch:
 permissions:
+  actions: write
   contents: write
   pages: write
   id-token: write
@@ -57,7 +58,7 @@ jobs:
           git config user.email "clipradar-bot@users.noreply.github.com"
           git add data/
           git diff --cached --quiet || git commit -m "data: $(date -u +%FT%TZ)"
-          git push
+          for i in 1 2 3; do git pull --rebase -q origin main && git push origin HEAD:main && break; sleep 5; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
@@ -70,3 +71,18 @@ jobs:
     steps:
       - id: d
         uses: actions/deploy-pages@v4
+  # GitHub runs */30 crons only every few hours on quiet repos, so each run queues the next one ~30 min later.
+  # The cron above stays as a backup that restarts the chain if it ever breaks.
+  next:
+    needs: deploy
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          sleep 1500
+          others=$(gh run list -w radar.yml --json databaseId,status -q "[.[] | select(.status != \"completed\" and .databaseId != ${{ github.run_id }})] | length")
+          if [ "$others" = "0" ]; then gh workflow run radar.yml --ref main; else echo "another radar run is pending, not chaining"; fi
