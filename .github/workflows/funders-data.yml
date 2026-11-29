@@ -1,0 +1,34 @@
+name: funders-data
+on:
+  push:
+    branches: [claude/project-thread-jqp96x]
+    paths: ["funders/pipeline/**", ".github/workflows/funders-data.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: funders-data, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Download CRA open data
+        run: python funders/pipeline/fetch.py
+      - name: Samples for development
+        run: |
+          mkdir -p funders/sample
+          for f in funders/raw/2025/*.csv; do head -n 4000 "$f" > funders/sample/$(basename $f); done
+          wc -l funders/raw/*/*.csv
+      - name: Build site data
+        run: |
+          if [ -f funders/pipeline/build.py ]; then python funders/pipeline/build.py; fi
+      - name: Commit
+        run: |
+          git config user.name "funders-bot"
+          git config user.email "funders-bot@users.noreply.github.com"
+          git add funders/sample funders/site 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "funders: data build $(date -u +%FT%TZ)"
+          git pull --rebase -q origin claude/project-thread-jqp96x || true
+          git push origin HEAD:claude/project-thread-jqp96x
