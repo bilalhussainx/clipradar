@@ -5,6 +5,9 @@ on:
     - cron: "*/10 * * * *"
     - cron: "17 9 * * 1"   # weekly CRA data refresh, Monday
   workflow_dispatch:
+  push:   # stopgap until this file is on main: a push touching the poke file runs delivery
+    branches: [claude/project-thread-jqp96x]
+    paths: [funders/orders/poke]
 permissions:
   contents: write
 concurrency: { group: funders-deliver, cancel-in-progress: false }
