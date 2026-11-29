@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build your WISP | WISP Ready</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="../style.css">
+<script src="wisp.js"></script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="../">WISP Ready</a><span class="deadline">PTINs expire Dec 31</span></div></header>
+<main class="wrap">
+<h1>Build your Written Information Security Plan</h1>
+<p class="lead" id="mode"></p>
+<p class="small">Your answers stay in this browser. Nothing you type here is sent to us or stored on a server. A draft is saved on this device so you can come back.</p>
+<p id="buyrow" hidden><a class="btn" href="../#pricing">Buy and build your own plan</a></p>
+
+<form id="wf" class="card" novalidate>
+<h2>1. Your firm</h2>
+<div class="grid">
+<label>Legal firm name *<input name="firm" autocomplete="organization"></label>
+<label>Doing business as (optional)<input name="dba"></label>
+<label>City<input name="city" autocomplete="address-level2"></label>
+<label>State *<select name="state"><option value="">Choose</option></select></label>
+<label>Owner / principal name *<input name="owner" autocomplete="name"></label>
+<label>Owner title<input name="ownerTitle" placeholder="Owner, EA"></label>
+<label>Practice type<select name="firmType"><option>Solo tax preparer</option><option>Enrolled agent practice</option><option>CPA firm</option><option>Tax and bookkeeping firm</option><option>Seasonal tax office</option></select></label>
+<label>Effective date<input name="effective" type="date"></label>
+</div>
+
+<h2>2. People</h2>
+<div class="grid">
+<label>Data Security Coordinator (blank = owner)<input name="dsc"></label>
+<label>Public Information Officer (blank = owner)<input name="pio"></label>
+</div>
+<label class="full">Everyone with access to client data, one per line: <em>Name - Role - Access</em>
+<textarea name="staff" rows="4" placeholder="Dana Reyes - Owner / preparer - Full&#10;Sam Patel - Seasonal preparer - Tax software and client files"></textarea></label>
+
+<h2>3. Systems</h2>
+<div class="grid">
+<label>Tax software *<select name="software"><option value="">Choose</option><option>Drake Tax</option><option>Intuit ProSeries</option><option>Intuit Lacerte</option><option>Intuit ProConnect</option><option>Thomson Reuters UltraTax CS</option><option>CCH ProSystem fx / Axcess</option><option>CCH ATX</option><option>TaxAct Professional</option><option>TaxSlayer Pro</option><option>TaxWise</option><option>Crosslink</option><option>Other tax software</option></select></label>
+<label>Where it runs<select name="hosting"><option>Installed on office computers</option><option>Hosted cloud desktop (e.g. Verito, Rightworks)</option><option>Web-based cloud software</option></select></label>
+<label>Email<select name="email"><option>Google Workspace</option><option>Microsoft 365</option><option>Gmail / Outlook.com personal account</option><option>Other email provider</option></select></label>
+<label>File storage<select name="storage"><option>None</option><option>Google Drive</option><option>Microsoft OneDrive / SharePoint</option><option>Dropbox</option><option>Box</option><option>Local server / NAS</option></select></label>
+<label>Client portal (optional)<input name="portal" placeholder="SmartVault, ShareFile, TaxDome..."></label>
+<label>Office<select name="office"><option>Commercial office</option><option>Home office</option><option>Commercial office and home office</option></select></label>
+<label>Anyone works remotely?<select name="remote"><option value="no">No</option><option value="yes">Yes</option></select></label>
+<label>IT support<input name="it" placeholder="Owner manages IT, or company name"></label>
+</div>
+
+<h2>4. Devices</h2>
+<div class="grid g5">
+<label>Desktops<input name="desktops" type="number" min="0" value="1"></label>
+<label>Laptops<input name="laptops" type="number" min="0" value="1"></label>
+<label>Phones used for work<input name="phones" type="number" min="0" value="1"></label>
+<label>Printers / scanners<input name="printers" type="number" min="0" value="1"></label>
+<label>Routers<input name="routers" type="number" min="0" value="1"></label>
+</div>
+
+<h2>5. The IRS "Security Six"</h2>
+<div class="grid">
+<label>Anti-virus product<input name="av" placeholder="Microsoft Defender, Bitdefender..."></label>
+<label>Firewall on?<select name="firewall"><option value="yes">Yes</option><option value="no">No / not sure</option></select></label>
+<label>MFA on email?<select name="mfaEmail"><option value="yes">Yes</option><option value="no">No / not sure</option></select></label>
+<label>MFA on tax software?<select name="mfaSoftware"><option value="yes">Yes</option><option value="no">No / not sure</option></select></label>
+<label>MFA on client portal?<select name="mfaPortal"><option value="yes">Yes</option><option value="no">No / no portal</option></select></label>
+<label>Backups<select name="backup"><option>Cloud backup</option><option>External drive kept off-site</option><option>External drive kept in office</option><option>None</option></select></label>
+<label>Drive encryption (BitLocker / FileVault)?<select name="encryption"><option value="yes">Yes</option><option value="no">No / not sure</option></select></label>
+<label>VPN for remote access?<select name="vpn"><option value="no">No</option><option value="yes">Yes</option></select></label>
+</div>
+
+<h2>6. Paper, retention, AI, insurance</h2>
+<div class="grid">
+<label>Paper client records?<select name="paper"><option value="yes">Yes</option><option value="no">No, fully paperless</option></select></label>
+<label>Shredding<select name="shred"><option>Cross-cut shredder in office</option><option>Locked bin with a shredding service</option></select></label>
+<label>Keep records (years)<input name="retention" type="number" min="3" value="4"></label>
+<label>Cyber insurance carrier (optional)<input name="insurance"></label>
+<label>Attorney (optional)<input name="attorney"></label>
+</div>
+<fieldset class="full"><legend>AI tools used in the office</legend>
+<div class="opts"><label><input type="checkbox" name="ai" value="ChatGPT"> ChatGPT</label><label><input type="checkbox" name="ai" value="Microsoft Copilot"> Microsoft Copilot</label><label><input type="checkbox" name="ai" value="Google Gemini"> Google Gemini</label><label><input type="checkbox" name="ai" value="Claude"> Claude</label><label><input type="checkbox" name="ai" value="AI features in tax software"> AI features in tax software</label></div></fieldset>
+
+<p id="msg" class="need" tabindex="-1" role="alert"></p>
+<button class="btn" id="gen">Build my plan</button>
+</form>
+
+<section id="out" hidden>
+<h2>Your plan</h2>
+<p><button class="btn" id="dl" type="button">Download Word file</button> <button class="btn alt" id="pr" type="button">Print or save as PDF</button></p>
+<p class="small">The Word file opens in Microsoft Word, Google Docs or Pages so you can edit it. To change an answer, edit the form above and build again.</p>
+<iframe id="preview" title="Plan preview"></iframe>
+</section>
+</main>
+<footer><div class="wrap">WISP Ready is a compliance aid, not legal advice. Questions or a problem with your plan: <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a>. 14-day refund if it does not work for you.</div></footer>
+<script>
+(function(){var s=document.querySelector('[name=state]');"Alabama Alaska Arizona Arkansas California Colorado Connecticut Delaware District_of_Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Montana Nebraska Nevada New_Hampshire New_Jersey New_Mexico New_York North_Carolina North_Dakota Ohio Oklahoma Oregon Pennsylvania Puerto_Rico Rhode_Island South_Carolina South_Dakota Tennessee Texas Utah Vermont Virginia Washington West_Virginia Wisconsin Wyoming".split(' ').forEach(function(n){var o=document.createElement('option');o.textContent=n.replace(/_/g,' ');s.appendChild(o);});})();
+</script>
+</body>
+</html>
