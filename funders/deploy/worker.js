@@ -11,7 +11,8 @@ export default {
     if (rel === '' || rel.endsWith('/')) rel += 'index.html';
     else if (!rel.split('/').pop().includes('.')) return Response.redirect(url.origin + p + '/', 301);
     const fresh = rel.startsWith('r/');
-    const r = await fetch(BASE + rel, fresh ? { cf: { cacheTtl: 0 } } : { cf: { cacheTtl: 600, cacheEverything: true } });
+    const src = BASE + rel + (fresh ? '?t=' + Date.now() : '');
+    const r = await fetch(src, fresh ? { cf: { cacheTtl: 0 } } : { cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 600, '404': 0, '500-599': 0 } } });
     if (!r.ok) return new Response('<!doctype html><meta charset="utf-8"><title>Not found</title><p>Page not found. <a href="/funders/">Funder Finder Canada</a></p>', { status: 404, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
     const ext = rel.split('.').pop();
     const h = { 'content-type': TYPES[ext] || 'application/octet-stream', 'cache-control': fresh ? 'no-store' : 'public, max-age=600' };
