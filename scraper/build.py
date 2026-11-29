@@ -118,11 +118,7 @@ def main():
                 f'<td>{c.get("creators") if c.get("creators") is not None else "?"}</td>'
                 f'<td>{fmt_money(c.get("per_clipper_left"))}</td><td>{runway}</td><td><b>{c["score"]}</b></td></tr>')
 
-    rows = "\n".join(row(c, i + 1) for i, c in enumerate(visible))
-    lock_rows = "\n".join(
-        f'<tr class="locked"><td>🔒</td><td colspan="7">New campaign, {fmt_money(c.get("rate_per_1k"))}/1K, '
-        f'found {c["age_h"]:.0f}h ago. Unlocks on the free board after {int(PRO_DELAY_H)}h.</td></tr>'
-        for c in locked)
+    built = []
     updated = now.strftime("%b %d, %Y %H:%M UTC")
     tgp = os.path.join(DATA, "telegram.json")
     tgd = json.load(open(tgp)) if os.path.exists(tgp) else {}
@@ -132,24 +128,81 @@ def main():
     cta = (f'<a class="cta" href="{PRO_URL}">Get new campaigns the minute they launch, $5/mo</a>' if pro_live
            else '<span class="cta" style="opacity:.6">Instant alerts for new campaigns: launching this week</span>')
     cta += free_link
-    page = TEMPLATE.format(cta=cta, rows=rows, lock_rows=lock_rows, updated=updated, n=len(live), new=len(locked),
-                           total_left=fmt_money(total_left), pro=PRO_URL, delay=int(PRO_DELAY_H),
-                           canonical=f'<link rel="canonical" href="{SITE_URL}">' if SITE_URL else "")
-    with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as f:
-        f.write(page)
+    base = SITE_URL.rstrip("/") + "/" if SITE_URL else ""
+
+    def has_plat(c, p):
+        pl = c.get("platforms") or []
+        return p in (pl if isinstance(pl, list) else [pl])
+
+    # (path, filter, label, h1, title) -- each page targets its own search phrase
+    pages = [("", lambda c: True, "", "ClipRadar", "ClipRadar: highest paying clipping campaigns today")]
+    for slug, plat, name in (("tiktok", "tiktok", "TikTok"), ("instagram", "instagram", "Instagram Reels"),
+                             ("youtube-shorts", "youtube", "YouTube Shorts"), ("x", "x", "X (Twitter)")):
+        pages.append((slug + "/", lambda c, p=plat: has_plat(c, p), name,
+                      f"Highest paying {name} clipping campaigns", f"Highest paying {name} clipping campaigns today | ClipRadar"))
+    for cat in ("Music", "Entertainment", "Gaming", "Podcasts", "Streamer", "Sports"):
+        slug = cat.lower() + "/"
+        pages.append((slug, lambda c, k=cat: c.get("category") == k, cat,
+                      f"Best {cat.lower()} clipping campaigns", f"Best paying {cat.lower()} clipping campaigns today | ClipRadar"))
+
+    nav = " · ".join(f'<a href="{{root}}{pth}">{lab or "All"}</a>' for pth, _, lab, _, _ in pages)
+    for path, keep, label, h1, title in pages:
+        sub_live = [c for c in live if keep(c)]
+        if path and len(sub_live) < 3:
+            continue
+        sub_vis = [c for c in sub_live if c["age_h"] >= PRO_DELAY_H]
+        sub_lock = [c for c in sub_live if c["age_h"] < PRO_DELAY_H]
+        rows = "\n".join(row(c, i + 1) for i, c in enumerate(sub_vis))
+        lock_rows = "\n".join(
+            f'<tr class="locked"><td>🔒</td><td colspan="7">New campaign, {fmt_money(c.get("rate_per_1k"))}/1K, '
+            f'found {c["age_h"]:.0f}h ago. Unlocks on the free board after {int(PRO_DELAY_H)}h.</td></tr>'
+            for c in sub_lock)
+        left = sum(c.get("budget_left") or 0 for c in sub_live)
+        top = sub_vis[0] if sub_vis else None
+        desc = (f"{len(sub_live)} live {label + ' ' if label else ''}clipping campaigns with {fmt_money(left)} of budget left, "
+                f"ranked by pay per 1K views and money left per clipper. Updated every 30 minutes. Free.")
+        summary = (f"Right now there are {len(sub_live)} live {label + ' ' if label else ''}clipping campaigns paying out, "
+                   f"with {fmt_money(left)} of budget still unclaimed."
+                   + (f" The top pick is <b>{html.escape(top.get('title') or '')}</b> at {fmt_money(top.get('rate_per_1k'))} per 1K views "
+                      f"with {fmt_money(top.get('budget_left'))} left." if top else ""))
+        url = base + path
+        ld = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": h1, "url": url,
+                         "dateModified": snap["scraped_at"], "numberOfItems": len(sub_vis[:20]),
+                         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": c.get("title") or "Campaign",
+                                              "url": c["url"]} for i, c in enumerate(sub_vis[:20])]})
+        root = "../" if path else ""
+        head = (f'<link rel="canonical" href="{url}">' if base else "") + (
+            f'<meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">'
+            f'<meta property="og:type" content="website"><meta property="og:url" content="{url}">'
+            f'<meta name="twitter:card" content="summary"><script type="application/ld+json">{ld}</script>')
+        page = TEMPLATE.format(cta=cta, rows=rows, lock_rows=lock_rows, updated=updated, n=len(sub_live), new=len(sub_lock),
+                               total_left=fmt_money(left), pro=PRO_URL, delay=int(PRO_DELAY_H), canonical=head,
+                               title=html.escape(title), desc=html.escape(desc), h1=html.escape(h1), summary=summary,
+                               nav=nav.replace("{root}", root))
+        os.makedirs(os.path.join(SITE, path), exist_ok=True)
+        with open(os.path.join(SITE, path, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page)
+        built.append(path)
+    if base:
+        with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8") as f:
+            f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                    + "".join(f"<url><loc>{base}{pth}</loc><lastmod>{snap['scraped_at'][:10]}</lastmod>"
+                              f"<changefreq>hourly</changefreq></url>\n" for pth in built) + "</urlset>\n")
+        with open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8") as f:
+            f.write(f"User-agent: *\nAllow: /\nDisallow: /pro-welcome.html\nSitemap: {base}sitemap.xml\n")
     with open(os.path.join(SITE, "campaigns.json"), "w", encoding="utf-8") as f:
         json.dump({"updated": snap["scraped_at"], "campaigns": [
             {k: c.get(k) for k in ("title", "brand", "rate_per_1k", "budget_left", "creators", "score", "url")}
             for c in visible[:25]]}, f)
     with open(os.path.join(SITE, "pro-welcome.html"), "w", encoding="utf-8") as f:
         f.write(WELCOME.format(join=join))
-    print(f"built site: {len(visible)} visible, {len(locked)} locked")
+    print(f"built site: {len(visible)} visible, {len(locked)} locked, pages: {built}")
 
 
 TEMPLATE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ClipRadar: highest paying clipping campaigns today</title>
-<meta name="description" content="Every live Content Rewards clipping campaign ranked by pay per 1K views, budget left and money per clipper. Updated hourly. Free.">
+<title>{title}</title>
+<meta name="description" content="{desc}">
 {canonical}
 <style>
 :root{{--bg:#0b0d12;--fg:#e8eaf0;--mut:#8a90a2;--card:#141821;--acc:#5ef0a0;--line:#232836}}
@@ -167,10 +220,13 @@ th,td{{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vert
 th{{cursor:pointer;font-size:13px;color:var(--mut);white-space:nowrap}}
 td a{{color:var(--fg);font-weight:600}} .sub{{font-size:12px;color:var(--mut)}}
 tr.locked td{{color:var(--mut);background:rgba(94,240,160,.06)}} tr.locked a{{color:var(--acc)}}
+.nav{{font-size:13px;color:var(--mut)}} .nav a{{color:var(--mut)}} .cta+a{{margin-left:8px}}
 details{{margin:24px 0}} footer{{margin:32px 0;color:var(--mut);font-size:13px}}
 </style></head><body><main>
-<h1>ClipRadar</h1>
+<p class="nav">{nav}</p>
+<h1>{h1}</h1>
 <p class="mut">The highest paying clipping campaigns right now, ranked by what is actually left for you. Updated {updated}.</p>
+<p>{summary}</p>
 <div class="stats">
 <div class="stat"><b>{n}</b>live campaigns</div>
 <div class="stat"><b>{total_left}</b>budget left to earn</div>
@@ -187,7 +243,7 @@ details{{margin:24px 0}} footer{{margin:32px 0;color:var(--mut);font-size:13px}}
 <p>35% pay per 1K views, 35% budget left divided by clippers already in, 15% freshness, 15% runway (how long the budget lasts at today's spend rate). A $1/1K campaign with $10K left and 9 clippers beats a $3/1K campaign that is 98% spent.</p></details>
 <details><summary><b>What is clipping?</b></summary>
 <p>Brands and creators fund campaigns that pay you per 1,000 views when you post short clips of their content on TikTok, Instagram, YouTube Shorts or X. Content Rewards reports over 3 million sign-ups and $18M+ paid out. ClipRadar is independent and not affiliated with Content Rewards or Whop.</p></details>
-<footer>ClipRadar. Data from public campaign pages, refreshed hourly. Always check a campaign's own rules before posting.</footer>
+<footer>ClipRadar. Data from public campaign pages, refreshed every 30 minutes. Always check a campaign's own rules before posting.</footer>
 </main>
 <script>
 document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{{
