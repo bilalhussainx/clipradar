@@ -25,6 +25,10 @@ def main():
         os.makedirs(out, exist_ok=True)
         for r in pkg["resources"]:
             name = r["url"].split("/")[-1]
+            if name == "codes_en.pdf" and y == years[0]:
+                url = r["url"] if r["url"].startswith("http") else "https://open.canada.ca" + r["url"]
+                with get(url) as resp, open(os.path.join(ROOT, "raw", "codes_en.pdf"), "wb") as f:
+                    f.write(resp.read())
             if r.get("format") != "CSV" or not any(name.startswith(w + "_") for w in WANT):
                 continue
             key = next(w for w in WANT if name.startswith(w + "_"))

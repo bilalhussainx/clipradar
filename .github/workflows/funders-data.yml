@@ -22,7 +22,9 @@ jobs:
           for f in funders/raw/2025/*.csv; do head -n 300 "$f" > funders/sample/$(basename $f); done
           wc -l funders/raw/*/*.csv
       - name: Prepare compact data
-        run: python funders/pipeline/prepare.py && ls -la funders/data
+        run: |
+          python funders/pipeline/prepare.py && ls -la funders/data
+          pdftotext -layout funders/raw/codes_en.pdf funders/data/codes.txt || true
       - name: Build site
         run: |
           if [ -f funders/pipeline/build.py ]; then python funders/pipeline/build.py; fi
