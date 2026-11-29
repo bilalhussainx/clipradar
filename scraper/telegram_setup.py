@@ -7,7 +7,7 @@
 Public, non-secret results (chat ids, invite link) go to data/telegram.json; join requests go to state/pro.json
 (Actions cache, never committed).
 """
-import json, os, sys, urllib.parse, urllib.request
+import json, os, sys, urllib.error, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TG = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -16,9 +16,16 @@ STATE_P = os.path.join(ROOT, "state", "pro.json")
 
 
 def tg(method, **params):
-    body = urllib.parse.urlencode({k: json.dumps(v) if isinstance(v, (list, dict)) else v for k, v in params.items()}).encode()
-    with urllib.request.urlopen(f"https://api.telegram.org/bot{TG}/{method}", body, timeout=30) as r:
-        return json.load(r)
+    def enc(v):
+        if isinstance(v, bool):
+            return "true" if v else "false"
+        return json.dumps(v) if isinstance(v, (list, dict)) else v
+    body = urllib.parse.urlencode({k: enc(v) for k, v in params.items()}).encode()
+    try:
+        with urllib.request.urlopen(f"https://api.telegram.org/bot{TG}/{method}", body, timeout=30) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:  # surface Telegram's reason, e.g. "not enough rights"
+        raise RuntimeError(f"{method}: {e.code} {e.read().decode('utf-8', 'replace')[:300]}") from None
 
 
 def main():
