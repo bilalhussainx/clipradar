@@ -1,0 +1,37 @@
+name: funders-deliver
+# Lives on the default branch so the schedule runs; the code and site live on the funders branch.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+    - cron: "17 9 * * 1"   # weekly CRA data refresh, Monday
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: funders-deliver, cancel-in-progress: false }
+jobs:
+  deliver:
+    runs-on: ubuntu-latest
+    env:
+      STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+      FUNDERS_BRANCH: claude/project-thread-jqp96x
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.FUNDERS_BRANCH }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Weekly data refresh
+        if: github.event.schedule == '17 9 * * 1'
+        run: |
+          python funders/pipeline/fetch.py
+          python funders/pipeline/prepare.py
+          python funders/pipeline/build.py --sample
+      - name: Deliver paid reports
+        run: python funders/pipeline/deliver.py
+      - name: Commit
+        run: |
+          git config user.name "funders-bot"
+          git config user.email "funders-bot@users.noreply.github.com"
+          git add funders/site funders/orders funders/data 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -m "funders: deliver $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q origin "$FUNDERS_BRANCH" && git push origin HEAD:"$FUNDERS_BRANCH" && break; sleep 5; done
