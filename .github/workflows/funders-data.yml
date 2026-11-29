@@ -16,23 +16,17 @@ jobs:
         with: { python-version: "3.12" }
       - name: Download CRA open data
         run: python funders/pipeline/fetch.py
-      - name: Samples for development
-        run: |
-          mkdir -p funders/sample
-          for f in funders/raw/2025/*.csv; do head -n 300 "$f" > funders/sample/$(basename $f); done
-          wc -l funders/raw/*/*.csv
       - name: Prepare compact data
         run: |
           python funders/pipeline/prepare.py && ls -la funders/data
           pdftotext -layout funders/raw/codes_en.pdf funders/data/codes.txt || true
       - name: Build site
-        run: |
-          if [ -f funders/pipeline/build.py ]; then python funders/pipeline/build.py; fi
+        run: python funders/pipeline/build.py --sample
       - name: Commit
         run: |
           git config user.name "funders-bot"
           git config user.email "funders-bot@users.noreply.github.com"
-          git add funders/sample funders/data
+          git add funders/data
           [ -d funders/site ] && git add funders/site || true
           git diff --cached --quiet || git commit -m "funders: data build $(date -u +%FT%TZ)"
           git pull --rebase -q origin claude/project-thread-jqp96x || true
