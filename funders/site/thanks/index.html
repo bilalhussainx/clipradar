@@ -9,9 +9,10 @@ const s=new URLSearchParams(location.search).get('s')||'';const st=document.getE
 async function h(x){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(x));return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('').slice(0,24)}
 (async()=>{if(!s.startsWith('cs_')){st.textContent='We could not read your order number. Your report will arrive by email within 24 hours.';return}
  const id=await h(s);const url='../r/'+id+'/';let n=0;
+ const kick=()=>fetch('../kick?s='+id,{cache:'no-store'}).catch(()=>{});kick();setTimeout(kick,90000);setTimeout(kick,600000);
  document.getElementById('link').innerHTML=`Your report's permanent address: <a href="${url}">${location.origin}/funders/r/${id}/</a> (bookmark it).`;
  async function poll(){n++;try{const r=await fetch(url+'?t='+Date.now(),{cache:'no-store'});if(r.ok){location.href=url;return}}catch(e){}
-  st.textContent=n<4?'Building your report… this usually takes 10 to 30 minutes.':'Still working. You can close this page: the link below will work as soon as it is ready, and we will also email it to you.';
+  st.textContent=n<4?'Building your report… this usually takes 2 to 10 minutes.':'Still working. You can close this page: the link below will work as soon as it is ready.';
   if(n<120)setTimeout(poll,30000)}poll()})();</script></main>
 <footer><p>Grant data comes from charities' own T3010 returns, published by the Canada Revenue Agency as open data. Contains information licensed under the
 <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Figures are what each charity reported; the newest year may be incomplete while the CRA processes returns.
