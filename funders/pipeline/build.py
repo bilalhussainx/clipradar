@@ -28,7 +28,7 @@ def main():
     ch, gifts, dirs = lib.load()
     ix = lib.Index(ch, gifts, dirs)
     years = sorted({g[0] for g in gifts})
-    for sub in ("data", "f", "c", "causes"):
+    for sub in ("data", "f", "c", "causes", "h"):
         shutil.rmtree(os.path.join(SITE, sub), ignore_errors=True)
 
     # ---------- giver pages ----------
@@ -121,6 +121,41 @@ def main():
     w("causes/index.html", page("Canadian foundations by cause and province", "Browse the foundations that fund each type of charity in each province, ranked from CRA data.",
                                 f"<h1>Funders by cause and province</h1><p class='lead'>Pick a cause and province to see who funds it.</p>{ci}", "causes/"))
 
+    cpaths = {p for v in cause_index.values() for _, p, _ in v}
+    # ---------- "who funds <charity>" pages (charities with 10+ funders) ----------
+    hslug, hused = {}, set(used)
+    for d, rows in ix.by_donee.items():
+        if d not in ch or len({g for _, g, _ in rows}) < 10:
+            continue
+        s = slug(ch[d]["name"].split(" / ")[0])
+        if s in hused:
+            s = f"{s}-{d}"
+        hused.add(s)
+        hslug[d] = s
+    for d, s in hslug.items():
+        c = ch[d]
+        per = defaultdict(lambda: [0, set()])
+        for y, g, a in ix.by_donee[d]:
+            per[g][0] += a
+            per[g][1].add(y)
+        fl = sorted(per.items(), key=lambda x: -x[1][0])
+        tot = sum(v[0] for _, v in fl)
+        nf = sum(1 for g, _ in fl if g in ch and ch[g]["des"] in ("A", "B"))
+        rows = "".join(f'<tr><td>{glink(g)}<div class="muted small">{E(ch[g]["city"]) if g in ch else ""}{", " + ch[g]["prov"] if g in ch else ""} · {E(DES.get(ch[g]["des"], "")) if g in ch else ""}</div></td><td>{", ".join(map(str, sorted(ys)))}</td><td class="n">{money(a)}</td></tr>' for g, (a, ys) in fl[:40])
+        cat = CATS.get(c["cat"], "")
+        cl = f"c/{slug(cat)}-{slug(PROVS.get(c['prov'], ''))}/" if cat and c["prov"] in PROVS else ""
+        cl = cl if cl in cpaths else ""
+        name = c["name"]
+        body = f"""<h1>Who funds {E(name)}?</h1>
+<p class="lead">{E(name)} ({E(c['city'])}, {E(PROVS.get(c['prov'], c['prov']))}) received {money(tot)} from {len(fl):,} charities and foundations in {years[0]}–{years[-1]}, {nf:,} of them public or private foundations. Gifts as reported on the givers' CRA T3010 returns.</p>
+<div class="tablewrap"><table><tr><th>Funder</th><th>Years</th><th class="n">Total</th></tr>{rows}</table></div>
+<div class="card"><h3>Raising money for a charity like {E(name)}?</h3><p>The Funder Prospect Report finds the 100 foundations that fund charities like yours, ranked by how often, how recently and how much, with the ones already funding you removed.</p>
+<a class="btn" href="/funders/#report">Get my Funder Prospect Report – $49</a> <a class="btn alt" href="/funders/r/sample/">See a sample</a></div>
+{f'<p>More: <a href="/funders/{cl}">foundations that fund {E(cat)} charities in {E(PROVS[c["prov"]])}</a></p>' if cl else ''}
+<p class="muted small">CRA registration number {d}RR. Figures exclude gifts between associated charities and gifts under $250.</p>"""
+        w(f"h/{s}/index.html", page(f"Who funds {name}? Donors and foundation grants ({years[0]}–{years[-1]})",
+                                    f"{len(fl)} foundations and charities gave {money(tot)} to {name} in {years[0]}–{years[-1]}. See each funder, the years and the amounts, from CRA data.", body, f"h/{s}/"))
+
     # ---------- data for the free lookup ----------
     names = defaultdict(list)
     for b, c in ch.items():
@@ -145,13 +180,13 @@ def main():
     import home
     w("index.html", home.render(years, len(ch), len(gifts), len(ix.by_giver), gslug, ch))
     w("thanks/index.html", home.thanks())
-    urls = ["", "causes/"] + [p for v in cause_index.values() for _, p, _ in v] + [f"f/{s}/" for s in gslug.values()]
+    urls = ["", "causes/"] + [p for v in cause_index.values() for _, p, _ in v] + [f"f/{s}/" for s in gslug.values()] + [f"h/{s}/" for s in hslug.values()]
     w("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' +
       "".join(f"<url><loc>{lib.BASE_URL}/{u}</loc></url>" for u in urls) + "</urlset>")
     from shell import CSS
     w("s.css", CSS)
     w("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {lib.BASE_URL}/sitemap.xml\n")
-    print("pages: giver", len(gslug), "cause", sum(len(v) for v in cause_index.values()))
+    print("pages: giver", len(gslug), "charity", len(hslug), "cause", sum(len(v) for v in cause_index.values()))
     if len(sys.argv) > 1 and sys.argv[1] == "--sample":
         import report
         report.build_sample(ix)
