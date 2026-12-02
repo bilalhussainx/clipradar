@@ -49,7 +49,7 @@ def render(years, n_ch, n_gifts, n_givers, gslug, ch):
 
 <h2 id="report">The Funder Prospect Report</h2>
 <div class="grid3">
-<div class="card"><div class="price">$49 <span class="muted small">CAD, one time</span></div><p>For one charity. Delivered to this site within about 30 minutes of payment, plus a copy by email.</p><a class="btn" href="{PAY}">Get my report</a><p class="small"><a href="r/sample/">See a sample report</a></p></div>
+<div class="card"><div class="price">$49 <span class="muted small">CAD, one time</span></div><p>For one charity. Your report opens on this site minutes after payment, at a private link you can bookmark.</p><a class="btn" href="{PAY}">Get my report</a><p class="small"><a href="r/sample/">See a sample report</a></p></div>
 <div class="card"><b>What's inside</b><ul class="list small"><li>100 foundations ranked by how many charities like yours they funded, how recently and how much</li><li>Typical and largest gift each one gives your peers</li><li>Their focus: share of giving to your cause and province</li><li>Directors and officers, location</li><li>Funders you already have, listed separately</li><li>Spreadsheet (CSV) for your pipeline</li></ul></div>
 <div class="card"><b>How it compares</b><p class="small">Subscription grant databases for Canadian charities start around $54 a month on a yearly plan, or $90 month to month. This is a one-time list built from the same public CRA filings, ranked for your charity.</p><p class="small"><b>Guarantee:</b> if your report has fewer than 25 relevant new prospects, email us within 14 days for a full refund.</p></div>
 </div>
@@ -75,9 +75,10 @@ const s=new URLSearchParams(location.search).get('s')||'';const st=document.getE
 async function h(x){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(x));return [...new Uint8Array(b)].map(v=>v.toString(16).padStart(2,'0')).join('').slice(0,24)}
 (async()=>{if(!s.startsWith('cs_')){st.textContent='We could not read your order number. Your report will arrive by email within 24 hours.';return}
  const id=await h(s);const url='../r/'+id+'/';let n=0;
+ const kick=()=>fetch('../kick?s='+id,{cache:'no-store'}).catch(()=>{});kick();setTimeout(kick,90000);setTimeout(kick,600000);
  document.getElementById('link').innerHTML=`Your report's permanent address: <a href="${url}">${location.origin}/funders/r/${id}/</a> (bookmark it).`;
  async function poll(){n++;try{const r=await fetch(url+'?t='+Date.now(),{cache:'no-store'});if(r.ok){location.href=url;return}}catch(e){}
-  st.textContent=n<4?'Building your report… this usually takes 10 to 30 minutes.':'Still working. You can close this page: the link below will work as soon as it is ready, and we will also email it to you.';
+  st.textContent=n<4?'Building your report… this usually takes 2 to 10 minutes.':'Still working. You can close this page: the link below will work as soon as it is ready.';
   if(n<120)setTimeout(poll,30000)}poll()})();"""
     body = f"""<h1>Thank you. Your report is on its way.</h1><div class="card"><p id="st">Checking…</p><p id="link" class="small"></p></div>
 <p class="muted small">Nothing happening after an hour? Email <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a> and we will send it by hand.</p><script>{js}</script>"""
