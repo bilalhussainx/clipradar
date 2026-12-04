@@ -1,5 +1,5 @@
 {
- "scraped_at": "2026-12-04T09:11:53+00:00",
+ "scraped_at": "2026-12-04T09:37:37+00:00",
  "count": 238,
  "campaigns": [
   {
@@ -11,8 +11,8 @@
    "category": "Lifestyle",
    "rate_per_1k": 0.65,
    "budget_total": 100000,
-   "budget_spent": 1362.92,
-   "budget_left": 98637.08,
+   "budget_spent": 1364.86,
+   "budget_left": 98635.14,
    "creators": 31,
    "submissions": 37,
    "max_payout": 500.0,
@@ -27,7 +27,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a2730f07-3202-4e24-8b92-9d7a34e29383",
    "first_seen": "2026-12-01T17:34:33+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
@@ -53,7 +53,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/491167cf-de51-4f1a-aa8a-e2d5dd1b3dad",
    "first_seen": "2026-12-03T17:01:03+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2b32d783-7b45-40ac-b7aa-127f000e09fa",
@@ -64,8 +64,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 10500,
-   "budget_spent": 226.21,
-   "budget_left": 10273.79,
+   "budget_spent": 226.42,
+   "budget_left": 10273.58,
    "creators": 13,
    "submissions": 16,
    "max_payout": 600.0,
@@ -80,19 +80,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2b32d783-7b45-40ac-b7aa-127f000e09fa",
    "first_seen": "2026-12-01T15:50:54+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
-   "card_text": "> | Bounty | \u00b7 | 1w | Turning GTA Characters Into Cash | $295 | / | $12.6K | 42 | $1.50 | /1K",
+   "card_text": "> | Bounty | \u00b7 | 1w | Turning GTA Characters Into Cash | $296 | / | $12.6K | 42 | $1.50 | /1K",
    "title": "Turning GTA Characters Into Cash",
    "brand": "Bounty",
    "type": "cpm",
    "category": "GTA",
    "rate_per_1k": 1.5,
    "budget_total": 12600,
-   "budget_spent": 295.67,
-   "budget_left": 12304.33,
+   "budget_spent": 296.05,
+   "budget_left": 12303.95,
    "creators": 42,
    "submissions": 98,
    "max_payout": 200.0,
@@ -107,7 +107,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/749b47da-47bb-4122-8bb3-1b4a60d8f0d5",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0123c725-0bb8-49fc-b60a-5affd894b66d",
@@ -134,7 +134,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0123c725-0bb8-49fc-b60a-5affd894b66d",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "dd617572-f0f7-4754-8df5-4c0deb81763a",
@@ -159,7 +159,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/dd617572-f0f7-4754-8df5-4c0deb81763a",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "fca02c06-f8ae-411b-90b3-62ef6d2a6c1b",
@@ -184,7 +184,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fca02c06-f8ae-411b-90b3-62ef6d2a6c1b",
    "first_seen": "2026-12-04T00:20:51+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8a23aeae-4bde-477c-9787-8e7b0ef0f455",
@@ -209,7 +209,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8a23aeae-4bde-477c-9787-8e7b0ef0f455",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a10ea3b7-fb1e-48f9-bf42-10fa676ac1f1",
@@ -235,7 +235,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a10ea3b7-fb1e-48f9-bf42-10fa676ac1f1",
    "first_seen": "2026-12-02T16:00:39+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d5d8b659-68ac-41d5-9e53-ab89545f437d",
@@ -246,8 +246,8 @@
    "category": "Music",
    "rate_per_1k": 1,
    "budget_total": 3000,
-   "budget_spent": 873.8,
-   "budget_left": 2126.2,
+   "budget_spent": 873.94,
+   "budget_left": 2126.06,
    "creators": 19,
    "submissions": 28,
    "max_payout": 200.0,
@@ -261,7 +261,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d5d8b659-68ac-41d5-9e53-ab89545f437d",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "9dedcdfc-7e4d-4e56-8036-846bfdbdc676",
@@ -287,7 +287,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9dedcdfc-7e4d-4e56-8036-846bfdbdc676",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6c7baa32-18e4-4901-b14a-cc8eb471f4a7",
@@ -314,7 +314,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6c7baa32-18e4-4901-b14a-cc8eb471f4a7",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "eac1cd1a-0c1d-4d59-9a4c-3e70ce4f8bd8",
@@ -340,7 +340,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/eac1cd1a-0c1d-4d59-9a4c-3e70ce4f8bd8",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
@@ -351,8 +351,8 @@
    "category": "Gaming",
    "rate_per_1k": 1.5,
    "budget_total": 5000,
-   "budget_spent": 3963.82,
-   "budget_left": 1036.1799999999998,
+   "budget_spent": 3964.51,
+   "budget_left": 1035.4899999999998,
    "creators": 83,
    "submissions": 92,
    "max_payout": 400.0,
@@ -366,7 +366,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "40046522-56d9-45ad-9198-faea8eca90c6",
@@ -377,8 +377,8 @@
    "category": "Music",
    "rate_per_1k": 0.7,
    "budget_total": 2420.69,
-   "budget_spent": 1416.13,
-   "budget_left": 1004.56,
+   "budget_spent": 1416.14,
+   "budget_left": 1004.55,
    "creators": 16,
    "submissions": 61,
    "max_payout": 35.0,
@@ -392,7 +392,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/40046522-56d9-45ad-9198-faea8eca90c6",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "de2b2ee3-bb22-453e-ae1a-c07bf89c5ef4",
@@ -418,7 +418,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/de2b2ee3-bb22-453e-ae1a-c07bf89c5ef4",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "3539127e-0111-41f1-989a-6ac25ac4f0d5",
@@ -443,7 +443,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/3539127e-0111-41f1-989a-6ac25ac4f0d5",
    "first_seen": "2026-12-02T00:04:01+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "40562c73-8031-45a7-9c82-566b98c5f65f",
@@ -470,7 +470,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/40562c73-8031-45a7-9c82-566b98c5f65f",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "9044579d-fef2-4de7-aded-b86ac8e4f5bd",
@@ -496,7 +496,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9044579d-fef2-4de7-aded-b86ac8e4f5bd",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7be0bc4d-a46f-4baa-b0f8-3202c9c9e203",
@@ -523,7 +523,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7be0bc4d-a46f-4baa-b0f8-3202c9c9e203",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1eb0504b-e2ab-478c-9e10-427033e698c8",
@@ -534,8 +534,8 @@
    "category": "Music",
    "rate_per_1k": 1.5,
    "budget_total": 1000,
-   "budget_spent": 145.41,
-   "budget_left": 854.59,
+   "budget_spent": 145.42,
+   "budget_left": 854.58,
    "creators": 59,
    "submissions": 130,
    "max_payout": 100.0,
@@ -552,7 +552,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1eb0504b-e2ab-478c-9e10-427033e698c8",
    "first_seen": "2026-12-02T23:47:02+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a4e5f27f-ab82-4be5-b8dd-8978eb6db248",
@@ -563,8 +563,8 @@
    "category": "Music",
    "rate_per_1k": 1.5,
    "budget_total": 1000,
-   "budget_spent": 145.64,
-   "budget_left": 854.36,
+   "budget_spent": 145.68,
+   "budget_left": 854.3199999999999,
    "creators": 41,
    "submissions": 188,
    "max_payout": 100.0,
@@ -581,7 +581,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a4e5f27f-ab82-4be5-b8dd-8978eb6db248",
    "first_seen": "2026-12-02T23:47:02+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "944ec730-523c-4f8d-a4c6-34428f447b38",
@@ -610,7 +610,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/944ec730-523c-4f8d-a4c6-34428f447b38",
    "first_seen": "2026-12-02T23:47:02+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
@@ -637,7 +637,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/954cf1f2-1a69-4f0f-b46c-18a9dfddb219",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7f509170-f92d-4e4d-9256-248d5c1abee3",
@@ -665,7 +665,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7f509170-f92d-4e4d-9256-248d5c1abee3",
    "first_seen": "2026-12-03T02:22:10+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c8a1a319-b1c9-4196-a6b4-e906df70f531",
@@ -692,7 +692,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c8a1a319-b1c9-4196-a6b4-e906df70f531",
    "first_seen": "2026-12-02T09:58:31+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2e5951c8-a46b-404a-b88b-79fbac7ce6e4",
@@ -703,8 +703,8 @@
    "category": "Gaming",
    "rate_per_1k": 1.5,
    "budget_total": 1000,
-   "budget_spent": 543.24,
-   "budget_left": 456.76,
+   "budget_spent": 543.26,
+   "budget_left": 456.74,
    "creators": 251,
    "submissions": 588,
    "max_payout": 100.0,
@@ -721,7 +721,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2e5951c8-a46b-404a-b88b-79fbac7ce6e4",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d07b29fe-1e8a-4c81-a6fb-97cbf392544e",
@@ -732,8 +732,8 @@
    "category": "Gaming",
    "rate_per_1k": 1,
    "budget_total": 1500,
-   "budget_spent": 1075.63,
-   "budget_left": 424.3699999999999,
+   "budget_spent": 1075.67,
+   "budget_left": 424.3299999999999,
    "creators": 17,
    "submissions": 50,
    "max_payout": 175.0,
@@ -746,7 +746,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d07b29fe-1e8a-4c81-a6fb-97cbf392544e",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b4ba8b77-ec72-41c2-b400-2cee54141cbe",
@@ -775,7 +775,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b4ba8b77-ec72-41c2-b400-2cee54141cbe",
    "first_seen": "2026-12-02T23:47:02+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bdebe4a4-be6c-4110-81a5-b598a3e1badc",
@@ -786,8 +786,8 @@
    "category": "Music",
    "rate_per_1k": 2,
    "budget_total": 1480,
-   "budget_spent": 1170.65,
-   "budget_left": 309.3499999999999,
+   "budget_spent": 1170.68,
+   "budget_left": 309.31999999999994,
    "creators": 711,
    "submissions": 2301,
    "max_payout": 100.0,
@@ -802,7 +802,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bdebe4a4-be6c-4110-81a5-b598a3e1badc",
    "first_seen": "2026-12-03T02:47:54+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
@@ -813,8 +813,8 @@
    "category": "Twitch",
    "rate_per_1k": 1,
    "budget_total": 1750,
-   "budget_spent": 1596.75,
-   "budget_left": 153.25,
+   "budget_spent": 1596.79,
+   "budget_left": 153.21000000000004,
    "creators": 84,
    "submissions": 147,
    "max_payout": 300.0,
@@ -829,7 +829,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5c01ecdb-a148-4489-ba26-5aadbbb5bf69",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6d896f33-152f-42a9-92f4-662199228349",
@@ -840,8 +840,8 @@
    "category": "GTA",
    "rate_per_1k": 1.5,
    "budget_total": 1000,
-   "budget_spent": 847.63,
-   "budget_left": 152.37,
+   "budget_spent": 847.66,
+   "budget_left": 152.34000000000003,
    "creators": 104,
    "submissions": 1822,
    "max_payout": 150.0,
@@ -857,7 +857,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6d896f33-152f-42a9-92f4-662199228349",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1db63081-715e-4e04-9b11-fbc1d4e8e700",
@@ -868,10 +868,10 @@
    "category": "Technology",
    "rate_per_1k": 1,
    "budget_total": 258401.51,
-   "budget_spent": 238952.39,
-   "budget_left": 19449.119999999995,
+   "budget_spent": 239039.64,
+   "budget_left": 19361.869999999995,
    "creators": 4466,
-   "submissions": 32888,
+   "submissions": 32901,
    "platforms": [
     "instagram",
     "tiktok",
@@ -883,7 +883,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1db63081-715e-4e04-9b11-fbc1d4e8e700",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7ff163d1-4dc2-4a35-817a-32da1e0bb1ab",
@@ -894,8 +894,8 @@
    "category": "Sports",
    "rate_per_1k": 0.75,
    "budget_total": 10000,
-   "budget_spent": 195.39,
-   "budget_left": 9804.61,
+   "budget_spent": 195.4,
+   "budget_left": 9804.6,
    "creators": 12,
    "submissions": 25,
    "max_payout": 100.0,
@@ -910,7 +910,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7ff163d1-4dc2-4a35-817a-32da1e0bb1ab",
    "first_seen": "2026-12-01T17:34:33+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ab601e43-9404-4375-8e1e-2b49db1aef26",
@@ -921,8 +921,8 @@
    "category": "Music",
    "rate_per_1k": 2,
    "budget_total": 12431,
-   "budget_spent": 2844.23,
-   "budget_left": 9586.77,
+   "budget_spent": 2844.29,
+   "budget_left": 9586.71,
    "creators": 59,
    "submissions": 143,
    "max_payout": 600.0,
@@ -937,7 +937,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ab601e43-9404-4375-8e1e-2b49db1aef26",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "403eaa30-b5c1-4083-af20-65045531b060",
@@ -963,7 +963,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/403eaa30-b5c1-4083-af20-65045531b060",
    "first_seen": "2026-12-03T20:53:59+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e4a9465f-d415-4e30-bf53-e46014958bc6",
@@ -974,8 +974,8 @@
    "category": "Product",
    "rate_per_1k": 0.5,
    "budget_total": 10000,
-   "budget_spent": 8499.07,
-   "budget_left": 1500.9300000000003,
+   "budget_spent": 8505.71,
+   "budget_left": 1494.2900000000009,
    "creators": 29,
    "submissions": 114,
    "max_payout": 100.0,
@@ -991,7 +991,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e4a9465f-d415-4e30-bf53-e46014958bc6",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2886f500-f062-48dd-a9b4-9de5725f8186",
@@ -1018,7 +1018,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2886f500-f062-48dd-a9b4-9de5725f8186",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "816157c7-7b7f-4970-9f5c-ef83e469189c",
@@ -1044,7 +1044,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/816157c7-7b7f-4970-9f5c-ef83e469189c",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "98afe516-3a9d-405d-a76a-67375d3120a7",
@@ -1055,8 +1055,8 @@
    "category": "Music",
    "rate_per_1k": 1,
    "budget_total": 5000,
-   "budget_spent": 2262.89,
-   "budget_left": 2737.11,
+   "budget_spent": 2263.22,
+   "budget_left": 2736.78,
    "creators": 56,
    "submissions": 678,
    "max_payout": 150.0,
@@ -1071,7 +1071,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/98afe516-3a9d-405d-a76a-67375d3120a7",
    "first_seen": "2026-12-04T04:02:18+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0c887034-ce77-4468-b33c-7592b799847b",
@@ -1082,8 +1082,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 14200,
-   "budget_spent": 12935.32,
-   "budget_left": 1264.6800000000003,
+   "budget_spent": 12935.33,
+   "budget_left": 1264.67,
    "creators": 188,
    "submissions": 428,
    "max_payout": 300.0,
@@ -1098,7 +1098,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0c887034-ce77-4468-b33c-7592b799847b",
    "first_seen": "2026-12-03T12:16:28+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0f79433b-d984-4064-9ec0-2bda8c3f22b5",
@@ -1125,7 +1125,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0f79433b-d984-4064-9ec0-2bda8c3f22b5",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2cf93185-6bb3-4507-ae54-40c46aac0a33",
@@ -1152,7 +1152,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2cf93185-6bb3-4507-ae54-40c46aac0a33",
    "first_seen": "2026-12-01T16:16:45+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
@@ -1180,7 +1180,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/71fd4b6c-f7d6-457f-a18d-843e3f8cc620",
    "first_seen": "2026-12-02T02:13:18+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bf8a45b2-6881-49e7-aadd-e963fbd675cb",
@@ -1207,7 +1207,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bf8a45b2-6881-49e7-aadd-e963fbd675cb",
    "first_seen": "2026-12-04T08:20:13+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
@@ -1234,7 +1234,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "first_seen": "2026-12-04T01:24:08+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2af19976-890d-4dd6-b535-99f0e6afa183",
@@ -1261,7 +1261,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2af19976-890d-4dd6-b535-99f0e6afa183",
    "first_seen": "2026-12-01T22:46:23+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ea074c0b-cd24-4860-ba33-0df5c99a8f10",
@@ -1287,7 +1287,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ea074c0b-cd24-4860-ba33-0df5c99a8f10",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "817a6422-c541-4d42-a19d-063ddb7873ee",
@@ -1312,7 +1312,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/817a6422-c541-4d42-a19d-063ddb7873ee",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5b5a37cc-66d7-4581-b3cd-3cb17aff63c3",
@@ -1323,8 +1323,8 @@
    "category": "Apps",
    "rate_per_1k": 1,
    "budget_total": 1000,
-   "budget_spent": 189,
-   "budget_left": 811,
+   "budget_spent": 189.02,
+   "budget_left": 810.98,
    "creators": 28,
    "submissions": 84,
    "max_payout": 200.0,
@@ -1337,7 +1337,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5b5a37cc-66d7-4581-b3cd-3cb17aff63c3",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "3d9ef19f-1256-47ca-b630-e33e2c923969",
@@ -1364,19 +1364,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/3d9ef19f-1256-47ca-b630-e33e2c923969",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "4c7d1ede-2fca-406a-971d-f651880168aa",
-   "card_text": "> | Artist Influence | \u00b7 | 1mo | The Weeknd - Hong Kong Performance Clipping | $513 | / | $1.5K | 34 | $1.50 | /1K",
+   "card_text": "> | Artist Influence | \u00b7 | 1mo | The Weeknd - Hong Kong Performance Clipping | $515 | / | $1.5K | 34 | $1.50 | /1K",
    "title": "The Weeknd - Hong Kong Performance Clipping",
    "brand": "Artist Influence",
    "type": "cpm",
    "category": "Music",
    "rate_per_1k": 1.5,
    "budget_total": 1500,
-   "budget_spent": 513.69,
-   "budget_left": 986.31,
+   "budget_spent": 515.57,
+   "budget_left": 984.43,
    "creators": 34,
    "submissions": 42,
    "max_payout": 150.0,
@@ -1390,7 +1390,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4c7d1ede-2fca-406a-971d-f651880168aa",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "9f03e708-da0c-4ef6-992f-0c05cb56111f",
@@ -1401,8 +1401,8 @@
    "category": "Music",
    "rate_per_1k": 1.5,
    "budget_total": 1500,
-   "budget_spent": 566.35,
-   "budget_left": 933.65,
+   "budget_spent": 566.59,
+   "budget_left": 933.41,
    "creators": 15,
    "submissions": 41,
    "max_payout": 150.0,
@@ -1416,7 +1416,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9f03e708-da0c-4ef6-992f-0c05cb56111f",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ac91f9d8-146d-4450-a78c-2c275eedd8f9",
@@ -1442,7 +1442,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ac91f9d8-146d-4450-a78c-2c275eedd8f9",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "570a4648-547f-4677-9991-c7a2a4084692",
@@ -1469,7 +1469,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/570a4648-547f-4677-9991-c7a2a4084692",
    "first_seen": "2026-12-02T13:50:45+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2c1875a7-4ac7-4f73-a263-859c39072628",
@@ -1495,7 +1495,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2c1875a7-4ac7-4f73-a263-859c39072628",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "88d8a25a-aa32-4bf1-a7c5-9ff413dc4500",
@@ -1523,7 +1523,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/88d8a25a-aa32-4bf1-a7c5-9ff413dc4500",
    "first_seen": "2026-11-30T23:29:31+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b25afad5-4bb6-4f26-a54b-af7e7c753782",
@@ -1549,7 +1549,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b25afad5-4bb6-4f26-a54b-af7e7c753782",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bd74e532-4a7c-4da7-9d25-76a99142b79b",
@@ -1560,8 +1560,8 @@
    "category": "Gaming",
    "rate_per_1k": 1,
    "budget_total": 1000,
-   "budget_spent": 626.45,
-   "budget_left": 373.54999999999995,
+   "budget_spent": 626.49,
+   "budget_left": 373.51,
    "creators": 58,
    "submissions": 258,
    "max_payout": 300.0,
@@ -1575,7 +1575,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bd74e532-4a7c-4da7-9d25-76a99142b79b",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "14f743b2-c5ca-4f3e-8c0d-3010c485005d",
@@ -1586,8 +1586,8 @@
    "category": "Personal Brand",
    "rate_per_1k": 0.7,
    "budget_total": 362673.85,
-   "budget_spent": 355507.35,
-   "budget_left": 7166.5,
+   "budget_spent": 355508.99,
+   "budget_left": 7164.859999999986,
    "creators": 367,
    "submissions": 70725,
    "max_payout": 100.0,
@@ -1603,19 +1603,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/14f743b2-c5ca-4f3e-8c0d-3010c485005d",
    "first_seen": "2026-12-02T08:15:20+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7019a707-f2d1-49b4-ac3f-ce78889ad600",
-   "card_text": "> | EMPWR Clip House | \u00b7 | 2d | Mohamed Ramadan Music || Arabic Audio Campaign | $581 | / | $1K | 31 | $0.50 | /1K",
+   "card_text": "> | EMPWR Clip House | \u00b7 | 2d | Mohamed Ramadan Music || Arabic Audio Campaign | $582 | / | $1K | 31 | $0.50 | /1K",
    "title": "Mohamed Ramadan Music || Arabic Audio Campaign",
    "brand": "EMPWR Clip House",
    "type": "cpm",
    "category": "New Release",
    "rate_per_1k": 0.5,
    "budget_total": 1000,
-   "budget_spent": 581.08,
-   "budget_left": 418.91999999999996,
+   "budget_spent": 582.08,
+   "budget_left": 417.91999999999996,
    "creators": 31,
    "submissions": 69,
    "max_payout": 70.0,
@@ -1628,19 +1628,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7019a707-f2d1-49b4-ac3f-ce78889ad600",
    "first_seen": "2026-12-03T08:23:33+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "3b812086-de29-45e7-9cff-1120b96dd35b",
-   "card_text": "> | Clouted | \u00b7 | 2d | Marathon - Bungie | $446 | / | $1K | 90 | $1.50 | /1K",
+   "card_text": "> | Clouted | \u00b7 | 2d | Marathon - Bungie | $448 | / | $1K | 90 | $1.50 | /1K",
    "title": "Marathon - Bungie",
    "brand": "Clouted",
    "type": "cpm",
    "category": "Gaming",
    "rate_per_1k": 1.5,
    "budget_total": 1000,
-   "budget_spent": 446.49,
-   "budget_left": 553.51,
+   "budget_spent": 448.89,
+   "budget_left": 551.11,
    "creators": 90,
    "submissions": 183,
    "max_payout": 250.0,
@@ -1655,7 +1655,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/3b812086-de29-45e7-9cff-1120b96dd35b",
    "first_seen": "2026-12-03T03:13:48+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "cd7530ed-5e39-4d58-b418-75a8206ba4ae",
@@ -1666,8 +1666,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 3000,
-   "budget_spent": 1374.34,
-   "budget_left": 1625.66,
+   "budget_spent": 1383.72,
+   "budget_left": 1616.28,
    "creators": 119,
    "submissions": 267,
    "max_payout": 400.0,
@@ -1682,7 +1682,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/cd7530ed-5e39-4d58-b418-75a8206ba4ae",
    "first_seen": "2026-12-03T06:14:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202",
@@ -1693,8 +1693,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 10000,
-   "budget_spent": 1862.25,
-   "budget_left": 8137.75,
+   "budget_spent": 1915.44,
+   "budget_left": 8084.5599999999995,
    "creators": 39,
    "submissions": 127,
    "max_payout": 300.0,
@@ -1709,19 +1709,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bd77fe6f-c132-42c8-bbf3-a6a1cda7e202",
    "first_seen": "2026-12-04T07:02:48+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1b047abd-7b04-42ba-abe0-fffbe3d5e156",
-   "card_text": "> | Motor6D Studios | \u00b7 | 4d | Jupiter Incident: 2011 \u2014 Clipping Campaign Guide | $215 | / | $3K | 82 | $0.50 | /1K",
+   "card_text": "> | Motor6D Studios | \u00b7 | 4d | Jupiter Incident: 2011 \u2014 Clipping Campaign Guide | $216 | / | $3K | 82 | $0.50 | /1K",
    "title": "Jupiter Incident: 2011 \u2014 Clipping Campaign Guide",
    "brand": "Motor6D Studios",
    "type": "cpm",
    "category": "Roblox",
    "rate_per_1k": 0.5,
    "budget_total": 3000,
-   "budget_spent": 215.99,
-   "budget_left": 2784.01,
+   "budget_spent": 216.59,
+   "budget_left": 2783.41,
    "creators": 82,
    "submissions": 227,
    "max_payout": 200.0,
@@ -1736,7 +1736,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1b047abd-7b04-42ba-abe0-fffbe3d5e156",
    "first_seen": "2026-12-02T06:05:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e509f6d0-13bf-42bc-8450-09e12c216c33",
@@ -1747,8 +1747,8 @@
    "category": "Sports",
    "rate_per_1k": 2,
    "budget_total": 110104.87,
-   "budget_spent": 101356.07,
-   "budget_left": 8748.799999999988,
+   "budget_spent": 101356.53,
+   "budget_left": 8748.339999999997,
    "creators": 435,
    "submissions": 15393,
    "max_payout": 250.0,
@@ -1763,7 +1763,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e509f6d0-13bf-42bc-8450-09e12c216c33",
    "first_seen": "2026-12-01T15:50:54+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "098c2c7a-a338-4638-a53f-3de82008151c",
@@ -1774,8 +1774,8 @@
    "category": "Roblox",
    "rate_per_1k": 2,
    "budget_total": 3000,
-   "budget_spent": 2753.29,
-   "budget_left": 246.71000000000004,
+   "budget_spent": 2753.98,
+   "budget_left": 246.01999999999998,
    "creators": 172,
    "submissions": 581,
    "max_payout": 300.0,
@@ -1790,7 +1790,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/098c2c7a-a338-4638-a53f-3de82008151c",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "188c3e39-7850-4896-94df-e7a5be0cfec3",
@@ -1801,10 +1801,10 @@
    "category": "Business",
    "rate_per_1k": 2,
    "budget_total": 173000,
-   "budget_spent": 29796.4,
-   "budget_left": 143203.6,
-   "creators": 1026,
-   "submissions": 4801,
+   "budget_spent": 29810.31,
+   "budget_left": 143189.69,
+   "creators": 1027,
+   "submissions": 4803,
    "platforms": [
     "facebook",
     "instagram",
@@ -1818,7 +1818,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8394d4b8-3c0d-4362-bfec-39ac48da131a",
@@ -1846,7 +1846,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8394d4b8-3c0d-4362-bfec-39ac48da131a",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
@@ -1857,10 +1857,10 @@
    "category": "Entertainment",
    "rate_per_1k": 0.8,
    "budget_total": 42196,
-   "budget_spent": 41396.32,
-   "budget_left": 799.6800000000003,
+   "budget_spent": 41402.08,
+   "budget_left": 793.9199999999983,
    "creators": 189,
-   "submissions": 10735,
+   "submissions": 10848,
    "max_payout": 50.0,
    "platforms": [
     "instagram",
@@ -1872,7 +1872,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5",
    "first_seen": "2026-12-04T09:11:53+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0afd04db-e183-4411-9957-0b890ef272b5",
@@ -1883,8 +1883,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1,
    "budget_total": 26300,
-   "budget_spent": 16014.33,
-   "budget_left": 10285.67,
+   "budget_spent": 16014.58,
+   "budget_left": 10285.42,
    "creators": 117,
    "submissions": 989,
    "max_payout": 300.0,
@@ -1899,7 +1899,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0afd04db-e183-4411-9957-0b890ef272b5",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "86842687-ba2b-4638-a024-995dcf3d25a3",
@@ -1910,8 +1910,8 @@
    "category": "Personal Brand",
    "rate_per_1k": 2,
    "budget_total": 26000,
-   "budget_spent": 18279.6,
-   "budget_left": 7720.4000000000015,
+   "budget_spent": 18279.67,
+   "budget_left": 7720.330000000002,
    "creators": 36,
    "submissions": 128,
    "max_payout": 200.0,
@@ -1928,7 +1928,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/86842687-ba2b-4638-a024-995dcf3d25a3",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7bdb9bf1-9f74-4a55-a055-6bece03eadf5",
@@ -1939,8 +1939,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 10500,
-   "budget_spent": 1231.81,
-   "budget_left": 9268.19,
+   "budget_spent": 1239.37,
+   "budget_left": 9260.630000000001,
    "creators": 80,
    "submissions": 482,
    "max_payout": 600.0,
@@ -1955,7 +1955,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7bdb9bf1-9f74-4a55-a055-6bece03eadf5",
    "first_seen": "2026-12-02T16:26:39+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "18496202-6029-4a29-a44c-9fc33678fcb9",
@@ -1966,8 +1966,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 23000,
-   "budget_spent": 17349.14,
-   "budget_left": 5650.860000000001,
+   "budget_spent": 17349.5,
+   "budget_left": 5650.5,
    "creators": 86,
    "submissions": 1885,
    "max_payout": 350.0,
@@ -1982,7 +1982,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/18496202-6029-4a29-a44c-9fc33678fcb9",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6e8cb2c6-7724-44a4-83da-66697acb20af",
@@ -2010,7 +2010,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6e8cb2c6-7724-44a4-83da-66697acb20af",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "4a70ba91-44be-4dc8-946c-47e45a2403ea",
@@ -2021,8 +2021,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1.25,
    "budget_total": 17500,
-   "budget_spent": 15365.62,
-   "budget_left": 2134.379999999999,
+   "budget_spent": 15371.64,
+   "budget_left": 2128.3600000000006,
    "creators": 25,
    "submissions": 301,
    "max_payout": 500.0,
@@ -2035,7 +2035,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4a70ba91-44be-4dc8-946c-47e45a2403ea",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62",
@@ -2046,8 +2046,8 @@
    "category": "Lifestyle",
    "rate_per_1k": 1.5,
    "budget_total": 12000,
-   "budget_spent": 6804.24,
-   "budget_left": 5195.76,
+   "budget_spent": 6804.32,
+   "budget_left": 5195.68,
    "creators": 51,
    "submissions": 348,
    "max_payout": 100.0,
@@ -2062,7 +2062,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "705f6e21-38af-408c-9e55-c77e4611bf09",
@@ -2073,8 +2073,8 @@
    "category": "Podcasts",
    "rate_per_1k": 0.5,
    "budget_total": 10500,
-   "budget_spent": 9195.4,
-   "budget_left": 1304.6000000000004,
+   "budget_spent": 9196.49,
+   "budget_left": 1303.5100000000002,
    "creators": 199,
    "submissions": 506,
    "max_payout": 250.0,
@@ -2089,7 +2089,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/705f6e21-38af-408c-9e55-c77e4611bf09",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "488d8a64-6c64-446d-8038-b74001934705",
@@ -2100,8 +2100,8 @@
    "category": "Documentary",
    "rate_per_1k": 1,
    "budget_total": 9000,
-   "budget_spent": 8392.92,
-   "budget_left": 607.0799999999999,
+   "budget_spent": 8393.44,
+   "budget_left": 606.5599999999995,
    "creators": 80,
    "submissions": 283,
    "max_payout": 500.0,
@@ -2118,21 +2118,21 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/488d8a64-6c64-446d-8038-b74001934705",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "49b09ebf-ad13-429e-aeba-6ecee3c8fe99",
-   "card_text": "> | Winners Club | \u00b7 | 1w | LVBET Kliping | $705 | / | $1.1K | 41 | $1.10 | /1K",
+   "card_text": "> | Winners Club | \u00b7 | 1w | LVBET Kliping | $713 | / | $1.1K | 42 | $1.10 | /1K",
    "title": "LVBET Kliping",
    "brand": "Winners Club",
    "type": "cpm",
    "category": "Entertainment",
    "rate_per_1k": 1.1,
    "budget_total": 1057.93,
-   "budget_spent": 705.59,
-   "budget_left": 352.34000000000003,
-   "creators": 41,
-   "submissions": 450,
+   "budget_spent": 713.03,
+   "budget_left": 344.9000000000001,
+   "creators": 42,
+   "submissions": 479,
    "max_payout": 50.0,
    "platforms": [
     "instagram",
@@ -2144,7 +2144,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/49b09ebf-ad13-429e-aeba-6ecee3c8fe99",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b8179d15-004e-46d1-9158-4fc5bd6c0645",
@@ -2155,8 +2155,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1,
    "budget_total": 6593.47,
-   "budget_spent": 5245.31,
-   "budget_left": 1348.1599999999999,
+   "budget_spent": 5245.42,
+   "budget_left": 1348.0500000000002,
    "creators": 27,
    "submissions": 314,
    "max_payout": 300.0,
@@ -2170,7 +2170,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b8179d15-004e-46d1-9158-4fc5bd6c0645",
    "first_seen": "2026-12-02T08:15:20+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c18192ea-dbc2-4ba0-8138-cd3667ea18d5",
@@ -2195,7 +2195,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c18192ea-dbc2-4ba0-8138-cd3667ea18d5",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
@@ -2206,8 +2206,8 @@
    "category": "Gaming",
    "rate_per_1k": 3,
    "budget_total": 11947.07,
-   "budget_spent": 4697.15,
-   "budget_left": 7249.92,
+   "budget_spent": 4701.48,
+   "budget_left": 7245.59,
    "creators": 73,
    "submissions": 268,
    "platforms": [
@@ -2221,7 +2221,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c9617009-53cb-4885-8ffc-b655f7c128b3",
@@ -2232,8 +2232,8 @@
    "category": "Trading",
    "rate_per_1k": 1.25,
    "budget_total": 6000,
-   "budget_spent": 3078.03,
-   "budget_left": 2921.97,
+   "budget_spent": 3078.04,
+   "budget_left": 2921.96,
    "creators": 33,
    "submissions": 414,
    "max_payout": 400.0,
@@ -2246,7 +2246,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c9617009-53cb-4885-8ffc-b655f7c128b3",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "796d5d55-c4ae-4172-9670-4afd85668a4d",
@@ -2257,8 +2257,8 @@
    "category": "Hip-Hop & Rap",
    "rate_per_1k": 1,
    "budget_total": 6000,
-   "budget_spent": 5543.78,
-   "budget_left": 456.22000000000025,
+   "budget_spent": 5543.84,
+   "budget_left": 456.15999999999985,
    "creators": 110,
    "submissions": 591,
    "max_payout": 100.0,
@@ -2274,35 +2274,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/796d5d55-c4ae-4172-9670-4afd85668a4d",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
-  },
-  {
-   "id": "94a42668-3fd9-43a2-ad83-d1644cef6b81",
-   "card_text": "> | Coin Group Media | \u00b7 | 1w | CoinPoker | Poker Highlights Only | $1.8K | / | $4K | 36 | $0.40 | /1K",
-   "title": "CoinPoker | Poker Highlights Only",
-   "brand": "Coin Group Media",
-   "type": "cpm",
-   "category": "Poker",
-   "rate_per_1k": 0.4,
-   "budget_total": 4000,
-   "budget_spent": 1761.54,
-   "budget_left": 2238.46,
-   "creators": 36,
-   "submissions": 54,
-   "max_payout": 100.0,
-   "platforms": [
-    "facebook",
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "verified": false,
-   "launched_at": "2026-11-20T17:18:34+00:00",
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/94a42668-3fd9-43a2-ad83-d1644cef6b81",
-   "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "23022f84-5715-4ba5-a647-abc4baf4f0f8",
@@ -2328,7 +2300,35 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/23022f84-5715-4ba5-a647-abc4baf4f0f8",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
+  },
+  {
+   "id": "94a42668-3fd9-43a2-ad83-d1644cef6b81",
+   "card_text": "> | Coin Group Media | \u00b7 | 1w | CoinPoker | Poker Highlights Only | $1.8K | / | $4K | 36 | $0.40 | /1K",
+   "title": "CoinPoker | Poker Highlights Only",
+   "brand": "Coin Group Media",
+   "type": "cpm",
+   "category": "Poker",
+   "rate_per_1k": 0.4,
+   "budget_total": 4000,
+   "budget_spent": 1764.55,
+   "budget_left": 2235.45,
+   "creators": 36,
+   "submissions": 54,
+   "max_payout": 100.0,
+   "platforms": [
+    "facebook",
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "verified": false,
+   "launched_at": "2026-11-20T17:18:34+00:00",
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/94a42668-3fd9-43a2-ad83-d1644cef6b81",
+   "first_seen": "2026-11-21T20:39:52+00:00",
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "628310d1-3a5f-4fe2-b096-4e7eee7af03e",
@@ -2339,8 +2339,8 @@
    "category": "",
    "rate_per_1k": 1,
    "budget_total": 5125,
-   "budget_spent": 4693.62,
-   "budget_left": 431.3800000000001,
+   "budget_spent": 4693.67,
+   "budget_left": 431.3299999999999,
    "creators": 429,
    "submissions": 5106,
    "max_payout": 1200.0,
@@ -2355,7 +2355,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/628310d1-3a5f-4fe2-b096-4e7eee7af03e",
    "first_seen": "2026-11-30T11:25:20+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6fe4c1aa-c8ca-4836-836b-01ab2540b337",
@@ -2366,8 +2366,8 @@
    "category": "News & Politics",
    "rate_per_1k": 2,
    "budget_total": 5000,
-   "budget_spent": 4126.29,
-   "budget_left": 873.71,
+   "budget_spent": 4126.56,
+   "budget_left": 873.4399999999996,
    "creators": 88,
    "submissions": 405,
    "max_payout": 100.0,
@@ -2382,7 +2382,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6fe4c1aa-c8ca-4836-836b-01ab2540b337",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2549ea0b-bead-4e60-aeab-78c351446dfc",
@@ -2393,8 +2393,8 @@
    "category": "Language Learning",
    "rate_per_1k": 1.5,
    "budget_total": 5000,
-   "budget_spent": 4521.63,
-   "budget_left": 478.3699999999999,
+   "budget_spent": 4521.64,
+   "budget_left": 478.3599999999997,
    "creators": 32,
    "submissions": 190,
    "max_payout": 300.0,
@@ -2407,7 +2407,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2549ea0b-bead-4e60-aeab-78c351446dfc",
    "first_seen": "2026-12-04T01:24:08+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e",
@@ -2418,8 +2418,8 @@
    "category": "Entertainment",
    "rate_per_1k": 0.5,
    "budget_total": 5000,
-   "budget_spent": 3545.03,
-   "budget_left": 1454.9699999999998,
+   "budget_spent": 3547.28,
+   "budget_left": 1452.7199999999998,
    "creators": 70,
    "submissions": 229,
    "max_payout": 200.0,
@@ -2434,7 +2434,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0e995c79-ed2a-42dc-9fa2-a3046c98cd2e",
    "first_seen": "2026-11-30T15:17:55+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "60e19a6d-066c-4090-8728-02eb6bd789ef",
@@ -2462,7 +2462,7 @@
    "url": "https://contentrewards.com/c/campaigns/60e19a6d-066c-4090-8728-02eb6bd789ef",
    "card_text": "> | Hype Media | \u00b7 | 2mo | Hoodrich Clipping | $1.00 CPM | $625 | / | $5K | 16 | $1 | /1K",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "27373fdf-e0f4-436e-a420-1102914639f4",
@@ -2489,7 +2489,7 @@
    "url": "https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4",
    "card_text": "> | Gorka Studio | \u00b7 | 1mo | Stylit AI Outfit App | Up to $1,000 per Video | $1.5K | / | $4.9K | 25 | $3 | /1K",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d8f10d9f-5207-4268-8069-b6da45a23b67",
@@ -2516,7 +2516,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d8f10d9f-5207-4268-8069-b6da45a23b67",
    "first_seen": "2026-12-01T09:23:01+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6a83676b-e4eb-412e-9a09-a1ff5c391228",
@@ -2541,7 +2541,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6a83676b-e4eb-412e-9a09-a1ff5c391228",
    "first_seen": "2026-11-30T15:43:54+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
@@ -2568,7 +2568,7 @@
    "url": "https://contentrewards.com/c/campaigns/dc7183a8-7779-4b54-99a8-b7ac8c8452ec",
    "card_text": "> | Reach | \u00b7 | 1w | $30,000 LACY CLIPPING CAMPAIGN | 1.9K | \u2066$30K\u2069 pool",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "afeca1a0-f44c-46ad-8194-09d62b56589e",
@@ -2594,7 +2594,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/afeca1a0-f44c-46ad-8194-09d62b56589e",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "601a9528-46cf-43b2-b181-3260a7abcb12",
@@ -2604,8 +2604,8 @@
    "category": "Finance",
    "rate_per_1k": 1,
    "budget_total": 6000,
-   "budget_spent": 732.16,
-   "budget_left": 5267.84,
+   "budget_spent": 732.49,
+   "budget_left": 5267.51,
    "creators": 16,
    "submissions": 44,
    "max_payout": 250.0,
@@ -2619,7 +2619,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/601a9528-46cf-43b2-b181-3260a7abcb12",
    "first_seen": "2026-12-03T19:10:44+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "05a6def1-6bb4-4192-9a55-2848afedb0d3",
@@ -2629,10 +2629,10 @@
    "category": "Entertainment",
    "rate_per_1k": 1,
    "budget_total": 13569.77,
-   "budget_spent": 9695.78,
-   "budget_left": 3873.99,
+   "budget_spent": 9725.4,
+   "budget_left": 3844.370000000001,
    "creators": 203,
-   "submissions": 444,
+   "submissions": 446,
    "platforms": [
     "instagram",
     "tiktok",
@@ -2645,7 +2645,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/05a6def1-6bb4-4192-9a55-2848afedb0d3",
    "first_seen": "2026-12-01T12:49:50+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "71e3d612-5b75-4b30-941b-afb7e0cac36d",
@@ -2655,10 +2655,10 @@
    "category": "Entertainment",
    "rate_per_1k": 1.5,
    "budget_total": 12000,
-   "budget_spent": 6476.2,
-   "budget_left": 5523.8,
+   "budget_spent": 6482.96,
+   "budget_left": 5517.04,
    "creators": 509,
-   "submissions": 2330,
+   "submissions": 2333,
    "max_payout": 350.0,
    "platforms": [
     "instagram",
@@ -2671,7 +2671,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/71e3d612-5b75-4b30-941b-afb7e0cac36d",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
@@ -2695,7 +2695,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6e9ca548-f36c-42c2-abc0-61f89b4b53ba",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bec622f6-681c-4243-a60d-d3463c7c746d",
@@ -2705,8 +2705,8 @@
    "category": "Roblox",
    "rate_per_1k": 1,
    "budget_total": 5000,
-   "budget_spent": 9.95,
-   "budget_left": 4990.05,
+   "budget_spent": 9.96,
+   "budget_left": 4990.04,
    "creators": 2,
    "submissions": 4,
    "max_payout": 200.0,
@@ -2721,7 +2721,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bec622f6-681c-4243-a60d-d3463c7c746d",
    "first_seen": "2026-12-01T06:48:13+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "23d30ca1-adc7-497c-b1c0-403bb80ed1a7",
@@ -2731,8 +2731,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 10051.5,
-   "budget_spent": 1435.13,
-   "budget_left": 8616.369999999999,
+   "budget_spent": 1435.33,
+   "budget_left": 8616.17,
    "creators": 102,
    "submissions": 365,
    "max_payout": 600.0,
@@ -2748,7 +2748,7 @@
    "url": "https://contentrewards.com/c/campaigns/23d30ca1-adc7-497c-b1c0-403bb80ed1a7",
    "card_text": "> | Clipping Culture | \u00b7 | 1w | L3VEL3 - Hair and Barber Content Clipping | $1.4K | / | $10.1K | 102 | Up to $2.00 per 1K views, by viewer country | Up to | $2.00 | /1K",
    "first_seen": "2026-12-02T00:04:01+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b1f0f5bb-2b6e-4dad-a816-80e21ef45616",
@@ -2758,8 +2758,8 @@
    "category": "Roblox",
    "rate_per_1k": 1.5,
    "budget_total": 3500,
-   "budget_spent": 895.66,
-   "budget_left": 2604.34,
+   "budget_spent": 898.53,
+   "budget_left": 2601.4700000000003,
    "creators": 21,
    "submissions": 50,
    "max_payout": 250.0,
@@ -2773,9 +2773,9 @@
    "launched_at": "2026-11-28T20:28:11+00:00",
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b1f0f5bb-2b6e-4dad-a816-80e21ef45616",
-   "card_text": "> | BloxClips | \u00b7 | 5d | Toy Store \ud83e\uddf8 | $895 | / | $3.5K | 21 | Up to $1.50 per 1K views, by viewer country | Up to | $1.50 | /1K",
+   "card_text": "> | BloxClips | \u00b7 | 5d | Toy Store \ud83e\uddf8 | $898 | / | $3.5K | 21 | Up to $1.50 per 1K views, by viewer country | Up to | $1.50 | /1K",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "73994536-d25c-4577-b351-ddfee2e18586",
@@ -2785,8 +2785,8 @@
    "category": "Music",
    "rate_per_1k": 3,
    "budget_total": 4144,
-   "budget_spent": 1686.62,
-   "budget_left": 2457.38,
+   "budget_spent": 1686.63,
+   "budget_left": 2457.37,
    "creators": 31,
    "submissions": 83,
    "max_payout": 400.0,
@@ -2801,7 +2801,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/73994536-d25c-4577-b351-ddfee2e18586",
    "first_seen": "2026-11-30T20:02:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bc8f7d6a-3a31-4a4a-88ea-bb88245e418e",
@@ -2827,7 +2827,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bc8f7d6a-3a31-4a4a-88ea-bb88245e418e",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c0c37381-e244-4643-98bd-edbff4bc1465",
@@ -2854,7 +2854,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "9b248ec0-0be4-4223-bab1-202b5013c0e7",
@@ -2881,7 +2881,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9b248ec0-0be4-4223-bab1-202b5013c0e7",
    "first_seen": "2026-11-30T06:42:03+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
@@ -2908,7 +2908,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "401f9458-d426-47fb-9f8f-83002a162cb5",
@@ -2919,8 +2919,8 @@
    "category": "Coach & Mentor",
    "rate_per_1k": 1.5,
    "budget_total": 4000,
-   "budget_spent": 3321.87,
-   "budget_left": 678.1300000000001,
+   "budget_spent": 3329.41,
+   "budget_left": 670.5900000000001,
    "creators": 207,
    "submissions": 1387,
    "max_payout": 500.0,
@@ -2936,7 +2936,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "fb4b6ff1-4f22-446e-82d8-6bc9e2ba6278",
@@ -2947,8 +2947,8 @@
    "category": "Music",
    "rate_per_1k": 1,
    "budget_total": 3000,
-   "budget_spent": 1899.51,
-   "budget_left": 1100.49,
+   "budget_spent": 1899.74,
+   "budget_left": 1100.26,
    "creators": 33,
    "submissions": 85,
    "max_payout": 100.0,
@@ -2963,7 +2963,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fb4b6ff1-4f22-446e-82d8-6bc9e2ba6278",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "19859ab5-057c-4cff-847c-93155c896827",
@@ -2974,8 +2974,8 @@
    "category": "Podcasts",
    "rate_per_1k": 1.5,
    "budget_total": 2500,
-   "budget_spent": 1503.92,
-   "budget_left": 996.0799999999999,
+   "budget_spent": 1503.93,
+   "budget_left": 996.0699999999999,
    "creators": 125,
    "submissions": 1262,
    "max_payout": 300.0,
@@ -2990,7 +2990,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/19859ab5-057c-4cff-847c-93155c896827",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "722616d3-c98e-4821-810c-f2d88c0edee5",
@@ -3015,7 +3015,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/722616d3-c98e-4821-810c-f2d88c0edee5",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "07d35069-c63d-4382-bf14-0a70921f7693",
@@ -3041,7 +3041,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/07d35069-c63d-4382-bf14-0a70921f7693",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8",
@@ -3068,7 +3068,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ebc7dd27-5d08-4d06-86d5-659706286077",
@@ -3079,8 +3079,8 @@
    "category": "Lifestyle",
    "rate_per_1k": 3,
    "budget_total": 2000,
-   "budget_spent": 1181.2,
-   "budget_left": 818.8,
+   "budget_spent": 1181.23,
+   "budget_left": 818.77,
    "creators": 65,
    "submissions": 505,
    "max_payout": 100.0,
@@ -3094,7 +3094,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ebc7dd27-5d08-4d06-86d5-659706286077",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1e8549b7-3b37-4d61-9bcb-22ae1c5005f6",
@@ -3105,8 +3105,8 @@
    "category": "Business",
    "rate_per_1k": 1.5,
    "budget_total": 2063,
-   "budget_spent": 1922.4,
-   "budget_left": 140.5999999999999,
+   "budget_spent": 1922.41,
+   "budget_left": 140.58999999999992,
    "creators": 118,
    "submissions": 598,
    "max_payout": 75.0,
@@ -3121,19 +3121,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1e8549b7-3b37-4d61-9bcb-22ae1c5005f6",
    "first_seen": "2026-12-02T02:13:18+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c086ab13-a4d6-496e-aec3-309ec6cd4817",
-   "card_text": "> | Heavenly Nest LLC | \u00b7 | 1w | Forbidden Fruit:Amara | $1.6K | / | $2K | 68 | $1 | /1K",
+   "card_text": "> | Heavenly Nest LLC | \u00b7 | 1w | Forbidden Fruit:Amara | $1.7K | / | $2K | 68 | $1 | /1K",
    "title": "Forbidden Fruit:Amara",
    "brand": "Heavenly Nest LLC",
    "type": "cpm",
    "category": "Entertainment",
    "rate_per_1k": 1,
    "budget_total": 2000,
-   "budget_spent": 1597.82,
-   "budget_left": 402.18000000000006,
+   "budget_spent": 1671.63,
+   "budget_left": 328.3699999999999,
    "creators": 68,
    "submissions": 102,
    "max_payout": 200.0,
@@ -3149,7 +3149,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c086ab13-a4d6-496e-aec3-309ec6cd4817",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "485fd01a-6710-4cce-a0e7-723de8990827",
@@ -3176,7 +3176,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/485fd01a-6710-4cce-a0e7-723de8990827",
    "first_seen": "2026-11-28T21:09:30+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5e5be7d5-2a2e-4bf1-b017-5e5d956ec269",
@@ -3201,7 +3201,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5e5be7d5-2a2e-4bf1-b017-5e5d956ec269",
    "first_seen": "2026-11-30T16:35:37+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
@@ -3212,8 +3212,8 @@
    "category": "Mobile App",
    "rate_per_1k": 1.3,
    "budget_total": 1800,
-   "budget_spent": 1062.45,
-   "budget_left": 737.55,
+   "budget_spent": 1062.48,
+   "budget_left": 737.52,
    "creators": 41,
    "submissions": 423,
    "max_payout": 200.0,
@@ -3228,7 +3228,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5354eab8-c428-483f-9d34-09c8db7fc324",
@@ -3239,8 +3239,8 @@
    "category": "Minecraft",
    "rate_per_1k": 2,
    "budget_total": 1500,
-   "budget_spent": 1172.02,
-   "budget_left": 327.98,
+   "budget_spent": 1172.03,
+   "budget_left": 327.97,
    "creators": 32,
    "submissions": 70,
    "max_payout": 100.0,
@@ -3255,7 +3255,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5354eab8-c428-483f-9d34-09c8db7fc324",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "45508e74-e67d-4922-b89d-53dafe4cf70d",
@@ -3281,7 +3281,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/45508e74-e67d-4922-b89d-53dafe4cf70d",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "16a7f214-3e58-40e6-b4b1-b337a8dc71fc",
@@ -3308,7 +3308,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/16a7f214-3e58-40e6-b4b1-b337a8dc71fc",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6e79148f-eac9-4ba0-8794-ea50f423a8bc",
@@ -3319,8 +3319,8 @@
    "category": "Music",
    "rate_per_1k": 0.5,
    "budget_total": 1500,
-   "budget_spent": 726.39,
-   "budget_left": 773.61,
+   "budget_spent": 726.64,
+   "budget_left": 773.36,
    "creators": 27,
    "submissions": 70,
    "max_payout": 250.0,
@@ -3333,7 +3333,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6e79148f-eac9-4ba0-8794-ea50f423a8bc",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e0f945c8-43f5-4901-99dc-a6a8238a7fb3",
@@ -3360,7 +3360,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e0f945c8-43f5-4901-99dc-a6a8238a7fb3",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b4eb73f4-8fcf-48ef-a80c-f35472764f14",
@@ -3387,7 +3387,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b4eb73f4-8fcf-48ef-a80c-f35472764f14",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "28e95189-4b8d-4ef7-9329-14b45dc3dc2d",
@@ -3413,7 +3413,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/28e95189-4b8d-4ef7-9329-14b45dc3dc2d",
    "first_seen": "2026-12-02T17:18:27+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "06b0dba7-cb5f-409b-a5e6-2e64824de464",
@@ -3440,19 +3440,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/06b0dba7-cb5f-409b-a5e6-2e64824de464",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "565184e8-b802-4b36-8508-dd9b82949e23",
-   "card_text": "> | Cutpoint Media | \u00b7 | 2w | MAYDAY PODCAST $1000 CLIPPING CAMPAIGN | $834 | / | $1K | 189 | $0.50 | /1K",
+   "card_text": "> | Cutpoint Media | \u00b7 | 2w | MAYDAY PODCAST $1000 CLIPPING CAMPAIGN | $835 | / | $1K | 189 | $0.50 | /1K",
    "title": "MAYDAY PODCAST $1000 CLIPPING CAMPAIGN",
    "brand": "Cutpoint Media",
    "type": "cpm",
    "category": "Sports Podcast",
    "rate_per_1k": 0.5,
    "budget_total": 1000,
-   "budget_spent": 834.82,
-   "budget_left": 165.17999999999995,
+   "budget_spent": 835.15,
+   "budget_left": 164.85000000000002,
    "creators": 189,
    "submissions": 806,
    "max_payout": 150.0,
@@ -3467,7 +3467,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/565184e8-b802-4b36-8508-dd9b82949e23",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e5b1e838-31d8-4a4e-9584-841c01456638",
@@ -3493,7 +3493,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e5b1e838-31d8-4a4e-9584-841c01456638",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "9efb4281-815f-49ed-85a7-de73c1fb87d8",
@@ -3521,7 +3521,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9efb4281-815f-49ed-85a7-de73c1fb87d8",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "407756b7-fee5-406b-b116-1c8eafcfac69",
@@ -3546,7 +3546,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/407756b7-fee5-406b-b116-1c8eafcfac69",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e27ebc99-3cf6-43a2-be45-3ad152386247",
@@ -3574,7 +3574,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e27ebc99-3cf6-43a2-be45-3ad152386247",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ab5d3166-40cc-466e-ab4c-82d525624918",
@@ -3601,7 +3601,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ab5d3166-40cc-466e-ab4c-82d525624918",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "cdf6dc09-a0ba-4fe8-8c6d-114773714557",
@@ -3628,7 +3628,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/cdf6dc09-a0ba-4fe8-8c6d-114773714557",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
@@ -3655,7 +3655,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6c0cb168-82d6-45ae-9e7c-b407aa1c6616",
    "first_seen": "2026-12-02T15:34:45+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a",
@@ -3666,8 +3666,8 @@
    "category": "Health & Wellness",
    "rate_per_1k": 2,
    "budget_total": 2822,
-   "budget_spent": 843.4,
-   "budget_left": 1978.6,
+   "budget_spent": 843.73,
+   "budget_left": 1978.27,
    "creators": 23,
    "submissions": 119,
    "max_payout": 200.0,
@@ -3682,7 +3682,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a",
    "first_seen": "2026-11-30T04:58:40+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
@@ -3693,8 +3693,8 @@
    "category": "Health & Wellness",
    "rate_per_1k": 2,
    "budget_total": 4500,
-   "budget_spent": 168.71,
-   "budget_left": 4331.29,
+   "budget_spent": 168.73,
+   "budget_left": 4331.27,
    "creators": 159,
    "submissions": 1208,
    "max_payout": 250.0,
@@ -3709,7 +3709,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/44ebdcd6-04d3-4f66-8026-5b31b390fd6b",
    "first_seen": "2026-12-01T11:58:11+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "93b81d7f-211f-4961-95c7-93b2b78f087d",
@@ -3720,8 +3720,8 @@
    "category": "Apps",
    "rate_per_1k": 1,
    "budget_total": 5000,
-   "budget_spent": 2860.2,
-   "budget_left": 2139.8,
+   "budget_spent": 2862.34,
+   "budget_left": 2137.66,
    "creators": 22,
    "submissions": 212,
    "max_payout": 200.0,
@@ -3738,7 +3738,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/93b81d7f-211f-4961-95c7-93b2b78f087d",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e9962d08-d9d3-4ae4-a81e-1bb85819ead3",
@@ -3749,8 +3749,8 @@
    "category": "Entertainment",
    "rate_per_1k": 0.8,
    "budget_total": 2500,
-   "budget_spent": 2356.39,
-   "budget_left": 143.61000000000013,
+   "budget_spent": 2356.6,
+   "budget_left": 143.4000000000001,
    "creators": 22,
    "submissions": 255,
    "max_payout": 50.0,
@@ -3764,7 +3764,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e9962d08-d9d3-4ae4-a81e-1bb85819ead3",
    "first_seen": "2026-12-03T09:41:08+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "f5521883-ac3f-494c-b990-3365d8f5f9ce",
@@ -3775,8 +3775,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 5000,
-   "budget_spent": 3811.83,
-   "budget_left": 1188.17,
+   "budget_spent": 3816.59,
+   "budget_left": 1183.4099999999999,
    "creators": 23,
    "submissions": 47,
    "max_payout": 200.0,
@@ -3790,7 +3790,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f5521883-ac3f-494c-b990-3365d8f5f9ce",
    "first_seen": "2026-12-04T02:44:59+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "93546c59-a734-4ec0-aa39-ef1c8265854c",
@@ -3816,7 +3816,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/93546c59-a734-4ec0-aa39-ef1c8265854c",
    "first_seen": "2026-11-29T23:48:50+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b237ddaf-6320-48da-b7d7-a8d8791eb30e",
@@ -3843,7 +3843,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b237ddaf-6320-48da-b7d7-a8d8791eb30e",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a696e6af-18aa-4320-a61e-32e3bcf40a44",
@@ -3871,7 +3871,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a696e6af-18aa-4320-a61e-32e3bcf40a44",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "82ad15be-6f39-4c76-b67a-d7f7eacb52db",
@@ -3898,7 +3898,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/82ad15be-6f39-4c76-b67a-d7f7eacb52db",
    "first_seen": "2026-12-02T16:52:35+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bb11120c-865b-4d12-911f-aec4e701767c",
@@ -3924,19 +3924,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bb11120c-865b-4d12-911f-aec4e701767c",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "311ba494-5f1f-40d7-ade1-92607ba1df06",
-   "card_text": "> | OFFSCRIPT | \u00b7 | 1mo | OZOLS - 30 gadi uz skatuves | $956 | / | $1.1K | 18 | $1.10 | /1K",
+   "card_text": "> | OFFSCRIPT | \u00b7 | 1mo | OZOLS - 30 gadi uz skatuves | $958 | / | $1.1K | 18 | $1.10 | /1K",
    "title": "OZOLS - 30 gadi uz skatuves",
    "brand": "OFFSCRIPT",
    "type": "cpm",
    "category": "Music",
    "rate_per_1k": 1.1,
    "budget_total": 1085.93,
-   "budget_spent": 956.63,
-   "budget_left": 129.30000000000007,
+   "budget_spent": 958.38,
+   "budget_left": 127.55000000000007,
    "creators": 18,
    "submissions": 208,
    "max_payout": 60.0,
@@ -3950,7 +3950,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/311ba494-5f1f-40d7-ade1-92607ba1df06",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4",
@@ -3977,7 +3977,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "f354afb5-bc73-4090-b723-35f65dbba276",
@@ -3988,10 +3988,10 @@
    "category": "Entertainment",
    "rate_per_1k": 1,
    "budget_total": 78000,
-   "budget_spent": 67232.45,
-   "budget_left": 10767.550000000003,
+   "budget_spent": 67240.96,
+   "budget_left": 10759.039999999994,
    "creators": 737,
-   "submissions": 8544,
+   "submissions": 8547,
    "max_payout": 400.0,
    "platforms": [
     "instagram",
@@ -4004,7 +4004,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f354afb5-bc73-4090-b723-35f65dbba276",
    "first_seen": "2026-12-02T21:11:34+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5ef17705-4888-44d0-836a-8ecdc074e547",
@@ -4029,7 +4029,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5ef17705-4888-44d0-836a-8ecdc074e547",
    "first_seen": "2026-11-29T18:25:49+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "27181a8d-4df7-4d41-a4ec-1e98ac7efa39",
@@ -4040,8 +4040,8 @@
    "category": "AI Tools",
    "rate_per_1k": 2.5,
    "budget_total": 2500,
-   "budget_spent": 2224.31,
-   "budget_left": 275.69000000000005,
+   "budget_spent": 2224.44,
+   "budget_left": 275.55999999999995,
    "creators": 16,
    "submissions": 71,
    "max_payout": 150.0,
@@ -4057,7 +4057,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/27181a8d-4df7-4d41-a4ec-1e98ac7efa39",
    "first_seen": "2026-11-30T15:43:54+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1077608b-3026-4535-9cf4-7990aa95d64f",
@@ -4083,7 +4083,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1077608b-3026-4535-9cf4-7990aa95d64f",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8e776e0c-9225-4ec0-8dce-2beba746435b",
@@ -4110,19 +4110,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8e776e0c-9225-4ec0-8dce-2beba746435b",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1349a6e6-61ae-4cc6-aae3-e4f442a8d782",
-   "card_text": "> | SantaCam.ai | \u00b7 | today | SantaCam.ai: Santa caught on camera at home | $161 | / | $1K | 31 | $2 | /1K",
+   "card_text": "> | SantaCam.ai | \u00b7 | today | SantaCam.ai: Santa caught on camera at home | $162 | / | $1K | 31 | $2 | /1K",
    "title": "SantaCam.ai: Santa caught on camera at home",
    "brand": "SantaCam.ai",
    "type": "cpm",
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 1000,
-   "budget_spent": 161.81,
-   "budget_left": 838.19,
+   "budget_spent": 162.21,
+   "budget_left": 837.79,
    "creators": 31,
    "submissions": 49,
    "max_payout": 150.0,
@@ -4137,7 +4137,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1349a6e6-61ae-4cc6-aae3-e4f442a8d782",
    "first_seen": "2026-12-03T14:51:45+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d0db699f-c8a5-4105-9f5f-5e34e589abf8",
@@ -4148,8 +4148,8 @@
    "category": "Entertainment",
    "rate_per_1k": 2,
    "budget_total": 1000,
-   "budget_spent": 673.61,
-   "budget_left": 326.39,
+   "budget_spent": 673.62,
+   "budget_left": 326.38,
    "creators": 34,
    "submissions": 723,
    "max_payout": 250.0,
@@ -4164,7 +4164,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d0db699f-c8a5-4105-9f5f-5e34e589abf8",
    "first_seen": "2026-12-01T15:50:54+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8072f4df-bfec-4975-9041-6a9ea78c1011",
@@ -4190,7 +4190,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8072f4df-bfec-4975-9041-6a9ea78c1011",
    "first_seen": "2026-11-30T22:12:07+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "86e583eb-257c-4fef-8467-ce82c94ef4e5",
@@ -4217,7 +4217,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/86e583eb-257c-4fef-8467-ce82c94ef4e5",
    "first_seen": "2026-12-03T22:37:35+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e621e0b4-fca8-4ff8-a655-d7a580568459",
@@ -4228,8 +4228,8 @@
    "category": "Personal Brand",
    "rate_per_1k": 1,
    "budget_total": 7000,
-   "budget_spent": 6894.24,
-   "budget_left": 105.76000000000022,
+   "budget_spent": 6894.74,
+   "budget_left": 105.26000000000022,
    "creators": 11,
    "submissions": 211,
    "max_payout": 100.0,
@@ -4243,7 +4243,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e621e0b4-fca8-4ff8-a655-d7a580568459",
    "first_seen": "2026-12-04T03:10:46+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a616b884-3d98-45ba-9170-bb3010f32250",
@@ -4271,7 +4271,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a616b884-3d98-45ba-9170-bb3010f32250",
    "first_seen": "2026-12-04T06:36:57+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "4e1d0f2e-5f82-4f88-8358-49d9b7950066",
@@ -4299,7 +4299,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4e1d0f2e-5f82-4f88-8358-49d9b7950066",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "79062f0f-8b13-447e-9be3-651e5e37b452",
@@ -4310,8 +4310,8 @@
    "category": "Technology",
    "rate_per_1k": 2,
    "budget_total": 2000,
-   "budget_spent": 854.85,
-   "budget_left": 1145.15,
+   "budget_spent": 854.9,
+   "budget_left": 1145.1,
    "creators": 115,
    "submissions": 350,
    "max_payout": 200.0,
@@ -4325,7 +4325,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/79062f0f-8b13-447e-9be3-651e5e37b452",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "54fd7854-67e9-47be-a9be-dda02a9d1dca",
@@ -4350,7 +4350,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/54fd7854-67e9-47be-a9be-dda02a9d1dca",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "72dee9ef-6d23-46b4-b3d7-f5ff07e0a741",
@@ -4361,8 +4361,8 @@
    "category": "Technology",
    "rate_per_1k": 4,
    "budget_total": 10000,
-   "budget_spent": 1924.23,
-   "budget_left": 8075.77,
+   "budget_spent": 1924.24,
+   "budget_left": 8075.76,
    "creators": 13,
    "submissions": 56,
    "max_payout": 500.0,
@@ -4377,7 +4377,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/72dee9ef-6d23-46b4-b3d7-f5ff07e0a741",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6d11ea9e-b814-494a-a135-30dcbcc39645",
@@ -4388,8 +4388,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1.75,
    "budget_total": 10000,
-   "budget_spent": 4576.11,
-   "budget_left": 5423.89,
+   "budget_spent": 4576.12,
+   "budget_left": 5423.88,
    "creators": 60,
    "submissions": 383,
    "max_payout": 300.0,
@@ -4403,7 +4403,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6d11ea9e-b814-494a-a135-30dcbcc39645",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "7659f49e-0000-4910-9ab5-2a2b96c9f666",
@@ -4414,8 +4414,8 @@
    "category": "Health & Wellness",
    "rate_per_1k": 0.85,
    "budget_total": 4000,
-   "budget_spent": 1514.03,
-   "budget_left": 2485.9700000000003,
+   "budget_spent": 1529.07,
+   "budget_left": 2470.9300000000003,
    "creators": 98,
    "submissions": 191,
    "max_payout": 250.0,
@@ -4429,7 +4429,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/7659f49e-0000-4910-9ab5-2a2b96c9f666",
    "first_seen": "2026-12-03T20:28:07+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "33788a7c-1680-49f3-9af2-61c68064b749",
@@ -4455,34 +4455,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/33788a7c-1680-49f3-9af2-61c68064b749",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
-  },
-  {
-   "id": "f54cf10e-8308-4fb6-a62c-8e8cb8dc09b8",
-   "card_text": "> | Freedrama | \u00b7 | 1mo | FreeDrama US | Broken Soldier, Secret Duke | $2CPM | $1.4K | / | $3K | 11 | $1.50 | /1K",
-   "title": "FreeDrama US | Broken Soldier, Secret Duke | $2CPM",
-   "brand": "Freedrama",
-   "type": "cpm",
-   "category": "Entertainment",
-   "rate_per_1k": 1.5,
-   "budget_total": 3000,
-   "budget_spent": 1382.1,
-   "budget_left": 1617.9,
-   "creators": 11,
-   "submissions": 42,
-   "max_payout": 200.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "requires_application": false,
-   "verified": false,
-   "launched_at": "2026-10-20T10:33:24+00:00",
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/f54cf10e-8308-4fb6-a62c-8e8cb8dc09b8",
-   "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ba257cd1-07f2-4688-8e24-ca9989c7f14d",
@@ -4508,7 +4481,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ba257cd1-07f2-4688-8e24-ca9989c7f14d",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "068fa456-02b8-43ba-a982-f24f479fbe03",
@@ -4536,7 +4509,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/068fa456-02b8-43ba-a982-f24f479fbe03",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "2033c62a-d8b3-4c35-ad95-c6a51e03c1e2",
@@ -4563,7 +4536,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/2033c62a-d8b3-4c35-ad95-c6a51e03c1e2",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1614bf42-6b44-4aa1-9102-736a76e63503",
@@ -4588,7 +4561,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1614bf42-6b44-4aa1-9102-736a76e63503",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "f79c592a-f908-4c5e-bf52-802b895fd189",
@@ -4599,8 +4572,8 @@
    "category": "Roblox",
    "rate_per_1k": 1.3,
    "budget_total": 3000,
-   "budget_spent": 2840.9,
-   "budget_left": 159.0999999999999,
+   "budget_spent": 2846.31,
+   "budget_left": 153.69000000000005,
    "creators": 74,
    "submissions": 149,
    "max_payout": 200.0,
@@ -4615,7 +4588,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f79c592a-f908-4c5e-bf52-802b895fd189",
    "first_seen": "2026-11-21T20:39:52+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "4ecf3e49-0085-4b6d-82b0-51ff79e73c0d",
@@ -4626,8 +4599,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1.5,
    "budget_total": 10000,
-   "budget_spent": 3482.2,
-   "budget_left": 6517.8,
+   "budget_spent": 3483.28,
+   "budget_left": 6516.719999999999,
    "creators": 32,
    "submissions": 132,
    "max_payout": 300.0,
@@ -4641,7 +4614,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4ecf3e49-0085-4b6d-82b0-51ff79e73c0d",
    "first_seen": "2026-12-01T21:27:43+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a291ff43-760d-46a5-8e7b-53e4298df3fd",
@@ -4652,8 +4625,8 @@
    "category": "Technology",
    "rate_per_1k": 4,
    "budget_total": 2000,
-   "budget_spent": 1757.51,
-   "budget_left": 242.49,
+   "budget_spent": 1758.03,
+   "budget_left": 241.97000000000003,
    "creators": 120,
    "submissions": 297,
    "max_payout": 100.0,
@@ -4668,7 +4641,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a291ff43-760d-46a5-8e7b-53e4298df3fd",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "f1b86935-38b6-438b-8ef7-c4934e8c137d",
@@ -4695,7 +4668,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f1b86935-38b6-438b-8ef7-c4934e8c137d",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "76bc9a8f-320a-4642-a713-2f708c9df5e3",
@@ -4721,7 +4694,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/76bc9a8f-320a-4642-a713-2f708c9df5e3",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "93b43ff0-91d5-496b-97fc-42a77b7802c0",
@@ -4746,7 +4719,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/93b43ff0-91d5-496b-97fc-42a77b7802c0",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e7e25ca8-6773-4ae5-a853-8bc52d7b125b",
@@ -4757,8 +4730,8 @@
    "category": "Gaming",
    "rate_per_1k": 2,
    "budget_total": 1000,
-   "budget_spent": 46.61,
-   "budget_left": 953.39,
+   "budget_spent": 46.63,
+   "budget_left": 953.37,
    "creators": 491,
    "submissions": 998,
    "max_payout": 300.0,
@@ -4771,7 +4744,35 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e7e25ca8-6773-4ae5-a853-8bc52d7b125b",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
+  },
+  {
+   "id": "61d2c454-a193-44b7-8ab8-9529db4d6f23",
+   "card_text": "> | Content Rewards | \u00b7 | 1mo | Talking-Head UGC [English] | $2.1K | / | $5K | 14 | \u2066$0.75\u2013$3\u2069 | /1K",
+   "title": "Talking-Head UGC [English]",
+   "brand": "Content Rewards",
+   "type": "cpm",
+   "category": "Product",
+   "rate_per_1k": 3,
+   "budget_total": 5000,
+   "budget_spent": 2083.92,
+   "budget_left": 2916.08,
+   "creators": 14,
+   "submissions": 93,
+   "max_payout": 500.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "verified": true,
+   "launched_at": "2026-10-16T13:24:35+00:00",
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/61d2c454-a193-44b7-8ab8-9529db4d6f23",
+   "first_seen": "2026-11-30T21:46:19+00:00",
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "89cfefd6-e5d7-4695-8514-3da768603c89",
@@ -4796,35 +4797,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/89cfefd6-e5d7-4695-8514-3da768603c89",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
-  },
-  {
-   "id": "61d2c454-a193-44b7-8ab8-9529db4d6f23",
-   "card_text": "> | Content Rewards | \u00b7 | 1mo | Talking-Head UGC [English] | $2.1K | / | $5K | 12 | \u2066$0.75\u2013$3\u2069 | /1K",
-   "title": "Talking-Head UGC [English]",
-   "brand": "Content Rewards",
-   "type": "cpm",
-   "category": "Product",
-   "rate_per_1k": 3,
-   "budget_total": 5000,
-   "budget_spent": 2053.58,
-   "budget_left": 2946.42,
-   "creators": 12,
-   "submissions": 88,
-   "max_payout": 500.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "verified": true,
-   "launched_at": "2026-10-16T13:24:35+00:00",
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/61d2c454-a193-44b7-8ab8-9529db4d6f23",
-   "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "69298fea-0dba-48ae-bf86-0a47b6a87971",
@@ -4850,7 +4823,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/69298fea-0dba-48ae-bf86-0a47b6a87971",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b28baabb-f5a8-41cf-a101-a797c6ffaa40",
@@ -4875,7 +4848,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b28baabb-f5a8-41cf-a101-a797c6ffaa40",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b5d20b02-babf-4598-98cc-30e64ee015ce",
@@ -4903,7 +4876,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b5d20b02-babf-4598-98cc-30e64ee015ce",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c4b74c37-de44-4d45-bbdd-b7cf7f98fe02",
@@ -4930,7 +4903,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c4b74c37-de44-4d45-bbdd-b7cf7f98fe02",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ec435568-738a-4aeb-85af-cc4ef281d29d",
@@ -4958,7 +4931,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ec435568-738a-4aeb-85af-cc4ef281d29d",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c59348b1-f63b-4d1b-b7d7-79833e8608eb",
@@ -4969,8 +4942,8 @@
    "category": "Music",
    "rate_per_1k": 1.25,
    "budget_total": 1000,
-   "budget_spent": 525.19,
-   "budget_left": 474.80999999999995,
+   "budget_spent": 525.47,
+   "budget_left": 474.53,
    "creators": 19,
    "submissions": 24,
    "max_payout": 100.0,
@@ -4983,7 +4956,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c59348b1-f63b-4d1b-b7d7-79833e8608eb",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e71f41a8-2b00-408d-b228-fc2dad43e31e",
@@ -5010,7 +4983,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e71f41a8-2b00-408d-b228-fc2dad43e31e",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "17af2dd7-d179-4c74-9040-8e4aba1f0c51",
@@ -5021,8 +4994,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1.2,
    "budget_total": 10000,
-   "budget_spent": 9253.2,
-   "budget_left": 746.7999999999993,
+   "budget_spent": 9257.63,
+   "budget_left": 742.3700000000008,
    "creators": 76,
    "submissions": 529,
    "max_payout": 300.0,
@@ -5036,7 +5009,34 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/17af2dd7-d179-4c74-9040-8e4aba1f0c51",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
+  },
+  {
+   "id": "f54cf10e-8308-4fb6-a62c-8e8cb8dc09b8",
+   "card_text": "> | Freedrama | \u00b7 | 1mo | FreeDrama US | Broken Soldier, Secret Duke | $2CPM | $1.3K | / | $3K | 9 | $1.50 | /1K",
+   "title": "FreeDrama US | Broken Soldier, Secret Duke | $2CPM",
+   "brand": "Freedrama",
+   "type": "cpm",
+   "category": "Entertainment",
+   "rate_per_1k": 1.5,
+   "budget_total": 3000,
+   "budget_spent": 1306.1,
+   "budget_left": 1693.9,
+   "creators": 9,
+   "submissions": 24,
+   "max_payout": 200.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "requires_application": false,
+   "verified": false,
+   "launched_at": "2026-10-20T10:33:24+00:00",
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/f54cf10e-8308-4fb6-a62c-8e8cb8dc09b8",
+   "first_seen": "2026-11-30T21:46:19+00:00",
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1c9e763a-0db9-494c-8c84-c6d81f9e4973",
@@ -5062,7 +5062,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1c9e763a-0db9-494c-8c84-c6d81f9e4973",
    "first_seen": "2026-12-01T17:34:33+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "70abe577-4c05-4cbb-b855-5e7f68b26ca5",
@@ -5089,7 +5089,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/70abe577-4c05-4cbb-b855-5e7f68b26ca5",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "91425ed7-9f78-4c5e-a215-43f30a051095",
@@ -5116,19 +5116,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/91425ed7-9f78-4c5e-a215-43f30a051095",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a8a5759c-5527-49f6-a1be-2b1319aa4810",
-   "card_text": "> | Apex Habits | \u00b7 | 3w | ApexHabits UGC - $2.50 per 1K views | $418 | / | $1K | 14 | $2.50 | /1K",
+   "card_text": "> | Apex Habits | \u00b7 | 3w | ApexHabits UGC - $2.50 per 1K views | $420 | / | $1K | 14 | $2.50 | /1K",
    "title": "ApexHabits UGC - $2.50 per 1K views",
    "brand": "Apex Habits",
    "type": "cpm",
    "category": "iOS App",
    "rate_per_1k": 2.5,
    "budget_total": 1000,
-   "budget_spent": 418.76,
-   "budget_left": 581.24,
+   "budget_spent": 420.73,
+   "budget_left": 579.27,
    "creators": 14,
    "submissions": 44,
    "max_payout": 250.0,
@@ -5142,7 +5142,35 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a8a5759c-5527-49f6-a1be-2b1319aa4810",
    "first_seen": "2026-12-01T02:04:28+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
+  },
+  {
+   "id": "eb493c51-e548-44c4-a78a-3db1fb1c34bc",
+   "rate_per_1k": 4,
+   "card_text": "> | SnapDub | \u00b7 | 1mo | Talk about clipping money, show SnapDub - $4/1K | $426 | / | $1K | 12 | $4 | /1K",
+   "title": "Talk about clipping money, show SnapDub - $4/1K",
+   "brand": "SnapDub",
+   "type": "cpm",
+   "category": "Artificial Intelligence",
+   "budget_total": 1000,
+   "budget_spent": 426.96,
+   "budget_left": 573.04,
+   "creators": 12,
+   "submissions": 38,
+   "max_payout": 50.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "x",
+    "youtube"
+   ],
+   "requires_application": false,
+   "verified": false,
+   "launched_at": "2026-10-19T08:48:00+00:00",
+   "source": "contentrewards",
+   "url": "https://contentrewards.com/c/campaigns/eb493c51-e548-44c4-a78a-3db1fb1c34bc",
+   "first_seen": "2026-11-30T21:46:19+00:00",
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "434933d4-51c7-407f-9518-58aec98d1c74",
@@ -5167,7 +5195,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/434933d4-51c7-407f-9518-58aec98d1c74",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "9d651427-07eb-43d5-8808-e9d6ed16248c",
@@ -5193,35 +5221,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/9d651427-07eb-43d5-8808-e9d6ed16248c",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
-  },
-  {
-   "id": "eb493c51-e548-44c4-a78a-3db1fb1c34bc",
-   "rate_per_1k": 4,
-   "card_text": "> | SnapDub | \u00b7 | 1mo | Talk about clipping money, show SnapDub - $4/1K | $402 | / | $1K | 11 | $4 | /1K",
-   "title": "Talk about clipping money, show SnapDub - $4/1K",
-   "brand": "SnapDub",
-   "type": "cpm",
-   "category": "Artificial Intelligence",
-   "budget_total": 1000,
-   "budget_spent": 402.83,
-   "budget_left": 597.1700000000001,
-   "creators": 11,
-   "submissions": 34,
-   "max_payout": 50.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "x",
-    "youtube"
-   ],
-   "requires_application": false,
-   "verified": false,
-   "launched_at": "2026-10-19T08:48:00+00:00",
-   "source": "contentrewards",
-   "url": "https://contentrewards.com/c/campaigns/eb493c51-e548-44c4-a78a-3db1fb1c34bc",
-   "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "660c0c2b-d5f6-40c2-85be-36ec4b5727e5",
@@ -5247,7 +5247,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/660c0c2b-d5f6-40c2-85be-36ec4b5727e5",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8827b4d3-3bad-4c91-9058-ad5ca891d59b",
@@ -5258,8 +5258,8 @@
    "category": "Music",
    "rate_per_1k": 1.25,
    "budget_total": 1000,
-   "budget_spent": 105.53,
-   "budget_left": 894.47,
+   "budget_spent": 105.54,
+   "budget_left": 894.46,
    "creators": 10,
    "submissions": 12,
    "max_payout": 100.0,
@@ -5272,7 +5272,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8827b4d3-3bad-4c91-9058-ad5ca891d59b",
    "first_seen": "2026-12-01T19:18:29+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "e0bbfc86-8965-46ce-a83b-cf6cb08fb903",
@@ -5283,8 +5283,8 @@
    "category": "Entertainment",
    "rate_per_1k": 15,
    "budget_total": 10000,
-   "budget_spent": 6321.34,
-   "budget_left": 3678.66,
+   "budget_spent": 6329.39,
+   "budget_left": 3670.6099999999997,
    "creators": 19,
    "submissions": 30,
    "max_payout": 3000.0,
@@ -5297,7 +5297,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/e0bbfc86-8965-46ce-a83b-cf6cb08fb903",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "db26adee-c362-48fb-abb7-1a0dbdd10947",
@@ -5308,8 +5308,8 @@
    "category": "Music",
    "rate_per_1k": 1,
    "budget_total": 2000,
-   "budget_spent": 1842.8,
-   "budget_left": 157.20000000000005,
+   "budget_spent": 1843.24,
+   "budget_left": 156.76,
    "creators": 20,
    "submissions": 51,
    "max_payout": 150.0,
@@ -5323,7 +5323,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/db26adee-c362-48fb-abb7-1a0dbdd10947",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "b1919394-22e9-4908-9bb9-403c8f1f239a",
@@ -5348,7 +5348,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/b1919394-22e9-4908-9bb9-403c8f1f239a",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "fa2bacc6-693d-4e47-9c76-3dd481763335",
@@ -5375,11 +5375,11 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/fa2bacc6-693d-4e47-9c76-3dd481763335",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6247175b-bf1a-46bc-b0d9-b60769277114",
-   "card_text": "> | Mono Apps OU | \u00b7 | 1d | Singer Life Slideshows | $0 | / | $1K | 22 | $0.50 | /1K",
+   "card_text": "> | Mono Apps OU | \u00b7 | 2d | Singer Life Slideshows | $0 | / | $1K | 22 | $0.50 | /1K",
    "title": "Singer Life Slideshows",
    "brand": "Mono Apps OU",
    "type": "cpm",
@@ -5402,19 +5402,19 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6247175b-bf1a-46bc-b0d9-b60769277114",
    "first_seen": "2026-12-03T04:31:02+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "965a3557-eb30-495d-86dd-db251b32362a",
-   "card_text": "> | Motion Clipping | \u00b7 | 1w | Beaund Slideshow Clipping | $4K Budget | $269 | / | $4K | 81 | $0.85 | /1K",
+   "card_text": "> | Motion Clipping | \u00b7 | 1w | Beaund Slideshow Clipping | $4K Budget | $270 | / | $4K | 81 | $0.85 | /1K",
    "title": "Beaund Slideshow Clipping | $4K Budget",
    "brand": "Motion Clipping",
    "type": "cpm",
    "category": "Health & Wellness",
    "rate_per_1k": 0.85,
    "budget_total": 4000,
-   "budget_spent": 269.66,
-   "budget_left": 3730.34,
+   "budget_spent": 270.97,
+   "budget_left": 3729.0299999999997,
    "creators": 81,
    "submissions": 201,
    "max_payout": 250.0,
@@ -5428,7 +5428,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/965a3557-eb30-495d-86dd-db251b32362a",
    "first_seen": "2026-12-03T20:28:07+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "784b385d-4d38-4fff-9f38-2aaeef81e47c",
@@ -5453,7 +5453,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/784b385d-4d38-4fff-9f38-2aaeef81e47c",
    "first_seen": "2026-12-03T15:43:29+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "54ebc760-2745-422c-a8b5-821069e73c34",
@@ -5480,7 +5480,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/54ebc760-2745-422c-a8b5-821069e73c34",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d64ae266-62a8-457e-b210-3ca465d59d3c",
@@ -5491,8 +5491,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1.4,
    "budget_total": 5000,
-   "budget_spent": 2735.35,
-   "budget_left": 2264.65,
+   "budget_spent": 2735.65,
+   "budget_left": 2264.35,
    "creators": 18,
    "submissions": 261,
    "max_payout": 300.0,
@@ -5507,7 +5507,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d64ae266-62a8-457e-b210-3ca465d59d3c",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "c571844b-f923-466f-a8a0-3ac7e3d74496",
@@ -5534,7 +5534,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/c571844b-f923-466f-a8a0-3ac7e3d74496",
    "first_seen": "2026-12-01T03:21:39+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "dd237345-dc67-42d9-933c-9770cd4b3cee",
@@ -5545,8 +5545,8 @@
    "category": "Forex",
    "rate_per_1k": 3.5,
    "budget_total": 1000,
-   "budget_spent": 339.31,
-   "budget_left": 660.69,
+   "budget_spent": 339.32,
+   "budget_left": 660.6800000000001,
    "creators": 12,
    "submissions": 13,
    "max_payout": 80.0,
@@ -5563,7 +5563,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/dd237345-dc67-42d9-933c-9770cd4b3cee",
    "first_seen": "2026-12-03T03:13:48+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "bc93e2a5-5fc0-4aef-8932-fe33cb847ab1",
@@ -5574,8 +5574,8 @@
    "category": "Health & Wellness",
    "rate_per_1k": 3,
    "budget_total": 2000,
-   "budget_spent": 267.03,
-   "budget_left": 1732.97,
+   "budget_spent": 267.05,
+   "budget_left": 1732.95,
    "creators": 7,
    "submissions": 32,
    "max_payout": 400.0,
@@ -5588,7 +5588,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/bc93e2a5-5fc0-4aef-8932-fe33cb847ab1",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "85317ee3-cfe7-4f9b-9ba5-d67701e50b93",
@@ -5615,7 +5615,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/85317ee3-cfe7-4f9b-9ba5-d67701e50b93",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ca1165d7-29ad-44d0-911f-9125795f37bd",
@@ -5643,7 +5643,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ca1165d7-29ad-44d0-911f-9125795f37bd",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5a47008d-c696-4f12-9a95-80c2a3ecc832",
@@ -5654,8 +5654,8 @@
    "category": "Music",
    "rate_per_1k": 1,
    "budget_total": 1500,
-   "budget_spent": 47.17,
-   "budget_left": 1452.83,
+   "budget_spent": 47.28,
+   "budget_left": 1452.72,
    "creators": 2,
    "submissions": 3,
    "max_payout": 150.0,
@@ -5669,7 +5669,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5a47008d-c696-4f12-9a95-80c2a3ecc832",
    "first_seen": "2026-12-01T13:41:43+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "4a8718e5-73e7-478b-93c9-6a345cbe6ebb",
@@ -5697,7 +5697,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4a8718e5-73e7-478b-93c9-6a345cbe6ebb",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d3cfe3bd-17d9-46dc-9389-82db5bdfa768",
@@ -5723,7 +5723,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d3cfe3bd-17d9-46dc-9389-82db5bdfa768",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "27b35828-1b54-455f-9d70-4f80de9c7ef5",
@@ -5734,8 +5734,8 @@
    "category": "Relationships & Dating",
    "rate_per_1k": 1.25,
    "budget_total": 1097,
-   "budget_spent": 454.15,
-   "budget_left": 642.85,
+   "budget_spent": 454.16,
+   "budget_left": 642.8399999999999,
    "creators": 14,
    "submissions": 67,
    "max_payout": 150.0,
@@ -5749,7 +5749,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/27b35828-1b54-455f-9d70-4f80de9c7ef5",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31",
@@ -5776,7 +5776,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/60e6cbf1-73fb-4c96-b7f8-3b94d5806a31",
    "first_seen": "2026-12-01T17:08:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "a4565f77-4a9e-4d0b-b895-1b51749f1f87",
@@ -5802,7 +5802,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/a4565f77-4a9e-4d0b-b895-1b51749f1f87",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0530a28a-a1c8-40c5-a579-d03438a84f12",
@@ -5828,7 +5828,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0530a28a-a1c8-40c5-a579-d03438a84f12",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "f583b744-e25a-441c-b6b3-b03ee33497a6",
@@ -5854,7 +5854,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/f583b744-e25a-441c-b6b3-b03ee33497a6",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "403544ad-44e2-4265-b070-3575abdb613c",
@@ -5880,7 +5880,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/403544ad-44e2-4265-b070-3575abdb613c",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "d962ceae-572e-411a-9f6b-79731448fd13",
@@ -5906,21 +5906,21 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/d962ceae-572e-411a-9f6b-79731448fd13",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "35a3997c-2dce-43ea-a0df-8141419f088a",
-   "card_text": "> | SnapDub | \u00b7 | 2mo | Clip with SnapDub, record it, get paid | $104 | / | $1K | 8 | $1 | /1K",
+   "card_text": "> | SnapDub | \u00b7 | 2mo | Clip with SnapDub, record it, get paid | $105 | / | $1K | 8 | $1 | /1K",
    "title": "Clip with SnapDub, record it, get paid",
    "brand": "SnapDub",
    "type": "cpm",
    "category": "Artificial Intelligence",
    "rate_per_1k": 1,
    "budget_total": 1000,
-   "budget_spent": 104.3,
-   "budget_left": 895.7,
+   "budget_spent": 105.45,
+   "budget_left": 894.55,
    "creators": 8,
-   "submissions": 18,
+   "submissions": 19,
    "max_payout": 100.0,
    "platforms": [
     "instagram",
@@ -5932,7 +5932,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/35a3997c-2dce-43ea-a0df-8141419f088a",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "5ac6b7b0-c1bf-4d6c-9415-e650fe8822f1",
@@ -5943,8 +5943,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1,
    "budget_total": 1000,
-   "budget_spent": 165.5,
-   "budget_left": 834.5,
+   "budget_spent": 165.61,
+   "budget_left": 834.39,
    "creators": 3,
    "submissions": 8,
    "max_payout": 150.0,
@@ -5958,7 +5958,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/5ac6b7b0-c1bf-4d6c-9415-e650fe8822f1",
    "first_seen": "2026-12-03T13:34:08+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1de7733c-ecc3-4669-8877-fd990789031b",
@@ -5983,7 +5983,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1de7733c-ecc3-4669-8877-fd990789031b",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "1ac16fd4-1149-4f53-8960-3c4d693e3221",
@@ -6009,7 +6009,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/1ac16fd4-1149-4f53-8960-3c4d693e3221",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "61ca6b2e-033c-434c-826b-9b9960d0e822",
@@ -6020,8 +6020,8 @@
    "category": "Entertainment",
    "rate_per_1k": 1.5,
    "budget_total": 5000,
-   "budget_spent": 1952.91,
-   "budget_left": 3047.09,
+   "budget_spent": 1953.12,
+   "budget_left": 3046.88,
    "creators": 5,
    "submissions": 35,
    "max_payout": 300.0,
@@ -6035,7 +6035,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/61ca6b2e-033c-434c-826b-9b9960d0e822",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6a2d0792-9087-4260-8a23-1b7dd3c65996",
@@ -6061,7 +6061,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6a2d0792-9087-4260-8a23-1b7dd3c65996",
    "first_seen": "2026-12-03T23:55:05+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "05d0636f-677b-4fde-9527-334f510d3dc6",
@@ -6089,7 +6089,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/05d0636f-677b-4fde-9527-334f510d3dc6",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "349269c9-977c-4544-aba1-71491eb22e50",
@@ -6100,8 +6100,8 @@
    "category": "Sports",
    "rate_per_1k": 2,
    "budget_total": 1000,
-   "budget_spent": 98.69,
-   "budget_left": 901.31,
+   "budget_spent": 98.71,
+   "budget_left": 901.29,
    "creators": 4,
    "submissions": 19,
    "max_payout": 800.0,
@@ -6115,7 +6115,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/349269c9-977c-4544-aba1-71491eb22e50",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "0bd92d36-9186-493b-ada4-d0463734f2f3",
@@ -6142,7 +6142,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/0bd92d36-9186-493b-ada4-d0463734f2f3",
    "first_seen": "2026-12-03T09:41:08+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "16414b53-8d98-4398-85b3-8022dc3c6614",
@@ -6153,8 +6153,8 @@
    "category": "Music",
    "rate_per_1k": 1,
    "budget_total": 2000,
-   "budget_spent": 1483.06,
-   "budget_left": 516.94,
+   "budget_spent": 1484.27,
+   "budget_left": 515.73,
    "creators": 12,
    "submissions": 64,
    "max_payout": 150.0,
@@ -6168,7 +6168,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/16414b53-8d98-4398-85b3-8022dc3c6614",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "6eb46899-89b7-414f-9b8a-acde84b0656c",
@@ -6193,7 +6193,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/6eb46899-89b7-414f-9b8a-acde84b0656c",
    "first_seen": "2026-12-02T08:41:11+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "ce20e0f1-3031-448b-8a39-e09eb809cc4d",
@@ -6220,7 +6220,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/ce20e0f1-3031-448b-8a39-e09eb809cc4d",
    "first_seen": "2026-11-30T21:46:19+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "34d55a7e-0143-49fa-9438-4aa9672bc025",
@@ -6247,7 +6247,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/34d55a7e-0143-49fa-9438-4aa9672bc025",
    "first_seen": "2026-12-03T04:05:17+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "8ff664db-611d-4556-a2a9-f827463fd347",
@@ -6258,8 +6258,8 @@
    "category": "Sound Campaign",
    "rate_per_1k": 1.5,
    "budget_total": 1000,
-   "budget_spent": 99.43,
-   "budget_left": 900.5699999999999,
+   "budget_spent": 99.44,
+   "budget_left": 900.56,
    "creators": 12,
    "submissions": 21,
    "max_payout": 150.0,
@@ -6272,7 +6272,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/8ff664db-611d-4556-a2a9-f827463fd347",
    "first_seen": "2026-12-03T17:01:03+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "4dbdb86a-b9d6-4973-bb48-ddcb77587674",
@@ -6299,7 +6299,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/4dbdb86a-b9d6-4973-bb48-ddcb77587674",
    "first_seen": "2026-12-03T22:11:32+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   },
   {
    "id": "428f871a-47f6-482a-8573-4fa27527e133",
@@ -6325,7 +6325,7 @@
    "source": "contentrewards",
    "url": "https://contentrewards.com/c/campaigns/428f871a-47f6-482a-8573-4fa27527e133",
    "first_seen": "2026-12-04T07:02:48+00:00",
-   "last_seen": "2026-12-04T09:11:53+00:00"
+   "last_seen": "2026-12-04T09:37:37+00:00"
   }
  ]
 }
