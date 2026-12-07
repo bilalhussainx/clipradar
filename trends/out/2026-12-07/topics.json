@@ -1,0 +1,3742 @@
+{
+ "date": "2026-12-07",
+ "topics": [
+  {
+   "topic": "energy prices power grid AI data centers",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 148000,
+   "news": [
+    {
+     "title": "Do data centers drive up energy prices? Well, it depends - Factor This",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5",
+     "source": "Factor This"
+    },
+    {
+     "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas - Vistra Corp. Investor Relations",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORlFWYVVreF9ndU01OFM1RDh1enpzQWNXR05vS2pKcnZJVFQ2SEhFcTFoRzlmOW51b3pYVHk0MWJoU2M4eUFlMkcwa2R0SWp6dE5acnZxTVdELXlEUmxFVENMc2lBcnlGZXdocHRoVl9pcmxJT1MwaVJya3hiYlNyYzlSZFI4a0JNUHUyWFN4OGkwc0ZSUEYtUlBRWUk2aUVqc3IxOHg5Y2xCUzk0VzBvcTA4R2lfbHJtNzFnSENxaWJuWGZwcENKeVFqaW1WdDY0eWw5dGdNVEJ0eUhPZzEySGtOSTNGQ1BoTTNIcUNWd0tqVHk2SWRMZ2haMnBoOFZSek1US2FVeEZkN21VaXJES1BhT0lhVTNJVVpYR2xVckxyOUJMOGU0?oc=5",
+     "source": "Vistra Corp. Investor Relations"
+    },
+    {
+     "title": "In Case You Missed It: A.I./Data Center Articles - NewClips From Last Week - December 7 - PA Environment Digest Blog",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ0hmYlgyV2V0Y084TWhsOVVzRXdocFFtQ2VUVGpudlJOU1FGNTYweXRNcHJnSkNoME5RR0MwVnlPN3A5NklKRjczOU5VRThSbzNqTl9RdkJrUl9IeDlOQ1dVa1lnNTJybkR2N29qQlVibnNjZWdaS0p3eFg3Zy1KemFTbGRZTFdPWjV5c0FsNG8?oc=5",
+     "source": "PA Environment Digest Blog"
+    },
+    {
+     "title": "Permitting Bill Would Make Data Centers Cover Grid Costs - Environment+Energy Leader",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmw4MFRheHl6SG5RRFlzZVY4T3djSzV2cWZRY0xHZF94bm9SeG1NT21GcDFGZDY0NkFCOUpwVkQ0OGxZV0x2YU9pdFpCRHZUODFLUnBDZmpxVkJ5Vm8tdHVGQkdseWZ0UjRDcHZZSUk2bGhicERLVTJOUnFFaGNVdkVQQ1JKXzNxSmQzUjNSM3NpSlVJUHM2SA?oc=5",
+     "source": "Environment+Energy Leader"
+    },
+    {
+     "title": "WATCH: House passes sweeping energy and permitting reform bill - PBS",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0E4eGdYSmZnUWJxRzhGVk9lV1N2Z0NybnlKWDczaXg0aENTR3dFZXAwVEhtUlNjLWpxRkRfeURyNUVHbTB6Y0JyWTRMaGstOGt1bFZOc2pVNWcwOVREQ3RRdFRIWUhaVTVkZkdGQ0VVempob2JjUzROVHJDWUd6Z2hTSk9GZ3ItcnF6S1JqdmlMMG1BSFBUNW1oSmRwMkZZQWRlaEgyb1JMYktJd2FyalZlb1NoaXJFVmVJSWJR0gHDAUFVX3lxTE9xTkx6YXI3T3YyTFlheERfNkYyYjZnMUVXUkI4cWpPY1NXS2FXN1BjbDU4M0FRdF9QamROQ1gwbEg3Ulo0alVYV3pIVnZYanNFWWVuNUNKRG5FSkxwaHI2OS15a2g3N29aSlJIWTd5b29TbmpqNjlkV1JNNVlrbDktOTljS19ob0pOQktKNXQ3d2VlV2x2czVSSEdEV0Rkc1IxdlZINEZaUmJDUG12cEVha2M0Vnl5LWttMkZHSFBBejZrYw?oc=5",
+     "source": "PBS"
+    },
+    {
+     "title": "Rep. Landsman Plans One 'Mega' Data Center Bill for Next Congress - Broadband Breakfast",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXhLRzZQRUU4NmtXc215WDF4eTg0VDEyYzE2Z2Jqb3FOYXZRRVZOdmFEdklJYjk3S04xZ1hlcjY4VWxrT0VMMlFhazh3bWhUSkV2Qzg3UjdGXzJjdV9vcXp1bkNzYUJ6cDh2TC04M1NsdnZCNlU0RHJkWUZDX3FzUm9tS2xUemJvYUFUdXNaZk11QlpKNWJrUEZ3?oc=5",
+     "source": "Broadband Breakfast"
+    },
+    {
+     "title": "Pennsylvania's electric prices increase again, with experts blaming data centers - CBS News",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFA0cE9CWWxOdElsUzROV3JpUDJKbGhzQUJJRWdlZWtSSWp5YWhENEwxQTNfWHZMMkFnNVpIZ1gtM3ZKZ2FLbVlieUw4ZDdsT3V1M2plTWo4QXM1dWZ3WFFWWXFnRUtEQkV0TF9vWERDdXJ0OHFpV3doRkh4V2dXdmlmUlZET3QxNWYwSUUtM0ZRRXUtRFNjMmZUbV8xcE9FZmw3eTdWZ21KbnJUNEhubTVhdmN2eU40ckhJ?oc=5",
+     "source": "CBS News"
+    },
+    {
+     "title": "Amazon commits to not raising energy, electricity costs for locals with new data centers - WHP Harrisburg",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPaTdraGViWklyUkZTdFczM09fenFwSFpHd1dwbGNJVjZsOEtfNW45RXJQemlLR3l3SkxmeFU0b005aTJabmJIVVBoQ3I0VENmR3lQQ1QzS3ZkOGdkaFhIUFVYcGlmXy02dTEtU0JEVnlFY3pGTEZGQmdHVkV2ZTAwY2FFa1hzSXpuYXFjSFlRazFpZFM5emQ4bGZsOVBSb0Y5LUlEakRJM2pQTkZ4S2hYMWJmaThsWWlGWS16alJSMUhob3ZDUl82MHN4SlQ3OUpobXJJTWRDVUY5WHZ0eG9yNFBBWE02UGlqNDNSVmdFNzM5Z1JmVG43UExaU1VPWnNWVzNmZ3MwSFpUdUV2MGpMU3pSWDRzakRmd0ZKTWgtek1XWTA5WmJ2YUFB?oc=5",
+     "source": "WHP Harrisburg"
+    }
+   ],
+   "support": [
+    "youtube"
+   ],
+   "scores": {
+    "attention": 0.98,
+    "breadth": 0.12,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 71.8,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "cost of living crisis",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 136000,
+   "news": [
+    {
+     "title": "Thanksgiving in a Cost of Living Crisis - Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWJxcWFodXNsSUN1UG1OZkdPdXdYai1ocFl2RDZmaXBVVHQ2aHlIeVpINFpZajdLbXlHeXNWdWNEa1QxYmxNVUNuSl90MG1xQllvTThpblByRE54NW8zZ1VSbkpySGs4MktFTXJUMlhTdTdSNE5aYjVxSFcwNlhOMTRn?oc=5",
+     "source": "Time Magazine"
+    },
+    {
+     "title": "High cost of living: Impact on households - The House of Commons Library",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBaQ0ZjS1hCX1ZvaHdXVEVUQnR5QUZJWXRhSGR4OEU3WVVYcU9kdW5KeVAzaExWQ3B1Wk1pdm5XZVJuNWMtN2JuNkwwSVNnNFMyMU5CR29HaFpZcE8zeXJSSTNaWlc0Tmp4c2dqUVYteml5Rm1F?oc=5",
+     "source": "The House of Commons Library"
+    },
+    {
+     "title": "'Will I survive?' The cost of living crisis in the Highlands and Islands - BBC",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mUWhEd212TGpibHM1Tm5iakhELXdRNTFiUTNFdW5xa0xsMVZxM3lrUWFBaXdkZjZDWm9oZGdTNndpV2hYT1dKeGkwNUZ5N2oyUVBjaUFlYl9fRW8?oc=5",
+     "source": "BBC"
+    },
+    {
+     "title": "Extreme wealth hits a new milestone during the cost-of-living crisis as global billionaires keep growing their ranks - Fast Company",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTnBSNXp1TXBkUXNFN0xXV0RQUE9MYkdDTVBEV21yUDNYOFRGU3E0UGViNGtjSFRpLUtLZVN3bUVkbzVVZlNmMEdFcXpsVnVtczBfLXQzbHZOS0M2ZGFxOVEwSzFlcmJXTWJReDZJOFpaa09ENTJPRXNpRUhaRHFQTzhIV0ZpZ3lTUV9DTmg2QUdHNDBJSDNTY0pHN0tVQ3dhN1FBUV80MUxpYTc0ZEVLUE5pdHc4aFAyX0N6NXppeGNCeVNtODd3Ync4bzl3LUk2TlVlb2F5VUtNaFNSdXUwNFF0THpWTWdw?oc=5",
+     "source": "Fast Company"
+    },
+    {
+     "title": "Cost of living crisis, political division driving Libyans to seek asylum in Europe - Arab News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcjJOT3YyU2lUYzFfM2Z4RXg5MkoxV01QVngyYnFDQl9OQU9uUk9TYmhTV1JHQVVnYXNpRXJGcTdSYTZ3NktrbkFaaWljX1R2R216ZXdCeVRjQ1RYWlVNU1Q4NXBJUlRRYnZ5NHV4VXpreGM5dzFoZnc1OHlsU1VSTWVCUlFfWWl5d3lBcWZsSmFyOWJNblFkdUx4Mk5QZzlzNGtqXzR5WWNRNjBCUDZOeEVwZ2lnT0Q0bmdNTjc4WWdySFc3?oc=5",
+     "source": "Arab News"
+    },
+    {
+     "title": "UK food prices and the cost-of-living crisis: trends and drivers - Energy & Climate Intelligence Unit | ECIU",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNHJQSEdfbVlwUnMtQkcxUTBsd29KNXB2SDNhb3psWlZ4R3loQ2RfRmRJNXQ2OWdnWkhiVk01UFlzMlV0NFBGRzVOQmN6OTZlRWJsdEpYZ3lVYWRWQllacmQ2VDd2RlVfU1RRbFl4QW5NWlVhZEY4Wl95RC1tSl85SEtVclpOY21SdGtncUdKZGs4WTliTmxNUkwwM0hQUFhuVktlNA?oc=5",
+     "source": "Energy & Climate Intelligence Unit | ECIU"
+    },
+    {
+     "title": "‘America is broke’: Inside the cost-of-living crisis and how to fix it | Batya! Full Show - NewsNation",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUGczbC1zTS1PdXJCejlpRXZvTDI5ZUdlT3VwSjdHeXdSdC1Kc3NCUjQxZDduN0NWdFlnUWIxZWUxWEJSSFo5SHp3MC1lZElaMS1kbUxnVmVTZ2ZKMkhObjNkSzVEbUNEWHZvbFZsZ1hZaDdEVVQwN3haRmxoamN1WDlHLTBpaHVRWkthZ3V1MWZqNVpWTm9zc1ZybURNS09Wb253WUR0U3A0U0gxTHBPVnF6MWwwb1hpOEFZZ0RfZm02XzJtUTZYQ3g2WUI3bHdsclJaVWhn0gHbAUFVX3lxTE9FSnlEZDMtdzhHT0R4VUd6aEhTQy1DY2N4RV91N3k2dnYzTWIyUlk1ZEJHRGJ6T1NlMEhWM2czQTlFV05vcUQ2a1FyWm83WW8tajhIbEE4RERhbERteGJ0NG84ejh5RWFiQUNQWnozOEhBQ2FENUlHS3lsbzhkY0RqTExLNzdQejdjQ2EtOThORVNBbkoxNDFYZTlGSTVtV203OVIyUkpRRFlMMGVoTzl4QnFBRzBSZVZoTmR1bXVkNnU3RVdxd2FyV0JxaU5paUZTdWl5TEdvby12aw?oc=5",
+     "source": "NewsNation"
+    },
+    {
+     "title": "Right-Wing Talk On Combating Cost Of Living Crisis At Luxury Hotel Charges €90 Admission - Aontacht Media",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaVJoOVV6c0g0NVJ6MGVQclpEUXl1MUVVUlBxc3BWd3d6Y0VnMTUyMnVZTkVQV3VycF9SNTQ0WE5jU0dDWWlmQ211c3JxM1JVMXp3ejZWUnZRWl9haGJaN1g1NkhWMV9UbURnNWU0SFlJcnJTem52NEVvejVwMjNjWGNXZzRrTjVwSU1ScS1KUEd3THU4T3c1S25zbXJoRENSMGR0ZzNicFZnTnJqcTFJRWZKMHdtd1U?oc=5",
+     "source": "Aontacht Media"
+    }
+   ],
+   "support": [
+    "questions"
+   ],
+   "scores": {
+    "attention": 0.97,
+    "breadth": 0.12,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 71.5,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWJxcWFodXNsSUN1UG1OZkdPdXdYai1ocFl2RDZmaXBVVHQ2aHlIeVpINFpZajdLbXlHeXNWdWNEa1QxYmxNVUNuSl90MG1xQllvTThpblByRE54NW8zZ1VSbkpySGs4MktFTXJUMlhTdTdSNE5aYjVxSFcwNlhOMTRn?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaWJxcWFodXNsSUN1UG1OZkdPdXdYai1ocFl2RDZmaXBVVHQ2aHlIeVpINFpZajdLbXlHeXNWdWNEa1QxYmxNVUNuSl90MG1xQllvTThpblByRE54NW8zZ1VSbkpySGs4MktFTXJUMlhTdTdSNE5aYjVxSFcwNlhOMTRn?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "AI in the next 10 years",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 96000,
+   "news": [
+    {
+     "title": "Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years? - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXREMUUzLVhuMlJHdFJIVVJyUGZEUnhGOTVQUWJZdGJ2Y2pObXFjQS0wbktqeHBDbXpqTkN0Yks2bUEwWlZnMG93X0o4Tno5ckRHT0ZlVXNBUlNya3lWLWcza2ZjZkg5T0JOV01Pc2tPbjk1LUpCOHF4M3pUalh2M1BaRXh4SDcyMEoxTFBFVnVNZ0Noc2lpVG5hYmstcXhEaDVmX05EY3pzY0IwRHZzWDZ5cXVaM1BMV2Rz?oc=5",
+     "source": "The Motley Fool"
+    },
+    {
+     "title": "AI Could Displace 18 Million Jobs By 2032. Which Jobs Are At Risk? - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXd0RTMwM3g0S00tLTcxQkhiSVNQWmxlNEMzOXZvSXVISXAzWjEtQzZfY3Q4cXpEZEhPX19OMV9uU1laX0ROaDJQRllyQk9WSV9sSFJzS1hJS2c2eGYzckQ1Vjhya1cwdVM4bVJoaXMzN0pydkVWcVRWejRHSWRsVWVsWjRtTWd2TXdJS2RibmJ5Y1F3aEFlNVZUS2lLZ21WNWd5T2R1emNkU3Iyc0E5T21qMm95U1la?oc=5",
+     "source": "Forbes"
+    },
+    {
+     "title": "Global Salon: AI Reshapes Jobs, Growth and US Economy - Global Finance Magazine",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcUJ0WWJma29PS3JLUjhIeEJpbkUtLUZ1WEZ1aTg3SEdVQktFMVg3Z1htZ3kzejZfRTFUdjNVb1g5enRoT3Rqb0QtV2NidDhRTnZMSENZMlpOSXhpMGw4Z0VGTjRaVzI3TFdaa3I5NGhFaW5nTHZGMEpxa3JJQXBoZkNaVlhnYmlCWWM1UV9hUVFwckVCVDVfaUF5OGQyc2Vsc3B5bTN3?oc=5",
+     "source": "Global Finance Magazine"
+    },
+    {
+     "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years? - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBFNUZkN0J6VHdzdGtaR1FQU0F4NklGS3JuWkZLTjRzSUQ4Sk5hQ3Q5cEtFZ29STmttUUFscTdKZFZvdjNQQS01ZXJmQWMwQWJ0VU9MaVhDTmNQdkFUTzZpaTczSjRCTDdjQno3RHpZbXhsX2xBZHkyY0wxbkpoQUxORUtVRVlEMW50NkhGcnhjNThmTnBZ?oc=5",
+     "source": "Nasdaq"
+    },
+    {
+     "title": "Mark Cuban Predicts These 7 Types of Businesses Will Disappear in the Next 10 Years - FinanceBuzz",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YMFVBTURzN1dYNXNNRHVCNE9lcnFGazV3eWx0a0ZtckRNZ1JXaGhNMk5nb3Y2cFY5cHlnaFJoZHEzMFVTaDFZVFNXR3pkTnhoWE1GeW5mUGRpSFl0d29qeFNncEtoZ1ZCQmlWN2JNX0laWTI5RlExQnhYTQ?oc=5",
+     "source": "FinanceBuzz"
+    },
+    {
+     "title": "The 10 Hottest AI Chips Of 2026 - CRN",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRia1dOZzNIZTB5Z2N4MzU1WjVpR2U1TVNYOElnR2dfa1JIaHJJbjBrQmlIa2NjY1B6Rk04Vy1uZHNWRERFcTdnTkFhMXVEWVhvNEh6QXNwR2xnOW9vbFZYTmZUMUg3WGxTaUhDWFJSY2FnLU92WUVfLXNpZEloZEFRV1kyYnVFeWItcw?oc=5",
+     "source": "CRN"
+    },
+    {
+     "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlJhSENacG1Wa2ZReXN6V09DNWxZaDVFTXY1Z3pCWFdjQmJtMXFZUEcyM0NYZHcwZEhTcldrZDE0UDNrQlFSSDI0U2hmc1QySDFuQzlfNmJOVTZaOE44RmczWnAtUTYtRFhkR1d2MG9OOGJjb0lxbGxHcTR5OTJqM3p3OWNpaFFKcXdWcEVOX1M1TEo0aFh4ZW43b0h3NHVSVm9fWHBR?oc=5",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Rapid tech advancements, quantum computers, and AI agents to reshape daily life in 10 years - Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOUNEeTR0WW5IRTJzYnVCeHdrTkhHcU91TzFacC1nRkJ4enA2MzJ2aElHR0gtR1djNXk3WnRLVFVNSEJhYi16VEdJQUlWY2tqUTJlSG9FVl9DUU9qS0syWjZJaXdfUDFBS3h1WmhHUjJiZ211bUdTeHVPUGc5OXRzMVpTeUlqUlR6Zkw3ZGVvOWlCVDBLRTh5bVlncVRiNk14S0Rxc1pOTmk3V01VZzFYQ0x4NjlHa3VXTS1oSzBvMWVycFFqQzF2S2lsUQ?oc=5",
+     "source": "Anadolu Ajansı"
+    }
+   ],
+   "support": [
+    "questions"
+   ],
+   "scores": {
+    "attention": 0.94,
+    "breadth": 0.12,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 70.5,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXREMUUzLVhuMlJHdFJIVVJyUGZEUnhGOTVQUWJZdGJ2Y2pObXFjQS0wbktqeHBDbXpqTkN0Yks2bUEwWlZnMG93X0o4Tno5ckRHT0ZlVXNBUlNya3lWLWcza2ZjZkg5T0JOV01Pc2tPbjk1LUpCOHF4M3pUalh2M1BaRXh4SDcyMEoxTFBFVnVNZ0Noc2lpVG5hYmstcXhEaDVmX05EY3pzY0IwRHZzWDZ5cXVaM1BMV2Rz?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMXREMUUzLVhuMlJHdFJIVVJyUGZEUnhGOTVQUWJZdGJ2Y2pObXFjQS0wbktqeHBDbXpqTkN0Yks2bUEwWlZnMG93X0o4Tno5ckRHT0ZlVXNBUlNya3lWLWcza2ZjZkg5T0JOV01Pc2tPbjk1LUpCOHF4M3pUalh2M1BaRXh4SDcyMEoxTFBFVnVNZ0Noc2lpVG5hYmstcXhEaDVmX05EY3pzY0IwRHZzWDZ5cXVaM1BMV2Rz?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "AI taking jobs",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 200000,
+   "news": [
+    {
+     "title": "Goldman Sachs is seeing the first signs of AI taking American jobs - Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkJUdWxiYVRHdnBJd1RsRGVJZDZ2ZlV0aEw5Y0FITzNxU2xYakdIZGZvaEVPS1lHTV9PZnRHQ3RGRGVZampsaDBLNVVRcUtTN1ZmR2prQ2Rzc1pzVGZaTkNUaWU1V1JuSFNkUS1jVVRZS0wzaGplbEViNFNhcU5ycHZ2czVZeE5YMFZsdnlXWUhQbUd2MmhlT2Q1b1hhQktVU2ZHRkRvM0c5RW1vMlJKZUM4TFNCNzAzZm5QcWk1cDA?oc=5",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "AI is changing the labor market — even if it’s not killing jobs - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmJOdEh0YUhUcWhrV1BzeFBrbW9iMS1Za0tfSUlDc2hSNDMzVEFVTWlwcnZPcHA3SEJQbllTdlNidGxKZjZmM29PYkE3dm1VYVh2V3BQdU5BblNhZk0zTTFnbGtOWTdkblNXRzJtRVM0aGhVTWdCaEZWWHE4R2ZrbNIBhgFBVV95cUxNbWNLNnlpWXFCejhCV1RuUFVnTU5sZ0JzQ0VKZGJaSXZva3JRYVJPYjZPN3QxSnYtR3N1Yzh0bXJ4TGRXVkJSajBQRVQ4Wlp2cC03Sk5OQjdFd0pvc240a0x2bTkwMGdxNWdKbHlpOUJ5TDJfaXBzYllBMTZfd2h0V3JyanBxZw?oc=5",
+     "source": "CNBC"
+    },
+    {
+     "title": "Employment Data Now Showing Signs of AI Taking Human Jobs, Goldman Sachs Says - Futurism",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa0RZamFLSzhrYjRoeEhLY184Q3RNUEFMdC0zWWlpcWVJU1NoYkxOOGhNZEtXR09ySFJQV2RXRTdOWENxOVpDWVhtbDhRWGVDYXhKa3dXQ0Noc2p4Q1k0YllwbEg3aHhnYWxBVW11OEQ4THlodUM4QlJFdnhZRjczV2xxQkdjbmtYTGZRLW5haw?oc=5",
+     "source": "Futurism"
+    },
+    {
+     "title": "The jobs that AI cannot - or will not – touch - London Business School",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNEtKRVFKUE0tWWF4R084ZHd1dnNoTmtEYW1kTHlwZ0ZHdjhVTTFJVi1qbS1WN0lsby1DZ3ljVF82Y2t5bjBYR1JfdkxIYkI0eUlldWlXRzQ4UUJkTzhMZg?oc=5",
+     "source": "London Business School"
+    },
+    {
+     "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs - Newsweek",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk92bTVSbzdZLW1HRFNoTmQ0T3lsOGJVMVM3UU1zUk0xajdBeGhtZlNPN2hfVkZNZ0h4UExtczl1NUZuay1tTEdKTWZoMlB5YW5WeVo4OFl0MEdWWlBaVFlmdTlwcEtwaTFVVHV6OHd5SlJyVkYzcGdlQlJhdnZocFBqVnZrNWFULWVZOWs5TkdEVEEyQldrTE1uM0FscG44Z2ZLY3NzQlctZw?oc=5",
+     "source": "Newsweek"
+    },
+    {
+     "title": "I build the AI that replaces people’s jobs, and here’s what I’d tell people worried about theirs - Fast Company",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVHU0YWx1RzJxdW9ZZUZ6R2U0VS05cTh4NzhsS2F0ek1GZ0xTYUJOSTI4MlhLay1sVmxPOXRvUm41RnREQWFjVXpZVUFlM3ptTjhyNGhZQWNtdlNoUzkzTEltUW52Uk9keERpQzJ0UEFDQlg1SWduSDFjN2N1aTY2dmpkR01DQWljcHpuVnhzQmZkRUhGRlRtNG9DcFRhckY1eGg3b3Yzb3lmTUtNRGtKRlRxZ2U3VE5VdmEyaTB5bmlydEdRM216WjU0bnVvRlFNeHMzN2M0YVhDRlZteF9IRm0tLUZDVV8tM0lmbA?oc=5",
+     "source": "Fast Company"
+    },
+    {
+     "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Youngsters are AI-proofing their future careers - The Economist",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWE5fM1JDVjlMV3BTVHRFRkxkTGZURnFOLUlya3VGd09PUko4M1JUVk5OTnBNZjJpZkdGaFBGc29ldU4wNHR1YVdLcGJkaUZLQkg2cjZWZEkyQ2xFbzQ3d3hqOEhROFVqLTFQOWVLQ09WUm9LbzZMOGpUU3lOai1mbkdBVV9xcFgxVlhEYTFFc3JzeEhad2l6ZENQMk1jUU1BZmtBSWxZZTJVZw?oc=5",
+     "source": "The Economist"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 1.0,
+    "breadth": 0.0,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 69.5,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkJUdWxiYVRHdnBJd1RsRGVJZDZ2ZlV0aEw5Y0FITzNxU2xYakdIZGZvaEVPS1lHTV9PZnRHQ3RGRGVZampsaDBLNVVRcUtTN1ZmR2prQ2Rzc1pzVGZaTkNUaWU1V1JuSFNkUS1jVVRZS0wzaGplbEViNFNhcU5ycHZ2czVZeE5YMFZsdnlXWUhQbUd2MmhlT2Q1b1hhQktVU2ZHRkRvM0c5RW1vMlJKZUM4TFNCNzAzZm5QcWk1cDA?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkJUdWxiYVRHdnBJd1RsRGVJZDZ2ZlV0aEw5Y0FITzNxU2xYakdIZGZvaEVPS1lHTV9PZnRHQ3RGRGVZampsaDBLNVVRcUtTN1ZmR2prQ2Rzc1pzVGZaTkNUaWU1V1JuSFNkUS1jVVRZS0wzaGplbEViNFNhcU5ycHZ2czVZeE5YMFZsdnlXWUhQbUd2MmhlT2Q1b1hhQktVU2ZHRkRvM0c5RW1vMlJKZUM4TFNCNzAzZm5QcWk1cDA?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "student debt degree worth it",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 110000,
+   "news": [
+    {
+     "title": "Student Loan Debt Statistics [2026]: Average + Total Debt - Education Data Initiative",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NHFodVFrZi0xQTlWczFrQmRfZGotWldNNnlCNHBYdjZyclBvdVBTYkFOZ3ZNM0xTTm9EQTlmamZ2eEliVXdtMFRPMGxBbDJTemlINi1OblpRZ0JCbWNuUkREcGs?oc=5",
+     "source": "Education Data Initiative"
+    },
+    {
+     "title": "Student Debt Appears to Be Shrinking, But There Is a Catch - The Century Foundation",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVGVfZm1XaHZORWdDX3JGbnpCVEFVb3FoVFJ0WXVLZks1amJvOWF4NldwZms3LWVVUVNRLXJXOGVYRlZyVGVsUGZOcUhjZW1uNVRvdDZ3UGY1TjRnV293dk9Eb3hnZDhldVp1czdaRVZCUU5kMVdyb3A0Uno1YUR5OV93TEpHR0tQTUhnQ2VDRUEwMU9BWlVkYQ?oc=5",
+     "source": "The Century Foundation"
+    },
+    {
+     "title": "Best Student Loans for Community College in December 2026 - Credible News",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9vYUdSbm1nbDhfbXJQallpZ0ZNdzRkZlZEd0ZaTjZyWUdLLUI3M0hOOUlUbk53dF9MVEt6MWE4ZWZGdUgwR254LTdpcHZadXZvajNuQm5GeVZtS21OVW9DY09CX0o3Vzc3TGdzVmZYcC1Qd1pXQ3BINHl3?oc=5",
+     "source": "Credible News"
+    },
+    {
+     "title": "States Are Shaping the Value of a College Degree - Washington Monthly",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWnpYcmsybTRHdnB4aUFXVktmcHJGYlNrZEJHOWNVaUhEYmh5VG1UeEhHZEVXT05nSVdWMmtTdjFwZDFySEVGZWV3MGxDUTJaTnhwNVU4T25ENDNPZGtSVjF3ZlNHQnpVWDZQOUI0V0tJaS0wRFg3TS1naG9ySGpJMUgxVWxmZDN6eXlHM293UGM?oc=5",
+     "source": "Washington Monthly"
+    },
+    {
+     "title": "Debt-Free Apprenticeship Degrees Need a Common Standard to Scale, New PPI Report Finds - Progressive Policy Institute",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQVNUYU9sOGRIQzdKRGxwQmJiTHA0NVkyTWdKbXFsajJwUnM3S3BKQXBYS0RxeXQyTnRJbF9vQ2hMSVJaTlAxMFExVEpUb200RkpuVEpQTTlfNzlhZUNJMGNxa0ZXSFBZVThWd2hjeXk4WHVuckJ0S2ZVZ1RRZG1pNDZFVEY0b0dqM0pMMmZnTnN6R1E2T2ljSHppM2ZiYWI3M2plVTBNYWJuYW11aVl4dlVzTG5vRFRQRU0tUg?oc=5",
+     "source": "Progressive Policy Institute"
+    },
+    {
+     "title": "Is a College Degree Even Worth It Anymore? Breaking Down the Internet's Latest Heated Debate. - VICE",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZnp5YXFkazBWa01HMmgyaFZWbnNoLTlXZ1ZvU2poOTNySWNFbENIbnZ3N3E4QVZmYVFwbTYzX0swR1dvclYzN1dkUUgtVFRDSXpIY2lnZmR0cG10cnp3SlZCeFVhaDRZZmNHQ05ld1FPVlNSWTU1cC1ValpQb1pOX3FuRXV0NWhXaXlieTg4TE9rQU5yeUZxTGw5YnhickNnUVJ1amVHaXQ0SE9Xc0ljcVVDNURCYm5rWGVyVWhyM1U?oc=5",
+     "source": "VICE"
+    },
+    {
+     "title": "Are university degrees worth it? - BBC",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvVlZlOTUzLVBhRkszcVBhdks1b1dKWGdCd25MWkkwNnpEZEJFc255MVU0Zk5pOVJrcmpLUUlvdGs2MDF6QWxzb3VwQkNvSkYyZUJlY1dpdWI?oc=5",
+     "source": "BBC"
+    },
+    {
+     "title": "Before You Apply to Grad School, Weigh the Cost, the Payoff and the Debt - KTEN",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSTNpNnpIVzlZcEl5VDZhUmVTWmsyZXdXZEw1aHVkMWQwQkZseVZodElwejg1YmhHTHdhNGRuZmZibXg5dHRPUjNwOEtZMGJ5ZjZIQzg4NEp2TjVibmJOM3I0RTJTX1NnTmk2T3p0N2I1bE91UWNuZDJVOTRjcFlrNFN3RVRaRU5NS2pzZzdqTjU0TWJYaE0xUUJVcVZfN0xEekFGUEM4UHRhY3VJNndQSU51R1QzdFp0NFZMSmtVUjFuSDdQNFhBaC1LSW4yUWhXRXJMM3JVV01nZjZYMHFj?oc=5",
+     "source": "KTEN"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.95,
+    "breadth": 0.0,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 67.8,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NHFodVFrZi0xQTlWczFrQmRfZGotWldNNnlCNHBYdjZyclBvdVBTYkFOZ3ZNM0xTTm9EQTlmamZ2eEliVXdtMFRPMGxBbDJTemlINi1OblpRZ0JCbWNuUkREcGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1NHFodVFrZi0xQTlWczFrQmRfZGotWldNNnlCNHBYdjZyclBvdVBTYkFOZ3ZNM0xTTm9EQTlmamZ2eEliVXdtMFRPMGxBbDJTemlINi1OblpRZ0JCbWNuUkREcGs?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "microplastics health",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 106000,
+   "news": [
+    {
+     "title": "Are There Microplastics in Your Food? - Cleveland Clinic Health Essentials",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MlVKYmhTNDc2TkI0R0gxbkZ1R0tBdnZBUG5DSEZpeUNDLTRydURsdXNBUmhoQk83VkREUmhvYm9vSTlWZmNESHdHMjFna1pnWDlYN29tQUFnMHo0Rl9TT3h6MmJ0REk?oc=5",
+     "source": "Cleveland Clinic Health Essentials"
+    },
+    {
+     "title": "Microplastics Are Everywhere. Where is U.S. Policy Action? - Plastic Pollution Coalition",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHR5aktIQXRjNklEa1pWOXBRbG9mcWg0Xy1sMXBfejQxWjRYenYwcWZNOHNSVGFya01IbGFlQ0xtb3FnRDdzU0JrODJ3TXNPS1RESktJSmtJMHBoS25mdFAwTEc0OWpVeEg0N2I0U3pUY0V6cFpFQ0ZpNkJsaHNmbkYwaTBhaTF5TXR5ZWlaMkhablJONWYtbVRXRUNHUHBoV0VMZDUyekRlcjZFWWt5Uzd1OA?oc=5",
+     "source": "Plastic Pollution Coalition"
+    },
+    {
+     "title": "Plastics are in every corner: the truth about microplastics - The Tide",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNFVEOTlwV215SFktN0pGRmhrY25qQjVLQjhxYS03enRlcGdDekRpNWhvZlNwc1Z2NEFla0gzYjRFYWNwVzMtMXJMSjlKdUN3blJIQlI4ZGpVMC14N1RSTERHR2VnOHhVWGNPVk1hZEY3RnpUa0RHT0lOeVlGcm1BWlo5Q25qLUxKWTJ0WXotSUhPaGRrUWNkeWs2Zw?oc=5",
+     "source": "The Tide"
+    },
+    {
+     "title": "Can Eating More Fiber Help Your Body Flush Out Ingested Microplastics? - Yahoo Health",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlRWYmdIR3FsOGNyUHNDRi03VUxidVhhWG84MG5KcGdVNGNSeEs3QThqZ05JcjM5a2RMUnRPTk9LV25iZ0lDOUxMb2RQNEZTM3l6LUFiM2JCRFdfa0lSYVFMalYwMWEzdGtkRE1MZGFoOHNzZW1iWWpsZmV1WWJhZm82cVpTQUM2SjZsbzU0cDRSUnZxRlBVS2lfSXhLazJfZ1JVN1g2V1BWcFBxRmY0?oc=5",
+     "source": "Yahoo Health"
+    },
+    {
+     "title": "Texas Tech Researcher Takes Deep Dive Into Microplastic Composition - Texas Tech University",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakhGNEtDLVJDcmZidnktOVd0QTZmNXpYNlNKeFhSTkdUWUctZVBRMmw3S2pUUTEzSGFxU2FEZERUZDhYamtjaE54b0JKMndtV2tOUDNjZ2tCZjlxc2cxM0xoanRtQlMzcDNwZ3JMMmZQR2twaUlCY3AzQ2RNR0haMHBlNUZnZFN0UFNvZ3NMZ3hSUmlET2l4a3FkVjA1QW5SSXdhUDFSdUVDcGdnRmc?oc=5",
+     "source": "Texas Tech University"
+    },
+    {
+     "title": "I Asked Neurologists What Kitchen Swaps They’d Recommend to Reduce Microplastic Exposure—Here’s What They Said - EatingWell",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOemZOSzVVVk5MWG9JZlBhNk9jOUVINmwzeFFSWDFHZzdvSGl3VzdVMEUya1BPVFhJODVQRElYdTN5a2ptUkJyaktEeVNsbWN0cG82UU9YaTBrTmd0dWJreG1POTE0dUJNcVNlY3NOSHF0X3duclRlQnlGcEY3SG55YXAwYmJZUzlGQlVfWnZianpDWHcwc1dF?oc=5",
+     "source": "EatingWell"
+    },
+    {
+     "title": "Hartford HealthCare doctor talks possible link between microplastics and cancer - WTNH.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcVRxSnhZdjRHM1FQN3RQdExNMEdudEpGZmZpNTJtZllGSndkelh6RVAzUnZYZzNoYVU2dnlnLWZVTW5KVjdtbWtoOHFFWjFxdlQxbDd2R0g4ZHUtelpnRDBSY2dwS2h5V1RQNk0yczJIMVhVZk05QVdRRmhtYlY3NnVUSWlVTTdwMEU1bGNiUHI5amw3TzdkUEFFUWpLRjFBM2ZZYjdIQWRuandzb1hIYUZIa9IBuAFBVV95cUxQcXg2T2cydkxrNjVMUWtsa2E4WVlkdU5zQWVmQkdFMkdiREN2Um9jTzROLVVjTWdpejB5cXpqZDYyNG8xNTVtNVN1NzJtd2ktenNoaC1ET1ZKS3BrZ3ZVSTdBV2ZNOFBocWt0UE43VXJHSDhwZFFVRlRGUzRiLVJieTJ2R2ZvTWphQlR6N1F5clBBbko3WFV4b1RMb3hYNHYtYm15TEt5TXpoOU9nMW5wM0k4ZDByWi1S?oc=5",
+     "source": "WTNH.com"
+    },
+    {
+     "title": "About the Collection | Microplastics in soil and water systems - Nature",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vUGZJM2prcmhHa3RjUWhlc2JCZ1lKLTBtSUNESGprWlcxWVdlU1h5ZHQ5S215bFktS1BMRjRJUnBWOURGZzJmRHlIU2Q4QW8xazlhNkpCenlGRXVmRW1CbVZ2NmpTNlV4UHo3OVUwQ3ZwbGI0?oc=5",
+     "source": "Nature"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.95,
+    "breadth": 0.0,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 67.7,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MlVKYmhTNDc2TkI0R0gxbkZ1R0tBdnZBUG5DSEZpeUNDLTRydURsdXNBUmhoQk83VkREUmhvYm9vSTlWZmNESHdHMjFna1pnWDlYN29tQUFnMHo0Rl9TT3h6MmJ0REk?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82MlVKYmhTNDc2TkI0R0gxbkZ1R0tBdnZBUG5DSEZpeUNDLTRydURsdXNBUmhoQk83VkREUmhvYm9vSTlWZmNESHdHMjFna1pnWDlYN29tQUFnMHo0Rl9TT3h6MmJ0REk?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "youth mental health social media",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 100000,
+   "news": [
+    {
+     "title": "Google, Meta and TikTok Challenge California Social Media Law as Research Examines Youth Mental Health - Telehealth.org",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDlyMEJXYVRod2M4cTlFM203WGhkYVZhaHZzSjBFM05oTnp1Qmc2VVBHU1NIZnRUZWxrQ2QtaVZNeHR4a0QwZFFQSkNTek1WOTl0YkZEQlQ2eEozMWsxVzdXc1VxZjNvWVNZSnlLT0pHeWRWd3lyT0tHT2xNTlROMjR6ZTBFSnBVYmxYdmlfN0Y0UE1yN0VTT3laMkdWMEZIanlrMFE0Ni1nbHgtYU9QckxlOVhCVkF4TmdkSURlWnByVkR2d3REWC1R?oc=5",
+     "source": "Telehealth.org"
+    },
+    {
+     "title": "'Get off your phones': Surgeon general advisory calls on kids to cut screen time - ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUjc2S1ZzVG5nUjU5aDRSb2tEWThsV2JrbHN6RWhWTi1WYnA1LWhyZ2lGb3l6V2RTOUtRTnNlOVBuZmZ5XzQ0Q3FNRTZnRkp3N1h3amZ0NHB2U3NTcFo4cWpYeDI3cDRfemFsUGN6X25WSG5CVXlSandMYlhqa045RDMtY2ltN3k0THFTcHREY2ZTZ3Z0ZElKRTJ5Z1NNcmPSAaQBQVVfeXFMUHMtYzVlaWlDTjBuZTVMRk1wWWtGSTcxU2x6aDV4UzdGSzR1VU4teE51djE0M05GZC0wc1ktZVQ2MzRIdDhHRGwxTW9HQVVWbmVDMldFTXdQNHIwMXQtOEtpbFFmc1Vkbzk3RFJBbTlfRDZoNjVEcmw5cTMwb09nYVlTNzF4NWI0MmV5ZEFHUi1wbzBsTDFxTmJxTjBQazdzTUs4M3k?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    },
+    {
+     "title": "What Happens Online Matters: Cyberbullying Is Particularly Harmful for Sexual and Gender Minority Youth | Newswise - Newswise",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQM3RfZEtzZjAxUmN0ekFXamIybk0tM2g1QU5TczVQUUtzTW9MeUlhVHlNUnFZX1YwTUpTTUY5X3ROclExcFhDRDEtTkpLNzU2S3duc3I3THU1VExXVlVjbEpuVTJFTXNPb19uTVFtMEdTUWdheG1SWkJ4VmFnTXduQUVBYnR5aVhxNDlERjY0eG44SU9uUlFPWDNXa1RKVmd3QXVFZGtkdC1Id0FmRE9WZnFvLVdCUFRFem9BT25vWkhIYkhsekN6eGJxdkU1aml0a1Y00gHTAUFVX3lxTFAzdF9kS3NmMDFSY3R6QVdqYjJuTS0zaDVBTlNzNVBRS3NNb0x5SWFUeU1ScVlfVjBNSlNNRjlfdE5yUTFwWENEMS1OSks3NTZLd25zcjdMdTVUTFdWVWNsSm5VMkVNc09vX25NUW0wR1NRZ2F4bVJaQnhWYWdNd25BRUFidHlpWHE0OURGNjR4bjhJT25SUU9YM1drVEpWZ3dBdUVka2R0LUh3QWZET1ZmcW8tV0JQVEV6b0FPbm9aSEhiSGx6Q3p4YnF2RTVqaXRrVjQ?oc=5",
+     "source": "Newswise"
+    },
+    {
+     "title": "Scientists expected social media to link to teen depression and anxiety alike. It didn’t. - PsyPost",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVU1wbkdvemduQTBaM2JlOFI3N3IzYXBRZjVQS3A0U2JMTmRCNHVtTGcwSlhBQVFJc0xjeFJiUHBvX3BrdTdwQW45b1V6X25qYk15aDlwbThrWWswVWMzb0JaaHF5SDJYUlhSZ2ZkcHFuSmxzZ1lWTkpUYVpMSUUyNTc0Zno4d2hMUXV2Xzhfc2h3QVZsOVJHNkhad3pPTWV2cXJPd3FSX3VxU20xNmpKdg?oc=5",
+     "source": "PsyPost"
+    },
+    {
+     "title": "The Anxious Generation And The Fight For Youth Mental Health - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2R3em1qQklKa1JRYUdWLVNXTmRBZnptbWpzZ3lPekZSTm90V3dQdHJFSm1HR3lKcTBuSTJRQWNuNThNUUtiZnNKOFRZdFF6cWdIVEtka09QblZwaGxtcUF2a1BJSW1jZzBvMzdWTzM3ZGUwNEE0ZVFEajdXS01NT3pmWWZZNDBBN0VMa3M1dVRVM2xQbnZjLVloVklBa1BMdDBQWEhEQ0FObGR1X0hlYU0tT1dJcXdyM1ZlSlVMVWF5QXFOM0E?oc=5",
+     "source": "Forbes"
+    },
+    {
+     "title": "Cyberbullying linked to higher mental health risks among LGBTQ U.S. teens - Bioengineer.org",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ1dLLTFvQjQ2UERCUUZENjZZN1hXZ0NGRkhwTS1OTTA2OUpOTVJ6b0YwUHBDdmluZDF2WlRUZGlwOVdQbGNDbkRVUWNTazJaNENmTWV2UDl6cFhlMGgyRWhOaDY1TEVJYS13Zkx0Tmg1YzlmQy1QWjFQTFZDZUxjYUIzSWtmSlVPNk1ZdV9nZXlwNEpZWW1hTlp1WGJjdw?oc=5",
+     "source": "Bioengineer.org"
+    },
+    {
+     "title": "City files suit against social media companies on behalf of its schools - Yale Daily News",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE5sZ1J1QkZDRWkxTm9NR2o4UGFBLXg4QWtEb283WG0ydFE0ZFZ5WUFPQ0NuNGFlaWlEekZjem1TRnhTbUtiR0FsT2FCYUsxNEhTajFmcUU4UDZOeEFhRmxCNTJGN3JrWF9ZQVVlelJVbjRUYzAzeWFTLVhRNEJOckhkXzFsVERZY09XTkF6SHh0NjNXYVhLV0I0dW1Ea2lGZndOaExxajlmdw?oc=5",
+     "source": "Yale Daily News"
+    },
+    {
+     "title": "City Joins Lawsuit Against Social Media Platforms For Targeting Teens, Harming Student Mental Health: Mayor - Patch",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY05BUkdNZW9GZkE0QmpQbktOc2k0aXhpbEE4c1FLNzdDTEpIUnlZN0htNzlkcGFQbnk3WUMxaDlQLUVpQWowRU9UdkpvbVF0VFFVOWc5SWV4aFNTYWlOUElNRlpOTnpiT1ZHZlA5M1EwcnNORjI5VXp6YWpMcXg2X1llVXBnUjlHa2gzd2FSU3ZUQk9PQ3dScXFiLTRBMFhrczVlbVhKeDhIa3c0OXJlc1h30gHnAUFVX3lxTE5rVlVOTzlQd3V3WlpjUU1xN3kyd3hHYWtZVVgzM1dqM1lQek5sUmNEcHUxeE5oRGo1TEQybU5PVjlWd2djeFI0MHNtek9jX2E4QWdOTkdvUWxSV1c4aTBwamRXUEdpRUxVQXZoektQclJYeFFQRC14SENPTGZ0cGlCMXJzQmVkTmlnYU9nd3RiS3BjQVVPNi1JdFVSY0FWNEQtakdWMTlJNnQ4bXg0NFZ0NjZQZWR0ZmMzZm1EbFBlTUZvamRuNDNzcmFVUWdSb01yTllLeGVMYU1QbjY4TEdPck1GV1JtRQ?oc=5",
+     "source": "Patch"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.94,
+    "breadth": 0.0,
+    "niche_fit": 1.0,
+    "source_quality": 0.45
+   },
+   "score": 67.5,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDlyMEJXYVRod2M4cTlFM203WGhkYVZhaHZzSjBFM05oTnp1Qmc2VVBHU1NIZnRUZWxrQ2QtaVZNeHR4a0QwZFFQSkNTek1WOTl0YkZEQlQ2eEozMWsxVzdXc1VxZjNvWVNZSnlLT0pHeWRWd3lyT0tHT2xNTlROMjR6ZTBFSnBVYmxYdmlfN0Y0UE1yN0VTT3laMkdWMEZIanlrMFE0Ni1nbHgtYU9QckxlOVhCVkF4TmdkSURlWnByVkR2d3REWC1R?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdDlyMEJXYVRod2M4cTlFM203WGhkYVZhaHZzSjBFM05oTnp1Qmc2VVBHU1NIZnRUZWxrQ2QtaVZNeHR4a0QwZFFQSkNTek1WOTl0YkZEQlQ2eEozMWsxVzdXc1VxZjNvWVNZSnlLT0pHeWRWd3lyT0tHT2xNTlROMjR6ZTBFSnBVYmxYdmlfN0Y0UE1yN0VTT3laMkdWMEZIanlrMFE0Ni1nbHgtYU9QckxlOVhCVkF4TmdkSURlWnByVkR2d3REWC1R?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "healthcare wait times",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 122000,
+   "news": [
+    {
+     "title": "Quality of Care - International Comparison of Health Systems - KFF",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
+     "source": "KFF"
+    },
+    {
+     "title": "Task force calls for changes in Prince George's County to address long hospital ER wait times - FOX 5 DC",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnhkODBoSlpqeVEwS2xZZFoxTVFtUHBSTlB5VklQdXRzNzBzMXVXSVVva2lLLU9lb21LbTlMQTU3Y0hBdGE1Nkk3R3IzeGJaWm1GV2pOZ2lnOWdKS1FFN0lKZjZpbWRRV1hWSkktbXZvRDVxdmxlV1JZci1NYTRVMDhEUWIyMGJXT3ZGTEF3SE55bTNiNmZaa0RkcWdkcnpLMEtMWTNHMVhIdnQ5X3RB?oc=5",
+     "source": "FOX 5 DC"
+    },
+    {
+     "title": "AI Tools Ease Language Barriers in the Safety Net - California Health Care Foundation",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHA1cjJaR3VIWE1Zd3hKQmdIdXB1X0c4QXNhTzNsaEhLZlJRT2xnYmpKeFdsaHdEcDV2U2ZxRDFHNXBWejltVlc1aVQ0bUxVX3ZsLThuWU0waDJKV2xrQmFEZ1JuUC1qeGNZOEZxZ210TzB1V0xmaVE4Qi1PckdWb09OX3AtM0E?oc=5",
+     "source": "California Health Care Foundation"
+    },
+    {
+     "title": "OPINION: Wait times get longer despite massive health-care bill - Toronto Sun",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGgwLWlJUDRpNXY5SUtyY3JKdEYyT1RHdlJhQWFiLVN5SkhRRUxZRzZWY05WVG9uam9FS3dOVGJkOWUwUlNHZzBXS0pMbkNTRy0wYXFrcU03V1gtMnQwOGQ1bmZqZEFWLXNlWGFMT3g4ZGtDcUdnYnJJbEZCbFZVRjVtZkhZal9ULUc5WFlCOUZiOEozc3BadHl3ZUFOMEJvWnNsWFlEQQ?oc=5",
+     "source": "Toronto Sun"
+    },
+    {
+     "title": "Medicare For All is back. Do Americans know what it would mean? - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWk9sWkdWZGJKRkEwSTJDcXhDRl9TNy1TVjBaUXo3LVQ1S0N0SER4TTFrWW9zeFFVaFJyYXJlXzg0YWh0alpMM0RfU3BSZ1RlUWF1eTNkeWZ5Z2c2UlZKQklzeE1xeWVLY1NNMGQtYUZwWXBDQUZyVkJOSFg0b0RibVl0UdIBiAFBVV95cUxNRDVob1pzMWxIMVRMZExZU05TMk5pSkZUZzh5QjVuWDliXzA0cnFjVVk1U2E5RzdEck9YMC1Ja3lMUlppUzRHTVhubW9vTWNhcFNZTzBlT194ZHFRaFY3dVJtT3FKSk1mQ01hbUJOUkFYY19nelhhNHFTQ3U2WGVuV3pMcWZ3Z3dk?oc=5",
+     "source": "The Hill"
+    },
+    {
+     "title": "Waiting Game: ER law guarantees care for everyone. Our analysis shows thousands of patients neglected - www.investigatetv.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUlKSkpVaFZ2cUlnZlRJN3ZiZU9hNmVvZ1d3bW5ERXlFU2RZTkRoWDlrSENiUnBLMERQOXBIbEwxeGloWnVIaFZaOFgzWktqUVd4Uy1qUWZOSkZvVE14SzhTMTV5bEVfWjlUZ1Z1NnhsVE1kUG1XenVZaDdnNUM0R3hWNnM3bXI0aHZuRERmWXROOVBtR3cxX3FpUkhEMXplMzh6WEhCRS10dUtkWEp4eG9WR0JSY3h4MUJydHFuRGtqYW5pSDV3em5QRkxrZUk?oc=5",
+     "source": "www.investigatetv.com"
+    },
+    {
+     "title": "House passes bill to streamline prior authorization in MA - Healthcare Finance News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWVudzNQcEtrYUZKMW00TktXeFNHUk9meUs4NkhnU1d0aXNvZkpXaGx2al9sT1lTakRPcjZ4Rkk1LWtUYnl3VUFObVdFTlg5V1luRkt6RDJ4a0lWYjN6dGpnVTctMTc2VzNST0ZWaWRJVnlEbHJDQ3pGajRiOEtpM3Y2SWZkeHZKS1AwN3pqQ2FqQnJfOUYyN25n?oc=5",
+     "source": "Healthcare Finance News"
+    },
+    {
+     "title": "Mission Hospital, HCA to pay Buncombe County $2 million to settle ambulance-wait lawsuit - The Beacon Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcXE0dk0yWXRSYUNHLUNNTU41VlVlVkIzY1l2dHJ6OFJXRTV6RG1vT1ljcUdKazYyWXViOWpjaGJ1dHE4NGlEUS1KbGpSb0lrVFEyUVJBU0RJcFBPVlpMQkI0U3FZUjIyOHpJdGMtN1hNTFVNZE9WbVdzQjBIcWN0VU5mVWhHNUhyZUZLa1d0WkIweEpYTjEwUmVBbmNYNzNoODQ2Y2RDVUdqRmtGenJLRV9FdUpIVGtvcEJ1QmJNdlNnQTZWcVdZVEpaVV9CcndBSVBpWmtVRjRpU2ZhbDdCWDExSFRROEZhS1BTSVN6UUlnMFNvUmtIdGFWVWNDMHN2WVE?oc=5",
+     "source": "The Beacon Tribune"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.96,
+    "breadth": 0.0,
+    "niche_fit": 0.9,
+    "source_quality": 0.45
+   },
+   "score": 65.1,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "loneliness epidemic",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 118000,
+   "news": [
+    {
+     "title": "Column: The male loneliness epidemic is everyone’s problem - The Daily Tar Heel",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDcxdG9RbG5nX3RkOERjRi1FbkVuVlRZZGlXcFk4YmRSeUU3VEdWZ2hCU3lseGVXdExDOUJIN3pBRy14SFpwWDJEdFYyWnl3U1B6aUx5TjJjTVFfc3hGLWs1UWgzVGZ3TTFwNERrNGNrNkdYUHNUeDRCdnBCd2d4bUNCRXhkQkw4VHA0TkxRSV9scnlrMVpHTWxB?oc=5",
+     "source": "The Daily Tar Heel"
+    },
+    {
+     "title": "The Science of Loneliness - ADDitude",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsTEV3eXlsUm8yTTZPRTdpbC1NcmxFaWhxTW1yZENxZURFRzRHRHZsWmN0b1J4OGlyZlNDdFplV2JwUERCb0xGaW9kTi1OS1RtaFBTVHFqaWdnMDljT0xXSUNNQzVyS3RITUxPbEFGTXc4a1FlZ3c?oc=5",
+     "source": "ADDitude"
+    },
+    {
+     "title": "Solidarity in stories: ASU graduate works to solve loneliness epidemic - ASU News",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUjlHM1BWSmVsSlhPRWdpdUh4ZmF4SEh6X094NlBibE5WQlNWeldhSEFtb1JaZm0ydjVKNlVjNm1fSXZ6SVF4MXdVXzRsVzZlX2Ywd05CYmRNRXVKQUhxMVZUWDZpbjVZanNiRTZDR3ZyOGRMVWFrQzZ1amtFVGQtdUx2Q3FrT2lfUWpLQzdicHBjNEYxaVBTdkdoMVNTM1BuSkh2aDBDOWRSb0I5T25MLUhtYw?oc=5",
+     "source": "ASU News"
+    },
+    {
+     "title": "When Does Loneliness Become a Dementia Risk Factor? - Medscape",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQT1FPSnFjM2JDVXYyblA2N1h0VEl3dVgzSWxBcFREd2dBWFhsVmVDVl9jM3ZlX3BMSDZnWlpJOGV5V3hScmdyZUFPQ2lKZ280blA1dGhZbktFOEFfX1ZvVk1MX3lGLVZnRGxLNXdQV0Zsb3J1Unc2aFUzd3poLV93dzV5MDJodzRFckI0dWhHZ1lpSWhaSEE5SVVhWlZDdEk?oc=5",
+     "source": "Medscape"
+    },
+    {
+     "title": "Commentary: For older Pennsylvanians, social connection is an essential part of healthy aging - Pennsylvania Capital-Star",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRXItYlFqVlZoWEFPU1M1eHB0ZExnWGRleTdESXFmQ0NtQnVCVjc1d3lMUU9zTkpzcnViVnZnanQ0b1VXNVZ1eERqTEdNck9mbDdSanU1enBRNmEyUW1NX0R4SGRpaVRLcjkwbnhkM1p5YWdYUFBoSVAxMko2Ulc2NEJKR2tSNVhwY1gySEEzd0Y2UnE0czRoWDJ4TmM3b0paUDJWRmk5YWlzZXVRU0Y3NW1YZ3hERzE1?oc=5",
+     "source": "Pennsylvania Capital-Star"
+    },
+    {
+     "title": "Bring Back the Dinner Party - The Gospel Coalition",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KbDMwaHItcGYxVmNDRERwbVZFN0EtVW5GRWJNd0ttTmtteTZrTkM4Z21CV09DT1dna1hob0dZRV9SNUxmaXRLUnJFOFNMYVhkeV80SmJ3ME5HOV9Scm5UeGsyeS0xRWJQd0wzVU5WME5rMUpReFE?oc=5",
+     "source": "The Gospel Coalition"
+    },
+    {
+     "title": "ABC News Live Los Angeles - ABC7 Los Angeles",
+     "url": "https://news.google.com/rss/articles/CBMi1wdBVV95cUxNQ29lQmdDM1prMGlocHlvM3g1QXlZT0t4dXRkczAwM3JOdFRYNmZId3EydWJKSGZPYWI3VVQxOUp2cndTd2N4akdoS0p5WldSOF9MeWV6djZlLTVhV3VzMy0zZF9WMjRsS0k4QVFYZ2I2ZWM2UUhnekFTeExIRTE3c3BRWkZzWlZwS3libHZLbFc2cXJqZVVEY0I0ZnJyYkhEa0NfODZHZldaODZxcTBob0ZUQ0dheVlPZ1pRbmN6eW0tajJGcWI1SUJZbmg1c0hrYzl5bFM1NmR3TU83T01wT0xoMjdCMW1SYmF5Zk8xdHdWUF9DdXhRUzJpOW8wSE9KdEpnY0NuLUFjS1dRNjVqbFNGd1llTXk3M0pTU3pfdEQ4SFA3MTNsQS02S0hNZFhXYXE2dFNJVFMxUmtVQlZVTGpscktEMy1XNGVNMDBCZ09PcWJsYWNNWnp5YlhGZFhUVmtWaEN4ZkswTE53TzRaV2s1ZFpuLWFUTjl6M3hHX2FlTndqMUxHemZfNHFsU3d0QlkwYjE3ZFpwbFBUak5aUUdfdmhzYl9ra0dyeTJ3d0pKU1YxVWVVX1lEc1dBVW9xc2xORUxSeGhqOXZ2cGc1SkRjMmJWQUFpekVidGY5YzY2UUZYZWRLRjdVczdfd2kwZU9McUptR0NrNDNfMXA3WlhnSHZtNEotWGIza2VXNWJ0UUwzdm9OOUlOeEFESmhvT3N2Z05wUmNURHQxQ0xEOGxqY1hQQzJUc0ZlNjI1WW1HbUlMbHozSGtEQnZZTFhfdEJDRWJ2eTdtWjZBVkJNeTZWWFNGWXcwa01RR3c5RUxYdGNuektqWlVHLW5Tdm9rZnFxSlo4LTExSWNoZzVLbmZ2REVkNW1IZmotclA1NWFUbVhWcHlPWWdIV3dwMENERXlKanNOYmV0YWhFMnUzd2htUHQxZ3RPSElrTFlXRjdCR29kZEViRUdRZ0ZCdlJoS1JPRmhXcVZoY1NWR1UwUkdfYW9QMm9pWFZTaGJjX0xRalNJUlZ4TFZ2UG43d28tdTRoUkFRZjdRcV9pemdZdHJaaXNrcHdhVXlnX1BLa05xbVNENVZxZ05wMjdZcUJEV1NZQnZ1SUNYcU9TbnFlZjhsTE1vZlhEVFpLY0JmYy04VjhWa2pZRVVaVV8ydUVsOHBqcy1GUkZSSjhhMjdZWmg2T21VVEhxUDhLVVhtbHgwdnptUWtYZTZ3OXMzckNoSXE3ek5vdHNHVEl4U0tXOGszbFhKT1Vxal94YU92MF9Ib0QxOUJwVjE1aWFKUTRZUnMxeUhIaw?oc=5",
+     "source": "ABC7 Los Angeles"
+    },
+    {
+     "title": "Why Hybrid Capitalism Is Here to Stay - The Library of Economics and Liberty",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUJHLUNEZV9xOF9vRXFHQ3JoS0YwaGVqYTBCOGg1YXItb3BqX18yMzg2MkdNQWhTdXRtb0VXQkl2OEgxYy10cFd2OWdmQkR4a2FDX1FmOWVoVjhMNWpNcWFfNmprRGM2N3A4Q1QxRHQ1bHZiOU5UcUhrWWV4akJWbDdlajRMMzBuZUxV?oc=5",
+     "source": "The Library of Economics and Liberty"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.96,
+    "breadth": 0.0,
+    "niche_fit": 0.9,
+    "source_quality": 0.45
+   },
+   "score": 65.0,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDcxdG9RbG5nX3RkOERjRi1FbkVuVlRZZGlXcFk4YmRSeUU3VEdWZ2hCU3lseGVXdExDOUJIN3pBRy14SFpwWDJEdFYyWnl3U1B6aUx5TjJjTVFfc3hGLWs1UWgzVGZ3TTFwNERrNGNrNkdYUHNUeDRCdnBCd2d4bUNCRXhkQkw4VHA0TkxRSV9scnlrMVpHTWxB?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDcxdG9RbG5nX3RkOERjRi1FbkVuVlRZZGlXcFk4YmRSeUU3VEdWZ2hCU3lseGVXdExDOUJIN3pBRy14SFpwWDJEdFYyWnl3U1B6aUx5TjJjTVFfc3hGLWs1UWgzVGZ3TTFwNERrNGNrNkdYUHNUeDRCdnBCd2d4bUNCRXhkQkw4VHA0TkxRSV9scnlrMVpHTWxB?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "deepfakes misinformation election",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 96000,
+   "news": [
+    {
+     "title": "Wounded lawmaker's office warns Australians against deepfakes, misinformation - France 24",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkVHYXJyVXNoT19IbDBZOGNobVZKSDNXYzhLcDM3d0NvcXd0QnZZdzV6VENSOTgwWTBVdlRZT3dlbk55clhtTnlQejAtZUUwV3Z3SEV1WDJLLVc1Q1dsTlgwT3IyM3NJeUgxczQ1VjVjRFNmS3hjV1ZTR203Y0Jaa3BVVzM5X0xhYjViMkczenhWbHowZ2NtZkIzYUZhZVNQM0VmT2k3TXFVeU5ZakZYanl2WktHU3dpY28tUjBuZWQ?oc=5",
+     "source": "France 24"
+    },
+    {
+     "title": "Deepfake account linked to foreign IP: police - Taipei Times",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1OQlZxc1FLZ0tGY0dFUVNHTkxfUmR6b1E3UXN0SXVsYWZ5UEpwSGItekZtUWxiemJKSjBGNmtuU0E3cnlQNzJyanlIMzJqSnN2THNoNVN5UWNtcHFhNmtTNE1XZFhNQ19qRnluRFhTSDBFZEswN09SLUFR?oc=5",
+     "source": "Taipei Times"
+    },
+    {
+     "title": "Journalism Essentials: Sorting Truth From Misinformation - The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjh1aFZkSnZoZ09tVThodDdxSVE1NTFZYVV4N04yUVJ6NlRFcmVBdm9GVWo0cHQ2VUdGaFRicFprY0NTbnR5VV9TNzFZcFJZR1RHM2NudGotT3Z2Q3gtbGFNV1ZCcmxBcjVLd1lMM0ZPSGRCM282YXVWc3dPNnVNazlKbnlUSFl5Y3c0LVFQUVdqMjJrR1UyY0dkcmtYY1dW?oc=5",
+     "source": "The New York Times"
+    },
+    {
+     "title": "‘Slopaganda’ is Oxford’s word of the year, reflecting concern about flood of AI-generated content - The Mercury News",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85MnVGWW1KNFhxTkx4ZXdiUVpoeHlseXA1V1RUZVNVS0VKeVNRdjlaUW5PWVlPOXJTaVVTSTJQQTA1WG5oWHEtSGpnVGNKZFZ6WE1WQWVxM0I1enUzTHFkMHZabHZ3a01sNWNkUjlOMVJXc2hCZnc?oc=5",
+     "source": "The Mercury News"
+    },
+    {
+     "title": "ECI HOLDS CONFERENCE FOR MEDIA AND COMMUNICATION OFFICERS TO COMBAT ELECTION MISINFORMATION AT IIIDEM | DIPR Nagaland-Department of Information & Public Relations, Nagaland - DIPR Nagaland",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVndXZnE2a2x3U09pSzg3V010TjBKc0VGTG9Kd2NyeEpWcXJoMVZVelM4NzQtYmFhVHFZbkd5Yi1fRnhqakEyMGtxY3hacFJOMlc3SFJ3YW85THRTcVZCY2MxM2kxMldyb1RxNmhVUmI2SkZnbHNoMWl4cjJUU0hiSzk4MHpHS0FONXZCamtza2F4VkpndURkaV9WTUFwTEFIaGNjcjd2ckN3YVpHUy02V1prWTY3aTVLT0hQdGN1MGxLQWxDaGNMSQ?oc=5",
+     "source": "DIPR Nagaland"
+    },
+    {
+     "title": "AI-Driven disinformation threatens Africa’s electoral integrity - Dataphyte",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2pZQWtHMnBSQ1JLaDZTRmZWZUNrbHZVZ2RWRS1iamZGR2ZiUmpjYzE2Z0d3bEpoMHdObWZrTUJlUDVJT2UtOHA2Z0ZzLXFDVEJUQ0kxRURwUmNiRlQ5SFh0MDFGc3NNdUNQWVN5SG1pbVZHQXU5UGFoQ1dXc2tuamJQVjF6S281RU4ta29NMHN3eTlWTDNCTzVwVTdUWUFuVmZfblcyVVY?oc=5",
+     "source": "Dataphyte"
+    },
+    {
+     "title": "EDITORIAL: AI, deepfakes and the urgent need to safeguard 2027 elections - SolaceBase",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWxmQWJTaVRFRFNWWWlsQTJwZDVpYzhLSGR3cFk1SWcxMzJxX29FSTEzaXMyZnBSSXNkb2xIbUFNbHYwNFd2RXVhNnlfb1hfd0pyUnVDNXRva3Z3TW4xSGZ0QkRCRGozSkRqZUgxeVBMbHZGZVd0ZGdLVmtzVGZ1SXZ0WGswcnB2TUpBajJOOGVmSDNiUEFzSlFR?oc=5",
+     "source": "SolaceBase"
+    },
+    {
+     "title": "How AI poses nightmare to IEBC, politicians ahead of 2027 polls - Daily Nation",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHU3UTZHd29wSTZaQi1mQk5acVYwOGh3Rmo4WlZOMXFWSUNZbFdqQVlVWkpGWlBNUEdEdnh1QjBxQU55VHpTSUJ4TDBYYTlfR3BER0p0cTRPVDVzWThOWmdPaklfR29aUWpGUlM2c202SkI2aTBQT1pwYm10LUFsQ0xHM25pNDlWTjczOVJvcDMtcFlNZzgzWi1QZmppSERxWW1IbWQtYzRSLXF6cjZabUU4NA?oc=5",
+     "source": "Daily Nation"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.94,
+    "breadth": 0.0,
+    "niche_fit": 0.65,
+    "source_quality": 0.45
+   },
+   "score": 56.9,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkVHYXJyVXNoT19IbDBZOGNobVZKSDNXYzhLcDM3d0NvcXd0QnZZdzV6VENSOTgwWTBVdlRZT3dlbk55clhtTnlQejAtZUUwV3Z3SEV1WDJLLVc1Q1dsTlgwT3IyM3NJeUgxczQ1VjVjRFNmS3hjV1ZTR203Y0Jaa3BVVzM5X0xhYjViMkczenhWbHowZ2NtZkIzYUZhZVNQM0VmT2k3TXFVeU5ZakZYanl2WktHU3dpY28tUjBuZWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkVHYXJyVXNoT19IbDBZOGNobVZKSDNXYzhLcDM3d0NvcXd0QnZZdzV6VENSOTgwWTBVdlRZT3dlbk55clhtTnlQejAtZUUwV3Z3SEV1WDJLLVc1Q1dsTlgwT3IyM3NJeUgxczQ1VjVjRFNmS3hjV1ZTR203Y0Jaa3BVVzM5X0xhYjViMkczenhWbHowZ2NtZkIzYUZhZVNQM0VmT2k3TXFVeU5ZakZYanl2WktHU3dpY28tUjBuZWQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "woolworths hacked customer information",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+     "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Woolworths Group Investigating cyber security incident",
+     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+     "source": "Woolworths Group"
+    },
+    {
+     "title": "Woolworths warns of Everyday Rewards hack, no ransom demand yet",
+     "url": "https://www.afr.com/companies/retail/woolworths-warns-of-everyday-rewards-hack-no-ransom-demand-yet-20261204-p61jxi",
+     "source": "AFR"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.9,
+    "source_quality": 0.7
+   },
+   "score": 53.8,
+   "sources_checked": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+     "domain": "abc.net.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 763,
+     "age_days": 0,
+     "outbound_links": 40,
+     "quality": 0.7,
+     "title": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web - ABC News"
+    },
+    {
+     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
+     "domain": "woolworthsgroup.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1685,
+     "age_days": null,
+     "outbound_links": 8,
+     "quality": 0.65,
+     "title": "Woolworths Group Investigating cyber security incident"
+    },
+    {
+     "url": "https://www.afr.com/companies/retail/woolworths-warns-of-everyday-rewards-hack-no-ransom-demand-yet-20261204-p61jxi",
+     "domain": "afr.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 70,
+     "age_days": 2,
+     "outbound_links": 34,
+     "quality": 0.46,
+     "title": "Woolworths Everyday Rewards hack forces supermarket giant to pause parts of loyalty program"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+    "domain": "abc.net.au",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 763,
+    "age_days": 0,
+    "outbound_links": 40,
+    "quality": 0.7,
+    "title": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web - ABC News"
+   }
+  },
+  {
+   "topic": "climate extreme weather",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 200000,
+   "news": [
+    {
+     "title": "In photos: Climate change in photos: extreme weather events of 2026 - All Photos - UPI.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5",
+     "source": "UPI.com"
+    },
+    {
+     "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before' - CNBC",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUG91cmFYNGxuQzlDb25ldHdvS3I3cEJIamRKLXpyOFpzQi04SF9CczRFX3EyYW5aQmt1emllb2wtZzVsVGoyT0VpNEVsVzVxS1oxMl94UFVIaG15cFNUeVJpREF6UG1aSzh1UjJ0RTlnbllwYmtXUG83enhkandsenQxZE15N29odmluYWdSR1dRM05hMlFpVG5rOENudVItdWhOYkln0gGrAUFVX3lxTE43aXI2OGxrdV9zTXl0WU1zaEtYYlVtSmVvZ3VOUGpvYXVJb2ttUGRUbmxMQzVOTGIxLXhuLTk1UnExcHVwalZMQjFjb1VGVnAydUUyT2o0RXBsUUlrS3MzVk41UHNnd0w0TFJ1Nk01aXpSRkctNTc1UW1GVmcwTmhITjQ0bElpSnF0aVpieTlyUGd1RG84Q044eWVra3Y5cFRGZWsyYnFCOTNxRQ?oc=5",
+     "source": "CNBC"
+    },
+    {
+     "title": "Extreme weather events attribution - PreventionWeb.net",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOakxTRUxPOENHSnJDVlA2cFBFeHdiTnU4SjZIR3FxUkpUR2ZGZUx1X21Rd3VIQ2lHbDhFZUdKY2hEVnF1eE9ydE83dGRfUjUyaEUwR1RzUGNpOEJjQVdlLXA5WHVOQzZPQ1BER3otd01yUnhEbUVvZ1ZYemZic1NQTWhB?oc=5",
+     "source": "PreventionWeb.net"
+    },
+    {
+     "title": "Lyme Climate Scientist to Discuss Extreme Weather and Rising Seas, Dec. 16 - LymeLine.com",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEhSVWlOUXplNXVhOVNfaDlpcWtDdFV5aWpZYV9EZFQxZEgtYXpONk5FNzBaVjhMdWE0MWtUR3dST0ZpVFl0RjAydkVWSk0ySkxjVEZ2UEJacWZoV1IxUENaQVkzVUJ2N1h6ZmtISmdDaGFzdDNCZThRV0h3dHcyLXlEQ29Cai1pUkJvZXQ0ZVZSVXRCSks4U2phZmNuaHBrbFNSUg?oc=5",
+     "source": "LymeLine.com"
+    },
+    {
+     "title": "Extreme weather this summer cost EU €112bn, double last year’s total, experts say - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXEzRzkxakZ2MEJIZDZDWWYwOFR2NmNyUGl6ZEswYXNUTThrb1BFYS1oWllPdkFWN2pGMXkzNjBUbUlEUktPVDJwNExaWHFud0w4RDNDZFFici1FVldXaERBekt5dFRqbkNkN3A0aDdWS1hfMG9EZHNiYjdMd2staDdwWmZ2Y3p4MkZSem83M3BQWVlKaXFxNE5ZLXhPMm5oN282bQ?oc=5",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Extreme weather tests global climate resilience - CGTN",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ0dfMkdOT2VwWEFqNk92dG5ZRGhPNFMzSDgzcWJfMm5oTjdpRlNwb1ZBQ2lMLUxtZmpUT2NlY2tNaDhEMW02emtYQTY5RGl3b1JZUkJ6SkRHOWhTZzBraktvQmJMbmZRVnVYV1RnQkZDLTY1VDFSTWh5akFza0VhYU1ZUnNodlVKTFBuNDh6SWVBU0YyUjFMVHB5ZzM2ZTFBNU9hWGE4UQ?oc=5",
+     "source": "CGTN"
+    },
+    {
+     "title": "How Climate Change and El Niño Are Making the Southern California Flooding More Intense - Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeTFiSjVJM0hFWDFYazU4dTJsd3VGaE5FN0Z6RDZXXy10VmxmdlVBQVQ2YjBVRTllNl9hZDE3THpYZFZMcTVxeVk1TndQTVR0LTQ5aDA0Q3l2NFA3N0VFTnBBRGdNZTFtOUVtdUZhaXRYUWN3UTVYZmEza2pGRUhObVlvSVpCNmJn?oc=5",
+     "source": "Time Magazine"
+    },
+    {
+     "title": "Now’s the Time to Prepare for Extreme Weather - NAESP",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSnh2YkV5N0tqTHdNRU9ESTFjeTM5OUdzM0cyY1VZbkJkMWVGM3RmdF9Fd3dtM0l6dGVzVXBkQ3kyS3h0eFhTNVViUnBzeTR1Z2ZSNk8ydjhsNGotcEs5dkRrVXBFYnZEejZyNmdmNzk2dWVyQ3VTeUo2bVBHMkYyQXd3?oc=5",
+     "source": "NAESP"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 1.0,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.45
+   },
+   "score": 53.0,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "aging population pension",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 86000,
+   "news": [
+    {
+     "title": "Brazil’s aging population pits pensions against healthcare - Pension Policy International",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanNKMkYyQnNnN290SEdhOGFSaF9vTEh1T2ZVb2hLOUR1OU9PTnZKZG9ZWWxtVnlqbi12S0dqUW9wenppM09feUJtSzFoVVJOdms1eWpYbzlSYnJVZFppZjFnTnVQVE41cXVWN3ZXNS1GUFUyam1fWG4yZ2RINWIyZFNJbW5tWFA1T0lyeWl6eDBPTUR4N2I4dW9FTnFRd1pEblZV?oc=5",
+     "source": "Pension Policy International"
+    },
+    {
+     "title": "Ageing populations are straining retirement systems worldwide - www.mercer.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmIxemd6UVZMOXdMSEZLMlUyVzk0dmhFNWM5NkRFVW9wQW5nOUxRQnpBVU9scnFiR19jclc4MDhNTV9DTk5fTnJURUhXZXJBWWpTVUlNTkVuTUFrWWw5ZmZiaTNTWHFQRDdkM0dnemVIZUl0SVJsd2lpYmQ4aUpSdXRUNE5jTTZ0MDkxVEIzeS00bVpXaEt5ci1ZOHBIcFFLd2EwWXpiMDRKamlENU15eEtxR0dMcnc?oc=5",
+     "source": "www.mercer.com"
+    },
+    {
+     "title": "How Oklahoma could improve its defined contribution pension plan - Reason Foundation",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb2xtYm5VLWNTYmhoT0RVQUVNTkd0TndCeERpLVVablFndDg1XzBZcVo5Njh0dFh5bVlHRTh1U2FUbmJZME9yUE1id2lCSFZXZU9jVV9TZXNWdFpfMENuel9pMjk4eHItQ2ltVE90X1pWYmNTYS1SWVZYeVVnUlpvT05IXzR1cWJZZnl2cTB4TkNXWnd1a1FBbmpkSQ?oc=5",
+     "source": "Reason Foundation"
+    },
+    {
+     "title": "Deep Dive: Young Chinese question pension system as workforce shrinks, population ages - South China Morning Post",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOT3BoRW9Xa0FBSnZZNFhKUElqVjBWdGh6RmQ3a2RTMlhyaTVKVnR4bXZHR2J3akN2YmwtdnZkcWF6X2tncmpNSWQ1TzBFcHhTWFQ3MkNIa1hCem9FRlV0WjhLOWtHS2N1cXdVQWFJU2NubnFKaHBZQmtiVTN5dVNkOXo0MDZkWl9STXJiNHcyVFJNbnRoenJMR1N5X3BSeVA3ZHVHS2gzbV9uT2JmTDZQVjluTUNKeUNtRnJqZEdQOUl3THBwU2U1ejJwejBSc2p6dkx2Ni1fVUtHbTJjZ1pfZEtTRmpoeEtNSGlDemF3?oc=5",
+     "source": "South China Morning Post"
+    },
+    {
+     "title": "Most European governments need to kick-start funded pension systems - Sustainable Views",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdC0yZGFhaUszbDNwU0I3Nk9aWHdnLVAxQXFacWpGZDRlbEV6cFU0ZEZfZjEzLXZROTBVRWpsR09FTGFQcjMyUXVkb3A1UjR0RDZ3LWRrQ1Z4UmZXSG5NcUh6NkpRcjJVOWdBTGdzd0I0VmdxbWRoaVgwSHNHb0ltdExwYw?oc=5",
+     "source": "Sustainable Views"
+    },
+    {
+     "title": "Baby boomers hit retirement age, and Germany's pension system is running out of workers to fund it - DW.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM19BXzJwekhoOF82ZEZRNk01UnBlTGo2eW42RU8tY1lOUzZBam1nVUpteWxnNlF4LW9USEVKVG1xczhNcDNyX3R1RnJ1clI5UW8tb0FfUUliUnBrTTZSVEVZTEZDb1lXNGpkcElkVDRrT1g3TGNpSmxtQkFnV0dseTFVLWM2a1RzS3BuTWF4OGQ3YjBHOERnVtIBmAFBVV95cUxOa3lPMzVYSTNwUUZuTkhJWkY3SUlSbm5JOF9CMFZDNjlIcjJoV0pvRllUMkk1ZzdxNVcxYnBHQndsWFRQajJVcWFLbXhRWEZtQ2lGdkJxQ3NCdS1ucURBSU82ZWFyM2s3UnBuRjB6SllseUUyelgwalFZWlh0VGpUdE5zR2hXSWxlbmVtUFFtRk9uWWZEd3g5Zw?oc=5",
+     "source": "DW.com"
+    },
+    {
+     "title": "Population aging and care system sustainability: understanding demand, supply and policy options - Pension Policy International",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRVFpS3ZJUW9SVm5ZZ2FTcnhiSFkwVFhMZjJoTHZFejZfM2tFSm5zekt3X1daOGZxRUp1MnlQTDFQWkxDZnBjYmU4MUppa3FHMnY4Mjk0MlpxT0JwZ3Nza0pyTzhSRjdOOERpTUtHeXROUDltck5ObWVpbUJybTA3LUdxY195akpreGFaMWpmM0ZhODhtNEp3NWtRMm5lZi13VFY5elhNSmFCRWJzTUpvZ3o3eF9pX1RzVDlFdXBmM2ttZ1dSakpLdFFkNThCanJnS1FJOQ?oc=5",
+     "source": "Pension Policy International"
+    },
+    {
+     "title": "People will need to retire in their 70s as UK population ages, expert warns - The Independent",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQzV5NE00VEVjc2hYLWpPTHZNd05zMUZDUTl2ZXBxb1NVZmRkYVVkcDhJZF90dFcxQ3FZamQzRjkxS3REM2R1WHA0SkhyWFptN1lGRC1EYkVSb1hRVHEyUHAyTkFoTHdiSzhGWmZTX3prQk93OWhJaVVISC1KUW9NTHhkWWtjd2c2Z2t6VUJaa2VzdVE?oc=5",
+     "source": "The Independent"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.93,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.45
+   },
+   "score": 50.6,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanNKMkYyQnNnN290SEdhOGFSaF9vTEh1T2ZVb2hLOUR1OU9PTnZKZG9ZWWxtVnlqbi12S0dqUW9wenppM09feUJtSzFoVVJOdms1eWpYbzlSYnJVZFppZjFnTnVQVE41cXVWN3ZXNS1GUFUyam1fWG4yZ2RINWIyZFNJbW5tWFA1T0lyeWl6eDBPTUR4N2I4dW9FTnFRd1pEblZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanNKMkYyQnNnN290SEdhOGFSaF9vTEh1T2ZVb2hLOUR1OU9PTnZKZG9ZWWxtVnlqbi12S0dqUW9wenppM09feUJtSzFoVVJOdms1eWpYbzlSYnJVZFppZjFnTnVQVE41cXVWN3ZXNS1GUFUyam1fWG4yZ2RINWIyZFNJbW5tWFA1T0lyeWl6eDBPTUR4N2I4dW9FTnFRd1pEblZV?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "housing affordability crisis",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 96000,
+   "news": [
+    {
+     "title": "Ranking Member Maxine Waters Demands Answers Over FHFA’s Mismanagement Amid Housing Affordability Crisis - U.S. House Committee on Financial Services Democrats (.gov)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWh1cGd2akVMb2pMaFdBaURNQTRtaHdsQVFjdWR1LWVxNERUc1JrMDlaR043MkpNcGxEOU9IQWJqUjNNWDZnMk5lSHJOalFNUmY4U2RjWWpuTnJ5SmhQLVZ6VDk1bDlwOC1qZ3NkQWczWlFVUnptSGhwUnlTVm56Y0tXQjVKa2o4NE5IWUlabXdGZw?oc=5",
+     "source": "U.S. House Committee on Financial Services Democrats (.gov)"
+    },
+    {
+     "title": "Connecticut mayors urge state action on housing crisis as affordability gap widens - fox61.com",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZXlPLXJ1T2ZMR1JGLTl5MWlFTzR6V1A0ZHd6UmVlRDJiNmVobEswMHEwOFF0SEc1cmFuM3JvR2JqLVFJRUh4Y3BtSFV5MEtUN0xUSmJSbW1sVXNqbTlmNHFuRVRYMHVxSmJCMTJUczhtY0RwRU9LUWY5YXdBR3RDTmR5aWJoNGZXelgzRC0xZ0pyb25jemZ6cVROVDJ2UkFncDNBeHJGREtpdzMxazd6b3FJVEZUZF9feWVyRzU2TEsxMkR4M3Q2R1Z5aVhMNU12dWltN1g3dHRpdUo3ZkxjU3dnTEM4ckVFUHN5RDQ5U0xfMVlsaVdLSVFLcEEwZXJyNlVFUw?oc=5",
+     "source": "fox61.com"
+    },
+    {
+     "title": "Affordability Is Not Our Only Housing Crisis - The New Atlantis",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWjMzUGxhWGVUWnMzVU5iUnJMYTVlZ2ZXczRmbzVROVZvdjlPUnNyRk1FeEpJMjZJS1FBakoxMUhsYW1DM1dvWGJ1M1VtcENhaUFRWjBrZHVIOUowVGRHLTJRQlVxMHhjUjBiR1R1czNmRVBfRW1rX0Q1c1gxZV95dlg3WmNsVUJPa0NXVzY3UmtkUQ?oc=5",
+     "source": "The New Atlantis"
+    },
+    {
+     "title": "Jeff Bezos Has a Solution to America's Housing Crisis. Can Corporate America Help Deliver It? - Realtor.com",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41dXYtVGwwSmEzTzR4SG54LUhFOFZkLS16VFlBMlV5QnFMeE82RWpIRmlYUnZuX3NvanpaTS00Sk5oM2hCd041QTBSeHR1aE9fUVdOX0wzbnFhMjlJNmZ5TmdyWk8wRzB3MWJCajNzTUExTm5sbWN5enl0NA?oc=5",
+     "source": "Realtor.com"
+    },
+    {
+     "title": "More affordable homes mean house prices must come down. This is a hard truth | Patrick Commins - The Guardian",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFRRVFFGQkp0NVJMTUhYYlhyYVJfZDFkNmxON0YwYkt0a01kRFR1amRwTV9idWJJWUZyN3JTUUE3Tml1TkM3bDNTc0pBMmZrYWRKWmNfeGRYWURjcFlpNEJqR0gwenFHUlp3eXNkT2oyNXJNdVRQQ1hhYTdGeDBnbDZTR0xyU1BMOENCeFdkcnN1X25NOEQxYUF2Y0pLN0taNGd5MlBjMVctME9Bbl9McFdNb3RLYVI1UWtFZkZ3bnlaYkZyYlhJNEd3?oc=5",
+     "source": "The Guardian"
+    },
+    {
+     "title": "13 CT mayors call for action on housing crisis after state releases 10-year plan. ‘Residents can’t wait 10 years’ - Hartford Courant",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZG51dVRzbVlZMXVZNF9DV3RGUU9YU1Y2akFxU0hnQUIzVzVteGNmR1ZubU80RlRLcWplNWc2OHUwRUptRmU3TVd3cDcxOHlOX1VLSjA3QmZ5ck95MHNJRFladW5WMHZvcnh3c1NRWkFLMHc4dEQ2ZVJaWl9IQmQ1eTBtVXI2UmxUUVRSVEt4LVQ5MTZpZVB5WDhtcHl0RHM5MzJZUnI3NzZ5UHJZVndnSVJaRUp5a2FMWXRBTlV0SGRNcWFCdmZEZm1KdVdVQ1VWTW5WQ1A5TkJadmdLWnc?oc=5",
+     "source": "Hartford Courant"
+    },
+    {
+     "title": "Developer hopes 2 new projects will help tackle housing crisis in Monmouth - WGME",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWDBubzZMTnJfWE5XYjFTcV8zbkQ2UnhuZGJDYlhhYUhCZTY3X0NhV3c0aGRjcU9vTE5KOGZkTW9tNlFqalBsRENVRmxEc2YyeVFDaGpqM3hScUNDX3F5S3N0LU1KN0hCbU53MGwyRXZwaXd5TjBqbGlReU1EbDFtV1o3STUwQ1B5WWFDT0cwSnQxUklocURWbWd4NmlUeTZPOE0zX1c2a3VpWDVIVDB6cThzOWNmVFZDZzhocDNmY1o?oc=5",
+     "source": "WGME"
+    },
+    {
+     "title": "AOC revives $30B affordable housing bill as Congress eyes nationwide crisis - Gothamist",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdEUtOTRJMllwZFFVSXZTeFlzaEg2d2FyQzlrQ0ZNcWN3UFlJOEFxcTlTek1WY0ZnUGpJcXpXYzVBSkRkZE1lN0dSVmJuQmV1enRZVHV6OTh1VDVVdDFmS3kyeTM1ekpzRWlYUXZianp0cFhKU2EtMFhPQkZJcndsUGI1Y2tkby1sbVppRWtVbXNqXzFiM19wUFpHVXFCS0NtYndv?oc=5",
+     "source": "Gothamist"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.94,
+    "breadth": 0.0,
+    "niche_fit": 0.4,
+    "source_quality": 0.45
+   },
+   "score": 49.4,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWh1cGd2akVMb2pMaFdBaURNQTRtaHdsQVFjdWR1LWVxNERUc1JrMDlaR043MkpNcGxEOU9IQWJqUjNNWDZnMk5lSHJOalFNUmY4U2RjWWpuTnJ5SmhQLVZ6VDk1bDlwOC1qZ3NkQWczWlFVUnptSGhwUnlTVm56Y0tXQjVKa2o4NE5IWUlabXdGZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWh1cGd2akVMb2pMaFdBaURNQTRtaHdsQVFjdWR1LWVxNERUc1JrMDlaR043MkpNcGxEOU9IQWJqUjNNWDZnMk5lSHJOalFNUmY4U2RjWWpuTnJ5SmhQLVZ6VDk1bDlwOC1qZ3NkQWczWlFVUnptSGhwUnlTVm56Y0tXQjVKa2o4NE5IWUlabXdGZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "birth rate decline",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 70000,
+   "news": [
+    {
+     "title": "Why Is Japan’s Population Decreasing? | Causes, Effects, Density, Birth Rate, Decline, Pyramid, & Facts - Britannica",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRU9Qc0lxdzJ4aXcyWWhPV1JaWWtGR1gtU0hOdnBtVnpoV25NcDRGcDl3QXR5OWxYTlZVendJdTQ3dGZvZDZ5ZElMZGU4Umhfb05xOWFSdEh3d21NdlFrdFh5ZDRvamFjS2tjdXB2T2kySDNFcUtv?oc=5",
+     "source": "Britannica"
+    },
+    {
+     "title": "Birth rate crisis guts King County school enrollment as campus closures loom - KUOW",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONlpWV0lpdVFtOEhZNGlFYVhfZGdHUnlnVjlpWDdLNVgwMkNfTlo3VDhLbUQzTDFWUkYyYkRaTGZOMk5UaWN3QVhVWk1fcWZZMmRNeW5hSXNlU3pIQ0ZrNm9EUVA0MDJWWGRWeXVQUXJETmhZU2N3X2F3bDRvei1ZbDllRVhvSGxYbFhxSXV2RUJubmM5MHN6Z2tUMkRlWC13WTdOT2p3d3pOSXNkMTlMMWNQd2M5S0lSSEE?oc=5",
+     "source": "KUOW"
+    },
+    {
+     "title": "Humanity Is No Longer Replacing Itself, and No Market Will Fix It - ProMarket",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGtCZXROdnhSUy00Mzg2RmdJRW5hYVZMQjFyWnZTbFo0cHQ2ak00T3FlX2puSktyUmF1bXhNT3BCRjFDYmw0X19Kc1JrblBXWURkbUNOMHMtUFBQUGttYUUzZzQya2Zpczdlc3ZwNUFBNy1FZDVSVDk3MUxQRUxHTmY4OHc1aXVldlFZbHdOcTRVTXFPRUFuMjVKM04zUVdFUkIxUQ?oc=5",
+     "source": "ProMarket"
+    },
+    {
+     "title": "After years on the decline, Alaska births increased in 2025, report says - Alaska Beacon",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMjJLcFpseDBodGxoWlpkakNDalpUY0JvWF8wZ3dFRmtFZ0NGNlc0dl90ODNzR2NqR0lSZHpsTE9wam41SW1qN0dHQV9DLTJkOWhRbU5ucHBhLXVHVEFuVzN1VE1ZcU4zbXNCeHdUWE9sc3M1UVZ5YUo5elg5OVlqeFdEUTRSVzZULWowRkJxVVkxTlQ3ZEhER25jZWdtbEFKSGZ2Yzl5aFBNbmc?oc=5",
+     "source": "Alaska Beacon"
+    },
+    {
+     "title": "Why South Korea’s Rising Birth Rate May Not Last - Korea Economic Institute of America -",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT291NDdSQlpFZ0p6aUswaG5UVlNvc0M1bUlMeWtwT1g1MUh2RTdGTHZpQnVfYVRXOWt1ekE1amZ5NEhRSHM2YTUzMlJLQ0ZWZXNkZ3lKakVLbC1sYndyUTlta1ZzRmlWQS11SHdnbkN6WGJ1MnNCcFVxay1UQU0?oc=5",
+     "source": "Korea Economic Institute of America -"
+    },
+    {
+     "title": "Declining U.S. birth rate closing schools - Washington Times",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTNSU3ItZkRUWWJVY2YzOFktMlM3VldQWFFLSFNZTzRlbjQ2QnBxTW5zUVdDcF9fcDJaUWpKcGlGZ0s5ZFYwWERHaWlCZFp1cUxRaVVvY01WUlNILTBLbzNQRVhZaHdNX256dDdnbEZ4Vlo4MDVzZjdYdkhMNVJwTG1odDQycmpmNnVCY1ZqU2VZWEk?oc=5",
+     "source": "Washington Times"
+    },
+    {
+     "title": "The U.S. faces likely population loss for first time in nation’s history - NPR",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVNCS19MdFlCMy1WZHhzb09KaWFEcnVFczExY1RQV1JCTzhmRmxSdTdrR0h3dnVTVUdlMkNWSEp1YWgyOU9menkyN0hwS0gwQzRhVjM3ZGhOc3ItOTI3d0FveTJHckNFVXg2V05XTHd0ZV83bjBqTV8tZm5kclU3OUYwdDcwbHVNM0RmanFfQ3pwX1BDYUlZUmREUngtcHM2Qk5fTmVfSkhRUkgtakE?oc=5",
+     "source": "NPR"
+    },
+    {
+     "title": "How Much of America’s Fertility Decline Is Due to Declining Religiosity? - Institute for Family Studies",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUmVyNGtiVHZHZ1ZhSlZKYW51bUVVVXVPVnNjZGFfQzFieGFwTFY3Zm1IVVRMVWZjM01ONHhteWpoT05Sajg3UnRSdDdzUUxldThleHZ6dk9EVDhZUlgyQmtSV1hoS2E0MXBMV2t2UTRmVkt2MVE1ZWVsOE9Jb3FHVGtMMkVZU0g5M0VyQXZ1em1qM1lxb1VYQzVqeWNTdw?oc=5",
+     "source": "Institute for Family Studies"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.91,
+    "breadth": 0.0,
+    "niche_fit": 0.4,
+    "source_quality": 0.45
+   },
+   "score": 48.5,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRU9Qc0lxdzJ4aXcyWWhPV1JaWWtGR1gtU0hOdnBtVnpoV25NcDRGcDl3QXR5OWxYTlZVendJdTQ3dGZvZDZ5ZElMZGU4Umhfb05xOWFSdEh3d21NdlFrdFh5ZDRvamFjS2tjdXB2T2kySDNFcUtv?oc=5&hl=en-US&gl=US&ceid=US:en",
+     "domain": "news.google.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 56,
+     "quality": 0.45,
+     "title": "Google News"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRU9Qc0lxdzJ4aXcyWWhPV1JaWWtGR1gtU0hOdnBtVnpoV25NcDRGcDl3QXR5OWxYTlZVendJdTQ3dGZvZDZ5ZElMZGU4Umhfb05xOWFSdEh3d21NdlFrdFh5ZDRvamFjS2tjdXB2T2kySDNFcUtv?oc=5&hl=en-US&gl=US&ceid=US:en",
+    "domain": "news.google.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 0,
+    "age_days": null,
+    "outbound_links": 56,
+    "quality": 0.45,
+    "title": "Google News"
+   }
+  },
+  {
+   "topic": "sergey brin",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Google cofounder Sergey Brin said he was 'spiraling' before returning to work on Gemini—and staying retired 'would've been a big mistake'",
+     "url": "https://fortune.com/article/sergey-brin-google-cofounder-retirement-big-mistake-return-to-work-gemini-ai-race-openai-chatgpt/",
+     "source": "Fortune"
+    },
+    {
+     "title": "Is Sergey Brin back at Google? Yes, the co-founder works on Gemini AI, but without a title",
+     "url": "https://www.nacionale.com/en/articles/is-sergey-brin-back-at-google-ai-return-gemini-role-no-title",
+     "source": "Nacionale"
+    },
+    {
+     "title": "Sergey Brin Says Staying Retired Would Have Been a ‘Big Mistake’",
+     "url": "https://www.tokenpost.com/news/people/69885",
+     "source": "TOKENPOST"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.9,
+    "source_quality": 0.68
+   },
+   "score": 47.0,
+   "sources_checked": [
+    {
+     "url": "https://fortune.com/article/sergey-brin-google-cofounder-retirement-big-mistake-return-to-work-gemini-ai-race-openai-chatgpt/",
+     "domain": "fortune.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 559,
+     "age_days": 0,
+     "outbound_links": 28,
+     "quality": 0.68,
+     "title": "Google's Sergey Brin avoided the 'big mistake' of retirement to help the tech giant win the AI race | Fortune"
+    },
+    {
+     "url": "https://www.nacionale.com/en/articles/is-sergey-brin-back-at-google-ai-return-gemini-role-no-title",
+     "domain": "nacionale.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 448,
+     "age_days": 0,
+     "outbound_links": 14,
+     "quality": 0.63,
+     "title": "Sergey Brin works on Gemini again, with no executive title"
+    },
+    {
+     "url": "https://www.tokenpost.com/news/people/69885",
+     "domain": "tokenpost.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 271,
+     "age_days": 0,
+     "outbound_links": 6,
+     "quality": 0.5,
+     "title": "Sergey Brin Says Staying Retired Would Have Been a ‘Big Mistake’ | TokenPost"
+    }
+   ],
+   "best_source": {
+    "url": "https://fortune.com/article/sergey-brin-google-cofounder-retirement-big-mistake-return-to-work-gemini-ai-race-openai-chatgpt/",
+    "domain": "fortune.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 559,
+    "age_days": 0,
+    "outbound_links": 28,
+    "quality": 0.68,
+    "title": "Google's Sergey Brin avoided the 'big mistake' of retirement to help the tech giant win the AI race | Fortune"
+   }
+  },
+  {
+   "topic": "jo bachay hain sang samait lo",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Echoes: 5 Reasons Jo Bachay Hain Sang Samait Lo Has Our Attention",
+     "url": "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
+     "source": "IMDb"
+    },
+    {
+     "title": "SPOTLIGHT : TAKING PAKISTAN TO THE WORLD",
+     "url": "https://www.dawn.com/news/2049031",
+     "source": "Dawn"
+    },
+    {
+     "title": "Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films",
+     "url": "https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945",
+     "source": "NDTV"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.7
+   },
+   "score": 35.7,
+   "sources_checked": [
+    {
+     "url": "https://www.imdb.com/news/ni66136597/?ref_=int_nwr_1",
+     "domain": "imdb.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.dawn.com/news/2049031",
+     "domain": "dawn.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1916,
+     "age_days": 0,
+     "outbound_links": 31,
+     "quality": 0.7,
+     "title": "SPOTLIGHT : TAKING PAKISTAN TO THE WORLD - Newspaper - DAWN.COM"
+    },
+    {
+     "url": "https://www.ndtv.com/entertainment/jo-bache-hain-sang-samait-lo-internet-compares-fawad-khan-mahira-khans-pakistani-series-to-karan-johars-2000s-films-12420945",
+     "domain": "ndtv.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1004,
+     "age_days": 1,
+     "outbound_links": 73,
+     "quality": 0.69,
+     "title": "Jo Bache Hain Sang Samait Lo: Internet Compares Fawad Khan-Mahira Khan's Pakistani Series To Karan Johar's 2000s Films"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.dawn.com/news/2049031",
+    "domain": "dawn.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1916,
+    "age_days": 0,
+    "outbound_links": 31,
+    "quality": 0.7,
+    "title": "SPOTLIGHT : TAKING PAKISTAN TO THE WORLD - Newspaper - DAWN.COM"
+   }
+  },
+  {
+   "topic": "chrissie swan walking recovery milestone",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "‘People can be rotten’: Chrissie Swan fires back at body-shaming trolls",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/people-can-be-rotten-chrissie-swan-fires-back-at-trolls-over-body-shaming-comments-after-her-hospitalisation/news-story/5b2c92006b1a0a9ebf775d63845d057b",
+     "source": "News24"
+    },
+    {
+     "title": "\"I am not over it yet\": Chrissie Swan shares candid health update following medical emergency",
+     "url": "https://www.newidea.com.au/celebrity/chrissie-swan-health-update/",
+     "source": "New Idea"
+    },
+    {
+     "title": "Chrissie Swan has been unwell. Strangers decided it was ‘Ozempic face’",
+     "url": "https://womensagenda.com.au/latest/chrissie-swan-has-been-very-sick-why-did-she-have-to-remind-us-before-wed-leave-her-body-alone/",
+     "source": "Women's Agenda"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.67
+   },
+   "score": 35.4,
+   "sources_checked": [
+    {
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/people-can-be-rotten-chrissie-swan-fires-back-at-trolls-over-body-shaming-comments-after-her-hospitalisation/news-story/5b2c92006b1a0a9ebf775d63845d057b?nk=fef5e7f335d78eb73d3bdff015d09cb2-1796607044",
+     "domain": "news24.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 349,
+     "age_days": 3,
+     "outbound_links": 61,
+     "quality": 0.56,
+     "title": "'People can be rotten': Chrissie Swan fires back at trolls over body-shaming comments after her hospitalisation | News24"
+    },
+    {
+     "url": "https://www.newidea.com.au/celebrity/chrissie-swan-health-update/",
+     "domain": "newidea.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 537,
+     "age_days": 3,
+     "outbound_links": 94,
+     "quality": 0.64,
+     "title": "Chrissie Swan's candid health update after medical emergency"
+    },
+    {
+     "url": "https://womensagenda.com.au/latest/chrissie-swan-has-been-very-sick-why-did-she-have-to-remind-us-before-wed-leave-her-body-alone/",
+     "domain": "womensagenda.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 942,
+     "age_days": 3,
+     "outbound_links": 43,
+     "quality": 0.67,
+     "title": "Chrissie Swan has been very sick. Why did she have to remind us before we'd leave her body alone"
+    }
+   ],
+   "best_source": {
+    "url": "https://womensagenda.com.au/latest/chrissie-swan-has-been-very-sick-why-did-she-have-to-remind-us-before-wed-leave-her-body-alone/",
+    "domain": "womensagenda.com.au",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 942,
+    "age_days": 3,
+    "outbound_links": 43,
+    "quality": 0.67,
+    "title": "Chrissie Swan has been very sick. Why did she have to remind us before we'd leave her body alone"
+   }
+  },
+  {
+   "topic": "ima celebrity",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 20000,
+   "news": [
+    {
+     "title": "Coleen Rooney flaunts hourglass figure in bikini as she jets off to support Wayne",
+     "url": "https://www.dailystar.co.uk/showbiz/coleen-rooney-flaunts-hourglass-figure-37950101",
+     "source": "Daily Star"
+    },
+    {
+     "title": "Wayne Rooney's family heartbreak and Coleen's first message after jungle exit",
+     "url": "https://www.express.co.uk/sport/football/2271918/wayne-rooney-im-a-celebrity-coleen",
+     "source": "Daily Express"
+    },
+    {
+     "title": "Wayne Rooney overcome with emotion as he reunites with Colleen in the jungle",
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/wayne-rooney-overcome-emotion-reunites-123435399.html",
+     "source": "Yahoo"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.81,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 35.4,
+   "sources_checked": [
+    {
+     "url": "https://www.dailystar.co.uk/showbiz/coleen-rooney-flaunts-hourglass-figure-37950101",
+     "domain": "dailystar.co.uk",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 669,
+     "age_days": 0,
+     "outbound_links": 44,
+     "quality": 0.7,
+     "title": "Coleen Rooney flaunts hourglass figure in bikini as she jets off to support Wayne - Daily Star"
+    },
+    {
+     "url": "https://www.express.co.uk/sport/football/2271918/wayne-rooney-im-a-celebrity-coleen",
+     "domain": "express.co.uk",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 636,
+     "age_days": 0,
+     "outbound_links": 62,
+     "quality": 0.7,
+     "title": "Wayne Rooney's heartbreak and Coleen's first message after jungle exit | Football | Sport | Express.co.uk"
+    },
+    {
+     "url": "https://www.yahoo.com/entertainment/celebrity/articles/wayne-rooney-overcome-emotion-reunites-123435399.html",
+     "domain": "yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 445,
+     "age_days": 0,
+     "outbound_links": 30,
+     "quality": 0.64,
+     "title": "Wayne Rooney overcome with emotion as he reunites with Colleen in the jungle"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.dailystar.co.uk/showbiz/coleen-rooney-flaunts-hourglass-figure-37950101",
+    "domain": "dailystar.co.uk",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 669,
+    "age_days": 0,
+    "outbound_links": 44,
+    "quality": 0.7,
+    "title": "Coleen Rooney flaunts hourglass figure in bikini as she jets off to support Wayne - Daily Star"
+   }
+  },
+  {
+   "topic": "rba interest rate decision 2026",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Will the rate of inflation ever again lead with a two?",
+     "url": "https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Experts reveal grim reality of rates and 2027 outlook",
+     "url": "https://www.realestate.com.au/news/experts-reveal-grim-reality-of-rates-and-2027-outlook/",
+     "source": "Real Estate"
+    },
+    {
+     "title": "Aussies warned of 'fundamental problem' after borrowers cop $6,500 hit in 2026",
+     "url": "https://au.finance.yahoo.com/news/aussie-households-warned-of-fundamental-problem-as-borrowers-await-final-rba-decision-of-2026-050000813.html",
+     "source": "Yahoo Finance Australia"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.62,
+    "breadth": 0.0,
+    "niche_fit": 0.2,
+    "source_quality": 0.7
+   },
+   "score": 34.8,
+   "sources_checked": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932",
+     "domain": "abc.net.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1361,
+     "age_days": 0,
+     "outbound_links": 41,
+     "quality": 0.7,
+     "title": "Punters wonder if Reserve Bank will ever get inflation back below 3 per cent - ABC News"
+    },
+    {
+     "url": "https://www.realestate.com.au/news/experts-reveal-grim-reality-of-rates-and-2027-outlook/",
+     "domain": "realestate.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 872,
+     "age_days": 0,
+     "outbound_links": 55,
+     "quality": 0.7,
+     "title": "Experts reveal grim reality of rates and 2027 outlook - realestate.com.au"
+    },
+    {
+     "url": "https://au.finance.yahoo.com/news/aussie-households-warned-of-fundamental-problem-as-borrowers-await-final-rba-decision-of-2026-050000813.html",
+     "domain": "au.finance.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 636,
+     "age_days": 0,
+     "outbound_links": 270,
+     "quality": 0.7,
+     "title": "Aussie households warned of 'fundamental problem' as borrowers await final RBA decision of 2026"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.abc.net.au/news/2026-12-07/will-inflation-rate-ever-again-lead-with-two/107463932",
+    "domain": "abc.net.au",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1361,
+    "age_days": 0,
+    "outbound_links": 41,
+    "quality": 0.7,
+    "title": "Punters wonder if Reserve Bank will ever get inflation back below 3 per cent - ABC News"
+   }
+  },
+  {
+   "topic": "ion",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Crosslinking Ions and Simulated Saliva Shape In Vitro Alendronate Film Release",
+     "url": "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
+     "source": "Bioengineer.org"
+    },
+    {
+     "title": "Nature Nanotechnology Study Develops Dual-Cation Solvation Electrolytes for Low-Temperature Batteries",
+     "url": "https://casrai.org/news/nature-nanotechnology-dual-cation-solvation-electrolyte-low-temperature-lithium-ion-batteries-2026",
+     "source": "CASRAI"
+    },
+    {
+     "title": "New electrolyte for lithium-ion batteries in extreme cold",
+     "url": "https://karlobag.eu/en/technology/new-electrolyte-keeps-lithium-ion-batteries-stable-in-extreme-cold-down-to-minus-72bny/",
+     "source": "KarloBag.eu"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.7
+   },
+   "score": 33.7,
+   "sources_checked": [
+    {
+     "url": "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
+     "domain": "bioengineer.org",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1659,
+     "age_days": 0,
+     "outbound_links": 48,
+     "quality": 0.7,
+     "title": "Crosslinking Ions and Simulated Saliva Shape In Vitro Alendronate Film"
+    },
+    {
+     "url": "https://casrai.org/news/nature-nanotechnology-dual-cation-solvation-electrolyte-low-temperature-lithium-ion-batteries-2026",
+     "domain": "casrai.org",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1575,
+     "age_days": null,
+     "outbound_links": 63,
+     "quality": 0.7,
+     "title": "Dual-Cation Electrolytes for Subzero Batteries — CASRAI"
+    },
+    {
+     "url": "https://karlobag.eu/en/technology/new-electrolyte-keeps-lithium-ion-batteries-stable-in-extreme-cold-down-to-minus-72bny/",
+     "domain": "karlobag.eu",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1282,
+     "age_days": 2,
+     "outbound_links": 16,
+     "quality": 0.68,
+     "title": "New electrolyte for lithium-ion batteries in extreme cold"
+    }
+   ],
+   "best_source": {
+    "url": "https://bioengineer.org/crosslinking-ions-and-simulated-saliva-shape-in-vitro-alendronate-film-release/",
+    "domain": "bioengineer.org",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1659,
+    "age_days": 0,
+    "outbound_links": 48,
+    "quality": 0.7,
+    "title": "Crosslinking Ions and Simulated Saliva Shape In Vitro Alendronate Film"
+   }
+  },
+  {
+   "topic": "chris bowen",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Labor’s extortionate renewables crusade cleans up at News24.com.au’s energy Oscars",
+     "url": "https://www.news24.com.au/opinion/labors-extortionate-renewables-experiment-cleans-up-at-news24comaus-energy-oscars-for-2026/news-story/856e13bd98b271d87459bd70c6e89d7b",
+     "source": "News24"
+    },
+    {
+     "title": "‘Not remotely plausible’: Labor government’s 2030 energy target blasted",
+     "url": "https://www.weeklytimesnow.com.au/news/national/not-remotely-plausible-labor-governments-2030-energy-target-blasted/video/7590bacfe7ffe6e438e1bea98ad20483",
+     "source": "The Weekly Times"
+    },
+    {
+     "title": "‘Too much political thought’: South Korea dismisses $150m COP31 summit breakdown",
+     "url": "https://www.theaustralian.com.au/nation/too-much-political-thought-south-korea-dismisses-150m-cop31-summit-breakdown/news-story/b940287cb3071427861e4e719ffd555e",
+     "source": "The Australian"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.7
+   },
+   "score": 33.7,
+   "sources_checked": [
+    {
+     "url": "https://www.news24.com.au/opinion/labors-extortionate-renewables-experiment-cleans-up-at-news24comaus-energy-oscars-for-2026/news-story/856e13bd98b271d87459bd70c6e89d7b?nk=1a856a75571fb597f20250c53e5c65ef-1796607050",
+     "domain": "news24.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1304,
+     "age_days": 0,
+     "outbound_links": 63,
+     "quality": 0.7,
+     "title": "Labor’s extortionate renewables experiment cleans up at News24.com.au’s energy Oscars for 2026 | News24"
+    },
+    {
+     "url": "https://www.weeklytimesnow.com.au/news/national/not-remotely-plausible-labor-governments-2030-energy-target-blasted/video/7590bacfe7ffe6e438e1bea98ad20483?nk=8bf9eac6475344213d022f38d048a5fa-1796607052",
+     "domain": "weeklytimesnow.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 2,
+     "age_days": 3,
+     "outbound_links": 60,
+     "quality": 0.42,
+     "title": "‘Not remotely plausible’: Labor government’s 2030 energy target blasted | The Weekly Times"
+    },
+    {
+     "url": "https://www.theaustralian.com.au/subscribe/news/1/?sourceCode=TAWEB_WRE170_a_GGL&dest=https%3A%2F%2Fwww.theaustralian.com.au%2Fnation%2Ftoo-much-political-thought-south-korea-dismisses-150m-cop31-summit-breakdown%2Fnews-story%2Fb940287cb3071427861e4e719ffd555e&memtype=anonymous&mode=premium&v21=GROUPA-Segment-1-NOSCORE&nk=35ec105bb4746241354edbdc82b2b3d6-1796607057",
+     "domain": "theaustralian.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 189,
+     "age_days": null,
+     "outbound_links": 8,
+     "quality": 0.48,
+     "title": "Subscribe to The Australian | Newspaper home delivery, website, iPad, iPhone & Android apps"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.news24.com.au/opinion/labors-extortionate-renewables-experiment-cleans-up-at-news24comaus-energy-oscars-for-2026/news-story/856e13bd98b271d87459bd70c6e89d7b?nk=1a856a75571fb597f20250c53e5c65ef-1796607050",
+    "domain": "news24.com.au",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1304,
+    "age_days": 0,
+    "outbound_links": 63,
+    "quality": 0.7,
+    "title": "Labor’s extortionate renewables experiment cleans up at News24.com.au’s energy Oscars for 2026 | News24"
+   }
+  },
+  {
+   "topic": "tim sweeney",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Epic CEO Tim Sweeney calls Google's Gemini 4 Neon 'wildly intelligent,' calling himself the bottleneck",
+     "url": "https://www.notebookcheck.net/Epic-CEO-Tim-Sweeney-calls-Google-s-Gemini-4-Neon-wildly-intelligent-calling-himself-the-bottleneck.1469432.0.html",
+     "source": "Notebookcheck"
+    },
+    {
+     "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up",
+     "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
+     "source": "Wccftech"
+    },
+    {
+     "title": "Epic CEO Praises Google Gemini 4 Neon for Mathematical Reasoning",
+     "url": "https://suaragarut.id/en/epic-ceo-praises-gemini-neon",
+     "source": "SuaraGarut.ID"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.61
+   },
+   "score": 32.8,
+   "sources_checked": [
+    {
+     "url": "https://www.notebookcheck.net/Epic-CEO-Tim-Sweeney-calls-Google-s-Gemini-4-Neon-wildly-intelligent-calling-himself-the-bottleneck.1469432.0.html",
+     "domain": "notebookcheck.net",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 404,
+     "age_days": 1,
+     "outbound_links": 52,
+     "quality": 0.61,
+     "title": "Epic CEO Tim Sweeney calls Google's Gemini 4 Neon 'wildly intelligent,' calling himself the bottleneck - Notebookcheck News"
+    },
+    {
+     "url": "https://wccftech.com/tim-sweeney-calls-gemini-neon-wildly-intelligent-advanced-math/",
+     "domain": "wccftech.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 408,
+     "age_days": 1,
+     "outbound_links": 22,
+     "quality": 0.61,
+     "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpace"
+    },
+    {
+     "url": "https://suaragarut.id/en/epic-ceo-praises-gemini-neon",
+     "domain": "suaragarut.id",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 471,
+     "age_days": 1,
+     "outbound_links": 3,
+     "quality": 0.56,
+     "title": "Epic CEO Praises Google Gemini 4 Neon for Mathematical Reasoning"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.notebookcheck.net/Epic-CEO-Tim-Sweeney-calls-Google-s-Gemini-4-Neon-wildly-intelligent-calling-himself-the-bottleneck.1469432.0.html",
+    "domain": "notebookcheck.net",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 404,
+    "age_days": 1,
+    "outbound_links": 52,
+    "quality": 0.61,
+    "title": "Epic CEO Tim Sweeney calls Google's Gemini 4 Neon 'wildly intelligent,' calling himself the bottleneck - Notebookcheck News"
+   }
+  },
+  {
+   "topic": "kings vs nuggets",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Kings vs. Nuggets (Dec 6, 2026) Pregame",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401937102",
+     "source": "ESPN"
+    },
+    {
+     "title": "Preview: Denver Nuggets come home to take on hapless Sacramento Kings",
+     "url": "https://www.denverstiffs.com/preview-denver-nuggets-come-home-to-take-on-hapless-sacramento-kings/",
+     "source": "Denver Stiffs"
+    },
+    {
+     "title": "Sacramento Kings vs Denver Nuggets Prediction, Picks & Odds | NBA Sunday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-denver-nuggets-prediction-odds-6831981/",
+     "source": "Sportsgambler"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.7,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 31.4,
+   "sources_checked": [
+    {
+     "url": "https://www.espn.com/nba/preview/_/gameId/401937102",
+     "domain": "espn.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.denverstiffs.com/preview-denver-nuggets-come-home-to-take-on-hapless-sacramento-kings/",
+     "domain": "denverstiffs.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 165,
+     "age_days": 0,
+     "outbound_links": 45,
+     "quality": 0.52,
+     "title": "Preview: Denver Nuggets come home to take on hapless Sacramento Kings - Denver Stiffs"
+    },
+    {
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-denver-nuggets-prediction-odds-6831981/",
+     "domain": "sportsgambler.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1328,
+     "age_days": 0,
+     "outbound_links": 18,
+     "quality": 0.7,
+     "title": "Sacramento Kings vs Denver Nuggets Prediction, Picks & Odds | NBA Sunday"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.sportsgambler.com/betting-tips/basketball/sacramento-kings-vs-denver-nuggets-prediction-odds-6831981/",
+    "domain": "sportsgambler.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1328,
+    "age_days": 0,
+    "outbound_links": 18,
+    "quality": 0.7,
+    "title": "Sacramento Kings vs Denver Nuggets Prediction, Picks & Odds | NBA Sunday"
+   }
+  },
+  {
+   "topic": "flash flood warning",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "First Alert Weather Day: Damaging winds, isolated tornadoes possible in Middle Tennessee Sunday",
+     "url": "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/",
+     "source": "WSMV"
+    },
+    {
+     "title": "Strong to severe storms likely on Sunday",
+     "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-5-2026/",
+     "source": "WKRN News 2"
+    },
+    {
+     "title": "Sunday is a First Alert Weather Day",
+     "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/",
+     "source": "Action News 5"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.7,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.69
+   },
+   "score": 31.3,
+   "sources_checked": [
+    {
+     "url": "https://www.wsmv.com/2026/12/05/first-alert-weather-day-damaging-winds-isolated-tornadoes-possible-middle-tn-sunday/",
+     "domain": "wsmv.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 209,
+     "age_days": 2,
+     "outbound_links": 17,
+     "quality": 0.52,
+     "title": "Damaging winds, isolated tornadoes possible in Middle Tennessee Sunday"
+    },
+    {
+     "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-5-2026/",
+     "domain": "wkrn.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 694,
+     "age_days": 1,
+     "outbound_links": 51,
+     "quality": 0.69,
+     "title": "Strong to severe storms likely on Sunday"
+    },
+    {
+     "url": "https://www.actionnews5.com/2026/12/04/first-alert-rain-exits-friday-severe-threat-returns-sunday/",
+     "domain": "actionnews5.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 110,
+     "age_days": 2,
+     "outbound_links": 22,
+     "quality": 0.47,
+     "title": "Sunday is a First Alert Weather Day"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.wkrn.com/weather-headlines/tn-forecast/december-5-2026/",
+    "domain": "wkrn.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 694,
+    "age_days": 1,
+    "outbound_links": 51,
+    "quality": 0.69,
+    "title": "Strong to severe storms likely on Sunday"
+   }
+  },
+  {
+   "topic": "singapore",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Interior minister nominee under fire for calling Singaporeans ‘filthiest people’ in interview",
+     "url": "https://www.koreajoongangdaily.com/korea/interior-minister-nominee-under-fire-for-calling-singaporeans-filthiest-people-in-interview/13006866",
+     "source": "Korea JoongAng Daily"
+    },
+    {
+     "title": "Singaporeans slam minister nominee over racist remarks",
+     "url": "https://www.koreatimes.co.kr/southkorea/politics/20261206/singaporeans-slam-minister-nominee-over-racist-remarks",
+     "source": "The Korea Times"
+    },
+    {
+     "title": "Dirtiest races: South Korea minister pick apologises for remarks on Indians, Chinese",
+     "url": "https://www.indiatoday.in/world/story/han-jun-ho-racist-remarks-south-korea-interior-minister-nomination-3055074-2026-12-06",
+     "source": "India Today"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.2
+   },
+   "score": 26.8
+  },
+  {
+   "topic": "buffalo bills standings",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Notable injuries, news from Sunday's Week 13 games: Lions' Penei Sewell believed to have MCL sprain",
+     "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+     "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
+     "source": "ESPN"
+    },
+    {
+     "title": "NFL injury tracker Week 13: Latest news, fantasy implications as Cam Skattebo ruled out; Malik Nabers (heel), Brock Purdy (ankle) questionable; Justin Herbert (concussion) clears protocol",
+     "url": "https://sports.yahoo.com/fantasy/article/nfl-injury-tracker-week-13-latest-news-fantasy-implications-as-cam-skattebo-ruled-out-malik-nabers-heel-brock-purdy-ankle-questionable-justin-herbert-concussion-clears-protocol-174242783.html",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.62,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 24.8
+  },
+  {
+   "topic": "australia social media age limit debate",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Meta says Australia social media ban hit 1.5 million teen accounts in first year",
+     "url": "https://www.reuters.com/legal/litigation/meta-says-australia-social-media-ban-hit-15-million-teen-accounts-first-year-2026-12-06/",
+     "source": "Reuters"
+    },
+    {
+     "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says",
+     "source": "The Guardian"
+    },
+    {
+     "title": "1.5m underage Meta accounts removed under ban, but government says more to do",
+     "url": "https://www.abc.net.au/news/2026-12-06/meta-removes-750-000-more-under-16s-accounts/107467630",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.2
+   },
+   "score": 24.2
+  },
+  {
+   "topic": "michael porter jr",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "\"I hit your girl\" – Michael Porter Jr. on why he refuses to date women who have been involved with other NBA players",
+     "url": "https://www.basketballnetwork.net/off-the-court/michael-porter-jr-on-why-he-refuses-to-date-women-who-have-been-involved-with-other-nba-players",
+     "source": "Basketball Network"
+    },
+    {
+     "title": "Brooklyn Nets Shouldn't Rush Into Michael Porter Jr. Decision",
+     "url": "https://www.si.com/nba/nets/onsi/brooklyn-nets-shouldn-t-rush-into-michael-porter-jr-decision",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "3-Team Trade Idea To Send NBA's Top Target To Spurs",
+     "url": "https://bleacherreport.com/articles/25538950-3-team-trade-idea-send-nbas-top-target-spurs",
+     "source": "Bleacher Report"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 22.8
+  },
+  {
+   "topic": "ziaire williams",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "JJ Redick Details Offseason Workout & Meeting With Ziaire Williams That Led To Lakers Signing",
+     "url": "https://lakersnation.com/jj-redick-details-offseason-workout-meeting-with-ziaire-williams-that-led-to-lakers-signing/",
+     "source": "Lakers Nation"
+    },
+    {
+     "title": "Lakers Notes: Williams, Sexton, Trade Idea, Thiero",
+     "url": "https://www.hoopsrumors.com/2026/12/lakers-notes-williams-sexton-trade-idea-thiero.html",
+     "source": "Hoops Rumors"
+    },
+    {
+     "title": "Ziaire Williams scores 20 in 24 minutes in win",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-02/ziaire-williams-scores-20-in-24-minutes-in-win",
+     "source": "NBC Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 22.8
+  },
+  {
+   "topic": "texans injury report",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Sunday Night Football: Michael Pittman, Marvin Harrison Jr. both active for Steelers-Texans",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-michael-pittman-marvin-harrison-jr-both-active-for-steelers-texans",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Steelers inactives for Week 13 vs. Houston",
+     "url": "https://www.steelers.com/news/steelers-inactives-for-week-13-vs-houston",
+     "source": "Steelers.com"
+    },
+    {
+     "title": "Inactives: Steelers vs. Texans, 8:20 p.m.",
+     "url": "https://www.dkpittsburghsports.com/team/steelers/feed/topic/120626-steelers-vs-texans-score-news-coverage-nfl-football-dk",
+     "source": "DK Pittsburgh Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 22.8
+  },
+  {
+   "topic": "nick suzuki",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Kapanen scores twice, Canadiens edge Panthers to end six-game slide",
+     "url": "https://www.nhl.com/news/florida-panthers-montreal-canadiens-game-recap-december-5-2026",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Call of the Wilde: Montreal Canadiens end losing skid with their best performance of the season.",
+     "url": "https://globalnews.ca/news/12180517/call-of-the-wilde-montreal-canadiens-end-losing-skid-with-their-best-performance-of-the-season/",
+     "source": "Global News"
+    },
+    {
+     "title": "Power play comes up big for Habs in 'finally' performance as club snaps six-game slide",
+     "url": "https://www.tsn.ca/nhl/video/2026/12/05/power-play-comes-up-big-for-habs-in-finally-performance-as-club-snaps-six-game-slide/",
+     "source": "TSN"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 22.8
+  },
+  {
+   "topic": "iger",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 1000,
+   "news": [],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 22.8
+  },
+  {
+   "topic": "detroit clutch",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "What channel is the Detroit Clutch's first game on today? Time, TV, streaming",
+     "url": "https://www.detroitnews.com/story/sports/pwhl/clutch/2026/12/06/how-to-watch-the-detroit-clutch-pwhl-season-opener/93098343007/",
+     "source": "The Detroit News"
+    },
+    {
+     "title": "'The most iconic': What hockey legend Hilary Knight brings to Clutch",
+     "url": "https://www.sportsnet.ca/pwhl/article/the-most-iconic-what-hockey-legend-hilary-knight-brings-to-clutch/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "DETROIT CLUTCH ANNOUNCE INAUGURAL 2026-27 ROSTER",
+     "url": "https://www.thepwhl.com/en/teams/detroit-clutch/news/2026/december/04/detroit-clutch-announce-inaugural-2026-27-roster",
+     "source": "Professional Women's Hockey League (PWHL)"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "roman wilson",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Steelers' Roman Wilson Reveals His Route Running Has Taken A Leap",
+     "url": "https://www.yardbarker.com/nfl/articles/steelers_roman_wilson_reveals_his_route_running_has_taken_a_leap/s1_17101_44660281",
+     "source": "Yardbarker"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "airlive.net",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Screenshot",
+     "url": "https://www.fim-europe.com/14-15-11-2026-2/screenshot-7/",
+     "source": "Fim Europe"
+    },
+    {
+     "title": "Screenshot",
+     "url": "https://airlive.net/incident/2026/12/04/manchester-airport-halted-departures-this-morning-following-ryanair-rejected-takeoff-near-v1-speed/attachment/screenshot-2274/",
+     "source": "airlive"
+    },
+    {
+     "title": "Screenshot",
+     "url": "https://airlive.net/stories/2026/12/05/a-boeing-737-to-tampa-urgently-diverted-to-wilmington-after-a-flight-attendant-was-very-unwell/attachment/screenshot-2269/",
+     "source": "airlive"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "sabres vs kraken",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Sabres at Kraken | How to watch, lineup notes, and storylines",
+     "url": "https://www.nhl.com/sabres/news/how-to-watch-buffalo-sabres-seattle-kraken-lineups-preview",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Sabres vs Kraken Prediction, Picks, NHL Odds for Sunday, December 6",
+     "url": "https://sports.yahoo.com/nhl/articles/sabres-vs-kraken-prediction-picks-153328790.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Sabres visit Kraken aiming to close out successful road trip",
+     "url": "https://www.cbssports.com/nhl/news/sabres-visit-kraken-aiming-to-close-out-successful-road-trip/",
+     "source": "CBS Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "sj earthquakes",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Vancouver - SJ Earthquakes EN VIVO. Últimas actualizaciones de MLS en directo",
+     "url": "https://us.marca.com/soccer/mls/vancouver-sj-earthquakes/2026/12/07/01_0164_20261206_1708_1131-directo.html",
+     "source": "marca usa"
+    },
+    {
+     "title": "Whitecaps vs Earthquakes Pronóstico",
+     "url": "https://www.betfair.es/blog/futbol/pronosticos/us-major-league-soccer/vancouver-whitecaps---sj-earthquakes/495ihhp8mt7e6qm1cptodedw/",
+     "source": "Betfair"
+    },
+    {
+     "title": "Vancouver: rival y dónde ver la semifinal del Oeste en EE. UU.",
+     "url": "https://unanimodeportes.com/deportes/futbol/mls/vancouver-rival-y-donde-ver/",
+     "source": "UNANIMO Deportes"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "jontay porter",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Why Jontay Porter took a 'blowtorch' to NBA career amid gambling addiction: 'I was risking everything'",
+     "url": "https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "8 takeaways from Jontay Porter: How the former Toronto Raptors player came to terms with his NBA ban, the possibility of prison time",
+     "url": "https://www.cbsnews.com/news/jontay-porter-gambling-addiction-nba-60-minutes/",
+     "source": "CBS News"
+    },
+    {
+     "title": "Ex-Raptors forward Jontay Porter admits betting $500 million, rigging his own NBA props for mafia creditors",
+     "url": "https://www.foxnews.com/outkick-sports/ex-raptors-forward-jontay-porter-admits-betting-500-million-rigging-nba-props-mafia-creditors",
+     "source": "Fox News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "mls playoffs",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "St. Louis City beats Dallas to advance to first Western Conference final",
+     "url": "https://www.tsn.ca/soccer/article/st-louis-city-beats-dallas-to-advance-to-first-western-conference-final/",
+     "source": "TSN"
+    },
+    {
+     "title": "St. Louis and Charlotte reach MLS conference finals",
+     "url": "https://www.france24.com/en/live-news/20261206-st-louis-and-charlotte-reach-mls-conference-finals",
+     "source": "France 24"
+    },
+    {
+     "title": "FC Dallas vs St. Louis City SC MLS Betting Odds, Picks: Petar Musa aiming to be the difference-maker",
+     "url": "https://news.sportsinteraction.com/soccer/mls/story/fc-dallas-vs-st-louis-city-sc-mls-betting-odds-picks-petar-musa-aiming-to-be-the-difference-maker-50098",
+     "source": "Sports Interaction"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "divorce",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Pink and Carey Hart Buy Separate New York City Homes Just Blocks Apart",
+     "url": "https://www.realtor.com/news/celebrity-real-estate/pink-carey-hart-buy-separate-new-york-city-homes-blocks-away-split/",
+     "source": "Realtor.com"
+    },
+    {
+     "title": "Pink and Carey Hart’s Marriage Is ‘Done’ 9 Months After Separation: Source (Exclusive)",
+     "url": "https://people.com/pink-carey-hart-marriage-done-months-after-separation-source-exclusive-12295245",
+     "source": "People.com"
+    },
+    {
+     "title": "Exclusive | Pink’s husband Carey Hart spotted on private, members-only dating app months after divorce rumors",
+     "url": "https://pagesix.com/2026/11/30/celebrity-news/pinks-husband-carey-hart-spotted-on-members-only-dating-app-months-after-divorce-rumors/",
+     "source": "Page Six"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "tarek el moussa",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Tarek El Moussa Builds Wealth Through Real Estate and TV",
+     "url": "https://cwibc.co.id/en/tarek-el-moussa-real-estate-wealth",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "How rich is Selling Sunset’s Heather’s husband? Inside Tarek El Moussa’s net worth",
+     "url": "https://thetab.com/realityshrine/2026/12/04/how-rich-is-selling-sunsets-heathers-husband-inside-tarek-el-moussas-net-worth/",
+     "source": "The Tab"
+    },
+    {
+     "title": "Tarek El Moussa Builds Wealth Through Real Estate and TV",
+     "url": "https://suaragarut.id/en/tarek-el-moussa-net-worth",
+     "source": "SuaraGarut.ID"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "daniel dae kim",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+     "url": "https://www.bbc.com/news/articles/cr782l5pwg94o",
+     "source": "BBC"
+    },
+    {
+     "title": "Man Dies After Brooklyn Subway Attack: What We Know",
+     "url": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
+     "source": "The New York Times"
+    },
+    {
+     "title": "New York chef who moved from China to support family dies after being beaten by teens on subway",
+     "url": "https://www.independent.co.uk/news/world/americas/liang-jie-cai-death-new-york-chef-china-subway-b3097268.html",
+     "source": "The Independent"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "timberwolves vs clippers",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "We Free Kings: Bones Hyland hits the high notes",
+     "url": "https://www.minnpost.com/sports/timberwolves/2026/12/we-free-kings-bones-hyland-hits-the-high-notes-minnesota-timberwolves-wolves/",
+     "source": "MinnPost"
+    },
+    {
+     "title": "Timberwolves Prepare to Face Clippers After Comeback Win",
+     "url": "https://cwibc.co.id/en/timberwolves-clippers-game-preview",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Bones Hyland steps up for Wolves with Anthony Edwards, LaMelo Ball out",
+     "url": "https://www.fox9.com/video/fmc-bwq9y1hw1fn2r4gc",
+     "source": "FOX 9 Minneapolis-St. Paul"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "cavaliers vs magic",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Cleveland Cavs score, injury report, live updates vs Orlando Magic",
+     "url": "https://www.beaconjournal.com/story/sports/pro/cavs/2026/12/06/cleveland-cavs-score-today-orlando-magic-lineups-injury-report/93119018007/",
+     "source": "Akron Beacon Journal"
+    },
+    {
+     "title": "Harden, Allen & Thomas's Status for Magic-Cavs: Injuries, Odds, How to Watch & Starters",
+     "url": "https://www.si.com/nba/magic/onsi/harden-allen-thomas-s-status-for-magic-cavs-injuries-odds-how-to-watch-starters-01m96fsqhw3r",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Cleveland Cavaliers vs. Orlando Magic - 1st Half Highlights",
+     "url": "https://www.nba.com/watch/video/cleveland-cavaliers-vs-orlando-magic-1st-half-highlights-4",
+     "source": "NBA.com"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "kelly cates",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Nottingham Forest v Brighton: Sky Sports presenter Kelly Cates surprises Jamie Redknapp with on-air slip-up",
+     "url": "https://www.sussexexpress.co.uk/sport/football/brighton-and-hove-albion/nottingham-forest-v-brighton-sky-sports-presenter-kelly-cates-surprises-jamie-redknapp-with-on-air-slip-up-9488623",
+     "source": "SussexWorld"
+    },
+    {
+     "title": "'A clean what' - Kelly Cates can't believe it as Match of the Day host accidentally swears on live TV",
+     "url": "https://www.thesun.co.uk/sport/41281304/kelly-cates-sky-sports-motd/",
+     "source": "The Sun"
+    },
+    {
+     "title": "Kelly Cates Appears to Swear During Brighton Forest Coverage",
+     "url": "https://cwibc.co.id/en/kelly-cates-live-broadcast-slip",
+     "source": "cwibc.co.id"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "jacinta price",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Senator Jacinta Nampijinpa Price found to have defamed land council boss",
+     "url": "https://www.abc.net.au/news/2026-12-07/jacinta-nampijinpa-price-les-turner-defamation-court-judgment/107465626",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Jacinta Price ordered to pay $150,000 for defaming Indigenous leader",
+     "url": "https://www.theage.com.au/national/jacinta-price-ordered-to-pay-150-000-for-defaming-indigenous-leader-20261207-p61kb9.html",
+     "source": "The Age"
+    },
+    {
+     "title": "Jacinta Nampijinpa Price ordered to pay $150,000 in damages for defamation against Indigenous leader",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb",
+     "source": "The Guardian"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "steelers vs texans",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props",
+     "source": "ESPN"
+    },
+    {
+     "title": "Can the Texans Make It Three Straight Over the Steelers? Texans Roundup: Houston at Pittsburgh",
+     "url": "https://www.houstontexans.com/news/can-the-texans-make-it-three-straight-over-the-steelers-texans-roundup-houston-at-pittsburgh",
+     "source": "Houston Texans"
+    },
+    {
+     "title": "Steelers-Texans scouting report: Stopping C.J. Stroud is the top priority",
+     "url": "https://www.post-gazette.com/sports/steelers/steelers-texans-chris-stroud-mason-rudolph-JPJIQNFSKNCZ7DWNFT55JKW3P4/",
+     "source": "Pittsburgh Post-Gazette"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "chivas vs monterrey",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Guadalajara vs Monterrey en vivo: canales, streaming y horarios de la vuelta de las semifinales de la Liga MX para España, México, Latinoamérica y USA",
+     "url": "https://www.dazn.com/es-ES/news/futbol/guadalajara-vs-monterrey-vivo-canales-streaming-horarios-apertura-liga-mx/1cxo35um0l6zy1l87b0j9kmqv1",
+     "source": "DAZN"
+    },
+    {
+     "title": "Chivas vs Monterrey: ¿qué equipo avanza si empatan en el marcador global?",
+     "url": "https://www.si.com/es-us/que-pasa-si-chivas-y-monterrey-empatan-marcador-global",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Matías Almeyda y las dudas en su alineación para llevar a Rayados a la final del Apertura 2026",
+     "url": "https://www.clarosports.com/futbol/liga-mx/matias-almeyda-y-las-dudas-en-su-alineacion-para-llevar-a-rayados-a-la-final-del-apertura-2026/",
+     "source": "Claro Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "chiefs schedule",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Chiefs-Rams (17-10): Walker turns the Thursday Night Football, Jones seals it",
+     "url": "https://www.dazn.com/en-CA/news/football/chiefs-rams-17-10-recap-tnf-nfl-week-13-2026/awtdwdydntlv10ouxu42al3ew",
+     "source": "DAZN"
+    },
+    {
+     "title": "The Primer: Week 13 Edition (2026 Fantasy Football)",
+     "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
+     "url": "https://www.tsn.ca/nfl/video/2026/12/04/hasta-la-vista-baby-donte-whitner-dismisses-playoffs-for-rams/",
+     "source": "TSN"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "medellín - atlético nacional",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "¡Con toda la pesada! Medellín y Nacional definieron sus convocados para un clásico decisivo en el Atanasio | El Colombiano",
+     "url": "https://www.elcolombiano.com/deportes/futbol/convocados-medellin-nacional-clasico-paisa-fecha-5-cuadrangular-GH44525553",
+     "source": "El Colombiano"
+    },
+    {
+     "title": "El mensaje del alcalde Federico Gutiérrez en la previa del clásico entre Independiente Medellín y Atlético Nacional",
+     "url": "https://www.infobae.com/video/deportes/el-mensaje-del-alcalde-federico-gutierrez-en-la-previa-del-clasico-entre-independiente-medellin-y-atletico-nacional/XonXvSNk/",
+     "source": "Infobae"
+    },
+    {
+     "title": "Medellín – Atlético Nacional en vivo online: Liga BetPlay, en directo",
+     "url": "https://colombia.as.com/futbol/medellin-atletico-nacional-en-vivo-online-liga-betplay-en-directo-f202612-d/",
+     "source": "AS Colombia"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "omar berrada",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Man United security on alert after furious fan turns up to Omar Berrada's house before Carrington protest",
+     "url": "https://talksport.com/football/4751343/man-united-security-high-alert-omar-berrada-house/",
+     "source": "talkSPORT"
+    },
+    {
+     "title": "Man Utd security chiefs on high alert after fan turns up at CEO Omar Berrada’s home just hours before team bus protest",
+     "url": "https://www.thesun.co.uk/sport/41288851/man-utd-security-alert-fan-visits-ceo-home/",
+     "source": "The Sun"
+    },
+    {
+     "title": "Man United fan turns up at Omar Berrada's house and heated exchange breaks out",
+     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-omar-berrada-protests-35019686",
+     "source": "Manchester Evening News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "sarah abo",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Today star’s bombshell move to rival network",
+     "url": "https://www.news.com.au/entertainment/tv/morning-shows/sarah-abo-reportedly-sings-on-for-host-role-at-rival-network/news-story/9acd342352bd6370ce6ebc6a0f3b5ad8",
+     "source": "News.com.au"
+    },
+    {
+     "title": "Sarah Abo signs with rival network Seven",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/former-today-host-sarah-abo-signs-with-rival-seven-to-host-primetime-melbourne-news-bulletin/news-story/c8f31a40eb25de37f0f9201f88a19afd",
+     "source": "News24"
+    },
+    {
+     "title": "Karl Stefanovic all but confirms Sarah Abo's move to Seven News",
+     "url": "https://www.mediaweek.com.au/karl-stefanovic-confirms-sarah-abo-seven-news-melbourne",
+     "source": "Mediaweek"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "kyle kuzma",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Kyle Kuzma Swears Off Strip Clubs After Learning of Alleged Sex Trafficking",
+     "url": "https://www.complex.com/sports/a/treyalston/kyle-kuzma-strip-clubs-human-trafficking-katarina-szulc",
+     "source": "Complex"
+    },
+    {
+     "title": "Kyle Kuzma vows to avoid strip clubs",
+     "url": "https://www.talkbasket.net/232219-kyle-kuzma-vows-to-avoid-strip-clubs",
+     "source": "TalkBasket.net"
+    },
+    {
+     "title": "Kyle Kuzma Rejects Strip Clubs After Trafficking Warning",
+     "url": "https://cwibc.co.id/en/kuzma-strip-club-trafficking-warning",
+     "source": "cwibc.co.id"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  }
+ ],
+ "creator_momentum": [
+  {
+   "creator": "CNBC",
+   "title": "I Bought A $12K Home Near Hiroshima, Japan",
+   "video_id": "7jWv2pUEPwU",
+   "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU",
+   "published": "2026-12-05T15:00:36+00:00",
+   "views": 748601,
+   "hours": 35,
+   "views_per_hour": 21694,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2592 - Taylor McMahon",
+   "video_id": "DvsrZqYxJBM",
+   "url": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
+   "published": "2026-12-04T18:00:16+00:00",
+   "views": 1086829,
+   "hours": 56,
+   "views_per_hour": 19578,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2589 - Bobby Lee",
+   "video_id": "E9SJdZ-Ke_M",
+   "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
+   "published": "2026-12-01T18:00:19+00:00",
+   "views": 2164140,
+   "hours": 128,
+   "views_per_hour": 16972,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "StarTalk",
+   "title": "The Dawn of Synthetic Cells, with Kate Adamala",
+   "video_id": "gC9FTicGS3k",
+   "url": "https://www.youtube.com/watch?v=gC9FTicGS3k",
+   "published": "2026-12-06T19:43:53+00:00",
+   "views": 95227,
+   "hours": 6,
+   "views_per_hour": 16458,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2590 - Helen Andrews",
+   "video_id": "QE8RUq-qiZI",
+   "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
+   "published": "2026-12-02T18:00:37+00:00",
+   "views": 1496010,
+   "hours": 104,
+   "views_per_hour": 14453,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "TheoVon",
+   "title": "it’s over memes",
+   "video_id": "jtKlDhK9jng",
+   "url": "https://www.youtube.com/watch?v=jtKlDhK9jng",
+   "published": "2026-12-04T00:39:30+00:00",
+   "views": 963253,
+   "hours": 73,
+   "views_per_hour": 13221,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "TheoVon",
+   "title": "Independent Journalist Kayla Schrader | This Past Weekend w/ Theo Von #699",
+   "video_id": "nXj41d8tJlE",
+   "url": "https://www.youtube.com/watch?v=nXj41d8tJlE",
+   "published": "2026-12-06T12:00:00+00:00",
+   "views": 170073,
+   "hours": 14,
+   "views_per_hour": 12582,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "StarTalk",
+   "title": "Explaining the 2026 Nobel Prize in Physics with Francis Halzen",
+   "video_id": "R6q-gNcseAE",
+   "url": "https://www.youtube.com/watch?v=R6q-gNcseAE",
+   "published": "2026-12-01T18:03:25+00:00",
+   "views": 690670,
+   "hours": 127,
+   "views_per_hour": 5419,
+   "niche_fit": 0.45
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2591 - Derek, More Plates More Dates",
+   "video_id": "ffeQ-82vDyk",
+   "url": "https://www.youtube.com/watch?v=ffeQ-82vDyk",
+   "published": "2026-12-03T18:00:00+00:00",
+   "views": 742783,
+   "hours": 80,
+   "views_per_hour": 9341,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "TheoVon",
+   "title": "Young Amish Male Returns | This Past Weekend w/ Theo Von #697",
+   "video_id": "4Mr9A3V4zXo",
+   "url": "https://www.youtube.com/watch?v=4Mr9A3V4zXo",
+   "published": "2026-11-24T19:14:41+00:00",
+   "views": 2372261,
+   "hours": 294,
+   "views_per_hour": 8061,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "TheoVon",
+   "title": "It's Not Over | This Past Weekend w/ Theo Von #698",
+   "video_id": "bOkKG_4uopQ",
+   "url": "https://www.youtube.com/watch?v=bOkKG_4uopQ",
+   "published": "2026-12-03T13:00:29+00:00",
+   "views": 663196,
+   "hours": 85,
+   "views_per_hour": 7848,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "lexfridman",
+   "title": "50% chance AI gains control of human civilization by 2028 | Daniel Kokotajlo and Lex Fridman",
+   "video_id": "IXFsnJFEql8",
+   "url": "https://www.youtube.com/watch?v=IXFsnJFEql8",
+   "published": "2026-12-06T21:00:10+00:00",
+   "views": 17536,
+   "hours": 5,
+   "views_per_hour": 3884,
+   "niche_fit": 0.45
+  },
+  {
+   "creator": "mkbhd",
+   "title": "Best Gifts Under $50 | MKBHD Holiday Gift Guide",
+   "video_id": "oUsHRECFnEo",
+   "url": "https://www.youtube.com/watch?v=oUsHRECFnEo",
+   "published": "2026-11-24T21:40:28+00:00",
+   "views": 2029428,
+   "hours": 292,
+   "views_per_hour": 6954,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "StarTalk",
+   "title": "Why have we never landed a spacecraft on Mercury?",
+   "video_id": "m69knyJKQbE",
+   "url": "https://www.youtube.com/watch?v=m69knyJKQbE",
+   "published": "2026-12-01T19:33:31+00:00",
+   "views": 857308,
+   "hours": 126,
+   "views_per_hour": 6806,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "lexfridman",
+   "title": "When will AI take white-collar jobs? | Daniel Kokotajlo and Lex Fridman",
+   "video_id": "1zOb-evR1wg",
+   "url": "https://www.youtube.com/watch?v=1zOb-evR1wg",
+   "published": "2026-12-06T01:00:09+00:00",
+   "views": 68393,
+   "hours": 25,
+   "views_per_hour": 2790,
+   "niche_fit": 0.65
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2586 - Jocko Willink",
+   "video_id": "4XjqOxsqjLk",
+   "url": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
+   "published": "2026-11-25T18:00:07+00:00",
+   "views": 1581218,
+   "hours": 272,
+   "views_per_hour": 5824,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2585 - Sam Tripoli & Eddie Bravo",
+   "video_id": "48-88TXFLf0",
+   "url": "https://www.youtube.com/watch?v=48-88TXFLf0",
+   "published": "2026-11-24T18:01:59+00:00",
+   "views": 1552379,
+   "hours": 295,
+   "views_per_hour": 5254,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "lexfridman",
+   "title": "Who will win AI race? - OpenAI, Anthropic, Google, SpaceXAI, Meta, China | Lex Fridman Podcast",
+   "video_id": "ydvlHMp1RSE",
+   "url": "https://www.youtube.com/watch?v=ydvlHMp1RSE",
+   "published": "2026-12-05T21:00:10+00:00",
+   "views": 46936,
+   "hours": 29,
+   "views_per_hour": 1646,
+   "niche_fit": 1.0
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2587 - Anthony Kim",
+   "video_id": "-V8jDI2-qgw",
+   "url": "https://www.youtube.com/watch?v=-V8jDI2-qgw",
+   "published": "2026-11-26T18:00:11+00:00",
+   "views": 1221457,
+   "hours": 248,
+   "views_per_hour": 4935,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "TheDiaryOfACEO",
+   "title": "The Parenting Mistakes Shaping Your Child's Brain: 6 Experts Explain",
+   "video_id": "1LUMLhe4P68",
+   "url": "https://www.youtube.com/watch?v=1LUMLhe4P68",
+   "published": "2026-11-29T18:00:10+00:00",
+   "views": 445417,
+   "hours": 176,
+   "views_per_hour": 2538,
+   "niche_fit": 0.45
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2588 - Deric Poston & Ehsan Ahmad",
+   "video_id": "cf1n4m2TajQ",
+   "url": "https://www.youtube.com/watch?v=cf1n4m2TajQ",
+   "published": "2026-11-27T18:00:08+00:00",
+   "views": 870073,
+   "hours": 224,
+   "views_per_hour": 3893,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "TheoVon",
+   "title": "Amish dude is resisting temptation…",
+   "video_id": "bBnVQ8oxH30",
+   "url": "https://www.youtube.com/watch?v=bBnVQ8oxH30",
+   "published": "2026-11-24T22:34:41+00:00",
+   "views": 1128121,
+   "hours": 291,
+   "views_per_hour": 3878,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "kurzgesagt",
+   "title": "The Horrors of the Remote Island Rekohu",
+   "video_id": "WBQfpIq2-ew",
+   "url": "https://www.youtube.com/watch?v=WBQfpIq2-ew",
+   "published": "2026-11-26T15:00:06+00:00",
+   "views": 949261,
+   "hours": 251,
+   "views_per_hour": 3789,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "hubermanlab",
+   "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+   "video_id": "brzkTni-nTQ",
+   "url": "https://www.youtube.com/watch?v=brzkTni-nTQ",
+   "published": "2026-11-23T13:00:08+00:00",
+   "views": 1139777,
+   "hours": 325,
+   "views_per_hour": 3512,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "lexfridman",
+   "title": "Can AI recursively improve itself? | Daniel Kokotajlo and Lex Fridman",
+   "video_id": "1s8CfJk920g",
+   "url": "https://www.youtube.com/watch?v=1s8CfJk920g",
+   "published": "2026-12-06T17:00:12+00:00",
+   "views": 13127,
+   "hours": 9,
+   "views_per_hour": 1542,
+   "niche_fit": 0.45
+  },
+  {
+   "creator": "TheDiaryOfACEO",
+   "title": "The Foods That Raise Your Cancer Risk (And What To Eat Instead): 6 Experts Explain",
+   "video_id": "1PyYCZYrQUs",
+   "url": "https://www.youtube.com/watch?v=1PyYCZYrQUs",
+   "published": "2026-11-28T18:00:03+00:00",
+   "views": 294030,
+   "hours": 200,
+   "views_per_hour": 1474,
+   "niche_fit": 0.45
+  },
+  {
+   "creator": "TED",
+   "title": "Great leaders don’t fix everything—they do this instead | Jim Fielding | TEDxGainesville",
+   "video_id": "h4yeLHdcr60",
+   "url": "https://www.youtube.com/watch?v=h4yeLHdcr60",
+   "published": "2026-12-06T14:30:35+00:00",
+   "views": 29695,
+   "hours": 11,
+   "views_per_hour": 2698,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "bigthink",
+   "title": "Is string theory dead? | Brian Greene",
+   "video_id": "9Fz9fIYpCO8",
+   "url": "https://www.youtube.com/watch?v=9Fz9fIYpCO8",
+   "published": "2026-12-02T14:00:33+00:00",
+   "views": 283479,
+   "hours": 108,
+   "views_per_hour": 2637,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "bigthink",
+   "title": "The universe built its own telescope out of space and time | Michelle Thaller",
+   "video_id": "ayZfqZN5Ow4",
+   "url": "https://www.youtube.com/watch?v=ayZfqZN5Ow4",
+   "published": "2026-11-24T14:00:15+00:00",
+   "views": 260949,
+   "hours": 300,
+   "views_per_hour": 871,
+   "niche_fit": 0.9
+  },
+  {
+   "creator": "bigthink",
+   "title": "Brian Greene: The biggest mysteries of black holes",
+   "video_id": "k1KOdQNae4c",
+   "url": "https://www.youtube.com/watch?v=k1KOdQNae4c",
+   "published": "2026-12-01T14:00:09+00:00",
+   "views": 289624,
+   "hours": 132,
+   "views_per_hour": 2202,
+   "niche_fit": 0.0
+  }
+ ],
+ "questions": [
+  {
+   "question": "what is the future of nvidia stock",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "will ai replace cyber security jobs",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "what is the future of ai",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how will ai affect the future",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "will ai replace teachers in the future",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of nvidia",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "is ai going to take over the world in the future",
+   "both_countries": false,
+   "best_rank": 7,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how close are we to nuclear fusion",
+   "both_countries": false,
+   "best_rank": 7,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of artificial intelligence",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of quantum computing",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how will ai affect the stock market",
+   "both_countries": false,
+   "best_rank": 4,
+   "niche_fit": 0.8500000000000001
+  },
+  {
+   "question": "what is the future of the stock market",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 0.8500000000000001
+  },
+  {
+   "question": "what is the future of bitcoin",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "should i be worried about nuclear war",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai affect accounting jobs",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will ai replace jobs",
+   "both_countries": true,
+   "best_rank": 8,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "is ai going to take our jobs",
+   "both_countries": false,
+   "best_rank": 2,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "is ai going to take over jobs",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai impact the job market",
+   "both_countries": false,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "what is the future of canada economy",
+   "both_countries": false,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "what is the future of telus stock",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai kill us",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace accountants",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over the world",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "why are young people getting colon cancer",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "should i be worried about ai",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai change the world",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace doctors",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over the world in 2030",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to kill us",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "why are young people getting cancer",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to a cure for cancer",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace software engineers",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "what is the future of xrp",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace teachers",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will robots take over the world in the future",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is it true that ai uses water",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over accounting",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to fusion power",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace engineers",
+   "both_countries": true,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to destroy the environment",
+   "both_countries": true,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai change the world in the next 5 years",
+   "both_countries": false,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace real estate agents",
+   "both_countries": false,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai take over",
+   "both_countries": false,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace medical coders",
+   "both_countries": false,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "what is the future of canada",
+   "both_countries": false,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai make money",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "what is the future of the sec championship game",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over medical billing and coding",
+   "both_countries": false,
+   "best_rank": 4,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace programmers",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "what is the future of gold",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "should i be worried about ai taking over the world",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai change the world in 10 years",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai become profitable",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace radiologists",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over the world in 2027",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to finding a cure for cancer",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to quantum computing",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "what is the future of cryptocurrency",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  }
+ ],
+ "wikipedia_top": [],
+ "tiktok_hashtags": [],
+ "errors": [
+  {
+   "collector": "creator_uploads",
+   "error": "@ScottGallowayProfG: RuntimeError('HTTP 404')"
+  },
+  {
+   "collector": "creator_uploads",
+   "error": "@stevenbartlett: RuntimeError('HTTP 404')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/Futurology: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/Futurology/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/technology: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/technology/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/science: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/science/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/artificial: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/artificial/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/singularity: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/singularity/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/space: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/space/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/worldnews: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/worldnews/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/todayilearned: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/todayilearned/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/videos: RuntimeError('HTTP 403') / RuntimeError('failed https://www.reddit.com/r/videos/top/.rss?t=day&limit=15')"
+  },
+  {
+   "collector": "reddit_top",
+   "error": "r/OutOfTheLoop: RuntimeError('HTTP 403') / RuntimeError('HTTP 404')"
+  },
+  {
+   "collector": "wikipedia_top",
+   "error": "RuntimeError('HTTP 404')"
+  }
+ ]
+}
