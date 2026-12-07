@@ -13,22 +13,24 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    defaults: { run: { shell: "bash -eo pipefail {0}" } }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12", cache: pip }
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: trends/requirements.txt }
       - name: Install Scrapling
         run: |
-          pip install -q "scrapling[fetchers]" pyyaml
+          pip install -q -r trends/requirements.txt
           scrapling install || echo "browser install failed; StealthyFetcher collectors will be skipped"
       - name: Collect trends
-        run: python trends/collect/collect.py
+        run: mkdir -p trends/out && python trends/collect/collect.py 2>&1 | tee trends/out/last-run.log
       - name: Score topics and sources
-        run: python trends/collect/score.py
+        run: python trends/collect/score.py 2>&1 | tee -a trends/out/last-run.log
       - name: Re-check monetization pages and re-rank
-        run: python monetization/check.py
+        run: python monetization/check.py 2>&1 | tee -a trends/out/last-run.log
         continue-on-error: true
       - name: Commit results
+        if: always()
         run: |
           git config user.name "trend-bot"
           git config user.email "trend-bot@users.noreply.github.com"
