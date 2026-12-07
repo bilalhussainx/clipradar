@@ -59,16 +59,15 @@
     }
    ],
    "support": [
-    "questions",
     "youtube"
    ],
    "scores": {
     "attention": 0.98,
-    "breadth": 0.25,
+    "breadth": 0.12,
     "niche_fit": 1.0,
     "source_quality": 0.71
    },
-   "score": 77.5,
+   "score": 74.4,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5",
@@ -180,16 +179,16 @@
      "source_url": "https://thermtide.com"
     },
     {
-     "title": "Can Eating More Fiber Help Your Body Flush Out Ingested Microplastics? - Yahoo Health",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlRWYmdIR3FsOGNyUHNDRi03VUxidVhhWG84MG5KcGdVNGNSeEs3QThqZ05JcjM5a2RMUnRPTk9LV25iZ0lDOUxMb2RQNEZTM3l6LUFiM2JCRFdfa0lSYVFMalYwMWEzdGtkRE1MZGFoOHNzZW1iWWpsZmV1WWJhZm82cVpTQUM2SjZsbzU0cDRSUnZxRlBVS2lfSXhLazJfZ1JVN1g2V1BWcFBxRmY0?oc=5",
-     "source": "Yahoo Health",
-     "source_url": "https://health.yahoo.com"
-    },
-    {
      "title": "Texas Tech Researcher Takes Deep Dive Into Microplastic Composition - Texas Tech University",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakhGNEtDLVJDcmZidnktOVd0QTZmNXpYNlNKeFhSTkdUWUctZVBRMmw3S2pUUTEzSGFxU2FEZERUZDhYamtjaE54b0JKMndtV2tOUDNjZ2tCZjlxc2cxM0xoanRtQlMzcDNwZ3JMMmZQR2twaUlCY3AzQ2RNR0haMHBlNUZnZFN0UFNvZ3NMZ3hSUmlET2l4a3FkVjA1QW5SSXdhUDFSdUVDcGdnRmc?oc=5",
      "source": "Texas Tech University",
      "source_url": "https://www.ttu.edu"
+    },
+    {
+     "title": "Can Eating More Fiber Help Your Body Flush Out Ingested Microplastics? - Yahoo Health",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlRWYmdIR3FsOGNyUHNDRi03VUxidVhhWG84MG5KcGdVNGNSeEs3QThqZ05JcjM5a2RMUnRPTk9LV25iZ0lDOUxMb2RQNEZTM3l6LUFiM2JCRFdfa0lSYVFMalYwMWEzdGtkRE1MZGFoOHNzZW1iWWpsZmV1WWJhZm82cVpTQUM2SjZsbzU0cDRSUnZxRlBVS2lfSXhLazJfZ1JVN1g2V1BWcFBxRmY0?oc=5",
+     "source": "Yahoo Health",
+     "source_url": "https://health.yahoo.com"
     },
     {
      "title": "I Asked Neurologists What Kitchen Swaps They’d Recommend to Reduce Microplastic Exposure—Here’s What They Said - EatingWell",
@@ -247,21 +246,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlRWYmdIR3FsOGNyUHNDRi03VUxidVhhWG84MG5KcGdVNGNSeEs3QThqZ05JcjM5a2RMUnRPTk9LV25iZ0lDOUxMb2RQNEZTM3l6LUFiM2JCRFdfa0lSYVFMalYwMWEzdGtkRE1MZGFoOHNzZW1iWWpsZmV1WWJhZm82cVpTQUM2SjZsbzU0cDRSUnZxRlBVS2lfSXhLazJfZ1JVN1g2V1BWcFBxRmY0?oc=5",
-     "domain": "health.yahoo.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Can Eating More Fiber Help Your Body Flush Out Ingested Microplastics? - Yahoo Health",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPakhGNEtDLVJDcmZidnktOVd0QTZmNXpYNlNKeFhSTkdUWUctZVBRMmw3S2pUUTEzSGFxU2FEZERUZDhYamtjaE54b0JKMndtV2tOUDNjZ2tCZjlxc2cxM0xoanRtQlMzcDNwZ3JMMmZQR2twaUlCY3AzQ2RNR0haMHBlNUZnZFN0UFNvZ3NMZ3hSUmlET2l4a3FkVjA1QW5SSXdhUDFSdUVDcGdnRmc?oc=5",
      "domain": "ttu.edu",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Texas Tech Researcher Takes Deep Dive Into Microplastic Composition - Texas Tech University",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlRWYmdIR3FsOGNyUHNDRi03VUxidVhhWG84MG5KcGdVNGNSeEs3QThqZ05JcjM5a2RMUnRPTk9LV25iZ0lDOUxMb2RQNEZTM3l6LUFiM2JCRFdfa0lSYVFMalYwMWEzdGtkRE1MZGFoOHNzZW1iWWpsZmV1WWJhZm82cVpTQUM2SjZsbzU0cDRSUnZxRlBVS2lfSXhLazJfZ1JVN1g2V1BWcFBxRmY0?oc=5",
+     "domain": "health.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Can Eating More Fiber Help Your Body Flush Out Ingested Microplastics? - Yahoo Health",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -329,16 +328,16 @@
      "source_url": "https://futurism.com"
     },
     {
-     "title": "The jobs that AI cannot - or will not – touch - London Business School",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNEtKRVFKUE0tWWF4R084ZHd1dnNoTmtEYW1kTHlwZ0ZHdjhVTTFJVi1qbS1WN0lsby1DZ3ljVF82Y2t5bjBYR1JfdkxIYkI0eUlldWlXRzQ4UUJkTzhMZg?oc=5",
-     "source": "London Business School",
-     "source_url": "https://www.london.edu"
-    },
-    {
      "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs - Newsweek",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk92bTVSbzdZLW1HRFNoTmQ0T3lsOGJVMVM3UU1zUk0xajdBeGhtZlNPN2hfVkZNZ0h4UExtczl1NUZuay1tTEdKTWZoMlB5YW5WeVo4OFl0MEdWWlBaVFlmdTlwcEtwaTFVVHV6OHd5SlJyVkYzcGdlQlJhdnZocFBqVnZrNWFULWVZOWs5TkdEVEEyQldrTE1uM0FscG44Z2ZLY3NzQlctZw?oc=5",
      "source": "Newsweek",
      "source_url": "https://www.newsweek.com"
+    },
+    {
+     "title": "The jobs that AI cannot - or will not – touch - London Business School",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNEtKRVFKUE0tWWF4R084ZHd1dnNoTmtEYW1kTHlwZ0ZHdjhVTTFJVi1qbS1WN0lsby1DZ3ljVF82Y2t5bjBYR1JfdkxIYkI0eUlldWlXRzQ4UUJkTzhMZg?oc=5",
+     "source": "London Business School",
+     "source_url": "https://www.london.edu"
     },
     {
      "title": "I build the AI that replaces people’s jobs, and here’s what I’d tell people worried about theirs - Fast Company",
@@ -396,21 +395,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNEtKRVFKUE0tWWF4R084ZHd1dnNoTmtEYW1kTHlwZ0ZHdjhVTTFJVi1qbS1WN0lsby1DZ3ljVF82Y2t5bjBYR1JfdkxIYkI0eUlldWlXRzQ4UUJkTzhMZg?oc=5",
-     "domain": "london.edu",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "The jobs that AI cannot - or will not – touch - London Business School",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYk92bTVSbzdZLW1HRFNoTmQ0T3lsOGJVMVM3UU1zUk0xajdBeGhtZlNPN2hfVkZNZ0h4UExtczl1NUZuay1tTEdKTWZoMlB5YW5WeVo4OFl0MEdWWlBaVFlmdTlwcEtwaTFVVHV6OHd5SlJyVkYzcGdlQlJhdnZocFBqVnZrNWFULWVZOWs5TkdEVEEyQldrTE1uM0FscG44Z2ZLY3NzQlctZw?oc=5",
      "domain": "newsweek.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "These States Require Companies to Admit AI Is Taking Your Job in Layoffs - Newsweek",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuNEtKRVFKUE0tWWF4R084ZHd1dnNoTmtEYW1kTHlwZ0ZHdjhVTTFJVi1qbS1WN0lsby1DZ3ljVF82Y2t5bjBYR1JfdkxIYkI0eUlldWlXRzQ4UUJkTzhMZg?oc=5",
+     "domain": "london.edu",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "The jobs that AI cannot - or will not – touch - London Business School",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -778,12 +777,6 @@
      "source_url": "https://gfmag.com"
     },
     {
-     "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years? - Nasdaq",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBFNUZkN0J6VHdzdGtaR1FQU0F4NklGS3JuWkZLTjRzSUQ4Sk5hQ3Q5cEtFZ29STmttUUFscTdKZFZvdjNQQS01ZXJmQWMwQWJ0VU9MaVhDTmNQdkFUTzZpaTczSjRCTDdjQno3RHpZbXhsX2xBZHkyY0wxbkpoQUxORUtVRVlEMW50NkhGcnhjNThmTnBZ?oc=5",
-     "source": "Nasdaq",
-     "source_url": "https://www.nasdaq.com"
-    },
-    {
      "title": "Mark Cuban Predicts These 7 Types of Businesses Will Disappear in the Next 10 Years - FinanceBuzz",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YMFVBTURzN1dYNXNNRHVCNE9lcnFGazV3eWx0a0ZtckRNZ1JXaGhNMk5nb3Y2cFY5cHlnaFJoZHEzMFVTaDFZVFNXR3pkTnhoWE1GeW5mUGRpSFl0d29qeFNncEtoZ1ZCQmlWN2JNX0laWTI5RlExQnhYTQ?oc=5",
      "source": "FinanceBuzz",
@@ -794,6 +787,12 @@
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVFRia1dOZzNIZTB5Z2N4MzU1WjVpR2U1TVNYOElnR2dfa1JIaHJJbjBrQmlIa2NjY1B6Rk04Vy1uZHNWRERFcTdnTkFhMXVEWVhvNEh6QXNwR2xnOW9vbFZYTmZUMUg3WGxTaUhDWFJSY2FnLU92WUVfLXNpZEloZEFRV1kyYnVFeWItcw?oc=5",
      "source": "CRN",
      "source_url": "https://www.crn.com"
+    },
+    {
+     "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years? - Nasdaq",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBFNUZkN0J6VHdzdGtaR1FQU0F4NklGS3JuWkZLTjRzSUQ4Sk5hQ3Q5cEtFZ29STmttUUFscTdKZFZvdjNQQS01ZXJmQWMwQWJ0VU9MaVhDTmNQdkFUTzZpaTczSjRCTDdjQno3RHpZbXhsX2xBZHkyY0wxbkpoQUxORUtVRVlEMW50NkhGcnhjNThmTnBZ?oc=5",
+     "source": "Nasdaq",
+     "source_url": "https://www.nasdaq.com"
     },
     {
      "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan - The Guardian",
@@ -847,15 +846,6 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBFNUZkN0J6VHdzdGtaR1FQU0F4NklGS3JuWkZLTjRzSUQ4Sk5hQ3Q5cEtFZ29STmttUUFscTdKZFZvdjNQQS01ZXJmQWMwQWJ0VU9MaVhDTmNQdkFUTzZpaTczSjRCTDdjQno3RHpZbXhsX2xBZHkyY0wxbkpoQUxORUtVRVlEMW50NkhGcnhjNThmTnBZ?oc=5",
-     "domain": "nasdaq.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years? - Nasdaq",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YMFVBTURzN1dYNXNNRHVCNE9lcnFGazV3eWx0a0ZtckRNZ1JXaGhNMk5nb3Y2cFY5cHlnaFJoZHEzMFVTaDFZVFNXR3pkTnhoWE1GeW5mUGRpSFl0d29qeFNncEtoZ1ZCQmlWN2JNX0laWTI5RlExQnhYTQ?oc=5",
      "domain": "financebuzz.com",
      "tier": 3,
@@ -871,6 +861,15 @@
      "ok": true,
      "quality": 0.53,
      "title": "The 10 Hottest AI Chips Of 2026 - CRN",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaFBFNUZkN0J6VHdzdGtaR1FQU0F4NklGS3JuWkZLTjRzSUQ4Sk5hQ3Q5cEtFZ29STmttUUFscTdKZFZvdjNQQS01ZXJmQWMwQWJ0VU9MaVhDTmNQdkFUTzZpaTczSjRCTDdjQno3RHpZbXhsX2xBZHkyY0wxbkpoQUxORUtVRVlEMW50NkhGcnhjNThmTnBZ?oc=5",
+     "domain": "nasdaq.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years? - Nasdaq",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1239,6 +1238,12 @@
      "source_url": "https://www.dataphyte.com"
     },
     {
+     "title": "EDITORIAL: AI, deepfakes and the urgent need to safeguard 2027 elections - SolaceBase",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWxmQWJTaVRFRFNWWWlsQTJwZDVpYzhLSGR3cFk1SWcxMzJxX29FSTEzaXMyZnBSSXNkb2xIbUFNbHYwNFd2RXVhNnlfb1hfd0pyUnVDNXRva3Z3TW4xSGZ0QkRCRGozSkRqZUgxeVBMbHZGZVd0ZGdLVmtzVGZ1SXZ0WGswcnB2TUpBajJOOGVmSDNiUEFzSlFR?oc=5",
+     "source": "SolaceBase",
+     "source_url": "https://solacebase.com"
+    },
+    {
      "title": "How AI poses nightmare to IEBC, politicians ahead of 2027 polls - Daily Nation",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHU3UTZHd29wSTZaQi1mQk5acVYwOGh3Rmo4WlZOMXFWSUNZbFdqQVlVWkpGWlBNUEdEdnh1QjBxQU55VHpTSUJ4TDBYYTlfR3BER0p0cTRPVDVzWThOWmdPaklfR29aUWpGUlM2c202SkI2aTBQT1pwYm10LUFsQ0xHM25pNDlWTjczOVJvcDMtcFlNZzgzWi1QZmppSERxWW1IbWQtYzRSLXF6cjZabUU4NA?oc=5",
      "source": "Daily Nation",
@@ -1249,12 +1254,6 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeTZGdjEzNkpBTU9MMUNGbXZfS0QzVTNPOUc4RVE0VE03WGNvbERWWDV6WEZyLTN2NktXVUE5eklpSzRfb0llRVFmVG1ab3VBN2Z0RU51ZUgtbXFndkd4SEpMSHdTSXgtdVhsUWYxQl9KWGM4ZEFzbGtjR28xbFg0OUpNOGJUclFZMzk0VHMyQUF5VUlLY0ExNEZELTd2Y3ZaTTBEMFZ0QTVBclFkU040MUg4ZWxhV0pNc3l6SnVQM1hyYVZ0clk1RGRR?oc=5",
      "source": "Realnews Magazine",
      "source_url": "https://realnewsmagazine.net"
-    },
-    {
-     "title": "2027 Elections: CCC Flags 80m Fake-News Views as South-East Tops Risk Index, Delta and Lagos Lead Violence Posts - PRNigeria News",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yV25rWUxJNnl1NVR4UGtPajRQdkNldDcxeGk5MzJ2UU03am40ZXFLTk55U1FLVEJ5NmlEa0g1T05PR2poTTNUZlNWZzRfcWN4OGgzSHNKdFd4NGlyXzB1ZjN1MjkzQjZ5T3RkNUdLY1k?oc=5",
-     "source": "PRNigeria News",
-     "source_url": "https://prnigeria.com"
     }
    ],
    "support": [],
@@ -1312,6 +1311,15 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaWxmQWJTaVRFRFNWWWlsQTJwZDVpYzhLSGR3cFk1SWcxMzJxX29FSTEzaXMyZnBSSXNkb2xIbUFNbHYwNFd2RXVhNnlfb1hfd0pyUnVDNXRva3Z3TW4xSGZ0QkRCRGozSkRqZUgxeVBMbHZGZVd0ZGdLVmtzVGZ1SXZ0WGswcnB2TUpBajJOOGVmSDNiUEFzSlFR?oc=5",
+     "domain": "solacebase.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "EDITORIAL: AI, deepfakes and the urgent need to safeguard 2027 elections - SolaceBase",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHU3UTZHd29wSTZaQi1mQk5acVYwOGh3Rmo4WlZOMXFWSUNZbFdqQVlVWkpGWlBNUEdEdnh1QjBxQU55VHpTSUJ4TDBYYTlfR3BER0p0cTRPVDVzWThOWmdPaklfR29aUWpGUlM2c202SkI2aTBQT1pwYm10LUFsQ0xHM25pNDlWTjczOVJvcDMtcFlNZzgzWi1QZmppSERxWW1IbWQtYzRSLXF6cjZabUU4NA?oc=5",
      "domain": "nation.africa",
      "tier": 3,
@@ -1328,15 +1336,6 @@
      "quality": 0.53,
      "title": "Olamiti warns journalists against political bias, AI-generated misinformation ahead of 2027 elections - Realnews Magazine",
      "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yV25rWUxJNnl1NVR4UGtPajRQdkNldDcxeGk5MzJ2UU03am40ZXFLTk55U1FLVEJ5NmlEa0g1T05PR2poTTNUZlNWZzRfcWN4OGgzSHNKdFd4NGlyXzB1ZjN1MjkzQjZ5T3RkNUdLY1k?oc=5",
-     "domain": "prnigeria.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "2027 Elections: CCC Flags 80m Fake-News Views as South-East Tops Risk Index, Delta and Lagos Lead Violence Posts - PRNigeria News",
-     "note": "graded by publisher, Google News link"
     }
    ],
    "best_source": {
@@ -1350,161 +1349,12 @@
    }
   },
   {
-   "topic": "healthcare wait times",
-   "kind": "crisis_theme",
-   "geos": [
-    "news"
-   ],
-   "traffic": 122000,
-   "news": [
-    {
-     "title": "Quality of Care - International Comparison of Health Systems - KFF",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
-     "source": "KFF",
-     "source_url": "https://www.kff.org"
-    },
-    {
-     "title": "Task force calls for changes in Prince George's County to address long hospital ER wait times - FOX 5 DC",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnhkODBoSlpqeVEwS2xZZFoxTVFtUHBSTlB5VklQdXRzNzBzMXVXSVVva2lLLU9lb21LbTlMQTU3Y0hBdGE1Nkk3R3IzeGJaWm1GV2pOZ2lnOWdKS1FFN0lKZjZpbWRRV1hWSkktbXZvRDVxdmxlV1JZci1NYTRVMDhEUWIyMGJXT3ZGTEF3SE55bTNiNmZaa0RkcWdkcnpLMEtMWTNHMVhIdnQ5X3RB?oc=5",
-     "source": "FOX 5 DC",
-     "source_url": "https://www.fox5dc.com"
-    },
-    {
-     "title": "AI Tools Ease Language Barriers in the Safety Net - California Health Care Foundation",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHA1cjJaR3VIWE1Zd3hKQmdIdXB1X0c4QXNhTzNsaEhLZlJRT2xnYmpKeFdsaHdEcDV2U2ZxRDFHNXBWejltVlc1aVQ0bUxVX3ZsLThuWU0waDJKV2xrQmFEZ1JuUC1qeGNZOEZxZ210TzB1V0xmaVE4Qi1PckdWb09OX3AtM0E?oc=5",
-     "source": "California Health Care Foundation",
-     "source_url": "https://www.chcf.org"
-    },
-    {
-     "title": "OPINION: Wait times get longer despite massive health-care bill - Toronto Sun",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGgwLWlJUDRpNXY5SUtyY3JKdEYyT1RHdlJhQWFiLVN5SkhRRUxZRzZWY05WVG9uam9FS3dOVGJkOWUwUlNHZzBXS0pMbkNTRy0wYXFrcU03V1gtMnQwOGQ1bmZqZEFWLXNlWGFMT3g4ZGtDcUdnYnJJbEZCbFZVRjVtZkhZal9ULUc5WFlCOUZiOEozc3BadHl3ZUFOMEJvWnNsWFlEQQ?oc=5",
-     "source": "Toronto Sun",
-     "source_url": "https://torontosun.com"
-    },
-    {
-     "title": "Medicare For All is back. Do Americans know what it would mean? - The Hill",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWk9sWkdWZGJKRkEwSTJDcXhDRl9TNy1TVjBaUXo3LVQ1S0N0SER4TTFrWW9zeFFVaFJyYXJlXzg0YWh0alpMM0RfU3BSZ1RlUWF1eTNkeWZ5Z2c2UlZKQklzeE1xeWVLY1NNMGQtYUZwWXBDQUZyVkJOSFg0b0RibVl0UdIBiAFBVV95cUxNRDVob1pzMWxIMVRMZExZU05TMk5pSkZUZzh5QjVuWDliXzA0cnFjVVk1U2E5RzdEck9YMC1Ja3lMUlppUzRHTVhubW9vTWNhcFNZTzBlT194ZHFRaFY3dVJtT3FKSk1mQ01hbUJOUkFYY19nelhhNHFTQ3U2WGVuV3pMcWZ3Z3dk?oc=5",
-     "source": "The Hill",
-     "source_url": "https://thehill.com"
-    },
-    {
-     "title": "Waiting Game: ER law guarantees care for everyone. Our analysis shows thousands of patients neglected - www.investigatetv.com",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUlKSkpVaFZ2cUlnZlRJN3ZiZU9hNmVvZ1d3bW5ERXlFU2RZTkRoWDlrSENiUnBLMERQOXBIbEwxeGloWnVIaFZaOFgzWktqUVd4Uy1qUWZOSkZvVE14SzhTMTV5bEVfWjlUZ1Z1NnhsVE1kUG1XenVZaDdnNUM0R3hWNnM3bXI0aHZuRERmWXROOVBtR3cxX3FpUkhEMXplMzh6WEhCRS10dUtkWEp4eG9WR0JSY3h4MUJydHFuRGtqYW5pSDV3em5QRkxrZUk?oc=5",
-     "source": "www.investigatetv.com",
-     "source_url": "https://www.investigatetv.com"
-    },
-    {
-     "title": "House passes bill to streamline prior authorization in MA - Healthcare Finance News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWVudzNQcEtrYUZKMW00TktXeFNHUk9meUs4NkhnU1d0aXNvZkpXaGx2al9sT1lTakRPcjZ4Rkk1LWtUYnl3VUFObVdFTlg5V1luRkt6RDJ4a0lWYjN6dGpnVTctMTc2VzNST0ZWaWRJVnlEbHJDQ3pGajRiOEtpM3Y2SWZkeHZKS1AwN3pqQ2FqQnJfOUYyN25n?oc=5",
-     "source": "Healthcare Finance News",
-     "source_url": "https://www.healthcarefinancenews.com"
-    },
-    {
-     "title": "Mission Hospital, HCA to pay Buncombe County $2 million to settle ambulance-wait lawsuit - The Beacon Tribune",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcXE0dk0yWXRSYUNHLUNNTU41VlVlVkIzY1l2dHJ6OFJXRTV6RG1vT1ljcUdKazYyWXViOWpjaGJ1dHE4NGlEUS1KbGpSb0lrVFEyUVJBU0RJcFBPVlpMQkI0U3FZUjIyOHpJdGMtN1hNTFVNZE9WbVdzQjBIcWN0VU5mVWhHNUhyZUZLa1d0WkIweEpYTjEwUmVBbmNYNzNoODQ2Y2RDVUdqRmtGenJLRV9FdUpIVGtvcEJ1QmJNdlNnQTZWcVdZVEpaVV9CcndBSVBpWmtVRjRpU2ZhbDdCWDExSFRROEZhS1BTSVN6UUlnMFNvUmtIdGFWVWNDMHN2WVE?oc=5",
-     "source": "The Beacon Tribune",
-     "source_url": "https://www.biltmorebeacon.com"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.96,
-    "breadth": 0.0,
-    "niche_fit": 0.45,
-    "source_quality": 0.53
-   },
-   "score": 52.4,
-   "sources_checked": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
-     "domain": "kff.org",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Quality of Care - International Comparison of Health Systems - KFF",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnhkODBoSlpqeVEwS2xZZFoxTVFtUHBSTlB5VklQdXRzNzBzMXVXSVVva2lLLU9lb21LbTlMQTU3Y0hBdGE1Nkk3R3IzeGJaWm1GV2pOZ2lnOWdKS1FFN0lKZjZpbWRRV1hWSkktbXZvRDVxdmxlV1JZci1NYTRVMDhEUWIyMGJXT3ZGTEF3SE55bTNiNmZaa0RkcWdkcnpLMEtMWTNHMVhIdnQ5X3RB?oc=5",
-     "domain": "fox5dc.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Task force calls for changes in Prince George's County to address long hospital ER wait times - FOX 5 DC",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHA1cjJaR3VIWE1Zd3hKQmdIdXB1X0c4QXNhTzNsaEhLZlJRT2xnYmpKeFdsaHdEcDV2U2ZxRDFHNXBWejltVlc1aVQ0bUxVX3ZsLThuWU0waDJKV2xrQmFEZ1JuUC1qeGNZOEZxZ210TzB1V0xmaVE4Qi1PckdWb09OX3AtM0E?oc=5",
-     "domain": "chcf.org",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "AI Tools Ease Language Barriers in the Safety Net - California Health Care Foundation",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGgwLWlJUDRpNXY5SUtyY3JKdEYyT1RHdlJhQWFiLVN5SkhRRUxZRzZWY05WVG9uam9FS3dOVGJkOWUwUlNHZzBXS0pMbkNTRy0wYXFrcU03V1gtMnQwOGQ1bmZqZEFWLXNlWGFMT3g4ZGtDcUdnYnJJbEZCbFZVRjVtZkhZal9ULUc5WFlCOUZiOEozc3BadHl3ZUFOMEJvWnNsWFlEQQ?oc=5",
-     "domain": "torontosun.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "OPINION: Wait times get longer despite massive health-care bill - Toronto Sun",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWk9sWkdWZGJKRkEwSTJDcXhDRl9TNy1TVjBaUXo3LVQ1S0N0SER4TTFrWW9zeFFVaFJyYXJlXzg0YWh0alpMM0RfU3BSZ1RlUWF1eTNkeWZ5Z2c2UlZKQklzeE1xeWVLY1NNMGQtYUZwWXBDQUZyVkJOSFg0b0RibVl0UdIBiAFBVV95cUxNRDVob1pzMWxIMVRMZExZU05TMk5pSkZUZzh5QjVuWDliXzA0cnFjVVk1U2E5RzdEck9YMC1Ja3lMUlppUzRHTVhubW9vTWNhcFNZTzBlT194ZHFRaFY3dVJtT3FKSk1mQ01hbUJOUkFYY19nelhhNHFTQ3U2WGVuV3pMcWZ3Z3dk?oc=5",
-     "domain": "thehill.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Medicare For All is back. Do Americans know what it would mean? - The Hill",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUlKSkpVaFZ2cUlnZlRJN3ZiZU9hNmVvZ1d3bW5ERXlFU2RZTkRoWDlrSENiUnBLMERQOXBIbEwxeGloWnVIaFZaOFgzWktqUVd4Uy1qUWZOSkZvVE14SzhTMTV5bEVfWjlUZ1Z1NnhsVE1kUG1XenVZaDdnNUM0R3hWNnM3bXI0aHZuRERmWXROOVBtR3cxX3FpUkhEMXplMzh6WEhCRS10dUtkWEp4eG9WR0JSY3h4MUJydHFuRGtqYW5pSDV3em5QRkxrZUk?oc=5",
-     "domain": "investigatetv.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Waiting Game: ER law guarantees care for everyone. Our analysis shows thousands of patients neglected - www.investigatetv.com",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWVudzNQcEtrYUZKMW00TktXeFNHUk9meUs4NkhnU1d0aXNvZkpXaGx2al9sT1lTakRPcjZ4Rkk1LWtUYnl3VUFObVdFTlg5V1luRkt6RDJ4a0lWYjN6dGpnVTctMTc2VzNST0ZWaWRJVnlEbHJDQ3pGajRiOEtpM3Y2SWZkeHZKS1AwN3pqQ2FqQnJfOUYyN25n?oc=5",
-     "domain": "healthcarefinancenews.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "House passes bill to streamline prior authorization in MA - Healthcare Finance News",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcXE0dk0yWXRSYUNHLUNNTU41VlVlVkIzY1l2dHJ6OFJXRTV6RG1vT1ljcUdKazYyWXViOWpjaGJ1dHE4NGlEUS1KbGpSb0lrVFEyUVJBU0RJcFBPVlpMQkI0U3FZUjIyOHpJdGMtN1hNTFVNZE9WbVdzQjBIcWN0VU5mVWhHNUhyZUZLa1d0WkIweEpYTjEwUmVBbmNYNzNoODQ2Y2RDVUdqRmtGenJLRV9FdUpIVGtvcEJ1QmJNdlNnQTZWcVdZVEpaVV9CcndBSVBpWmtVRjRpU2ZhbDdCWDExSFRROEZhS1BTSVN6UUlnMFNvUmtIdGFWVWNDMHN2WVE?oc=5",
-     "domain": "biltmorebeacon.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Mission Hospital, HCA to pay Buncombe County $2 million to settle ambulance-wait lawsuit - The Beacon Tribune",
-     "note": "graded by publisher, Google News link"
-    }
-   ],
-   "best_source": {
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
-    "domain": "kff.org",
-    "tier": 3,
-    "ok": true,
-    "quality": 0.53,
-    "title": "Quality of Care - International Comparison of Health Systems - KFF",
-    "note": "graded by publisher, Google News link"
-   }
-  },
-  {
    "topic": "loneliness epidemic",
    "kind": "crisis_theme",
    "geos": [
     "news"
    ],
-   "traffic": 118000,
+   "traffic": 120000,
    "news": [
     {
      "title": "Column: The male loneliness epidemic is everyone’s problem - The Daily Tar Heel",
@@ -1644,6 +1494,155 @@
     "ok": true,
     "quality": 0.53,
     "title": "Column: The male loneliness epidemic is everyone’s problem - The Daily Tar Heel",
+    "note": "graded by publisher, Google News link"
+   }
+  },
+  {
+   "topic": "healthcare wait times",
+   "kind": "crisis_theme",
+   "geos": [
+    "news"
+   ],
+   "traffic": 120000,
+   "news": [
+    {
+     "title": "Quality of Care - International Comparison of Health Systems - KFF",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
+     "source": "KFF",
+     "source_url": "https://www.kff.org"
+    },
+    {
+     "title": "Task force calls for changes in Prince George's County to address long hospital ER wait times - FOX 5 DC",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnhkODBoSlpqeVEwS2xZZFoxTVFtUHBSTlB5VklQdXRzNzBzMXVXSVVva2lLLU9lb21LbTlMQTU3Y0hBdGE1Nkk3R3IzeGJaWm1GV2pOZ2lnOWdKS1FFN0lKZjZpbWRRV1hWSkktbXZvRDVxdmxlV1JZci1NYTRVMDhEUWIyMGJXT3ZGTEF3SE55bTNiNmZaa0RkcWdkcnpLMEtMWTNHMVhIdnQ5X3RB?oc=5",
+     "source": "FOX 5 DC",
+     "source_url": "https://www.fox5dc.com"
+    },
+    {
+     "title": "AI Tools Ease Language Barriers in the Safety Net - California Health Care Foundation",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHA1cjJaR3VIWE1Zd3hKQmdIdXB1X0c4QXNhTzNsaEhLZlJRT2xnYmpKeFdsaHdEcDV2U2ZxRDFHNXBWejltVlc1aVQ0bUxVX3ZsLThuWU0waDJKV2xrQmFEZ1JuUC1qeGNZOEZxZ210TzB1V0xmaVE4Qi1PckdWb09OX3AtM0E?oc=5",
+     "source": "California Health Care Foundation",
+     "source_url": "https://www.chcf.org"
+    },
+    {
+     "title": "OPINION: Wait times get longer despite massive health-care bill - Toronto Sun",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGgwLWlJUDRpNXY5SUtyY3JKdEYyT1RHdlJhQWFiLVN5SkhRRUxZRzZWY05WVG9uam9FS3dOVGJkOWUwUlNHZzBXS0pMbkNTRy0wYXFrcU03V1gtMnQwOGQ1bmZqZEFWLXNlWGFMT3g4ZGtDcUdnYnJJbEZCbFZVRjVtZkhZal9ULUc5WFlCOUZiOEozc3BadHl3ZUFOMEJvWnNsWFlEQQ?oc=5",
+     "source": "Toronto Sun",
+     "source_url": "https://torontosun.com"
+    },
+    {
+     "title": "Waiting Game: ER law guarantees care for everyone. Our analysis shows thousands of patients neglected - www.investigatetv.com",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUlKSkpVaFZ2cUlnZlRJN3ZiZU9hNmVvZ1d3bW5ERXlFU2RZTkRoWDlrSENiUnBLMERQOXBIbEwxeGloWnVIaFZaOFgzWktqUVd4Uy1qUWZOSkZvVE14SzhTMTV5bEVfWjlUZ1Z1NnhsVE1kUG1XenVZaDdnNUM0R3hWNnM3bXI0aHZuRERmWXROOVBtR3cxX3FpUkhEMXplMzh6WEhCRS10dUtkWEp4eG9WR0JSY3h4MUJydHFuRGtqYW5pSDV3em5QRkxrZUk?oc=5",
+     "source": "www.investigatetv.com",
+     "source_url": "https://www.investigatetv.com"
+    },
+    {
+     "title": "Medicare For All is back. Do Americans know what it would mean? - The Hill",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWk9sWkdWZGJKRkEwSTJDcXhDRl9TNy1TVjBaUXo3LVQ1S0N0SER4TTFrWW9zeFFVaFJyYXJlXzg0YWh0alpMM0RfU3BSZ1RlUWF1eTNkeWZ5Z2c2UlZKQklzeE1xeWVLY1NNMGQtYUZwWXBDQUZyVkJOSFg0b0RibVl0UdIBiAFBVV95cUxNRDVob1pzMWxIMVRMZExZU05TMk5pSkZUZzh5QjVuWDliXzA0cnFjVVk1U2E5RzdEck9YMC1Ja3lMUlppUzRHTVhubW9vTWNhcFNZTzBlT194ZHFRaFY3dVJtT3FKSk1mQ01hbUJOUkFYY19nelhhNHFTQ3U2WGVuV3pMcWZ3Z3dk?oc=5",
+     "source": "The Hill",
+     "source_url": "https://thehill.com"
+    },
+    {
+     "title": "House passes bill to streamline prior authorization in MA - Healthcare Finance News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWVudzNQcEtrYUZKMW00TktXeFNHUk9meUs4NkhnU1d0aXNvZkpXaGx2al9sT1lTakRPcjZ4Rkk1LWtUYnl3VUFObVdFTlg5V1luRkt6RDJ4a0lWYjN6dGpnVTctMTc2VzNST0ZWaWRJVnlEbHJDQ3pGajRiOEtpM3Y2SWZkeHZKS1AwN3pqQ2FqQnJfOUYyN25n?oc=5",
+     "source": "Healthcare Finance News",
+     "source_url": "https://www.healthcarefinancenews.com"
+    },
+    {
+     "title": "Mission Hospital, HCA to pay Buncombe County $2 million to settle ambulance-wait lawsuit - The Beacon Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcXE0dk0yWXRSYUNHLUNNTU41VlVlVkIzY1l2dHJ6OFJXRTV6RG1vT1ljcUdKazYyWXViOWpjaGJ1dHE4NGlEUS1KbGpSb0lrVFEyUVJBU0RJcFBPVlpMQkI0U3FZUjIyOHpJdGMtN1hNTFVNZE9WbVdzQjBIcWN0VU5mVWhHNUhyZUZLa1d0WkIweEpYTjEwUmVBbmNYNzNoODQ2Y2RDVUdqRmtGenJLRV9FdUpIVGtvcEJ1QmJNdlNnQTZWcVdZVEpaVV9CcndBSVBpWmtVRjRpU2ZhbDdCWDExSFRROEZhS1BTSVN6UUlnMFNvUmtIdGFWVWNDMHN2WVE?oc=5",
+     "source": "The Beacon Tribune",
+     "source_url": "https://www.biltmorebeacon.com"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.96,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.53
+   },
+   "score": 52.3,
+   "sources_checked": [
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
+     "domain": "kff.org",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Quality of Care - International Comparison of Health Systems - KFF",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZnhkODBoSlpqeVEwS2xZZFoxTVFtUHBSTlB5VklQdXRzNzBzMXVXSVVva2lLLU9lb21LbTlMQTU3Y0hBdGE1Nkk3R3IzeGJaWm1GV2pOZ2lnOWdKS1FFN0lKZjZpbWRRV1hWSkktbXZvRDVxdmxlV1JZci1NYTRVMDhEUWIyMGJXT3ZGTEF3SE55bTNiNmZaa0RkcWdkcnpLMEtMWTNHMVhIdnQ5X3RB?oc=5",
+     "domain": "fox5dc.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Task force calls for changes in Prince George's County to address long hospital ER wait times - FOX 5 DC",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHA1cjJaR3VIWE1Zd3hKQmdIdXB1X0c4QXNhTzNsaEhLZlJRT2xnYmpKeFdsaHdEcDV2U2ZxRDFHNXBWejltVlc1aVQ0bUxVX3ZsLThuWU0waDJKV2xrQmFEZ1JuUC1qeGNZOEZxZ210TzB1V0xmaVE4Qi1PckdWb09OX3AtM0E?oc=5",
+     "domain": "chcf.org",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "AI Tools Ease Language Barriers in the Safety Net - California Health Care Foundation",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeGgwLWlJUDRpNXY5SUtyY3JKdEYyT1RHdlJhQWFiLVN5SkhRRUxZRzZWY05WVG9uam9FS3dOVGJkOWUwUlNHZzBXS0pMbkNTRy0wYXFrcU03V1gtMnQwOGQ1bmZqZEFWLXNlWGFMT3g4ZGtDcUdnYnJJbEZCbFZVRjVtZkhZal9ULUc5WFlCOUZiOEozc3BadHl3ZUFOMEJvWnNsWFlEQQ?oc=5",
+     "domain": "torontosun.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "OPINION: Wait times get longer despite massive health-care bill - Toronto Sun",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSUlKSkpVaFZ2cUlnZlRJN3ZiZU9hNmVvZ1d3bW5ERXlFU2RZTkRoWDlrSENiUnBLMERQOXBIbEwxeGloWnVIaFZaOFgzWktqUVd4Uy1qUWZOSkZvVE14SzhTMTV5bEVfWjlUZ1Z1NnhsVE1kUG1XenVZaDdnNUM0R3hWNnM3bXI0aHZuRERmWXROOVBtR3cxX3FpUkhEMXplMzh6WEhCRS10dUtkWEp4eG9WR0JSY3h4MUJydHFuRGtqYW5pSDV3em5QRkxrZUk?oc=5",
+     "domain": "investigatetv.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Waiting Game: ER law guarantees care for everyone. Our analysis shows thousands of patients neglected - www.investigatetv.com",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWk9sWkdWZGJKRkEwSTJDcXhDRl9TNy1TVjBaUXo3LVQ1S0N0SER4TTFrWW9zeFFVaFJyYXJlXzg0YWh0alpMM0RfU3BSZ1RlUWF1eTNkeWZ5Z2c2UlZKQklzeE1xeWVLY1NNMGQtYUZwWXBDQUZyVkJOSFg0b0RibVl0UdIBiAFBVV95cUxNRDVob1pzMWxIMVRMZExZU05TMk5pSkZUZzh5QjVuWDliXzA0cnFjVVk1U2E5RzdEck9YMC1Ja3lMUlppUzRHTVhubW9vTWNhcFNZTzBlT194ZHFRaFY3dVJtT3FKSk1mQ01hbUJOUkFYY19nelhhNHFTQ3U2WGVuV3pMcWZ3Z3dk?oc=5",
+     "domain": "thehill.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Medicare For All is back. Do Americans know what it would mean? - The Hill",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdWVudzNQcEtrYUZKMW00TktXeFNHUk9meUs4NkhnU1d0aXNvZkpXaGx2al9sT1lTakRPcjZ4Rkk1LWtUYnl3VUFObVdFTlg5V1luRkt6RDJ4a0lWYjN6dGpnVTctMTc2VzNST0ZWaWRJVnlEbHJDQ3pGajRiOEtpM3Y2SWZkeHZKS1AwN3pqQ2FqQnJfOUYyN25n?oc=5",
+     "domain": "healthcarefinancenews.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "House passes bill to streamline prior authorization in MA - Healthcare Finance News",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcXE0dk0yWXRSYUNHLUNNTU41VlVlVkIzY1l2dHJ6OFJXRTV6RG1vT1ljcUdKazYyWXViOWpjaGJ1dHE4NGlEUS1KbGpSb0lrVFEyUVJBU0RJcFBPVlpMQkI0U3FZUjIyOHpJdGMtN1hNTFVNZE9WbVdzQjBIcWN0VU5mVWhHNUhyZUZLa1d0WkIweEpYTjEwUmVBbmNYNzNoODQ2Y2RDVUdqRmtGenJLRV9FdUpIVGtvcEJ1QmJNdlNnQTZWcVdZVEpaVV9CcndBSVBpWmtVRjRpU2ZhbDdCWDExSFRROEZhS1BTSVN6UUlnMFNvUmtIdGFWVWNDMHN2WVE?oc=5",
+     "domain": "biltmorebeacon.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Mission Hospital, HCA to pay Buncombe County $2 million to settle ambulance-wait lawsuit - The Beacon Tribune",
+     "note": "graded by publisher, Google News link"
+    }
+   ],
+   "best_source": {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5",
+    "domain": "kff.org",
+    "tier": 3,
+    "ok": true,
+    "quality": 0.53,
+    "title": "Quality of Care - International Comparison of Health Systems - KFF",
     "note": "graded by publisher, Google News link"
    }
   },
@@ -1942,7 +1941,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 68000,
+   "traffic": 70000,
    "news": [
     {
      "title": "Why Is Japan’s Population Decreasing? | Causes, Effects, Density, Birth Rate, Decline, Pyramid, & Facts - Britannica",
@@ -2000,7 +1999,7 @@
     "niche_fit": 0.2,
     "source_quality": 0.83
    },
-   "score": 46.2,
+   "score": 46.3,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZRU9Qc0lxdzJ4aXcyWWhPV1JaWWtGR1gtU0hOdnBtVnpoV25NcDRGcDl3QXR5OWxYTlZVendJdTQ3dGZvZDZ5ZElMZGU4Umhfb05xOWFSdEh3d21NdlFrdFh5ZDRvamFjS2tjdXB2T2kySDNFcUtv?oc=5",
@@ -2086,89 +2085,6 @@
    }
   },
   {
-   "topic": "woolworths hacked customer information",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
-     "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Woolworths Group Investigating cyber security incident",
-     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
-     "source": "Woolworths Group"
-    },
-    {
-     "title": "Cyberattack: Woolies scrambling to verify stolen customer data",
-     "url": "https://www.theaustralian.com.au/business/markets/rba-may-hold-rates-us-fed-likely-to-hike-nasdaq-falls-on-nvidia-openai-fears/live-coverage/a60a07e363c3856b03018f6a6ba75bdc",
-     "source": "The Australian"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.23,
-    "source_quality": 0.7
-   },
-   "score": 35.5,
-   "sources_checked": [
-    {
-     "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-     "domain": "abc.net.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 763,
-     "age_days": 0,
-     "outbound_links": 40,
-     "quality": 0.7,
-     "title": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web - ABC News"
-    },
-    {
-     "url": "https://www.woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/woolworths-group-cyber-incident.html",
-     "domain": "woolworthsgroup.com.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 1685,
-     "age_days": null,
-     "outbound_links": 8,
-     "quality": 0.65,
-     "title": "Woolworths Group Investigating cyber security incident"
-    },
-    {
-     "url": "https://www.theaustralian.com.au/subscribe/news/1/?sourceCode=TAWEB_WRE170_a_GGL&dest=https%3A%2F%2Fwww.theaustralian.com.au%2Fbusiness%2Fmarkets%2Frba-may-hold-rates-us-fed-likely-to-hike-nasdaq-falls-on-nvidia-openai-fears%2Flive-coverage%2Fa60a07e363c3856b03018f6a6ba75bdc&memtype=anonymous&mode=premium&v21=GROUPA-Segment-1-NOSCORE&nk=f25694320db9fa662dfa52cd5c4ec5d3-1796607436",
-     "domain": "theaustralian.com.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 188,
-     "age_days": null,
-     "outbound_links": 8,
-     "quality": 0.48,
-     "title": "Subscribe to The Australian | Newspaper home delivery, website, iPad, iPhone & Android apps"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
-    "domain": "abc.net.au",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 763,
-    "age_days": 0,
-    "outbound_links": 40,
-    "quality": 0.7,
-    "title": "Hackers advertise personal data of 10.3 million Woolworths customers on dark web - ABC News"
-   }
-  },
-  {
    "topic": "chrissie swan walking recovery milestone",
    "kind": "google_trend",
    "geos": [
@@ -2202,7 +2118,7 @@
    "score": 35.4,
    "sources_checked": [
     {
-     "url": "https://www.news24.com.au/lifestyle/celebrity-life/people-can-be-rotten-chrissie-swan-fires-back-at-trolls-over-body-shaming-comments-after-her-hospitalisation/news-story/5b2c92006b1a0a9ebf775d63845d057b?nk=deb75bf632072c431c06e661c7423374-1796607433",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/people-can-be-rotten-chrissie-swan-fires-back-at-trolls-over-body-shaming-comments-after-her-hospitalisation/news-story/5b2c92006b1a0a9ebf775d63845d057b?nk=d7ada0d45b4590f484d1f76805f89bb6-1796607700",
      "domain": "news24.com.au",
      "tier": 3,
      "ok": true,
@@ -2536,10 +2452,10 @@
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 320,
+     "words": 298,
      "age_days": 2,
-     "outbound_links": 95,
-     "quality": 0.56,
+     "outbound_links": 30,
+     "quality": 0.55,
      "title": "Netflix's New Christmas Rom-Com Hits No. 1 Just 2 Days After Release"
     },
     {
@@ -2815,89 +2731,6 @@
    }
   },
   {
-   "topic": "chris bowen",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Labor’s extortionate renewables crusade cleans up at News24.com.au’s energy Oscars",
-     "url": "https://www.news24.com.au/opinion/labors-extortionate-renewables-experiment-cleans-up-at-news24comaus-energy-oscars-for-2026/news-story/856e13bd98b271d87459bd70c6e89d7b",
-     "source": "News24"
-    },
-    {
-     "title": "‘Not remotely plausible’: Labor government’s 2030 energy target blasted",
-     "url": "https://www.weeklytimesnow.com.au/news/national/not-remotely-plausible-labor-governments-2030-energy-target-blasted/video/7590bacfe7ffe6e438e1bea98ad20483",
-     "source": "The Weekly Times"
-    },
-    {
-     "title": "‘Too much political thought’: South Korea dismisses $150m COP31 summit breakdown",
-     "url": "https://www.theaustralian.com.au/nation/too-much-political-thought-south-korea-dismisses-150m-cop31-summit-breakdown/news-story/b940287cb3071427861e4e719ffd555e",
-     "source": "The Australian"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.23,
-    "source_quality": 0.7
-   },
-   "score": 29.0,
-   "sources_checked": [
-    {
-     "url": "https://www.news24.com.au/opinion/labors-extortionate-renewables-experiment-cleans-up-at-news24comaus-energy-oscars-for-2026/news-story/856e13bd98b271d87459bd70c6e89d7b?nk=a2824ba09ec02bce380cfb0d0d2ccc9b-1796607443",
-     "domain": "news24.com.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 1304,
-     "age_days": 0,
-     "outbound_links": 63,
-     "quality": 0.7,
-     "title": "Labor’s extortionate renewables experiment cleans up at News24.com.au’s energy Oscars for 2026 | News24"
-    },
-    {
-     "url": "https://www.weeklytimesnow.com.au/news/national/not-remotely-plausible-labor-governments-2030-energy-target-blasted/video/7590bacfe7ffe6e438e1bea98ad20483?nk=32b723153138ee0d24796e4194b1f724-1796607445",
-     "domain": "weeklytimesnow.com.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 2,
-     "age_days": 3,
-     "outbound_links": 60,
-     "quality": 0.42,
-     "title": "‘Not remotely plausible’: Labor government’s 2030 energy target blasted | The Weekly Times"
-    },
-    {
-     "url": "https://www.theaustralian.com.au/subscribe/news/1/?sourceCode=TAWEB_WRE170_a_GGL&dest=https%3A%2F%2Fwww.theaustralian.com.au%2Fnation%2Ftoo-much-political-thought-south-korea-dismisses-150m-cop31-summit-breakdown%2Fnews-story%2Fb940287cb3071427861e4e719ffd555e&memtype=anonymous&mode=premium&v21=GROUPA-Segment-2-NOSCORE&nk=472aa20b76fe88cef3ebb54829308b7b-1796607447",
-     "domain": "theaustralian.com.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 189,
-     "age_days": null,
-     "outbound_links": 8,
-     "quality": 0.48,
-     "title": "Subscribe to The Australian | Newspaper home delivery, website, iPad, iPhone & Android apps"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.news24.com.au/opinion/labors-extortionate-renewables-experiment-cleans-up-at-news24comaus-energy-oscars-for-2026/news-story/856e13bd98b271d87459bd70c6e89d7b?nk=a2824ba09ec02bce380cfb0d0d2ccc9b-1796607443",
-    "domain": "news24.com.au",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 1304,
-    "age_days": 0,
-    "outbound_links": 63,
-    "quality": 0.7,
-    "title": "Labor’s extortionate renewables experiment cleans up at News24.com.au’s energy Oscars for 2026 | News24"
-   }
-  },
-  {
    "topic": "cameron heyward",
    "kind": "google_trend",
    "geos": [
@@ -2971,6 +2804,89 @@
    }
   },
   {
+   "topic": "virgin australia airlines",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Virgin Australia passengers spared major travel disruption as cabin crew strike called off after late deal",
+     "url": "https://thewest.com.au/news/wa/virgin-australia-passengers-spared-major-travel-disruption-as-cabin-crew-strike-called-off-after-late-deal-c-23261144",
+     "source": "The West Australian"
+    },
+    {
+     "title": "Virgin cabin crew strike confusion as one union reaches a pay deal for workers",
+     "url": "https://7news.com.au/travel/air-aviation/virgin-australia-cabin-crew-to-walk-off-job-twice-in-nationwide-strike-c-23241848",
+     "source": "7NEWS"
+    },
+    {
+     "title": "Virgin flight attendant reveals the ‘huge health risk’ of flying in Australia",
+     "url": "https://au.news.yahoo.com/virgin-flight-attendant-reveals-the-huge-health-risk-of-flying-in-australia-074500032.html",
+     "source": "Yahoo News Australia"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.23,
+    "source_quality": 0.68
+   },
+   "score": 28.8,
+   "sources_checked": [
+    {
+     "url": "https://thewest.com.au/news/wa/virgin-australia-passengers-spared-major-travel-disruption-as-cabin-crew-strike-called-off-after-late-deal-c-23261144",
+     "domain": "thewest.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 227,
+     "age_days": 0,
+     "outbound_links": 38,
+     "quality": 0.54,
+     "title": "Virgin Australia passengers spared major travel disruption as cabin crew strike called off after late deal | The West Australian"
+    },
+    {
+     "url": "https://7news.com.au/travel/air-aviation/virgin-australia-cabin-crew-to-walk-off-job-twice-in-nationwide-strike-c-23241848",
+     "domain": "7news.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 603,
+     "age_days": 4,
+     "outbound_links": 46,
+     "quality": 0.66,
+     "title": "Virgin cabin crew strike confusion as one union reaches a pay deal for workers | 7NEWS"
+    },
+    {
+     "url": "https://au.news.yahoo.com/virgin-flight-attendant-reveals-the-huge-health-risk-of-flying-in-australia-074500032.html",
+     "domain": "au.news.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 847,
+     "age_days": 2,
+     "outbound_links": 32,
+     "quality": 0.68,
+     "title": "Virgin flight attendant reveals the ‘huge health risk’ of flying in Australia - Yahoo News Australia"
+    }
+   ],
+   "best_source": {
+    "url": "https://au.news.yahoo.com/virgin-flight-attendant-reveals-the-huge-health-risk-of-flying-in-australia-074500032.html",
+    "domain": "au.news.yahoo.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 847,
+    "age_days": 2,
+    "outbound_links": 32,
+    "quality": 0.68,
+    "title": "Virgin flight attendant reveals the ‘huge health risk’ of flying in Australia - Yahoo News Australia"
+   }
+  },
+  {
    "topic": "will anderson",
    "kind": "google_trend",
    "geos": [
@@ -3000,9 +2916,60 @@
    "scores": {
     "attention": 0.51,
     "breadth": 0.12,
-    "niche_fit": 0.0
+    "niche_fit": 0.0,
+    "source_quality": 0.47
    },
-   "score": 24.0
+   "score": 25.7,
+   "sources_checked": [
+    {
+     "url": "https://www.10tv.com/article/syndication/associatedpress/texans-will-be-without-star-defensive-end-danielle-hunter-against-the-steelers/616-fc8e0548-0443-4a2b-b457-37432905c676",
+     "domain": "10tv.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 199,
+     "age_days": null,
+     "outbound_links": 5,
+     "quality": 0.47,
+     "title": "Texans will be without star defensive end Danielle Hunter against the Steelers | 10tv.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/nfl/articles/week-13-inactives-texans-001727901.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 30,
+     "age_days": 0,
+     "outbound_links": 91,
+     "quality": 0.46,
+     "title": "Week 13 inactives for Texans - Yahoo Sports"
+    },
+    {
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/marvin-harrison-hamstring-downgrades-on-thurs",
+     "domain": "nbcsports.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 67,
+     "age_days": 3,
+     "outbound_links": 42,
+     "quality": 0.45,
+     "title": "Marvin Harrison (hamstring) downgrades on Thurs. - NBC Sports"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.10tv.com/article/syndication/associatedpress/texans-will-be-without-star-defensive-end-danielle-hunter-against-the-steelers/616-fc8e0548-0443-4a2b-b457-37432905c676",
+    "domain": "10tv.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 199,
+    "age_days": null,
+    "outbound_links": 5,
+    "quality": 0.47,
+    "title": "Texans will be without star defensive end Danielle Hunter against the Steelers | 10tv.com"
+   }
   },
   {
    "topic": "ion",
@@ -3226,9 +3193,9 @@
      "source": "CBC"
     },
     {
-     "title": "Exclusive | F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat",
-     "url": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
-     "source": "WSJ"
+     "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+     "url": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html",
+     "source": "CNBC"
     }
    ],
    "support": [],
@@ -3272,6 +3239,38 @@
    "score": 20.8
   },
   {
+   "topic": "steelers vs texans",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
+     "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props",
+     "source": "ESPN"
+    },
+    {
+     "title": "Can the Texans Make It Three Straight Over the Steelers? Texans Roundup: Houston at Pittsburgh",
+     "url": "https://www.houstontexans.com/news/can-the-texans-make-it-three-straight-over-the-steelers-texans-roundup-houston-at-pittsburgh",
+     "source": "Houston Texans"
+    },
+    {
+     "title": "Steelers-Texans scouting report: Stopping C.J. Stroud is the top priority",
+     "url": "https://www.post-gazette.com/sports/steelers/steelers-texans-chris-stroud-mason-rudolph-JPJIQNFSKNCZ7DWNFT55JKW3P4/",
+     "source": "Pittsburgh Post-Gazette"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
    "topic": "liga dimayor",
    "kind": "google_trend",
    "geos": [
@@ -3304,38 +3303,6 @@
    "score": 18.2
   },
   {
-   "topic": "central vs boca",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Boca Juniors vs Rosario Central en vivo: canales, streaming y horarios de la semifinal del Clausura de Argentina para España, México, Latinoamérica y USA",
-     "url": "https://www.dazn.com/es-ES/news/futbol/boca-juniors-vs-rosario-central-vivo-canales-streaming-horarios-clausura-argentina/13hfdv2ryt4hl1tvhs9xoyc6in",
-     "source": "DAZN"
-    },
-    {
-     "title": "De las dudas luego del superclásico a sellar la goleada de River ante Independiente: la redención de Lucas Silva",
-     "url": "https://www.radio3caseros.com.ar/articulo/de-las-dudas-luego-del-superclasico-a-sellar-la-goleada-de-river-ante-independiente-la-redencion-de-lucas-silva.php",
-     "source": "https://www.radio3caseros.com.ar/"
-    },
-    {
-     "title": "◉ Rosario Central vs. Boca, por el Torneo Clausura: seguilo EN VIVO",
-     "url": "https://www.tycsports.com/boca-juniors/argentina-torneo-clausura-2026-rosario-central-vs-boca-juniors-semifinal-2-id774238.html",
-     "source": "TyC Sports"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
    "topic": "kings vs nuggets",
    "kind": "google_trend",
    "geos": [
@@ -3357,6 +3324,38 @@
      "title": "Can Mike Woodson Give the Kings a Spark? | Kings-Nuggets REVIEW!",
      "url": "https://bvmsports.com/2026/12/06/can-mike-woodson-give-the-kings-a-spark-kings-nuggets-review/",
      "source": "BVM Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "central vs boca",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Boca Juniors vs Rosario Central en vivo: canales, streaming y horarios de la semifinal del Clausura de Argentina para España, México, Latinoamérica y USA",
+     "url": "https://www.dazn.com/es-ES/news/futbol/boca-juniors-vs-rosario-central-vivo-canales-streaming-horarios-clausura-argentina/13hfdv2ryt4hl1tvhs9xoyc6in",
+     "source": "DAZN"
+    },
+    {
+     "title": "De las dudas luego del superclásico a sellar la goleada de River ante Independiente: la redención de Lucas Silva",
+     "url": "https://www.radio3caseros.com.ar/articulo/de-las-dudas-luego-del-superclasico-a-sellar-la-goleada-de-river-ante-independiente-la-redencion-de-lucas-silva.php",
+     "source": "https://www.radio3caseros.com.ar/"
+    },
+    {
+     "title": "◉ Rosario Central vs. Boca, por el Torneo Clausura: seguilo EN VIVO",
+     "url": "https://www.tycsports.com/boca-juniors/argentina-torneo-clausura-2026-rosario-central-vs-boca-juniors-semifinal-2-id774238.html",
+     "source": "TyC Sports"
     }
    ],
    "support": [],
@@ -3528,6 +3527,70 @@
    "score": 18.2
   },
   {
+   "topic": "new england patriots standings",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Patriots rooting guide for Week 13",
+     "url": "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13",
+     "source": "Pats Pulpit"
+    },
+    {
+     "title": "Adam Schefter joined the show and discussed the Patriots playoffs chances",
+     "url": "https://www.audacy.com/weei/video/adam-schefter-joined-the-show-and-discussed-the-patriots-playoffs-chances-xc1tvrq",
+     "source": "Audacy"
+    },
+    {
+     "title": "Ranking Patriots' Four December Games By Degree Of Difficulty",
+     "url": "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884",
+     "source": "NESN"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "ricky ponting secret cricket meeting",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Australia ready for hostile reception by home fans says Travis Head",
+     "url": "https://www.bbc.com/sport/cricket/articles/c94gn0myxx21o",
+     "source": "BBC"
+    },
+    {
+     "title": "Cameron Bancroft overlooked as Australia prepare for boos during Perth Test",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/australia-prepare-for-boos-perth-cricket-test-cameron-bancroft",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Ricky Ponting feels ‘helpless’ as Usman Khawaja's Sandpapergate revelations continues to divide Australian cricket",
+     "url": "https://sports.yahoo.com/cricket/articles/ricky-ponting-feels-helpless-usman-010001186.html",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
    "topic": "nuggets vs kings",
    "kind": "google_trend",
    "geos": [
@@ -3536,8 +3599,8 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Kings vs. Nuggets (7 Dec, 2026) Pregame",
-     "url": "https://www.espn.com.au/nba/preview/_/gameId/401937102",
+     "title": "Kings vs. Nuggets (Dec 6, 2026) Pregame",
+     "url": "https://www.espn.com/nba/preview/_/gameId/401937102",
      "source": "ESPN"
     },
     {
@@ -3546,9 +3609,9 @@
      "source": "The Kings Herald"
     },
     {
-     "title": "Nuggets host Kings on Sunday",
-     "url": "https://nuggets.com/news/nuggets-host-kings-on-sunday",
-     "source": "NBA.com"
+     "title": "Preview: Denver Nuggets come home to take on hapless Sacramento Kings",
+     "url": "https://www.denverstiffs.com/preview-denver-nuggets-come-home-to-take-on-hapless-sacramento-kings/",
+     "source": "Denver Stiffs"
     }
    ],
    "support": [],
@@ -3592,36 +3655,68 @@
    "score": 18.2
   },
   {
-   "topic": "steelers vs texans",
+   "topic": "aj dybantsa",
    "kind": "google_trend",
    "geos": [
-    "AU"
+    "CA"
    ],
-   "traffic": 200,
+   "traffic": 100,
    "news": [
     {
-     "title": "Texans-Steelers betting preview: Tips, analysis and top prop plays",
-     "url": "https://www.espn.com/espn/betting/story/_/id/50671782/nfl-week-13-odds-texans-steelers-betting-preview-props",
-     "source": "ESPN"
+     "title": "AJ Dybantsa Sets Additional Washington Wizards Records in Loss",
+     "url": "https://ca.sports.yahoo.com/news/aj-dybantsa-sets-additional-washington-005619353.html",
+     "source": "Yahoo"
     },
     {
-     "title": "Can the Texans Make It Three Straight Over the Steelers? Texans Roundup: Houston at Pittsburgh",
-     "url": "https://www.houstontexans.com/news/can-the-texans-make-it-three-straight-over-the-steelers-texans-roundup-houston-at-pittsburgh",
-     "source": "Houston Texans"
+     "title": "AJ Dybantsa ascends for the slam!",
+     "url": "https://www.nba.com/watch/video/aj-dybantsa-ascends-for-the-slam-9",
+     "source": "NBA.com"
     },
     {
-     "title": "Steelers-Texans scouting report: Stopping C.J. Stroud is the top priority",
-     "url": "https://www.post-gazette.com/sports/steelers/steelers-texans-chris-stroud-mason-rudolph-JPJIQNFSKNCZ7DWNFT55JKW3P4/",
-     "source": "Pittsburgh Post-Gazette"
+     "title": "Wizards rookie guard/forward AJ Dybantsa has reached …",
+     "url": "https://www.newsbreak.com/usa-today-sports-media-group-561432/5052353669587-wizards-rookie-guard-forward-aj-dybantsa-has-reached",
+     "source": "NewsBreak: Local News & Alerts"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.43,
+    "attention": 0.38,
     "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 18.2
+   "score": 16.2
+  },
+  {
+   "topic": "taylor swift pregnant",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Is Taylor Swift pregnant? Mind your own business",
+     "url": "https://www.cnn.com/2026/12/05/entertainment/taylor-swift-pregnant",
+     "source": "CNN"
+    },
+    {
+     "title": "Taylor Swift Dances with Matthew Stafford’s Daughters at Chiefs Game",
+     "url": "https://people.com/taylor-swift-dances-with-matthew-stafford-4-daughters-at-kansas-city-chiefs-game-12337398",
+     "source": "People.com"
+    },
+    {
+     "title": "Taylor Swift Had Her Viral 'Pregnancy' Sweatshirt In Her Closet For Years Before Wearing It",
+     "url": "https://www.tmz.com/2026/12/04/taylor-swift-viral-pregnancy-sweatshirt-purchased-years-ago/",
+     "source": "TMZ"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
   },
   {
    "topic": "thomas chabot",
@@ -3688,70 +3783,6 @@
    "score": 16.2
   },
   {
-   "topic": "chivas vs monterrey",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Guadalajara vs Monterrey en vivo: canales, streaming y horarios de la vuelta de las semifinales de la Liga MX para España, México, Latinoamérica y USA",
-     "url": "https://www.dazn.com/es-ES/news/futbol/guadalajara-vs-monterrey-vivo-canales-streaming-horarios-apertura-liga-mx/1cxo35um0l6zy1l87b0j9kmqv1",
-     "source": "DAZN"
-    },
-    {
-     "title": "¿Qué pasa si Chivas y Monterrey empatan en el marcador global?",
-     "url": "https://www.si.com/es-us/que-pasa-si-chivas-y-monterrey-empatan-en-el-marcador-global",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Matías Almeyda y las dudas en su alineación para llevar a Rayados a la final del Apertura 2026",
-     "url": "https://www.clarosports.com/futbol/liga-mx/matias-almeyda-y-las-dudas-en-su-alineacion-para-llevar-a-rayados-a-la-final-del-apertura-2026/",
-     "source": "Claro Sports"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.38,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 16.2
-  },
-  {
-   "topic": "chiefs schedule",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Chiefs-Rams (17-10): Walker turns the Thursday Night Football, Jones seals it",
-     "url": "https://www.dazn.com/en-CA/news/football/chiefs-rams-17-10-recap-tnf-nfl-week-13-2026/awtdwdydntlv10ouxu42al3ew",
-     "source": "DAZN"
-    },
-    {
-     "title": "The Primer: Week 13 Edition (2026 Fantasy Football)",
-     "url": "https://www.fantasypros.com/2026/12/the-primer-week-13-edition-2026-fantasy-football/",
-     "source": "FantasyPros"
-    },
-    {
-     "title": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
-     "url": "https://www.tsn.ca/nfl/video/2026/12/04/hasta-la-vista-baby-donte-whitner-dismisses-playoffs-for-rams/",
-     "source": "TSN"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.38,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 16.2
-  },
-  {
    "topic": "nfl standings",
    "kind": "google_trend",
    "geos": [
@@ -3802,9 +3833,9 @@
      "source": "The Sun"
     },
     {
-     "title": "Man United fan turns up at Omar Berrada's house and heated exchange breaks out",
-     "url": "https://www.manchestereveningnews.co.uk/sport/football/football-news/man-united-omar-berrada-protests-35019686",
-     "source": "Manchester Evening News"
+     "title": "Man United Fan Confronts Berrada at His Home Before Protest",
+     "url": "https://cwibc.co.id/en/man-united-berrada-home-confrontation",
+     "source": "cwibc.co.id"
     }
    ],
    "support": [],
@@ -3829,46 +3860,14 @@
      "source": "The Australian"
     },
     {
+     "title": "Today star’s bombshell move to rival network",
+     "url": "https://www.news.com.au/entertainment/tv/morning-shows/sarah-abo-reportedly-sings-on-for-host-role-at-rival-network/news-story/9acd342352bd6370ce6ebc6a0f3b5ad8",
+     "source": "News.com.au"
+    },
+    {
      "title": "Sarah Abo signs with rival network Seven",
      "url": "https://www.news24.com.au/lifestyle/celebrity-life/former-today-host-sarah-abo-signs-with-rival-seven-to-host-primetime-melbourne-news-bulletin/news-story/c8f31a40eb25de37f0f9201f88a19afd",
      "source": "News24"
-    },
-    {
-     "title": "Today star’s bombshell move to rival network",
-     "url": "https://www.adelaidenow.com.au/entertainment/sarah-abo-reportedly-sings-on-for-host-role-at-rival-network/news-story/9acd342352bd6370ce6ebc6a0f3b5ad8",
-     "source": "Adelaide Now"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.38,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 16.2
-  },
-  {
-   "topic": "justin jefferson",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Vikings 30-17 Panthers (7 Dec, 2026) Game Recap",
-     "url": "https://www.espn.com.au/nfl/recap?gameId=401873106",
-     "source": "ESPN"
-    },
-    {
-     "title": "Justin Jefferson has career-high 225 receiving yards",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-career-high-225-receiving-yards",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Jefferson, Vikings Beat Panthers, Box Score Stats, Highlights for Cousins, Bryce, Top Players",
-     "url": "https://bleacherreport.com/articles/25542295-jefferson-vikings-beat-panthers-box-score-stats-highlights-cousins-bryce-top-players",
-     "source": "Bleacher Report"
     }
    ],
    "support": [],
@@ -3887,9 +3886,9 @@
    "video_id": "gC9FTicGS3k",
    "url": "https://www.youtube.com/watch?v=gC9FTicGS3k",
    "published": "2026-12-06T19:43:53+00:00",
-   "views": 99497,
+   "views": 97000,
    "hours": 6,
-   "views_per_hour": 16881,
+   "views_per_hour": 16257,
    "niche_fit": 0.9
   },
   {
@@ -3900,7 +3899,7 @@
    "published": "2026-12-05T15:00:36+00:00",
    "views": 752368,
    "hours": 35,
-   "views_per_hour": 21735,
+   "views_per_hour": 21689,
    "niche_fit": 0.0
   },
   {
@@ -3911,7 +3910,7 @@
    "published": "2026-12-04T18:00:16+00:00",
    "views": 1089343,
    "hours": 56,
-   "views_per_hour": 19585,
+   "views_per_hour": 19560,
    "niche_fit": 0.0
   },
   {
@@ -3920,9 +3919,9 @@
    "video_id": "m69knyJKQbE",
    "url": "https://www.youtube.com/watch?v=m69knyJKQbE",
    "published": "2026-12-01T19:33:31+00:00",
-   "views": 858180,
+   "views": 857573,
    "hours": 126,
-   "views_per_hour": 6807,
+   "views_per_hour": 6799,
    "niche_fit": 0.9
   },
   {
@@ -3933,7 +3932,7 @@
    "published": "2026-12-01T18:00:19+00:00",
    "views": 2164676,
    "hours": 128,
-   "views_per_hour": 16962,
+   "views_per_hour": 16952,
    "niche_fit": 0.0
   },
   {
@@ -3942,9 +3941,9 @@
    "video_id": "R6q-gNcseAE",
    "url": "https://www.youtube.com/watch?v=R6q-gNcseAE",
    "published": "2026-12-01T18:03:25+00:00",
-   "views": 691149,
+   "views": 690802,
    "hours": 128,
-   "views_per_hour": 5418,
+   "views_per_hour": 5412,
    "niche_fit": 0.9
   },
   {
@@ -3953,9 +3952,9 @@
    "video_id": "QE8RUq-qiZI",
    "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
    "published": "2026-12-02T18:00:37+00:00",
-   "views": 1496670,
+   "views": 1497297,
    "hours": 104,
-   "views_per_hour": 14445,
+   "views_per_hour": 14440,
    "niche_fit": 0.0
   },
   {
@@ -3964,9 +3963,9 @@
    "video_id": "jtKlDhK9jng",
    "url": "https://www.youtube.com/watch?v=jtKlDhK9jng",
    "published": "2026-12-04T00:39:30+00:00",
-   "views": 964033,
+   "views": 964294,
    "hours": 73,
-   "views_per_hour": 13212,
+   "views_per_hour": 13202,
    "niche_fit": 0.0
   },
   {
@@ -3975,9 +3974,9 @@
    "video_id": "nXj41d8tJlE",
    "url": "https://www.youtube.com/watch?v=nXj41d8tJlE",
    "published": "2026-12-06T12:00:00+00:00",
-   "views": 173130,
+   "views": 174366,
    "hours": 14,
-   "views_per_hour": 12706,
+   "views_per_hour": 12729,
    "niche_fit": 0.0
   },
   {
@@ -3988,7 +3987,7 @@
    "published": "2026-12-03T18:00:00+00:00",
    "views": 743522,
    "hours": 80,
-   "views_per_hour": 9338,
+   "views_per_hour": 9329,
    "niche_fit": 0.0
   },
   {
@@ -3999,7 +3998,7 @@
    "published": "2026-11-24T19:14:41+00:00",
    "views": 2372804,
    "hours": 294,
-   "views_per_hour": 8060,
+   "views_per_hour": 8058,
    "niche_fit": 0.0
   },
   {
@@ -4008,9 +4007,9 @@
    "video_id": "bOkKG_4uopQ",
    "url": "https://www.youtube.com/watch?v=bOkKG_4uopQ",
    "published": "2026-12-03T13:00:29+00:00",
-   "views": 663749,
+   "views": 663905,
    "hours": 85,
-   "views_per_hour": 7844,
+   "views_per_hour": 7839,
    "niche_fit": 0.0
   },
   {
@@ -4021,7 +4020,7 @@
    "published": "2026-12-06T21:00:10+00:00",
    "views": 18887,
    "hours": 5,
-   "views_per_hour": 4086,
+   "views_per_hour": 4022,
    "niche_fit": 0.45
   },
   {
@@ -4030,9 +4029,9 @@
    "video_id": "oUsHRECFnEo",
    "url": "https://www.youtube.com/watch?v=oUsHRECFnEo",
    "published": "2026-11-24T21:40:28+00:00",
-   "views": 2029488,
+   "views": 2029647,
    "hours": 292,
-   "views_per_hour": 6951,
+   "views_per_hour": 6950,
    "niche_fit": 0.0
   },
   {
@@ -4041,9 +4040,9 @@
    "video_id": "1zOb-evR1wg",
    "url": "https://www.youtube.com/watch?v=1zOb-evR1wg",
    "published": "2026-12-06T01:00:09+00:00",
-   "views": 68868,
+   "views": 68641,
    "hours": 25,
-   "views_per_hour": 2797,
+   "views_per_hour": 2779,
    "niche_fit": 0.65
   },
   {
@@ -4052,9 +4051,9 @@
    "video_id": "4XjqOxsqjLk",
    "url": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
    "published": "2026-11-25T18:00:07+00:00",
-   "views": 1581305,
+   "views": 1581438,
    "hours": 272,
-   "views_per_hour": 5822,
+   "views_per_hour": 5821,
    "niche_fit": 0.0
   },
   {
@@ -4063,9 +4062,9 @@
    "video_id": "48-88TXFLf0",
    "url": "https://www.youtube.com/watch?v=48-88TXFLf0",
    "published": "2026-11-24T18:01:59+00:00",
-   "views": 1552450,
+   "views": 1552510,
    "hours": 296,
-   "views_per_hour": 5252,
+   "views_per_hour": 5251,
    "niche_fit": 0.0
   },
   {
@@ -4076,7 +4075,7 @@
    "published": "2026-11-26T18:00:11+00:00",
    "views": 1221574,
    "hours": 248,
-   "views_per_hour": 4933,
+   "views_per_hour": 4932,
    "niche_fit": 0.0
   },
   {
@@ -4087,7 +4086,7 @@
    "published": "2026-12-05T21:00:10+00:00",
    "views": 47011,
    "hours": 29,
-   "views_per_hour": 1642,
+   "views_per_hour": 1638,
    "niche_fit": 1.0
   },
   {
@@ -4096,20 +4095,9 @@
    "video_id": "1LUMLhe4P68",
    "url": "https://www.youtube.com/watch?v=1LUMLhe4P68",
    "published": "2026-11-29T18:00:10+00:00",
-   "views": 445653,
+   "views": 445764,
    "hours": 176,
-   "views_per_hour": 2538,
-   "niche_fit": 0.45
-  },
-  {
-   "creator": "DrBrianKeating",
-   "title": "Kevin Knuth: UFOs DETECTED at Nuclear Sites Before Hiroshima!",
-   "video_id": "xOzmCZEaZss",
-   "url": "https://www.youtube.com/watch?v=xOzmCZEaZss",
-   "published": "2026-12-06T15:43:39+00:00",
-   "views": 20286,
-   "hours": 10,
-   "views_per_hour": 2050,
+   "views_per_hour": 2537,
    "niche_fit": 0.45
   },
   {
@@ -4120,8 +4108,19 @@
    "published": "2026-11-27T18:00:08+00:00",
    "views": 870158,
    "hours": 224,
-   "views_per_hour": 3891,
+   "views_per_hour": 3890,
    "niche_fit": 0.0
+  },
+  {
+   "creator": "DrBrianKeating",
+   "title": "Kevin Knuth: UFOs DETECTED at Nuclear Sites Before Hiroshima!",
+   "video_id": "xOzmCZEaZss",
+   "url": "https://www.youtube.com/watch?v=xOzmCZEaZss",
+   "published": "2026-12-06T15:43:39+00:00",
+   "views": 20376,
+   "hours": 10,
+   "views_per_hour": 2044,
+   "niche_fit": 0.45
   },
   {
    "creator": "TheoVon",
@@ -4129,9 +4128,9 @@
    "video_id": "bBnVQ8oxH30",
    "url": "https://www.youtube.com/watch?v=bBnVQ8oxH30",
    "published": "2026-11-24T22:34:41+00:00",
-   "views": 1128187,
+   "views": 1128212,
    "hours": 291,
-   "views_per_hour": 3876,
+   "views_per_hour": 3875,
    "niche_fit": 0.0
   },
   {
@@ -4140,9 +4139,20 @@
    "video_id": "WBQfpIq2-ew",
    "url": "https://www.youtube.com/watch?v=WBQfpIq2-ew",
    "published": "2026-11-26T15:00:06+00:00",
-   "views": 949492,
+   "views": 949647,
    "hours": 251,
-   "views_per_hour": 3789,
+   "views_per_hour": 3788,
+   "niche_fit": 0.0
+  },
+  {
+   "creator": "hubermanlab",
+   "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
+   "video_id": "brzkTni-nTQ",
+   "url": "https://www.youtube.com/watch?v=brzkTni-nTQ",
+   "published": "2026-11-23T13:00:08+00:00",
+   "views": 1139874,
+   "hours": 325,
+   "views_per_hour": 3511,
    "niche_fit": 0.0
   },
   {
@@ -4151,21 +4161,10 @@
    "video_id": "_Hd7iIltxgI",
    "url": "https://www.youtube.com/watch?v=_Hd7iIltxgI",
    "published": "2026-12-07T01:00:11+00:00",
-   "views": 1265,
+   "views": 1121,
    "hours": 1,
-   "views_per_hour": 1265,
+   "views_per_hour": 1121,
    "niche_fit": 0.9
-  },
-  {
-   "creator": "hubermanlab",
-   "title": "Access the Power of Now to Experience Life More Fully | Eckhart Tolle",
-   "video_id": "brzkTni-nTQ",
-   "url": "https://www.youtube.com/watch?v=brzkTni-nTQ",
-   "published": "2026-11-23T13:00:08+00:00",
-   "views": 1139809,
-   "hours": 325,
-   "views_per_hour": 3511,
-   "niche_fit": 0.0
   },
   {
    "creator": "lexfridman",
@@ -4173,9 +4172,9 @@
    "video_id": "1s8CfJk920g",
    "url": "https://www.youtube.com/watch?v=1s8CfJk920g",
    "published": "2026-12-06T17:00:12+00:00",
-   "views": 13413,
+   "views": 13258,
    "hours": 9,
-   "views_per_hour": 1556,
+   "views_per_hour": 1525,
    "niche_fit": 0.45
   },
   {
@@ -4184,7 +4183,7 @@
    "video_id": "1PyYCZYrQUs",
    "url": "https://www.youtube.com/watch?v=1PyYCZYrQUs",
    "published": "2026-11-28T18:00:03+00:00",
-   "views": 294294,
+   "views": 294424,
    "hours": 200,
    "views_per_hour": 1474,
    "niche_fit": 0.45
@@ -4197,7 +4196,7 @@
    "published": "2026-12-06T14:30:35+00:00",
    "views": 30072,
    "hours": 11,
-   "views_per_hour": 2705,
+   "views_per_hour": 2688,
    "niche_fit": 0.0
   },
   {
@@ -4206,9 +4205,9 @@
    "video_id": "9Fz9fIYpCO8",
    "url": "https://www.youtube.com/watch?v=9Fz9fIYpCO8",
    "published": "2026-12-02T14:00:33+00:00",
-   "views": 283594,
+   "views": 283675,
    "hours": 108,
-   "views_per_hour": 2635,
+   "views_per_hour": 2634,
    "niche_fit": 0.0
   }
  ],
@@ -4216,7 +4215,7 @@
   {
    "question": "what is the future of nvidia stock",
    "both_countries": true,
-   "best_rank": 1,
+   "best_rank": 3,
    "niche_fit": 1.0
   },
   {
@@ -4232,33 +4231,33 @@
    "niche_fit": 0.9
   },
   {
+   "question": "what is the future of quantum computing",
+   "both_countries": true,
+   "best_rank": 9,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how will ai affect the future",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.9
+  },
+  {
    "question": "what is the future of ai going to look like",
    "both_countries": false,
    "best_rank": 4,
    "niche_fit": 0.9
   },
   {
+   "question": "will ai replace teachers in the future",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.9
+  },
+  {
    "question": "what is the future of nvidia",
    "both_countries": false,
-   "best_rank": 5,
-   "niche_fit": 0.9
-  },
-  {
-   "question": "what is the future of data science in next 5 years",
-   "both_countries": false,
-   "best_rank": 5,
-   "niche_fit": 0.9
-  },
-  {
-   "question": "how will ai data centers make money",
-   "both_countries": false,
    "best_rank": 6,
-   "niche_fit": 0.9
-  },
-  {
-   "question": "how close are we to nuclear fusion",
-   "both_countries": false,
-   "best_rank": 7,
    "niche_fit": 0.9
   },
   {
@@ -4268,21 +4267,21 @@
    "niche_fit": 0.9
   },
   {
-   "question": "what is the future of quantum computing",
+   "question": "how close are we to nuclear fusion",
    "both_countries": false,
    "best_rank": 8,
    "niche_fit": 0.9
   },
   {
    "question": "how will ai affect the stock market",
-   "both_countries": true,
-   "best_rank": 3,
+   "both_countries": false,
+   "best_rank": 4,
    "niche_fit": 0.8500000000000001
   },
   {
    "question": "what is the future of the stock market",
    "both_countries": false,
-   "best_rank": 6,
+   "best_rank": 5,
    "niche_fit": 0.8500000000000001
   },
   {
@@ -4292,13 +4291,13 @@
    "niche_fit": 0.65
   },
   {
-   "question": "should i be worried about nuclear war",
+   "question": "is ai going to take over jobs",
    "both_countries": true,
-   "best_rank": 1,
+   "best_rank": 3,
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai impact the job market",
+   "question": "should i be worried about nuclear war",
    "both_countries": true,
    "best_rank": 3,
    "niche_fit": 0.65
@@ -4306,25 +4305,31 @@
   {
    "question": "how will ai affect accounting jobs",
    "both_countries": true,
-   "best_rank": 4,
+   "best_rank": 5,
    "niche_fit": 0.65
   },
   {
    "question": "will ai replace jobs",
    "both_countries": true,
-   "best_rank": 5,
+   "best_rank": 8,
    "niche_fit": 0.65
   },
   {
    "question": "is ai going to take our jobs",
    "both_countries": false,
-   "best_rank": 2,
+   "best_rank": 3,
    "niche_fit": 0.65
   },
   {
-   "question": "is ai going to take over jobs",
+   "question": "how will ai impact the job market",
    "both_countries": false,
-   "best_rank": 3,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "what is the future of canada economy",
+   "both_countries": false,
+   "best_rank": 4,
    "niche_fit": 0.65
   },
   {
@@ -4334,25 +4339,19 @@
    "niche_fit": 0.65
   },
   {
-   "question": "what is the future of telus stock",
-   "both_countries": false,
-   "best_rank": 7,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "how will ai create more jobs",
+   "question": "is ai going to replace all jobs",
    "both_countries": false,
    "best_rank": 8,
    "niche_fit": 0.65
   },
   {
-   "question": "what is the future of canada economy",
+   "question": "what is the future of telus stock",
    "both_countries": false,
-   "best_rank": 9,
+   "best_rank": 8,
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai change the world in the next 5 years",
+   "question": "how will ai kill us",
    "both_countries": true,
    "best_rank": 0,
    "niche_fit": 0.45
@@ -4382,19 +4381,13 @@
    "niche_fit": 0.45
   },
   {
-   "question": "how will ai kill us",
+   "question": "how will ai change the world",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.45
   },
   {
    "question": "will ai replace doctors",
-   "both_countries": true,
-   "best_rank": 1,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "will ai replace teachers",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.45
@@ -4418,12 +4411,6 @@
    "niche_fit": 0.45
   },
   {
-   "question": "how will ai change the world",
-   "both_countries": true,
-   "best_rank": 2,
-   "niche_fit": 0.45
-  },
-  {
    "question": "will ai replace software engineers",
    "both_countries": true,
    "best_rank": 2,
@@ -4431,6 +4418,12 @@
   },
   {
    "question": "is ai going to take over",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over the world in 2030",
    "both_countries": true,
    "best_rank": 2,
    "niche_fit": 0.45
@@ -4448,45 +4441,27 @@
    "niche_fit": 0.45
   },
   {
-   "question": "is ai going to take over the world in 2030",
+   "question": "what is the future of xrp",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace teachers",
    "both_countries": true,
    "best_rank": 3,
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace radiologists",
+   "question": "is ai going to take over accounting",
    "both_countries": true,
    "best_rank": 4,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "is it true that ai uses water",
-   "both_countries": true,
-   "best_rank": 4,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "how will ai companies make money",
-   "both_countries": true,
-   "best_rank": 5,
    "niche_fit": 0.45
   },
   {
    "question": "will ai replace engineers",
    "both_countries": true,
-   "best_rank": 5,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "is ai going to take over accounting",
-   "both_countries": true,
-   "best_rank": 5,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "how close are we to fusion power",
-   "both_countries": true,
-   "best_rank": 5,
+   "best_rank": 6,
    "niche_fit": 0.45
   },
   {
@@ -4496,81 +4471,105 @@
    "niche_fit": 0.45
   },
   {
+   "question": "how close are we to fusion power",
+   "both_countries": true,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to quantum computing",
+   "both_countries": true,
+   "best_rank": 8,
+   "niche_fit": 0.45
+  },
+  {
    "question": "is ai going to replace accountants",
    "both_countries": true,
    "best_rank": 9,
    "niche_fit": 0.45
   },
   {
+   "question": "how will ai change the world in the next 5 years",
+   "both_countries": false,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
    "question": "will ai replace real estate agents",
    "both_countries": false,
-   "best_rank": 2,
+   "best_rank": 1,
    "niche_fit": 0.45
   },
   {
-   "question": "what is the future of xrp",
+   "question": "how will ai take over",
    "both_countries": false,
    "best_rank": 2,
    "niche_fit": 0.45
   },
   {
-   "question": "what is the future of gold price",
+   "question": "will ai replace medical coders",
    "both_countries": false,
-   "best_rank": 3,
+   "best_rank": 2,
    "niche_fit": 0.45
   },
   {
-   "question": "is it true that you eat spiders in your sleep",
+   "question": "is it true that you swallow spiders in your sleep",
    "both_countries": false,
-   "best_rank": 4,
+   "best_rank": 2,
    "niche_fit": 0.45
   },
   {
    "question": "what is the future of canada",
    "both_countries": false,
-   "best_rank": 4,
+   "best_rank": 2,
    "niche_fit": 0.45
   },
   {
    "question": "should i be worried about ai taking over the world",
    "both_countries": false,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai make money",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is it true that ai uses water",
+   "both_countries": false,
    "best_rank": 4,
    "niche_fit": 0.45
   },
   {
-   "question": "how will ai change the world in 10 years",
+   "question": "will ai replace programmers",
    "both_countries": false,
    "best_rank": 5,
    "niche_fit": 0.45
   },
   {
-   "question": "is ai going to crash",
+   "question": "what is the future of gold",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai change the world in 10 years",
    "both_countries": false,
    "best_rank": 6,
    "niche_fit": 0.45
   },
   {
-   "question": "how close are we to finding a cure for cancer",
+   "question": "how will ai become profitable",
    "both_countries": false,
    "best_rank": 6,
    "niche_fit": 0.45
   },
   {
-   "question": "how close are we to quantum computing",
+   "question": "will ai replace radiologists",
    "both_countries": false,
    "best_rank": 6,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "what is the future of canadian dollar",
-   "both_countries": false,
-   "best_rank": 6,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "will ai replace nurses",
-   "both_countries": false,
-   "best_rank": 7,
    "niche_fit": 0.45
   }
  ],
