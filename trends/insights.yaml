@@ -1,5 +1,9 @@
 # Hand-written findings shown at the top of the research hub. The daily brief session updates these.
 updated: 2026-12-07
+platform_health:
+  - [TikTok, 455, working]
+  - [Instagram Reels, 0, "53% of reels at 0; less-clipped show 'It's Personal' median 112"]
+  - [YouTube Shorts, 0, stalled since Dec 3]
 headline: "Instagram and YouTube now bury plain reposted clips. Clips need our own layer to get reach."
 summary: >
   TikTok still distributes our clips (median 455 views), while Instagram (median 0 on 30 reels) and YouTube
@@ -10,7 +14,8 @@ summary: >
   deprioritized, and accounts that keep posting them can be made non-recommendable. Captions on top of a raw
   podcast cut are not enough on either platform.
 fixes:
-  - "Open every clip with our own 2-4 second cold open: a one-line thesis on screen and in voice (the question people are Googling, e.g. 'Will AI replace accountants?'), then the guest's answer."
+  - "Clip under-clipped sources. The clipping analyst found heavily-clipped shows (Ben Lamm, Joe Gorga) get 0 views on Instagram while a less-clipped show gets a median of 112: duplicate-footage detection is the likeliest filter. Fresh uploads from the trend board (first hours after release) are the least-clipped footage available."
+  - "Where the campaign brief allows it (not Colossal, which bans voice-over and needs the speaker in second one), open with our own 2-4 second cold open: a one-line thesis on screen and in voice (the question people are Googling, e.g. 'Will AI replace accountants?'), then the guest's answer."
   - "Add a visible layer of our own: a source card (chart, headline, paper) cut in at the claim, a closing verdict line, and a series title. This is the 'insight or critique' Meta and YouTube name as original."
   - "Stitch two moments or two guests into one argument (e.g. Kokotajlo vs a skeptic) instead of one continuous cut."
   - "Stop posting the identical file to all three. TikTok can take the clean cut; Instagram and YouTube get the commented edit."
