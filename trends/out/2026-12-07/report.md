@@ -6,108 +6,108 @@ Niche: Big Ideas Clips - science, tech and future interview clips. Score = atten
 
 | # | Topic | Score | Where | Niche fit | Best source |
 |---|---|---|---|---|---|
-| 1 | chrissie swan walking recovery milestone | 35.4 | AU | 0.45 | [womensagenda.com.au](https://womensagenda.com.au/latest/chrissie-swan-has-been-very-sick-why-did-she-have-to-remind-us-before-wed-leave-her-body-alone/) q=0.67 |
-| 2 | sergey brin | 33.5 | AU | 0.45 | [fortune.com](https://fortune.com/article/sergey-brin-google-cofounder-retirement-big-mistake-return-to-work-gemini-ai-race-openai-chatgpt/) q=0.68 |
-| 3 | ima celebrity | 33.4 | GB | 0.0 | [dailystar.co.uk](https://www.dailystar.co.uk/showbiz/coleen-rooney-flaunts-hourglass-figure-37950101) q=0.7 |
-| 4 | jo bachay hain sang samait lo | 32.1 | GB +wikipedia | 0.23 | [dawn.com](https://www.dawn.com/news/2049031) q=0.7 |
-| 5 | holidaze cast | 31.4 | US | 0.0 | [theguardian.com](https://www.theguardian.com/film/2026/dec/02/in-a-holidaze-review-netflix-christmas-romcom) q=0.96 |
-| 6 | australia social media age limit debate | 31.2 | AU | 0.2 | [theguardian.com](https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says) q=1.0 |
-| 7 | cam heyward | 30.5 | US | 0.1 | [sports.yahoo.com](https://sports.yahoo.com/nfl/articles/why-steelers-players-were-unhappy-153500148.html) q=0.57 |
-| 8 | guadalajara - monterrey | 29.4 | US | 0.0 | [tvazteca.com](https://www.tvazteca.com/aztecadeportes/liga-mx/chivas-de-guadalajara-vs-rayados-de-monterrey-vuelta-ver-en-vivo-y-gratis-hoy-domingo-6-de-diciembre-resultado-de-la-transmision-de-la-vuelta-de-semifinales-del-apertura-2026-de-la-liga-bbva-mx-marcador-del-streaming-por-internet-y-en-directo/) q=0.5 |
-| 9 | cameron heyward | 28.8 | US | 0.0 | [sports.yahoo.com](https://sports.yahoo.com/nfl/articles/end-antonio-brown-end-career-003655666.html) q=0.7 |
-| 10 | virgin australia airlines | 28.8 | AU | 0.23 | [au.news.yahoo.com](https://au.news.yahoo.com/virgin-flight-attendant-reveals-the-huge-health-risk-of-flying-in-australia-074500032.html) q=0.68 |
-| 11 | will anderson | 25.7 | US +youtube | 0.0 | [10tv.com](https://www.10tv.com/article/syndication/associatedpress/texans-will-be-without-star-defensive-end-danielle-hunter-against-the-steelers/616-fc8e0548-0443-4a2b-b457-37432905c676) q=0.47 |
-| 12 | ion | 23.0 | GB | 0.23 | - |
-| 13 | tim sweeney | 23.0 | GB | 0.23 | - |
-| 14 | steelers uniforms today | 22.8 | US | 0.0 | - |
-| 15 | iger | 22.8 | GB | 0.0 | - |
-| 16 | steelers throwback uniforms | 20.8 | US | 0.0 | - |
-| 17 | trent brown | 20.8 | US | 0.0 | - |
-| 18 | jean smart | 20.8 | US | 0.0 | - |
-| 19 | f16 | 20.8 | CA | 0.0 | - |
-| 20 | mls playoffs | 20.8 | CA | 0.0 | - |
-| 21 | steelers vs texans | 20.8 | AU | 0.0 | - |
-| 22 | liga dimayor | 18.2 | US | 0.0 | - |
-| 23 | kings vs nuggets | 18.2 | CA | 0.0 | - |
-| 24 | central vs boca | 18.2 | CA | 0.0 | - |
-| 25 | invités de tout le monde en parle | 18.2 | CA | 0.0 | - |
+| 1 | bloomsbury anthropic ai copyright settlement | 48.6 | GB | 0.9 | [mlq.ai](https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/) q=0.64 |
+| 2 | nancy grace roman space telescope | 43.3 | CA +youtube | 0.45 | [space.com](https://www.space.com/astronomy/nasa-will-release-the-1st-images-from-the-roman-space-telescope-today-watch-it-live) q=0.88 |
+| 3 | bom | 38.0 | AU | 0.0 | [abc.net.au](https://www.abc.net.au/news/2026-12-07/summer-heat-experts-blog/107468784) q=0.7 |
+| 4 | sa vs ban | 37.7 | AU, CA, US | 0.0 | [thedailystar.net](https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701) q=0.67 |
+| 5 | pilot | 36.4 | US | 0.0 | [theguardian.com](https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates) q=1.0 |
+| 6 | f1 abu dhabi stewards decision norris | 35.4 | GB | 0.0 | [formula1.com](https://www.formula1.com/en/latest/article/norris-handed-post-race-penalty-at-abu-dhabi-gp-as-mclaren-lose-p3-in-constructors-championship.44zdcszmuvGWjc0At8N9SP) q=0.7 |
+| 7 | bus | 35.0 | GB | 0.45 | [tokyobrief.com](https://tokyobrief.com/articles/ikuyo-drops-ev-bus-deal-after-court-revaluation) q=0.63 |
+| 8 | uv | 33.7 | CA | 0.45 | [earth.com](https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/) q=0.7 |
+| 9 | eton college | 30.8 | GB | 0.2 | [lbc.co.uk](https://www.lbc.co.uk/article/isaac-stringer-eton-dead-berkshire-5Hjdp6m_2/) q=0.7 |
+| 10 | météo | 30.6 | CA | 0.0 | [meteomedia.com](https://www.meteomedia.com/fr/nouvelles/meteo/previsions/vents-violents-et-risque-de-pannes-de-courant-voyez-ou) q=0.62 |
+| 11 | thunderstorm warning | 29.5 | AU | 0.0 | [ewn.com.au](https://ewn.com.au/alerts/alert.aspx?alerturl=southeast-qld-severe-thunderstorm-739123) q=0.51 |
+| 12 | north carolina | 24.8 | US | 0.0 | - |
+| 13 | uk warship drone interception red sea | 24.8 | GB | 0.0 | - |
+| 14 | brisbane weather | 24.8 | AU | 0.0 | - |
+| 15 | who won big brother australia 2026 | 24.8 | AU | 0.0 | - |
+| 16 | marlyne barrett décédée | 24.5 | CA +questions,wikipedia | 0.0 | - |
+| 17 | why are flags at half mast today | 22.8 | US | 0.0 | - |
+| 18 | apricot kernel poisoning | 22.8 | CA | 0.0 | - |
+| 19 | weather radar | 22.8 | AU | 0.0 | - |
+| 20 | toronto blue jays | 20.8 | CA | 0.0 | - |
+| 21 | bradford multi faith tree | 20.8 | GB | 0.0 | - |
+| 22 | december 7 | 19.4 | US +hn | 0.0 | - |
+| 23 | bahrain | 19.2 | US | 0.1 | - |
+| 24 | golden globe nominations 2027 | 18.2 | US | 0.0 | - |
+| 25 | today's weather | 18.2 | US | 0.0 | - |
 
 ## Standing first-world themes (news volume, last 7 days)
 
 | # | Topic | Score | Where | Niche fit | Best source |
 |---|---|---|---|---|---|
-| 1 | energy prices power grid AI data centers | 74.4 | news +youtube | 1.0 | [cbsnews.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMFA0cE9CWWxOdElsUzROV3JpUDJKbGhzQUJJRWdlZWtSSWp5YWhENEwxQTNfWHZMMkFnNVpIZ1gtM3ZKZ2FLbVlieUw4ZDdsT3V1M2plTWo4QXM1dWZ3WFFWWXFnRUtEQkV0TF9vWERDdXJ0OHFpV3doRkh4V2dXdmlmUlZET3QxNWYwSUUtM0ZRRXUtRFNjMmZUbV8xcE9FZmw3eTdWZ21KbnJUNEhubTVhdmN2eU40ckhJ?oc=5) q=0.71 |
-| 2 | microplastics health | 68.5 | news | 0.9 | [nature.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5vUGZJM2prcmhHa3RjUWhlc2JCZ1lKLTBtSUNESGprWlcxWVdlU1h5ZHQ5S215bFktS1BMRjRJUnBWOURGZzJmRHlIU2Q4QW8xazlhNkpCenlGRXVmRW1CbVZ2NmpTNlV4UHo3OVUwQ3ZwbGI0?oc=5) q=0.83 |
+| 1 | energy prices power grid AI data centers | 72.4 | news +youtube | 1.0 | [renewableenergyworld.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQeGJZREhHMlJkMjVsck42VzdtVTBwN1RiTG1kT1dCYlBWNGhGSDloQmxfMUcyNjE5cHFLQ25sMTFKVEcxSmRUcHhyTGpNNnBjNnA4TGtDckpJYlZxT1lXN1ZreWEzWmU4bVFxUlh6MUx2eTR0ZVNjRkYwMWtJNXpNZmFfZnNSVWRza3FXOHhHNV9BUDNjcmZydmF2cEVzaURVaFRsdlQ3Y2RKb0NFY2tnOHR1VjY1Zw?oc=5) q=0.53 |
+| 2 | microplastics health | 68.4 | news | 0.9 | [nature.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE5vUGZJM2prcmhHa3RjUWhlc2JCZ1lKLTBtSUNESGprWlcxWVdlU1h5ZHQ5S215bFktS1BMRjRJUnBWOURGZzJmRHlIU2Q4QW8xazlhNkpCenlGRXVmRW1CbVZ2NmpTNlV4UHo3OVUwQ3ZwbGI0?oc=5) q=0.83 |
 | 3 | AI taking jobs | 62.8 | news | 0.65 | [theguardian.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5) q=0.83 |
-| 4 | cost of living crisis | 60.4 | news +questions | 0.5 | [bbc.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mUWhEd212TGpibHM1Tm5iakhELXdRNTFiUTNFdW5xa0xsMVZxM3lrUWFBaXdkZjZDWm9oZGdTNndpV2hYT1dKeGkwNUZ5N2oyUVBjaUFlYl9fRW8?oc=5) q=0.83 |
-| 5 | youth mental health social media | 59.7 | news | 0.65 | [forbes.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2R3em1qQklKa1JRYUdWLVNXTmRBZnptbWpzZ3lPekZSTm90V3dQdHJFSm1HR3lKcTBuSTJRQWNuNThNUUtiZnNKOFRZdFF6cWdIVEtka09QblZwaGxtcUF2a1BJSW1jZzBvMzdWTzM3ZGUwNEE0ZVFEajdXS01NT3pmWWZZNDBBN0VMa3M1dVRVM2xQbnZjLVloVklBa1BMdDBQWEhEQ0FObGR1X0hlYU0tT1dJcXdyM1ZlSlVMVWF5QXFOM0E?oc=5) q=0.71 |
-| 6 | AI in the next 10 years | 59.4 | news +questions | 0.5 | [theguardian.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlJhSENacG1Wa2ZReXN6V09DNWxZaDVFTXY1Z3pCWFdjQmJtMXFZUEcyM0NYZHcwZEhTcldrZDE0UDNrQlFSSDI0U2hmc1QySDFuQzlfNmJOVTZaOE44RmczWnAtUTYtRFhkR1d2MG9OOGJjb0lxbGxHcTR5OTJqM3p3OWNpaFFKcXdWcEVOX1M1TEo0aFh4ZW43b0h3NHVSVm9fWHBR?oc=5) q=0.83 |
-| 7 | climate extreme weather | 56.8 | news | 0.45 | [theguardian.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXEzRzkxakZ2MEJIZDZDWWYwOFR2NmNyUGl6ZEswYXNUTThrb1BFYS1oWllPdkFWN2pGMXkzNjBUbUlEUktPVDJwNExaWHFud0w4RDNDZFFici1FVldXaERBekt5dFRqbkNkN3A0aDdWS1hfMG9EZHNiYjdMd2staDdwWmZ2Y3p4MkZSem83M3BQWVlKaXFxNE5ZLXhPMm5oN282bQ?oc=5) q=0.83 |
-| 8 | student debt degree worth it | 56.6 | news | 0.5 | [bbc.com](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvVlZlOTUzLVBhRkszcVBhdks1b1dKWGdCd25MWkkwNnpEZEJFc255MVU0Zk5pOVJrcmpLUUlvdGs2MDF6QWxzb3VwQkNvSkYyZUJlY1dpdWI?oc=5) q=0.83 |
-| 9 | deepfakes misinformation election | 53.1 | news | 0.5 | [france24.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZkVHYXJyVXNoT19IbDBZOGNobVZKSDNXYzhLcDM3d0NvcXd0QnZZdzV6VENSOTgwWTBVdlRZT3dlbk55clhtTnlQejAtZUUwV3Z3SEV1WDJLLVc1Q1dsTlgwT3IyM3NJeUgxczQ1VjVjRFNmS3hjV1ZTR203Y0Jaa3BVVzM5X0xhYjViMkczenhWbHowZ2NtZkIzYUZhZVNQM0VmT2k3TXFVeU5ZakZYanl2WktHU3dpY28tUjBuZWQ?oc=5) q=0.53 |
-| 10 | loneliness epidemic | 52.3 | news | 0.45 | [dailytarheel.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDcxdG9RbG5nX3RkOERjRi1FbkVuVlRZZGlXcFk4YmRSeUU3VEdWZ2hCU3lseGVXdExDOUJIN3pBRy14SFpwWDJEdFYyWnl3U1B6aUx5TjJjTVFfc3hGLWs1UWgzVGZ3TTFwNERrNGNrNkdYUHNUeDRCdnBCd2d4bUNCRXhkQkw4VHA0TkxRSV9scnlrMVpHTWxB?oc=5) q=0.53 |
-| 11 | healthcare wait times | 52.3 | news | 0.45 | [kff.org](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhLYnFPYUlVakNVMmlveDVjMHJWcnZRVkhDeHc2ek05R2pjVmRoMDBsOFhORVRLT2E4dElnYmVHT0pua2hVZEEtdWEzUGhsV0xpa0l6Szh4MGxCTGQtZFNaQTU4cGtqSmZrWmlGUlJIWnJVYmMxWndsYVRoNVJNOWRrb3NoME9Ka0pWVkUtSmo1YnBTdC1ldWVR?oc=5) q=0.53 |
-| 12 | aging population pension | 51.4 | news | 0.45 | [pensionpolicyinternational.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanNKMkYyQnNnN290SEdhOGFSaF9vTEh1T2ZVb2hLOUR1OU9PTnZKZG9ZWWxtVnlqbi12S0dqUW9wenppM09feUJtSzFoVVJOdms1eWpYbzlSYnJVZFppZjFnTnVQVE41cXVWN3ZXNS1GUFUyam1fWG4yZ2RINWIyZFNJbW5tWFA1T0lyeWl6eDBPTUR4N2I4dW9FTnFRd1pEblZV?oc=5) q=0.53 |
-| 13 | housing affordability crisis | 47.3 | news | 0.2 | [theguardian.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFRRVFFGQkp0NVJMTUhYYlhyYVJfZDFkNmxON0YwYkt0a01kRFR1amRwTV9idWJJWUZyN3JTUUE3Tml1TkM3bDNTc0pBMmZrYWRKWmNfeGRYWURjcFlpNEJqR0gwenFHUlp3eXNkT2oyNXJNdVRQQ1hhYTdGeDBnbDZTR0xyU1BMOENCeFdkcnN1X25NOEQxYUF2Y0pLN0taNGd5MlBjMVctME9Bbl9McFdNb3RLYVI1UWtFZkZ3bnlaYkZyYlhJNEd3?oc=5) q=0.83 |
-| 14 | birth rate decline | 46.3 | news | 0.2 | [npr.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVNCS19MdFlCMy1WZHhzb09KaWFEcnVFczExY1RQV1JCTzhmRmxSdTdrR0h3dnVTVUdlMkNWSEp1YWgyOU9menkyN0hwS0gwQzRhVjM3ZGhOc3ItOTI3d0FveTJHckNFVXg2V05XTHd0ZV83bjBqTV8tZm5kclU3OUYwdDcwbHVNM0RmanFfQ3pwX1BDYUlZUmREUngtcHM2Qk5fTmVfSkhRUkgtakE?oc=5) q=0.83 |
+| 4 | AI in the next 10 years | 59.5 | news +questions | 0.5 | [theguardian.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlJhSENacG1Wa2ZReXN6V09DNWxZaDVFTXY1Z3pCWFdjQmJtMXFZUEcyM0NYZHcwZEhTcldrZDE0UDNrQlFSSDI0U2hmc1QySDFuQzlfNmJOVTZaOE44RmczWnAtUTYtRFhkR1d2MG9OOGJjb0lxbGxHcTR5OTJqM3p3OWNpaFFKcXdWcEVOX1M1TEo0aFh4ZW43b0h3NHVSVm9fWHBR?oc=5) q=0.83 |
+| 5 | youth mental health social media | 59.5 | news | 0.65 | [forbes.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOb2R3em1qQklKa1JRYUdWLVNXTmRBZnptbWpzZ3lPekZSTm90V3dQdHJFSm1HR3lKcTBuSTJRQWNuNThNUUtiZnNKOFRZdFF6cWdIVEtka09QblZwaGxtcUF2a1BJSW1jZzBvMzdWTzM3ZGUwNEE0ZVFEajdXS01NT3pmWWZZNDBBN0VMa3M1dVRVM2xQbnZjLVloVklBa1BMdDBQWEhEQ0FObGR1X0hlYU0tT1dJcXdyM1ZlSlVMVWF5QXFOM0E?oc=5) q=0.71 |
+| 6 | climate extreme weather | 56.8 | news | 0.45 | [theguardian.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxOOXEzRzkxakZ2MEJIZDZDWWYwOFR2NmNyUGl6ZEswYXNUTThrb1BFYS1oWllPdkFWN2pGMXkzNjBUbUlEUktPVDJwNExaWHFud0w4RDNDZFFici1FVldXaERBekt5dFRqbkNkN3A0aDdWS1hfMG9EZHNiYjdMd2staDdwWmZ2Y3p4MkZSem83M3BQWVlKaXFxNE5ZLXhPMm5oN282bQ?oc=5) q=0.83 |
+| 7 | deepfakes misinformation election | 55.9 | news | 0.5 | [nytimes.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxPZjh1aFZkSnZoZ09tVThodDdxSVE1NTFZYVV4N04yUVJ6NlRFcmVBdm9GVWo0cHQ2VUdGaFRicFprY0NTbnR5VV9TNzFZcFJZR1RHM2NudGotT3Z2Q3gtbGFNV1ZCcmxBcjVLd1lMM0ZPSGRCM282YXVWc3dPNnVNazlKbnlUSFl5Y3c0LVFQUVdqMjJrR1UyY0dkcmtYY1dW?oc=5) q=0.83 |
+| 8 | student debt degree worth it | 55.4 | news | 0.5 | [cnbc.com](https://news.google.com/rss/articles/CBMifkFVX3lxTE9iaEdINTh6YVRzUi04TzFfLXNBOEZhWG9XanRKWkFidVZOSjNIdERNamx6YUZJaC1wbDJiV1gxczBtSnU1X0d0MnpsT3VEWUpzMUU4TjVVNDA1amxoSmZlRmFmTTZ2Q2VMUTRmeW1oOHdfNG80RzhydE1iSmZXUdIBgwFBVV95cUxQRFZfTzMtXy1EYUFJbnp3NEltZVMxWGFyUF8xbUVON21PX3N5aXR3aTh6bU9ZLTlaeHlnMHVJQkRuNy1tODhoVFB0U1dQdWg2M0dlNHRucWlKOE1oU2tZSkpUcm5EX1lHQVhtSDRvdWViQm10bUMyWmdidFQ5RExUcTZudw?oc=5) q=0.71 |
+| 9 | healthcare wait times | 52.5 | news | 0.45 | [gazettenet.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ0VOd2J5VnRmZ1VlOVltZ0I1NVJLd1RkWUNCWVNDWGpmd2hVVmp2X2JUQUtFalZFXzlUMHhsdmZDenR3SWxTaF9ldkJYcG1hT0ZRN09sWFRZR0tYNTN0bVhpdDV6dGZGZmhmcXFZWml3bDZGQXVXbnlOcDdadU5zcC1ZY0trZ3k1Z2tkOXV5cm84aUYxTHdUcjYyQ19mMk15MjhXbDNsekFGbUFnb3BtcmZtWQ?oc=5) q=0.53 |
+| 10 | loneliness epidemic | 52.0 | news | 0.45 | [dailytarheel.com](https://news.google.com/rss/articles/CBMimgFBVV95cUxQcDcxdG9RbG5nX3RkOERjRi1FbkVuVlRZZGlXcFk4YmRSeUU3VEdWZ2hCU3lseGVXdExDOUJIN3pBRy14SFpwWDJEdFYyWnl3U1B6aUx5TjJjTVFfc3hGLWs1UWgzVGZ3TTFwNERrNGNrNkdYUHNUeDRCdnBCd2d4bUNCRXhkQkw4VHA0TkxRSV9scnlrMVpHTWxB?oc=5) q=0.53 |
+| 11 | aging population pension | 51.4 | news | 0.45 | [pensionpolicyinternational.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxQanNKMkYyQnNnN290SEdhOGFSaF9vTEh1T2ZVb2hLOUR1OU9PTnZKZG9ZWWxtVnlqbi12S0dqUW9wenppM09feUJtSzFoVVJOdms1eWpYbzlSYnJVZFppZjFnTnVQVE41cXVWN3ZXNS1GUFUyam1fWG4yZ2RINWIyZFNJbW5tWFA1T0lyeWl6eDBPTUR4N2I4dW9FTnFRd1pEblZV?oc=5) q=0.53 |
+| 12 | cost of living crisis | 48.5 | news +questions | 0.2 | [commonslibrary.parliament.uk](https://news.google.com/rss/articles/CBMidEFVX3lxTFBaQ0ZjS1hCX1ZvaHdXVEVUQnR5QUZJWXRhSGR4OEU3WVVYcU9kdW5KeVAzaExWQ3B1Wk1pdm5XZVJuNWMtN2JuNkwwSVNnNFMyMU5CR29HaFpZcE8zeXJSSTNaWlc0Tmp4c2dqUVYteml5Rm1F?oc=5) q=0.53 |
+| 13 | housing affordability crisis | 47.6 | news | 0.2 | [theguardian.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTFRRVFFGQkp0NVJMTUhYYlhyYVJfZDFkNmxON0YwYkt0a01kRFR1amRwTV9idWJJWUZyN3JTUUE3Tml1TkM3bDNTc0pBMmZrYWRKWmNfeGRYWURjcFlpNEJqR0gwenFHUlp3eXNkT2oyNXJNdVRQQ1hhYTdGeDBnbDZTR0xyU1BMOENCeFdkcnN1X25NOEQxYUF2Y0pLN0taNGd5MlBjMVctME9Bbl9McFdNb3RLYVI1UWtFZkZ3bnlaYkZyYlhJNEd3?oc=5) q=0.83 |
+| 14 | birth rate decline | 43.1 | news | 0.1 | [npr.org](https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVNCS19MdFlCMy1WZHhzb09KaWFEcnVFczExY1RQV1JCTzhmRmxSdTdrR0h3dnVTVUdlMkNWSEp1YWgyOU9menkyN0hwS0gwQzRhVjM3ZGhOc3ItOTI3d0FveTJHckNFVXg2V05XTHd0ZV83bjBqTV8tZm5kclU3OUYwdDcwbHVNM0RmanFfQ3pwX1BDYUlZUmREUngtcHM2Qk5fTmVfSkhRUkgtakE?oc=5) q=0.83 |
 
 ## Big-creator uploads gaining fastest (clip sources)
 
 | Creator | Video | Views | Views/hour | Niche fit |
 |---|---|---|---|---|
-| StarTalk | [The Dawn of Synthetic Cells, with Kate Adamala](https://www.youtube.com/watch?v=gC9FTicGS3k) | 97,000 | 16,257 | 0.9 |
-| CNBC | [I Bought A $12K Home Near Hiroshima, Japan](https://www.youtube.com/watch?v=7jWv2pUEPwU) | 752,368 | 21,689 | 0.0 |
-| joerogan | [Joe Rogan Experience #2592 - Taylor McMahon](https://www.youtube.com/watch?v=DvsrZqYxJBM) | 1,089,343 | 19,560 | 0.0 |
-| StarTalk | [Why have we never landed a spacecraft on Mercury?](https://www.youtube.com/watch?v=m69knyJKQbE) | 857,573 | 6,799 | 0.9 |
-| joerogan | [Joe Rogan Experience #2589 - Bobby Lee](https://www.youtube.com/watch?v=E9SJdZ-Ke_M) | 2,164,676 | 16,952 | 0.0 |
-| StarTalk | [Explaining the 2026 Nobel Prize in Physics with Francis Halzen](https://www.youtube.com/watch?v=R6q-gNcseAE) | 690,802 | 5,412 | 0.9 |
-| joerogan | [Joe Rogan Experience #2590 - Helen Andrews](https://www.youtube.com/watch?v=QE8RUq-qiZI) | 1,497,297 | 14,440 | 0.0 |
-| TheoVon | [it’s over memes](https://www.youtube.com/watch?v=jtKlDhK9jng) | 964,294 | 13,202 | 0.0 |
-| TheoVon | [Independent Journalist Kayla Schrader | This Past Weekend w/ Theo Von #699](https://www.youtube.com/watch?v=nXj41d8tJlE) | 174,366 | 12,729 | 0.0 |
-| joerogan | [Joe Rogan Experience #2591 - Derek, More Plates More Dates](https://www.youtube.com/watch?v=ffeQ-82vDyk) | 743,522 | 9,329 | 0.0 |
-| TheoVon | [Young Amish Male Returns | This Past Weekend w/ Theo Von #697](https://www.youtube.com/watch?v=4Mr9A3V4zXo) | 2,372,804 | 8,058 | 0.0 |
-| TheoVon | [It's Not Over | This Past Weekend w/ Theo Von #698](https://www.youtube.com/watch?v=bOkKG_4uopQ) | 663,905 | 7,839 | 0.0 |
-| lexfridman | [50% chance AI gains control of Earth by 2028: Point of no return | Daniel Kokota](https://www.youtube.com/watch?v=IXFsnJFEql8) | 18,887 | 4,022 | 0.45 |
-| mkbhd | [Best Gifts Under $50 | MKBHD Holiday Gift Guide](https://www.youtube.com/watch?v=oUsHRECFnEo) | 2,029,647 | 6,950 | 0.0 |
-| lexfridman | [When will AI take white-collar jobs? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=1zOb-evR1wg) | 68,641 | 2,779 | 0.65 |
-| joerogan | [Joe Rogan Experience #2586 - Jocko Willink](https://www.youtube.com/watch?v=4XjqOxsqjLk) | 1,581,438 | 5,821 | 0.0 |
-| joerogan | [Joe Rogan Experience #2585 - Sam Tripoli & Eddie Bravo](https://www.youtube.com/watch?v=48-88TXFLf0) | 1,552,510 | 5,251 | 0.0 |
-| joerogan | [Joe Rogan Experience #2587 - Anthony Kim](https://www.youtube.com/watch?v=-V8jDI2-qgw) | 1,221,574 | 4,932 | 0.0 |
-| lexfridman | [Who will win AI race? - OpenAI, Anthropic, Google, SpaceXAI, Meta, China | Lex F](https://www.youtube.com/watch?v=ydvlHMp1RSE) | 47,011 | 1,638 | 1.0 |
-| TheDiaryOfACEO | [The Parenting Mistakes Shaping Your Child's Brain: 6 Experts Explain](https://www.youtube.com/watch?v=1LUMLhe4P68) | 445,764 | 2,537 | 0.45 |
+| StarTalk | [The Dawn of Synthetic Cells, with Kate Adamala](https://www.youtube.com/watch?v=gC9FTicGS3k) | 286,830 | 17,851 | 0.9 |
+| lexfridman | [Future of AI: What happens in 2027 and 2028? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=_Hd7iIltxgI) | 129,083 | 11,956 | 0.9 |
+| CNBC | [I Bought A $12K Home Near Hiroshima, Japan](https://www.youtube.com/watch?v=7jWv2pUEPwU) | 841,923 | 18,797 | 0.0 |
+| StarTalk | [Why have we never landed a spacecraft on Mercury?](https://www.youtube.com/watch?v=m69knyJKQbE) | 890,151 | 6,534 | 0.9 |
+| joerogan | [Joe Rogan Experience #2592 - Taylor McMahon](https://www.youtube.com/watch?v=DvsrZqYxJBM) | 1,196,455 | 18,185 | 0.0 |
+| joerogan | [Joe Rogan Experience #2589 - Bobby Lee](https://www.youtube.com/watch?v=E9SJdZ-Ke_M) | 2,204,023 | 15,995 | 0.0 |
+| StarTalk | [Explaining the 2026 Nobel Prize in Physics with Francis Halzen](https://www.youtube.com/watch?v=R6q-gNcseAE) | 705,137 | 5,119 | 0.9 |
+| joerogan | [Joe Rogan Experience #2590 - Helen Andrews](https://www.youtube.com/watch?v=QE8RUq-qiZI) | 1,549,922 | 13,621 | 0.0 |
+| TheoVon | [it’s over memes](https://www.youtube.com/watch?v=jtKlDhK9jng) | 983,197 | 11,826 | 0.0 |
+| TheoVon | [Independent Journalist Kayla Schrader | This Past Weekend w/ Theo Von #699](https://www.youtube.com/watch?v=nXj41d8tJlE) | 276,280 | 11,609 | 0.0 |
+| joerogan | [Joe Rogan Experience #2591 - Derek, More Plates More Dates](https://www.youtube.com/watch?v=ffeQ-82vDyk) | 772,113 | 8,598 | 0.0 |
+| TheoVon | [Young Amish Male Returns | This Past Weekend w/ Theo Von #697](https://www.youtube.com/watch?v=4Mr9A3V4zXo) | 2,384,885 | 7,831 | 0.0 |
+| TheoVon | [It's Not Over | This Past Weekend w/ Theo Von #698](https://www.youtube.com/watch?v=bOkKG_4uopQ) | 676,767 | 7,140 | 0.0 |
+| lexfridman | [50% chance AI gains control of human civilization by 2028 | Daniel Kokotajlo and](https://www.youtube.com/watch?v=IXFsnJFEql8) | 55,143 | 3,727 | 0.45 |
+| mkbhd | [Best Gifts Under $50 | MKBHD Holiday Gift Guide](https://www.youtube.com/watch?v=oUsHRECFnEo) | 2,043,906 | 6,765 | 0.0 |
+| joerogan | [Joe Rogan Experience #2586 - Jocko Willink](https://www.youtube.com/watch?v=4XjqOxsqjLk) | 1,590,128 | 5,643 | 0.0 |
+| lexfridman | [When will AI take white-collar jobs? | Daniel Kokotajlo and Lex Fridman](https://www.youtube.com/watch?v=1zOb-evR1wg) | 81,388 | 2,339 | 0.65 |
+| joerogan | [Joe Rogan Experience #2585 - Sam Tripoli & Eddie Bravo](https://www.youtube.com/watch?v=48-88TXFLf0) | 1,559,133 | 5,099 | 0.0 |
+| joerogan | [Joe Rogan Experience #2587 - Anthony Kim](https://www.youtube.com/watch?v=-V8jDI2-qgw) | 1,228,004 | 4,763 | 0.0 |
+| TheDiaryOfACEO | [The Parenting Mistakes Shaping Your Child's Brain: 6 Experts Explain](https://www.youtube.com/watch?v=1LUMLhe4P68) | 458,544 | 2,468 | 0.45 |
 
 ## Questions people are typing into Google (on-niche first)
 
 - what is the future of nvidia stock  (US and CA)
 - will ai replace cyber security jobs
+- is ai going to take over radiology tech jobs
 - what is the future of ai  (US and CA)
-- what is the future of quantum computing  (US and CA)
-- how will ai affect the future
 - what is the future of ai going to look like
-- will ai replace teachers in the future
 - what is the future of nvidia
+- what is the future of data science in next 5 years
+- is ai going to take over the world in the future
 - what is the future of artificial intelligence
-- how close are we to nuclear fusion
-- how will ai affect the stock market
+- what is the future of quantum computing
+- will ai replace teachers in the future
 - what is the future of the stock market
 - what is the future of bitcoin  (US and CA)
-- is ai going to take over jobs  (US and CA)
 - should i be worried about nuclear war  (US and CA)
-- how will ai affect accounting jobs  (US and CA)
-- will ai replace jobs  (US and CA)
+- is ai going to take over jobs  (US and CA)
 - is ai going to take our jobs
+- how will ai affect jobs
 - how will ai impact the job market
 - what is the future of canada economy
-- is ai going to replace jobs
-- is ai going to replace all jobs
+- how will ai affect accounting jobs
+- will ai replace jobs
 - what is the future of telus stock
+- is ai going to replace all jobs
+- what happens if a president loses midterm election gemini
 - how will ai kill us  (US and CA)
 - will ai replace accountants  (US and CA)
 - is ai going to take over the world  (US and CA)
 - why are young people getting colon cancer  (US and CA)
 - should i be worried about ai  (US and CA)
 - how will ai change the world  (US and CA)
-- will ai replace doctors  (US and CA)
 
 ## Most-read Wikipedia articles yesterday
 
