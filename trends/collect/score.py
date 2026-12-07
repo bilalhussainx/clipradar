@@ -94,7 +94,8 @@ for r in raw.get("google_trending", []):
 for c in raw.get("crisis_news", []):
     topics["theme:" + c["theme"]] = {
         "topic": c["theme"], "kind": "crisis_theme", "geos": {"news"}, "traffic": c["count_7d"] * 2000,
-        "news": [{"title": h["title"], "url": h["url"], "source": h["source"]} for h in c["headlines"]],
+        "news": [{"title": h["title"], "url": h["url"], "source": h["source"], "source_url": h.get("source_url", "")}
+                 for h in c["headlines"]],
         "text": c["theme"] + " " + " ".join(h["title"] for h in c["headlines"]),
     }
 
@@ -104,7 +105,7 @@ for t in topics.values():
     t["support"] = sorted(sup)
     attention = math.log10(1 + t["traffic"]) / math.log10(1 + max_traffic)
     breadth = min(1.0, (len(t["geos"]) - 1) / 3 * 0.5 + len(sup) / 4 * 0.5)
-    fit = niche_fit(t["text"])
+    fit = max(niche_fit(t["topic"]), 0.5 * niche_fit(t["text"]))
     t["scores"] = {"attention": round(attention, 2), "breadth": round(breadth, 2), "niche_fit": round(fit, 2)}
     t["score"] = 35 * attention + 25 * breadth + 30 * fit
 
@@ -161,6 +162,16 @@ for t in ranked[:25]:
     for n in t["news"]:
         u = n.get("url")
         if not u or domain(u) in seen:
+            continue
+        if "news.google.com" in u:
+            su = n.get("source_url") or ""
+            if not su or domain(su) in seen:
+                continue
+            seen.add(domain(su))
+            tw = {1: 1.0, 2: 0.75, 3: 0.4}[tier(su)]
+            checks.append({"url": u, "domain": domain(su), "tier": tier(su), "ok": True,
+                           "quality": round(0.5 * tw + 0.25 * 0.6 + 0.15 * 1.0 + 0.1 * 0.3, 2),
+                           "title": n.get("title", "")[:140], "note": "graded by publisher, Google News link"})
             continue
         seen.add(domain(u))
         checks.append(check_source(u))
@@ -227,12 +238,19 @@ with hist.open("a", newline="") as f:
 
 L = [f"# Trend board {day}", "",
      f"Niche: {CFG['niche']}. Score = attention 35, breadth 25, niche fit 30, source quality 10.", ""]
-L += ["## Top topics", "", "| # | Topic | Score | Where | Niche fit | Best source |", "|---|---|---|---|---|---|"]
-for i, t in enumerate(ranked[:30], 1):
+def row(i, t):
     bs = t.get("best_source")
     src = f"[{bs['domain']}]({bs['url']}) q={bs['quality']}" if bs else "-"
-    L.append(f"| {i} | {t['topic']} | {t['score']} | {', '.join(t['geos'])}"
-             f"{' +' + ','.join(t['support']) if t['support'] else ''} | {t['scores']['niche_fit']} | {src} |")
+    return (f"| {i} | {t['topic']} | {t['score']} | {', '.join(t['geos'])}"
+            f"{' +' + ','.join(t['support']) if t['support'] else ''} | {t['scores']['niche_fit']} | {src} |")
+
+
+hdr = ["| # | Topic | Score | Where | Niche fit | Best source |", "|---|---|---|---|---|---|"]
+breaking = [t for t in ranked if t["kind"] == "google_trend"]
+L += ["## Breaking today on Google (US, CA, GB, AU)", ""] + hdr
+L += [row(i, t) for i, t in enumerate(breaking[:25], 1)]
+L += ["", "## Standing first-world themes (news volume, last 7 days)", ""] + hdr
+L += [row(i, t) for i, t in enumerate([t for t in ranked if t["kind"] == "crisis_theme"], 1)]
 L += ["", "## Big-creator uploads gaining fastest (clip sources)", "",
       "| Creator | Video | Views | Views/hour | Niche fit |", "|---|---|---|---|---|"]
 for v in vids[:20]:

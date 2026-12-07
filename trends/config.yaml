@@ -8,7 +8,9 @@ niche_terms:
          space, nasa, spacex, mars, moon, quantum, physics, brain, neuroscience, longevity, aging, health,
          science, study, scientists, research, climate, energy, nuclear, fusion, battery, ev, tesla,
          future, technology, tech, chip, nvidia, computer, internet, cyber, hack, privacy, ufo, uap, alien,
-         universe, black hole, asteroid, gene, crispr, vaccine, virus, cancer, sleep, dopamine]
+         universe, black hole, asteroid, gene, crispr, vaccine, virus, cancer, sleep, dopamine,
+         cell, cells, biology, nobel, spacecraft, planet, mercury, evolution, ocean, synthetic, agi, superintelligence,
+         data center, data centers, startup, silicon valley, machine, algorithm, drug, ozempic, glp-1, microplastics]
   adjacent: [jobs, layoffs, economy, recession, inflation, housing, rent, mortgage, cost of living, tariff,
              debt, stock, market, bitcoin, crypto, education, school, college, war, election, billionaire,
              elon, musk, zuckerberg, altman, bezos, social media, tiktok, youtube, podcast, interview]
@@ -65,12 +67,14 @@ creators:
   - PeterAttiaMD
   - kurzgesagt
   - MrBeast
-  - ScottGallowayProfG
-  - stevenbartlett
+  - profgalloway
+  - DrBrianKeating
+  - SabineHossenfelder
   - TheoVon
   - CNBC
 
-subreddits: [Futurology, technology, science, artificial, singularity, space, worldnews, todayilearned, videos, OutOfTheLoop]
+# Reddit blocks GitHub's servers (HTTP 403 on JSON and RSS, Dec 7 2026); collector is off until a proxy exists.
+subreddits_disabled: [Futurology, technology, science, artificial, singularity, space, worldnews, todayilearned, videos, OutOfTheLoop]
 
 # Domain credibility tiers used to score sources (anything else = tier 3).
 source_tiers:

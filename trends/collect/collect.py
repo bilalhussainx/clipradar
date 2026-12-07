@@ -163,7 +163,7 @@ def creator_uploads():
 @collector
 def reddit_top():
     rows = []
-    for sub in CFG["subreddits"]:
+    for sub in CFG.get("subreddits", []):
         try:
             r = get(f"https://www.reddit.com/r/{sub}/top.json?t=day&limit=15")
             for c in r.json()["data"]["children"]:
@@ -195,7 +195,7 @@ def hacker_news():
 @collector
 def wikipedia_top():
     """Most-read English Wikipedia articles yesterday: a clean proxy for mass attention."""
-    d = dt.datetime.utcnow() - dt.timedelta(days=1)
+    d = dt.datetime.utcnow() - dt.timedelta(days=2)
     url = f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{d:%Y/%m/%d}"
     arts = get(url).json()["items"][0]["articles"]
     skip = re.compile(r"^(Main_Page|Special:|Wikipedia:|File:|Portal:|Help:|Talk:|-$|XXX)")
@@ -215,7 +215,8 @@ def crisis_news():
             "theme": theme,
             "count_7d": len(items),
             "headlines": [{"title": i.findtext("title", ""), "url": i.findtext("link", ""),
-                           "source": i.findtext("source", ""), "date": i.findtext("pubDate", "")}
+                           "source": i.findtext("source", ""), "date": i.findtext("pubDate", ""),
+                           "source_url": (i.find("source").get("url") if i.find("source") is not None else "")}
                           for i in items[:8]],
         })
         time.sleep(0.8)
