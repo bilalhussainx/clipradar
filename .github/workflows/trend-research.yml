@@ -1,0 +1,38 @@
+name: trend-research
+# Runs on every push to this branch that touches trends/ or monetization/ (including the poke file,
+# which the daily scheduled task bumps). Results are committed back to the same branch.
+on:
+  push:
+    branches: [claude/project-thread-oi8zvg]
+    paths: ["trends/**", "monetization/**", ".github/workflows/trend-research.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: trend-research, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - name: Install Scrapling
+        run: |
+          pip install -q "scrapling[fetchers]" pyyaml
+          scrapling install || echo "browser install failed; StealthyFetcher collectors will be skipped"
+      - name: Collect trends
+        run: python trends/collect/collect.py
+      - name: Score topics and sources
+        run: python trends/collect/score.py
+      - name: Re-check monetization pages and re-rank
+        run: python monetization/check.py
+        continue-on-error: true
+      - name: Commit results
+        run: |
+          git config user.name "trend-bot"
+          git config user.email "trend-bot@users.noreply.github.com"
+          git add trends/out trends/collect/channel_ids.json monetization/ranking.md monetization/state.json monetization/changes.json
+          git diff --cached --quiet && exit 0
+          git commit -m "trends: run $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done
