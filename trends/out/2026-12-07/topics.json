@@ -346,16 +346,16 @@
      "source_url": "https://explainx.ai"
     },
     {
+     "title": "Is AI Taking My Job Already? - by Paul Musgrave - Paul Musgrave | Substack",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0taDV5ZVVfOElsTTVwNlR0LURTQ0dkYWdacHo2NEdjT201d1lFbEhtQ0xHZk9TS2pQeFNZMlR2Q3BNZ195dmZXUlJCR3Exd3FJY0ZUQXJobTM0X2tDTDRqSmlNVzBxcGtDZkNr?oc=5",
+     "source": "Paul Musgrave | Substack",
+     "source_url": "https://musgrave.substack.com"
+    },
+    {
      "title": "Worried AI Will Take Your Job? Employers Say It’s Helping Them Hire Entry-Level Workers - Inc.com",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3Q5bGJ4aHROZzdXMlh3a21yVmF0ZmZYcmJoYUlxbXhJck9FSWlPcDhfS0w5ZFNBZzd2RENYOGZ6UUZqRl9GeXp1dHlvbllnVE1YZzJ0bmNIZVNMRjB6OEM5RnRjeTFXODl0Q1BlOW1UanIybW5IdERGbldVenNmQVBNWm1DLUdSYUQwZjhzUkpWNkJUbnFSSlhLM1dLbk5WYXRqRXdVX1JnS1YyVFZKdTljWDZ3LUNJekZlNHhLTlo0R0xJVDdBNw?oc=5",
      "source": "Inc.com",
      "source_url": "https://www.inc.com"
-    },
-    {
-     "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike - The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5",
-     "source": "The Guardian",
-     "source_url": "https://www.theguardian.com"
     }
    ],
    "support": [],
@@ -363,9 +363,9 @@
     "attention": 1.0,
     "breadth": 0.0,
     "niche_fit": 0.65,
-    "source_quality": 0.83
+    "source_quality": 0.71
    },
-   "score": 62.8,
+   "score": 61.6,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVkJUdWxiYVRHdnBJd1RsRGVJZDZ2ZlV0aEw5Y0FITzNxU2xYakdIZGZvaEVPS1lHTV9PZnRHQ3RGRGVZampsaDBLNVVRcUtTN1ZmR2prQ2Rzc1pzVGZaTkNUaWU1V1JuSFNkUS1jVVRZS0wzaGplbEViNFNhcU5ycHZ2czVZeE5YMFZsdnlXWUhQbUd2MmhlT2Q1b1hhQktVU2ZHRkRvM0c5RW1vMlJKZUM4TFNCNzAzZm5QcWk1cDA?oc=5",
@@ -422,6 +422,15 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0taDV5ZVVfOElsTTVwNlR0LURTQ0dkYWdacHo2NEdjT201d1lFbEhtQ0xHZk9TS2pQeFNZMlR2Q3BNZ195dmZXUlJCR3Exd3FJY0ZUQXJobTM0X2tDTDRqSmlNVzBxcGtDZkNr?oc=5",
+     "domain": "musgrave.substack.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Is AI Taking My Job Already? - by Paul Musgrave - Paul Musgrave | Substack",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3Q5bGJ4aHROZzdXMlh3a21yVmF0ZmZYcmJoYUlxbXhJck9FSWlPcDhfS0w5ZFNBZzd2RENYOGZ6UUZqRl9GeXp1dHlvbllnVE1YZzJ0bmNIZVNMRjB6OEM5RnRjeTFXODl0Q1BlOW1UanIybW5IdERGbldVenNmQVBNWm1DLUdSYUQwZjhzUkpWNkJUbnFSSlhLM1dLbk5WYXRqRXdVX1JnS1YyVFZKdTljWDZ3LUNJekZlNHhLTlo0R0xJVDdBNw?oc=5",
      "domain": "inc.com",
      "tier": 3,
@@ -429,24 +438,15 @@
      "quality": 0.53,
      "title": "Worried AI Will Take Your Job? Employers Say It’s Helping Them Hire Entry-Level Workers - Inc.com",
      "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5",
-     "domain": "theguardian.com",
-     "tier": 1,
-     "ok": true,
-     "quality": 0.83,
-     "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike - The Guardian",
-     "note": "graded by publisher, Google News link"
     }
    ],
    "best_source": {
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5",
-    "domain": "theguardian.com",
-    "tier": 1,
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORmJOdEh0YUhUcWhrV1BzeFBrbW9iMS1Za0tfSUlDc2hSNDMzVEFVTWlwcnZPcHA3SEJQbllTdlNidGxKZjZmM29PYkE3dm1VYVh2V3BQdU5BblNhZk0zTTFnbGtOWTdkblNXRzJtRVM0aGhVTWdCaEZWWHE4R2ZrbNIBhgFBVV95cUxNbWNLNnlpWXFCejhCV1RuUFVnTU5sZ0JzQ0VKZGJaSXZva3JRYVJPYjZPN3QxSnYtR3N1Yzh0bXJ4TGRXVkJSajBQRVQ4Wlp2cC03Sk5OQjdFd0pvc240a0x2bTkwMGdxNWdKbHlpOUJ5TDJfaXBzYllBMTZfd2h0V3JyanBxZw?oc=5",
+    "domain": "cnbc.com",
+    "tier": 2,
     "ok": true,
-    "quality": 0.83,
-    "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike - The Guardian",
+    "quality": 0.71,
+    "title": "AI is changing the labor market — even if it’s not killing jobs - CNBC",
     "note": "graded by publisher, Google News link"
    }
   },
@@ -1352,7 +1352,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 108000,
+   "traffic": 106000,
    "news": [
     {
      "title": "Column: The male loneliness epidemic is everyone’s problem - The Daily Tar Heel",
@@ -1501,7 +1501,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 88000,
+   "traffic": 90000,
    "news": [
     {
      "title": "Brazil’s aging population pits pensions against healthcare - Pension Policy International",
@@ -1559,7 +1559,7 @@
     "niche_fit": 0.45,
     "source_quality": 0.53
    },
-   "score": 51.4,
+   "score": 51.5,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQanNKMkYyQnNnN290SEdhOGFSaF9vTEh1T2ZVb2hLOUR1OU9PTnZKZG9ZWWxtVnlqbi12S0dqUW9wenppM09feUJtSzFoVVJOdms1eWpYbzlSYnJVZFppZjFnTnVQVE41cXVWN3ZXNS1GUFUyam1fWG4yZ2RINWIyZFNJbW5tWFA1T0lyeWl6eDBPTUR4N2I4dW9FTnFRd1pEblZV?oc=5",
@@ -1633,89 +1633,6 @@
     "quality": 0.53,
     "title": "Brazil’s aging population pits pensions against healthcare - Pension Policy International",
     "note": "graded by publisher, Google News link"
-   }
-  },
-  {
-   "topic": "bloomsbury anthropic ai copyright settlement",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Harry Potter publisher gets £7.2m payout from Anthropic",
-     "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
-     "source": "The Times"
-    },
-    {
-     "title": "Bloomsbury receives £7.2m from ChatGPT settlement, clears debt",
-     "url": "https://businesscloud.co.uk/news/bloomsbury-gets-7-2m-from-chatgpt-settlement-clears-debt/",
-     "source": "BusinessCloud"
-    },
-    {
-     "title": "Anthropic's $1.5 billion book settlement starts paying authors",
-     "url": "https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/",
-     "source": "MLQ.ai"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.9,
-    "source_quality": 0.64
-   },
-   "score": 48.6,
-   "sources_checked": [
-    {
-     "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
-     "domain": "thetimes.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 16,
-     "age_days": 0,
-     "outbound_links": 14,
-     "quality": 0.45,
-     "title": "Harry Potter publisher gets £7.2m payout from Anthropic"
-    },
-    {
-     "url": "https://businesscloud.co.uk/news/bloomsbury-gets-7-2m-from-chatgpt-settlement-clears-debt/",
-     "domain": "businesscloud.co.uk",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 232,
-     "age_days": 0,
-     "outbound_links": 24,
-     "quality": 0.55,
-     "title": "Bloomsbury receives £7.2m from ChatGPT settlement, clears debt"
-    },
-    {
-     "url": "https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/",
-     "domain": "mlq.ai",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 481,
-     "age_days": 1,
-     "outbound_links": 27,
-     "quality": 0.64,
-     "title": "Anthropic's $1.5 billion book settlement starts paying authors | MLQ.ai"
-    }
-   ],
-   "best_source": {
-    "url": "https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/",
-    "domain": "mlq.ai",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 481,
-    "age_days": 1,
-    "outbound_links": 27,
-    "quality": 0.64,
-    "title": "Anthropic's $1.5 billion book settlement starts paying authors | MLQ.ai"
    }
   },
   {
@@ -1870,12 +1787,90 @@
    }
   },
   {
+   "topic": "bloomsbury anthropic ai copyright settlement",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Harry Potter publisher gets £7.2m payout from Anthropic",
+     "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
+     "source": "The Times"
+    },
+    {
+     "title": "Bloomsbury receives £7.2m from ChatGPT settlement, clears debt",
+     "url": "https://businesscloud.co.uk/news/bloomsbury-gets-7-2m-from-chatgpt-settlement-clears-debt/",
+     "source": "BusinessCloud"
+    },
+    {
+     "title": "Anthropic's $1.5 billion book settlement starts paying authors",
+     "url": "https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/",
+     "source": "MLQ.ai"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.9,
+    "source_quality": 0.55
+   },
+   "score": 47.7,
+   "sources_checked": [
+    {
+     "url": "https://www.thetimes.com/business/companies-markets/article/harry-potter-publisher-bloomsbury-first-payout-anthropic-claude-7n8rcz73d",
+     "domain": "thetimes.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 16,
+     "age_days": 0,
+     "outbound_links": 14,
+     "quality": 0.45,
+     "title": "Harry Potter publisher gets £7.2m payout from Anthropic"
+    },
+    {
+     "url": "https://businesscloud.co.uk/news/bloomsbury-gets-7-2m-from-chatgpt-settlement-clears-debt/",
+     "domain": "businesscloud.co.uk",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 232,
+     "age_days": 0,
+     "outbound_links": 24,
+     "quality": 0.55,
+     "title": "Bloomsbury receives £7.2m from ChatGPT settlement, clears debt"
+    },
+    {
+     "url": "https://mlq.ai/news/anthropics-15-billion-book-settlement-starts-paying-authors/",
+     "domain": "mlq.ai",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    }
+   ],
+   "best_source": {
+    "url": "https://businesscloud.co.uk/news/bloomsbury-gets-7-2m-from-chatgpt-settlement-clears-debt/",
+    "domain": "businesscloud.co.uk",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 232,
+    "age_days": 0,
+    "outbound_links": 24,
+    "quality": 0.55,
+    "title": "Bloomsbury receives £7.2m from ChatGPT settlement, clears debt"
+   }
+  },
+  {
    "topic": "housing affordability crisis",
    "kind": "crisis_theme",
    "geos": [
     "news"
    ],
-   "traffic": 110000,
+   "traffic": 112000,
    "news": [
     {
      "title": "Ranking Member Maxine Waters Demands Answers Over FHFA’s Mismanagement Amid Housing Affordability Crisis - U.S. House Committee on Financial Services Democrats (.gov)",
@@ -2351,14 +2346,14 @@
      "source": "Cricinfo"
     },
     {
+     "title": "South Africa vs Bangladesh SA vs BAN Live Score 3rd ODI",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-commentary-3rd-odi-newlands-cape-town/liveblog/136526896.cms",
+     "source": "The Times of India"
+    },
+    {
      "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
      "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
      "source": "Decrypt"
-    },
-    {
-     "title": "Runs dry up, defeats pile up",
-     "url": "https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
-     "source": "The Daily Star"
     },
     {
      "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
@@ -2376,19 +2371,19 @@
      "source": "The Times of India"
     },
     {
-     "title": "Pretorius is too busy scoring runs in different formats and positions to overthink",
-     "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-is-too-busy-scoring-runs-in-different-formats-and-positions-to-overthink-1565733",
+     "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
+     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
      "source": "Cricinfo"
     },
     {
-     "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
-     "url": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats",
-     "source": "Al Jazeera"
+     "title": "South Africa vs Bangladesh SA vs BAN Live Score 3rd ODI",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-commentary-3rd-odi-newlands-cape-town/liveblog/136526896.cms",
+     "source": "The Times of India"
     },
     {
-     "title": "Tristan Stubbs breaks David Miller's record with historic 136 against Bangladesh in 2nd ODI",
-     "url": "https://sports.yahoo.com/general/articles/tristan-stubbs-breaks-david-millers-182500279.html",
-     "source": "Yahoo Sports"
+     "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+     "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
+     "source": "Decrypt"
     }
    ],
    "support": [],
@@ -2396,9 +2391,9 @@
     "attention": 0.65,
     "breadth": 0.33,
     "niche_fit": 0.0,
-    "source_quality": 0.67
+    "source_quality": 0.7
    },
-   "score": 37.7,
+   "score": 38.0,
    "sources_checked": [
     {
      "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
@@ -2406,11 +2401,23 @@
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 87,
+     "words": 90,
      "age_days": 0,
      "outbound_links": 25,
      "quality": 0.49,
      "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board"
+    },
+    {
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-commentary-3rd-odi-newlands-cape-town/liveblog/136526896.cms",
+     "domain": "timesofindia.indiatimes.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1087,
+     "age_days": 0,
+     "outbound_links": 69,
+     "quality": 0.7,
+     "title": "Bangladesh 0/0 in 0.0 Overs | South Africa vs Bangladesh SA vs BAN Live Score 3rd ODI"
     },
     {
      "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
@@ -2423,31 +2430,95 @@
      "outbound_links": 19,
      "quality": 0.57,
      "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda - Decrypt"
-    },
-    {
-     "url": "https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
-     "domain": "thedailystar.net",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 529,
-     "age_days": null,
-     "outbound_links": 19,
-     "quality": 0.67,
-     "title": "Runs dry up, defeats pile up | The Daily Star"
     }
    ],
    "best_source": {
-    "url": "https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
-    "domain": "thedailystar.net",
+    "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-commentary-3rd-odi-newlands-cape-town/liveblog/136526896.cms",
+    "domain": "timesofindia.indiatimes.com",
     "tier": 3,
     "ok": true,
     "status": 200,
-    "words": 529,
-    "age_days": null,
-    "outbound_links": 19,
-    "quality": 0.67,
-    "title": "Runs dry up, defeats pile up | The Daily Star"
+    "words": 1087,
+    "age_days": 0,
+    "outbound_links": 69,
+    "quality": 0.7,
+    "title": "Bangladesh 0/0 in 0.0 Overs | South Africa vs Bangladesh SA vs BAN Live Score 3rd ODI"
+   }
+  },
+  {
+   "topic": "found",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Body of missing Guildford four-year-old found in pond, say police",
+     "url": "https://www.bbc.com/news/articles/c98r74lknvmgo",
+     "source": "BBC"
+    },
+    {
+     "title": "Body of missing four-year-old found in Surrey pond",
+     "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478",
+     "source": "Sky News"
+    },
+    {
+     "title": "Child, 4, found dead in pond in Guildford",
+     "url": "https://www.telegraph.co.uk/news/2026/12/06/child-4-found-dead-in-body-of-water-in-guildford/",
+     "source": "The Telegraph"
+    }
+   ],
+   "support": [
+    "youtube"
+   ],
+   "scores": {
+    "attention": 0.75,
+    "breadth": 0.12,
+    "niche_fit": 0.0,
+    "source_quality": 0.84
+   },
+   "score": 37.9,
+   "sources_checked": [
+    {
+     "url": "https://www.bbc.com/news/articles/c98r74lknvmgo",
+     "domain": "bbc.com",
+     "tier": 1,
+     "ok": true,
+     "status": 200,
+     "words": 209,
+     "age_days": 0,
+     "outbound_links": 20,
+     "quality": 0.84,
+     "title": "Body of missing Guildford four-year-old found in pond, say police"
+    },
+    {
+     "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478",
+     "domain": "news.sky.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://www.telegraph.co.uk/news/2026/12/06/child-4-found-dead-in-body-of-water-in-guildford/",
+     "domain": "telegraph.co.uk",
+     "tier": 3,
+     "ok": false,
+     "status": 200,
+     "error": "TypeError(\"can't subtract offset-naive and offset-aware datetimes\")"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.bbc.com/news/articles/c98r74lknvmgo",
+    "domain": "bbc.com",
+    "tier": 1,
+    "ok": true,
+    "status": 200,
+    "words": 209,
+    "age_days": 0,
+    "outbound_links": 20,
+    "quality": 0.84,
+    "title": "Body of missing Guildford four-year-old found in pond, say police"
    }
   },
   {
@@ -2526,6 +2597,89 @@
     "outbound_links": 50,
     "quality": 1.0,
     "title": "Pentagon to drop the term ‘friendly fire’ after ‘incorrect targeting’ of US fighter jet near strait of Hormuz – US politics live | US news |"
+   }
+  },
+  {
+   "topic": "uv",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Researchers Advance UV Protection and Chip Based Light Technology",
+     "url": "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Rainforest leaves may hold clues to better sun protection",
+     "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
+     "source": "Earth.com"
+    },
+    {
+     "title": "Researchers Advance UV Protection With Plant Compounds and Photonic Chips",
+     "url": "https://demokratis.co.id/en/uv-protection-photonic-chip-breakthroughs",
+     "source": "Demokratis.co.id"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.7
+   },
+   "score": 35.7,
+   "sources_checked": [
+    {
+     "url": "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
+     "domain": "cwibc.co.id",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 799,
+     "age_days": 0,
+     "outbound_links": 3,
+     "quality": 0.62,
+     "title": "Researchers Advance UV Protection and Chip Based Light Technology"
+    },
+    {
+     "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
+     "domain": "earth.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 882,
+     "age_days": 0,
+     "outbound_links": 20,
+     "quality": 0.7,
+     "title": "Rainforest leaves may hold clues to better sun protection"
+    },
+    {
+     "url": "https://demokratis.co.id/en/uv-protection-photonic-chip-breakthroughs",
+     "domain": "demokratis.co.id",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 777,
+     "age_days": 0,
+     "outbound_links": 3,
+     "quality": 0.62,
+     "title": "Researchers Advance UV Protection With Plant Compounds and Photonic Chips"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
+    "domain": "earth.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 882,
+    "age_days": 0,
+    "outbound_links": 20,
+    "quality": 0.7,
+    "title": "Rainforest leaves may hold clues to better sun protection"
    }
   },
   {
@@ -2612,154 +2766,76 @@
    }
   },
   {
-   "topic": "bus",
+   "topic": "météo",
    "kind": "google_trend",
    "geos": [
-    "GB"
+    "CA"
    ],
-   "traffic": 200,
+   "traffic": 10000,
    "news": [
     {
-     "title": "Bus drivers 'dread' 9.30am rush as abuse from passengers takes toll",
-     "url": "https://www.thewestmorlandgazette.co.uk/news/26790573.kendal-bus-drivers-say-passenger-abuse-become-relentless/",
-     "source": "Westmorland Gazette"
+     "title": "Vents violents et risque de pannes de courant : voyez où",
+     "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/vents-violents-et-risque-de-pannes-de-courant-voyez-ou",
+     "source": "MétéoMédia"
     },
     {
-     "title": "Lewisham backs £630,000 bus priority and traffic modelling study",
-     "url": "https://highways-news.com/lewisham-backs-630000-bus-priority-and-traffic-modelling-study/",
-     "source": "Highways News"
+     "title": "Quelques écoles fermées en raison des conditions météorologiques",
+     "url": "https://www.tvanouvelles.ca/2026/12/07/quelques-ecoles-fermees-en-raison-des-conditions-meteorologiques",
+     "source": "TVA Nouvelles"
     },
     {
-     "title": "IKUYO drops EV bus deal after court revaluation lifts the price",
-     "url": "https://tokyobrief.com/articles/ikuyo-drops-ev-bus-deal-after-court-revaluation",
-     "source": "Tokyo Brief"
+     "title": "Vents, pluie, verglas et neige attendus dans l’Est-du-Québec",
+     "url": "https://ici.radio-canada.ca/article/info/2305378/tempete-environnement-canada-bsl-gaspesie-cote-nord",
+     "source": "Radio-Canada"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.43,
+    "attention": 0.75,
     "breadth": 0.0,
-    "niche_fit": 0.45,
-    "source_quality": 0.63
+    "niche_fit": 0.0,
+    "source_quality": 0.61
    },
-   "score": 35.0,
+   "score": 32.5,
    "sources_checked": [
     {
-     "url": "https://www.thewestmorlandgazette.co.uk/news/26790573.kendal-bus-drivers-say-passenger-abuse-become-relentless/",
-     "domain": "thewestmorlandgazette.co.uk",
+     "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/vents-violents-et-risque-de-pannes-de-courant-voyez-ou",
+     "domain": "meteomedia.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.tvanouvelles.ca/2026/12/07/quelques-ecoles-fermees-en-raison-des-conditions-meteorologiques",
+     "domain": "tvanouvelles.ca",
      "tier": 3,
      "ok": false,
      "status": 403
     },
     {
-     "url": "https://highways-news.com/lewisham-backs-630000-bus-priority-and-traffic-modelling-study/",
-     "domain": "highways-news.com",
+     "url": "https://ici.radio-canada.ca/article/info/2305378/tempete-environnement-canada-bsl-gaspesie-cote-nord",
+     "domain": "ici.radio-canada.ca",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 364,
-     "age_days": null,
-     "outbound_links": 27,
-     "quality": 0.6,
-     "title": "Lewisham backs £630,000 bus priority and traffic modelling study – Highways News"
-    },
-    {
-     "url": "https://tokyobrief.com/articles/ikuyo-drops-ev-bus-deal-after-court-revaluation",
-     "domain": "tokyobrief.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 550,
+     "words": 558,
      "age_days": 0,
-     "outbound_links": 7,
-     "quality": 0.63,
-     "title": "IKUYO drops EV bus deal after court revaluation lifts the price | Tokyo Brief"
+     "outbound_links": 4,
+     "quality": 0.61,
+     "title": "Vents, pluie, verglas et neige attendus dans l’Est-du-Québec | Radio-Canada"
     }
    ],
    "best_source": {
-    "url": "https://tokyobrief.com/articles/ikuyo-drops-ev-bus-deal-after-court-revaluation",
-    "domain": "tokyobrief.com",
+    "url": "https://ici.radio-canada.ca/article/info/2305378/tempete-environnement-canada-bsl-gaspesie-cote-nord",
+    "domain": "ici.radio-canada.ca",
     "tier": 3,
     "ok": true,
     "status": 200,
-    "words": 550,
+    "words": 558,
     "age_days": 0,
-    "outbound_links": 7,
-    "quality": 0.63,
-    "title": "IKUYO drops EV bus deal after court revaluation lifts the price | Tokyo Brief"
-   }
-  },
-  {
-   "topic": "uv",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "Researchers Advance UV Protection and Chip Based Light Technology",
-     "url": "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Rainforest leaves may hold clues to better sun protection",
-     "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
-     "source": "Earth.com"
-    },
-    {
-     "title": "Researchers Advance UV Protection With Plant Compounds and Photonic Chips",
-     "url": "https://demokratis.co.id/en/uv-protection-photonic-chip-breakthroughs",
-     "source": "Demokratis.co.id"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.38,
-    "breadth": 0.0,
-    "niche_fit": 0.45,
-    "source_quality": 0.7
-   },
-   "score": 33.7,
-   "sources_checked": [
-    {
-     "url": "https://cwibc.co.id/en/uv-protection-photonic-chip-advances",
-     "domain": "cwibc.co.id",
-     "tier": 3,
-     "ok": false,
-     "status": 520
-    },
-    {
-     "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
-     "domain": "earth.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 882,
-     "age_days": 0,
-     "outbound_links": 20,
-     "quality": 0.7,
-     "title": "Rainforest leaves may hold clues to better sun protection"
-    },
-    {
-     "url": "https://demokratis.co.id/en/uv-protection-photonic-chip-breakthroughs",
-     "domain": "demokratis.co.id",
-     "tier": 3,
-     "ok": false,
-     "status": 520
-    }
-   ],
-   "best_source": {
-    "url": "https://www.earth.com/plants/rainforest-leaves-may-hold-clues-to-better-sun-protection/",
-    "domain": "earth.com",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 882,
-    "age_days": 0,
-    "outbound_links": 20,
-    "quality": 0.7,
-    "title": "Rainforest leaves may hold clues to better sun protection"
+    "outbound_links": 4,
+    "quality": 0.61,
+    "title": "Vents, pluie, verglas et neige attendus dans l’Est-du-Québec | Radio-Canada"
    }
   },
   {
@@ -2843,84 +2919,6 @@
     "outbound_links": 20,
     "quality": 0.7,
     "title": "Questions remain over death of teenage boy found unresponsive in Eton College dorm | LBC"
-   }
-  },
-  {
-   "topic": "météo",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 5000,
-   "news": [
-    {
-     "title": "Vents violents et risque de pannes de courant : voyez où",
-     "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/vents-violents-et-risque-de-pannes-de-courant-voyez-ou",
-     "source": "MétéoMédia"
-    },
-    {
-     "title": "Quelques écoles fermées en raison des conditions météorologiques",
-     "url": "https://www.tvanouvelles.ca/2026/12/07/quelques-ecoles-fermees-en-raison-des-conditions-meteorologiques",
-     "source": "TVA Nouvelles"
-    },
-    {
-     "title": "Vents, pluie, verglas et neige attendus dans l’Est-du-Québec",
-     "url": "https://ici.radio-canada.ca/article/info/2305378/tempete-environnement-canada-bsl-gaspesie-cote-nord",
-     "source": "Radio-Canada"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.7,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.62
-   },
-   "score": 30.6,
-   "sources_checked": [
-    {
-     "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/vents-violents-et-risque-de-pannes-de-courant-voyez-ou",
-     "domain": "meteomedia.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 420,
-     "age_days": 0,
-     "outbound_links": 38,
-     "quality": 0.62,
-     "title": "Vents violents et risque de pannes de courant : voyez où - MétéoMédia"
-    },
-    {
-     "url": "https://www.tvanouvelles.ca/2026/12/07/quelques-ecoles-fermees-en-raison-des-conditions-meteorologiques",
-     "domain": "tvanouvelles.ca",
-     "tier": 3,
-     "ok": false,
-     "status": 403
-    },
-    {
-     "url": "https://ici.radio-canada.ca/article/info/2305378/tempete-environnement-canada-bsl-gaspesie-cote-nord",
-     "domain": "ici.radio-canada.ca",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 558,
-     "age_days": 0,
-     "outbound_links": 4,
-     "quality": 0.61,
-     "title": "Vents, pluie, verglas et neige attendus dans l’Est-du-Québec | Radio-Canada"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.meteomedia.com/fr/nouvelles/meteo/previsions/vents-violents-et-risque-de-pannes-de-courant-voyez-ou",
-    "domain": "meteomedia.com",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 420,
-    "age_days": 0,
-    "outbound_links": 38,
-    "quality": 0.62,
-    "title": "Vents violents et risque de pannes de courant : voyez où - MétéoMédia"
    }
   },
   {
@@ -3013,8 +3011,8 @@
      "source": "Charlotte Observer"
     },
     {
-     "title": "Tornado watch issued for Upstate, WNC, Georgia",
-     "url": "https://www.wyff4.com/article/tornado-warning-issued-sc-nc-ga/74624160",
+     "title": "Latest forecast: Tornado Watch in effect for Upstate, WNC, GA",
+     "url": "https://www.wyff4.com/article/severe-threat-south-carolina-sunday/74621120",
      "source": "WYFF"
     }
    ],
@@ -3089,73 +3087,6 @@
     "niche_fit": 0.0
    },
    "score": 24.8
-  },
-  {
-   "topic": "who won big brother australia 2026",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Ryan Macri Has Taken Out The ‘Big Brother Australia’ 2026 Crown",
-     "url": "https://www.marieclaire.com.au/life/entertainment/big-brother-australia-winner-2026-ryan/",
-     "source": "Marie Claire"
-    },
-    {
-     "title": "Big Brother battle looms",
-     "url": "https://tvtonight.com.au/2026/12/big-brother-battle-looms.html",
-     "source": "TV Tonight | Australia's Leading TV Blog"
-    },
-    {
-     "title": "Big Brother’s Tahlia Talks Coming Out, Gay Representation And Her Hopes For Ryan",
-     "url": "https://www.starobserver.com.au/news/big-brothers-tahlia-talks-coming-out-gay-representation-and-her-hopes-for-ryan/245735",
-     "source": "Star Observer"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 24.8
-  },
-  {
-   "topic": "marlyne barrett décédée",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Marlyne Barrett, ancienne VJ de MusiquePlus, est décédée",
-     "url": "https://www.tvanouvelles.ca/2026/12/06/marlyne-barrett-ancienne-vj-de-musiqueplus-est-decedee",
-     "source": "TVA Nouvelles"
-    },
-    {
-     "title": "Marlyne Barrett, vedette de Chicago Med et ancienne VJ de MusiquePlus, est décédée",
-     "url": "https://www.noovomoi.ca/en-vedette/article/marlyne-barrett-vedette-de-chicago-med-et-ancienne-vj-de-musiqueplus-est-decedee/",
-     "source": "Noovo Moi"
-    },
-    {
-     "title": "Marlyne Barrett, star de \"Chicago Med\" et actrice de \"New York, unité spéciale\", est morte à l’âge de 48 ans",
-     "url": "https://www.bfmtv.com/people/hommage/marlyne-barrett-star-de-chicago-med-et-actrice-de-new-york-unite-speciale-est-morte-a-l-age-de-48-ans_AN-202612060262.html",
-     "source": "BFM"
-    }
-   ],
-   "support": [
-    "questions",
-    "wikipedia"
-   ],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.25,
-    "niche_fit": 0.0
-   },
-   "score": 24.5
   },
   {
    "topic": "why are flags at half mast today",
@@ -3254,36 +3185,38 @@
    "score": 22.8
   },
   {
-   "topic": "toronto blue jays",
+   "topic": "marlyne barrett décédée",
    "kind": "google_trend",
    "geos": [
     "CA"
    ],
-   "traffic": 500,
+   "traffic": 200,
    "news": [
     {
-     "title": "Sources: MLBPA to start stipend payments amid lockout",
-     "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
-     "source": "ESPN"
+     "title": "Marlyne Barrett, ancienne VJ de MusiquePlus, est décédée",
+     "url": "https://www.tvanouvelles.ca/2026/12/06/marlyne-barrett-ancienne-vj-de-musiqueplus-est-decedee",
+     "source": "TVA Nouvelles"
     },
     {
-     "title": "Commissioner letter to fans December 2026",
-     "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026",
-     "source": "MLB.com"
+     "title": "Marlyne Barrett, vedette de Chicago Med et ancienne VJ de MusiquePlus, est décédée",
+     "url": "https://www.noovomoi.ca/en-vedette/article/marlyne-barrett-vedette-de-chicago-med-et-ancienne-vj-de-musiqueplus-est-decedee/",
+     "source": "Noovo Moi"
     },
     {
-     "title": "Marlins Owner, MLB Partners Face Growing Questions Over Salary Cap Push",
-     "url": "https://ca.sports.yahoo.com/news/marlins-owner-mlb-partners-face-212036906.html",
-     "source": "Yahoo"
+     "title": "Marlyne Barrett, star de \"Chicago Med\" et actrice de \"New York, unité spéciale\", est morte à l’âge de 48 ans",
+     "url": "https://www.bfmtv.com/people/hommage/marlyne-barrett-star-de-chicago-med-et-actrice-de-new-york-unite-speciale-est-morte-a-l-age-de-48-ans_AN-202612060262.html",
+     "source": "BFM"
     }
    ],
-   "support": [],
+   "support": [
+    "wikipedia"
+   ],
    "scores": {
-    "attention": 0.51,
-    "breadth": 0.0,
+    "attention": 0.43,
+    "breadth": 0.12,
     "niche_fit": 0.0
    },
-   "score": 20.8
+   "score": 21.3
   },
   {
    "topic": "bradford multi faith tree",
@@ -3392,9 +3325,9 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Golden Globes nominations to be announced in coming hours",
-     "url": "https://www.cnn.com/2026/12/07/entertainment/video/golden-globes-nominations-monday-segun-oduolowu120712aseg2-cnni-entertainment-fast",
-     "source": "CNN"
+     "title": "Golden Globes Nominations 2027 (Updating Live)",
+     "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
+     "source": "Variety"
     },
     {
      "title": "Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes",
@@ -3402,9 +3335,9 @@
      "source": "Golden Globes"
     },
     {
-     "title": "Golden Globes Nominations 2027 (Updating Live)",
-     "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
-     "source": "Variety"
+     "title": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey,’ ‘Dune: Part Three’",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/golden-globes-nominations-2027-list-movies-tv-shows-rcna612262",
+     "source": "NBC News"
     }
    ],
    "support": [],
@@ -3456,7 +3389,7 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Canadian who flew over Cuba, made emergency landing in Florida is missing: police",
+     "title": "Canadian who flew over Cuba is missing after 2nd flight ends in emergency landing in Florida: police",
      "url": "https://www.cbc.ca/news/world/canadian-pilot-cuba-florida-missing-9.7450596",
      "source": "CBC"
     },
@@ -3672,6 +3605,38 @@
    "score": 16.2
   },
   {
+   "topic": "alice cook",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Alice Cook, Olympic figure skater and WBZ reporter, dies at 71 of ALS",
+     "url": "https://www.bostonglobe.com/2026/12/06/sports/alice-cook-wbz-reporter-dies/",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "Former WBZ-TV sports reporter Alice Cook dies at 71 from ALS",
+     "url": "https://www.cbsnews.com/boston/news/alice-cook-wbz-sports-reporter-dies/",
+     "source": "CBS News"
+    },
+    {
+     "title": "Alice Cook, ex-Olympic figure skater and sports reporter, dies at 71 after ALS battle",
+     "url": "https://nypost.com/2026/12/07/sports/alice-cook-ex-olympic-figure-skater-and-sports-reporter-dies-at-71-after-als-battle/",
+     "source": "New York Post"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
    "topic": "hamilton weather",
    "kind": "google_trend",
    "geos": [
@@ -3768,6 +3733,38 @@
    "score": 16.2
   },
   {
+   "topic": "toowoomba weather",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Weather report for Toowoomba",
+     "url": "https://www.couriermail.com.au/questnews/hyperlocal/heres-what-you-can-expect-with-todays-toowoomba-weather/news-story/067d22ee1c5d9518da18bc960f707adc",
+     "source": "The Courier Mail"
+    },
+    {
+     "title": "Weather report for Toowoomba",
+     "url": "https://www.couriermail.com.au/questnews/hyperlocal/heres-what-you-can-expect-with-todays-toowoomba-weather/news-story/6fb87d82ad6b9bfcb164fe718a518a78",
+     "source": "The Courier Mail"
+    },
+    {
+     "title": "Weather report for Toowoomba",
+     "url": "https://www.couriermail.com.au/questnews/hyperlocal/heres-what-you-can-expect-with-todays-toowoomba-weather/news-story/c63a031cadef340b978ac5ce8978366c",
+     "source": "The Courier Mail"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
    "topic": "bon",
    "kind": "google_trend",
    "geos": [
@@ -3776,19 +3773,19 @@
    "traffic": 100,
    "news": [
     {
+     "title": "Guerre en Ukraine : \"Un bon signe\" pour l'Ukraine, les Russes ont retiré tous leurs lanceurs de missiles balistiques Iskander de Crimée",
+     "url": "https://www.lindependant.fr/2026/12/07/guerre-en-ukraine-un-bon-signe-pour-lukraine-les-russes-ont-retire-tous-leurs-lanceurs-de-missiles-balistiques-iskander-de-crimee-13690605.php",
+     "source": "L'Indépendant"
+    },
+    {
      "title": "Le Bon Roi Dagobert à la basilique Saint-Denis : une exposition dans les six chapelles de la crypte",
      "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/360440-le-bon-roi-dagobert-a-la-basilique-saint-denis-une-exposition-dans-les-six-chapelles-de-la-crypte",
      "source": "Sortir à Paris"
     },
     {
-     "title": "Sony WH-1000XM6 : ultra haut de gamme, le casque s’effondre de -37% (dernier jour ⚠️)",
-     "url": "https://www.01net.com/bons-plans/sony-wh-1000xm6-ultra-haut-de-gamme-le-casque-seffondre-de-37-dernier-jour.html",
-     "source": "01net.com"
-    },
-    {
-     "title": "La référence des casques à réduction de bruit est en promo : Ce casque Sony chute chez Boulanger",
-     "url": "https://fr.news.yahoo.com/sport/r%C3%A9f%C3%A9rence-casques-%C3%A0-r%C3%A9duction-bruit-173236192.html",
-     "source": "Yahoo Actualités"
+     "title": "Bon Jovi Locks In Gold Coast For Their Only Queensland Gig",
+     "url": "https://www.theurbanlist.com/goldcoast/a-list/bon-jovi-gold-coast",
+     "source": "Urban List"
     }
    ],
    "support": [],
@@ -3871,9 +3868,9 @@
    "video_id": "gC9FTicGS3k",
    "url": "https://www.youtube.com/watch?v=gC9FTicGS3k",
    "published": "2026-12-06T19:43:53+00:00",
-   "views": 286830,
+   "views": 287473,
    "hours": 16,
-   "views_per_hour": 17851,
+   "views_per_hour": 17800,
    "niche_fit": 0.9
   },
   {
@@ -3882,9 +3879,9 @@
    "video_id": "_Hd7iIltxgI",
    "url": "https://www.youtube.com/watch?v=_Hd7iIltxgI",
    "published": "2026-12-07T01:00:11+00:00",
-   "views": 129083,
+   "views": 129456,
    "hours": 11,
-   "views_per_hour": 11956,
+   "views_per_hour": 11900,
    "niche_fit": 0.9
   },
   {
@@ -3895,7 +3892,7 @@
    "published": "2026-12-05T15:00:36+00:00",
    "views": 841923,
    "hours": 45,
-   "views_per_hour": 18797,
+   "views_per_hour": 18763,
    "niche_fit": 0.0
   },
   {
@@ -3904,9 +3901,9 @@
    "video_id": "m69knyJKQbE",
    "url": "https://www.youtube.com/watch?v=m69knyJKQbE",
    "published": "2026-12-01T19:33:31+00:00",
-   "views": 890151,
+   "views": 890557,
    "hours": 136,
-   "views_per_hour": 6534,
+   "views_per_hour": 6533,
    "niche_fit": 0.9
   },
   {
@@ -3915,9 +3912,9 @@
    "video_id": "DvsrZqYxJBM",
    "url": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
    "published": "2026-12-04T18:00:16+00:00",
-   "views": 1196455,
+   "views": 1196018,
    "hours": 66,
-   "views_per_hour": 18185,
+   "views_per_hour": 18155,
    "niche_fit": 0.0
   },
   {
@@ -3926,9 +3923,9 @@
    "video_id": "E9SJdZ-Ke_M",
    "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
    "published": "2026-12-01T18:00:19+00:00",
-   "views": 2204023,
+   "views": 2203739,
    "hours": 138,
-   "views_per_hour": 15995,
+   "views_per_hour": 15983,
    "niche_fit": 0.0
   },
   {
@@ -3937,9 +3934,9 @@
    "video_id": "R6q-gNcseAE",
    "url": "https://www.youtube.com/watch?v=R6q-gNcseAE",
    "published": "2026-12-01T18:03:25+00:00",
-   "views": 705137,
+   "views": 705284,
    "hours": 138,
-   "views_per_hour": 5119,
+   "views_per_hour": 5117,
    "niche_fit": 0.9
   },
   {
@@ -3948,9 +3945,9 @@
    "video_id": "QE8RUq-qiZI",
    "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
    "published": "2026-12-02T18:00:37+00:00",
-   "views": 1549922,
+   "views": 1549699,
    "hours": 114,
-   "views_per_hour": 13621,
+   "views_per_hour": 13609,
    "niche_fit": 0.0
   },
   {
@@ -3961,7 +3958,7 @@
    "published": "2026-12-04T00:39:30+00:00",
    "views": 983197,
    "hours": 83,
-   "views_per_hour": 11826,
+   "views_per_hour": 11814,
    "niche_fit": 0.0
   },
   {
@@ -3972,7 +3969,7 @@
    "published": "2026-12-06T12:00:00+00:00",
    "views": 276280,
    "hours": 24,
-   "views_per_hour": 11609,
+   "views_per_hour": 11569,
    "niche_fit": 0.0
   },
   {
@@ -3981,9 +3978,9 @@
    "video_id": "ffeQ-82vDyk",
    "url": "https://www.youtube.com/watch?v=ffeQ-82vDyk",
    "published": "2026-12-03T18:00:00+00:00",
-   "views": 772113,
+   "views": 771993,
    "hours": 90,
-   "views_per_hour": 8598,
+   "views_per_hour": 8589,
    "niche_fit": 0.0
   },
   {
@@ -3994,7 +3991,7 @@
    "published": "2026-11-24T19:14:41+00:00",
    "views": 2384885,
    "hours": 305,
-   "views_per_hour": 7831,
+   "views_per_hour": 7829,
    "niche_fit": 0.0
   },
   {
@@ -4005,7 +4002,7 @@
    "published": "2026-12-03T13:00:29+00:00",
    "views": 676767,
    "hours": 95,
-   "views_per_hour": 7140,
+   "views_per_hour": 7133,
    "niche_fit": 0.0
   },
   {
@@ -4014,9 +4011,9 @@
    "video_id": "IXFsnJFEql8",
    "url": "https://www.youtube.com/watch?v=IXFsnJFEql8",
    "published": "2026-12-06T21:00:10+00:00",
-   "views": 55143,
+   "views": 55186,
    "hours": 15,
-   "views_per_hour": 3727,
+   "views_per_hour": 3709,
    "niche_fit": 0.45
   },
   {
@@ -4025,9 +4022,9 @@
    "video_id": "oUsHRECFnEo",
    "url": "https://www.youtube.com/watch?v=oUsHRECFnEo",
    "published": "2026-11-24T21:40:28+00:00",
-   "views": 2043906,
+   "views": 2043937,
    "hours": 302,
-   "views_per_hour": 6765,
+   "views_per_hour": 6763,
    "niche_fit": 0.0
   },
   {
@@ -4036,9 +4033,9 @@
    "video_id": "4XjqOxsqjLk",
    "url": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
    "published": "2026-11-25T18:00:07+00:00",
-   "views": 1590128,
+   "views": 1590088,
    "hours": 282,
-   "views_per_hour": 5643,
+   "views_per_hour": 5641,
    "niche_fit": 0.0
   },
   {
@@ -4047,9 +4044,9 @@
    "video_id": "1zOb-evR1wg",
    "url": "https://www.youtube.com/watch?v=1zOb-evR1wg",
    "published": "2026-12-06T01:00:09+00:00",
-   "views": 81388,
+   "views": 81399,
    "hours": 35,
-   "views_per_hour": 2339,
+   "views_per_hour": 2334,
    "niche_fit": 0.65
   },
   {
@@ -4058,9 +4055,9 @@
    "video_id": "48-88TXFLf0",
    "url": "https://www.youtube.com/watch?v=48-88TXFLf0",
    "published": "2026-11-24T18:01:59+00:00",
-   "views": 1559133,
+   "views": 1559112,
    "hours": 306,
-   "views_per_hour": 5099,
+   "views_per_hour": 5098,
    "niche_fit": 0.0
   },
   {
@@ -4069,9 +4066,9 @@
    "video_id": "-V8jDI2-qgw",
    "url": "https://www.youtube.com/watch?v=-V8jDI2-qgw",
    "published": "2026-11-26T18:00:11+00:00",
-   "views": 1228004,
+   "views": 1227980,
    "hours": 258,
-   "views_per_hour": 4763,
+   "views_per_hour": 4762,
    "niche_fit": 0.0
   },
   {
@@ -4080,9 +4077,9 @@
    "video_id": "1LUMLhe4P68",
    "url": "https://www.youtube.com/watch?v=1LUMLhe4P68",
    "published": "2026-11-29T18:00:10+00:00",
-   "views": 458544,
+   "views": 458592,
    "hours": 186,
-   "views_per_hour": 2468,
+   "views_per_hour": 2467,
    "niche_fit": 0.45
   },
   {
@@ -4091,9 +4088,9 @@
    "video_id": "ydvlHMp1RSE",
    "url": "https://www.youtube.com/watch?v=ydvlHMp1RSE",
    "published": "2026-12-05T21:00:10+00:00",
-   "views": 50500,
+   "views": 50504,
    "hours": 39,
-   "views_per_hour": 1302,
+   "views_per_hour": 1299,
    "niche_fit": 1.0
   },
   {
@@ -4104,7 +4101,7 @@
    "published": "2026-11-24T22:34:41+00:00",
    "views": 1129768,
    "hours": 301,
-   "views_per_hour": 3751,
+   "views_per_hour": 3750,
    "niche_fit": 0.0
   },
   {
@@ -4115,7 +4112,7 @@
    "published": "2026-11-27T18:00:08+00:00",
    "views": 873576,
    "hours": 234,
-   "views_per_hour": 3736,
+   "views_per_hour": 3735,
    "niche_fit": 0.0
   },
   {
@@ -4126,7 +4123,7 @@
    "published": "2026-11-26T15:00:06+00:00",
    "views": 960174,
    "hours": 261,
-   "views_per_hour": 3682,
+   "views_per_hour": 3681,
    "niche_fit": 0.0
   },
   {
@@ -4135,9 +4132,9 @@
    "video_id": "brzkTni-nTQ",
    "url": "https://www.youtube.com/watch?v=brzkTni-nTQ",
    "published": "2026-11-23T13:00:08+00:00",
-   "views": 1147218,
+   "views": 1147332,
    "hours": 335,
-   "views_per_hour": 3427,
+   "views_per_hour": 3426,
    "niche_fit": 0.0
   },
   {
@@ -4146,9 +4143,9 @@
    "video_id": "3xXjk9pis8o",
    "url": "https://www.youtube.com/watch?v=3xXjk9pis8o",
    "published": "2026-12-07T05:00:11+00:00",
-   "views": 9959,
+   "views": 9978,
    "hours": 7,
-   "views_per_hour": 1465,
+   "views_per_hour": 1451,
    "niche_fit": 0.45
   },
   {
@@ -4157,7 +4154,7 @@
    "video_id": "1PyYCZYrQUs",
    "url": "https://www.youtube.com/watch?v=1PyYCZYrQUs",
    "published": "2026-11-28T18:00:03+00:00",
-   "views": 302987,
+   "views": 303061,
    "hours": 210,
    "views_per_hour": 1444,
    "niche_fit": 0.45
@@ -4168,9 +4165,9 @@
    "video_id": "xOzmCZEaZss",
    "url": "https://www.youtube.com/watch?v=xOzmCZEaZss",
    "published": "2026-12-06T15:43:39+00:00",
-   "views": 26435,
+   "views": 26481,
    "hours": 20,
-   "views_per_hour": 1317,
+   "views_per_hour": 1314,
    "niche_fit": 0.45
   },
   {
@@ -4179,9 +4176,9 @@
    "video_id": "9Fz9fIYpCO8",
    "url": "https://www.youtube.com/watch?v=9Fz9fIYpCO8",
    "published": "2026-12-02T14:00:33+00:00",
-   "views": 288927,
+   "views": 288931,
    "hours": 118,
-   "views_per_hour": 2453,
+   "views_per_hour": 2451,
    "niche_fit": 0.0
   },
   {
@@ -4190,29 +4187,23 @@
    "video_id": "ayZfqZN5Ow4",
    "url": "https://www.youtube.com/watch?v=ayZfqZN5Ow4",
    "published": "2026-11-24T14:00:15+00:00",
-   "views": 261991,
+   "views": 261993,
    "hours": 310,
-   "views_per_hour": 846,
+   "views_per_hour": 845,
    "niche_fit": 0.9
   }
  ],
  "questions": [
   {
-   "question": "what is the future of nvidia stock",
+   "question": "will ai replace cyber security jobs",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 1.0
   },
   {
-   "question": "will ai replace cyber security jobs",
-   "both_countries": false,
+   "question": "what is the future of nvidia stock",
+   "both_countries": true,
    "best_rank": 1,
-   "niche_fit": 1.0
-  },
-  {
-   "question": "is ai going to take over radiology tech jobs",
-   "both_countries": false,
-   "best_rank": 9,
    "niche_fit": 1.0
   },
   {
@@ -4222,15 +4213,15 @@
    "niche_fit": 0.9
   },
   {
-   "question": "what is the future of ai going to look like",
-   "both_countries": false,
-   "best_rank": 4,
+   "question": "will ai replace teachers in the future",
+   "both_countries": true,
+   "best_rank": 5,
    "niche_fit": 0.9
   },
   {
    "question": "what is the future of nvidia",
    "both_countries": false,
-   "best_rank": 5,
+   "best_rank": 4,
    "niche_fit": 0.9
   },
   {
@@ -4240,15 +4231,15 @@
    "niche_fit": 0.9
   },
   {
-   "question": "is ai going to take over the world in the future",
+   "question": "how close are we to nuclear fusion",
    "both_countries": false,
-   "best_rank": 6,
+   "best_rank": 7,
    "niche_fit": 0.9
   },
   {
    "question": "what is the future of artificial intelligence",
    "both_countries": false,
-   "best_rank": 7,
+   "best_rank": 8,
    "niche_fit": 0.9
   },
   {
@@ -4258,10 +4249,10 @@
    "niche_fit": 0.9
   },
   {
-   "question": "will ai replace teachers in the future",
+   "question": "how will ai affect the stock market",
    "both_countries": false,
-   "best_rank": 9,
-   "niche_fit": 0.9
+   "best_rank": 3,
+   "niche_fit": 0.8500000000000001
   },
   {
    "question": "what is the future of the stock market",
@@ -4282,21 +4273,21 @@
    "niche_fit": 0.65
   },
   {
-   "question": "is ai going to take over jobs",
+   "question": "how will ai affect accounting jobs",
    "both_countries": true,
-   "best_rank": 3,
+   "best_rank": 4,
    "niche_fit": 0.65
   },
   {
    "question": "is ai going to take our jobs",
    "both_countries": false,
-   "best_rank": 3,
+   "best_rank": 2,
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai affect jobs",
+   "question": "is ai going to take over jobs",
    "both_countries": false,
-   "best_rank": 4,
+   "best_rank": 3,
    "niche_fit": 0.65
   },
   {
@@ -4312,13 +4303,7 @@
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai affect accounting jobs",
-   "both_countries": false,
-   "best_rank": 5,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "will ai replace jobs",
+   "question": "is ai going to replace jobs",
    "both_countries": false,
    "best_rank": 5,
    "niche_fit": 0.65
@@ -4330,13 +4315,13 @@
    "niche_fit": 0.65
   },
   {
-   "question": "is ai going to replace all jobs",
+   "question": "what happens if a president loses midterm election gemini",
    "both_countries": false,
    "best_rank": 8,
    "niche_fit": 0.65
   },
   {
-   "question": "what happens if a president loses midterm election gemini",
+   "question": "will ai replace jobs",
    "both_countries": false,
    "best_rank": 9,
    "niche_fit": 0.65
@@ -4378,13 +4363,13 @@
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace software engineers",
+   "question": "will ai replace real estate agents",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.45
   },
   {
-   "question": "is ai going to take over the world in 2030",
+   "question": "is ai going to kill us",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.45
@@ -4402,25 +4387,13 @@
    "niche_fit": 0.45
   },
   {
-   "question": "how will ai take over",
+   "question": "will ai replace software engineers",
    "both_countries": true,
    "best_rank": 2,
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace real estate agents",
-   "both_countries": true,
-   "best_rank": 2,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "will ai replace teachers",
-   "both_countries": true,
-   "best_rank": 2,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "is ai going to kill us",
+   "question": "is ai going to take over",
    "both_countries": true,
    "best_rank": 2,
    "niche_fit": 0.45
@@ -4432,9 +4405,9 @@
    "niche_fit": 0.45
   },
   {
-   "question": "how will ai make money",
+   "question": "how close are we to agi",
    "both_countries": true,
-   "best_rank": 3,
+   "best_rank": 2,
    "niche_fit": 0.45
   },
   {
@@ -4444,37 +4417,31 @@
    "niche_fit": 0.45
   },
   {
-   "question": "how close are we to agi",
+   "question": "will ai replace teachers",
    "both_countries": true,
    "best_rank": 3,
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace engineers",
+   "question": "is ai going to take over the world in 2030",
    "both_countries": true,
-   "best_rank": 4,
+   "best_rank": 3,
    "niche_fit": 0.45
   },
   {
    "question": "is ai going to take over accounting",
    "both_countries": true,
-   "best_rank": 4,
+   "best_rank": 5,
    "niche_fit": 0.45
   },
   {
-   "question": "is ai going to take over",
+   "question": "how close are we to fusion power",
    "both_countries": true,
    "best_rank": 5,
    "niche_fit": 0.45
   },
   {
-   "question": "is it true that ai uses water",
-   "both_countries": true,
-   "best_rank": 5,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "will ai replace radiologists",
+   "question": "will ai replace engineers",
    "both_countries": true,
    "best_rank": 6,
    "niche_fit": 0.45
@@ -4486,19 +4453,19 @@
    "niche_fit": 0.45
   },
   {
-   "question": "how close are we to finding a cure for cancer",
+   "question": "is ai going to replace accountants",
    "both_countries": true,
-   "best_rank": 6,
+   "best_rank": 9,
    "niche_fit": 0.45
   },
   {
-   "question": "how close are we to fusion power",
-   "both_countries": true,
-   "best_rank": 7,
+   "question": "how will ai change the world in the next 5 years",
+   "both_countries": false,
+   "best_rank": 0,
    "niche_fit": 0.45
   },
   {
-   "question": "how will ai kill us reddit",
+   "question": "how will ai take over",
    "both_countries": false,
    "best_rank": 2,
    "niche_fit": 0.45
@@ -4522,6 +4489,12 @@
    "niche_fit": 0.45
   },
   {
+   "question": "how will ai make money",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
    "question": "what is the future of canada",
    "both_countries": false,
    "best_rank": 3,
@@ -4534,9 +4507,27 @@
    "niche_fit": 0.45
   },
   {
-   "question": "is ai going to take over medical billing and coding",
+   "question": "how will ai change the world in 10 years",
    "both_countries": false,
-   "best_rank": 4,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is it true that ai uses water",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "what is the future of cryptocurrency",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai companies make money",
+   "both_countries": false,
+   "best_rank": 6,
    "niche_fit": 0.45
   },
   {
@@ -4546,15 +4537,21 @@
    "niche_fit": 0.45
   },
   {
-   "question": "what is the future of canadian dollar",
+   "question": "what will the world look like in 5 years with ai",
    "both_countries": false,
    "best_rank": 6,
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace pharmacists",
+   "question": "how close are we to finding a cure for cancer",
    "both_countries": false,
-   "best_rank": 8,
+   "best_rank": 6,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to quantum computing",
+   "both_countries": false,
+   "best_rank": 6,
    "niche_fit": 0.45
   }
  ],

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "generated_utc": "2026-12-07T11:44:50",
+ "generated_utc": "2026-12-07T11:49:47",
  "google_trending": [
   {
    "geo": "US",
@@ -124,9 +124,9 @@
    "started": "Mon, 7 Dec 2026 03:10:00 -0800",
    "news": [
     {
-     "title": "Golden Globes nominations to be announced in coming hours",
-     "url": "https://www.cnn.com/2026/12/07/entertainment/video/golden-globes-nominations-monday-segun-oduolowu120712aseg2-cnni-entertainment-fast",
-     "source": "CNN"
+     "title": "Golden Globes Nominations 2027 (Updating Live)",
+     "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
+     "source": "Variety"
     },
     {
      "title": "Cara Delevingne and Mike Colter to Present Nominees in All Categories for the 84th Annual Golden Globes",
@@ -134,9 +134,9 @@
      "source": "Golden Globes"
     },
     {
-     "title": "Golden Globes Nominations 2027 (Updating Live)",
-     "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
-     "source": "Variety"
+     "title": "Golden Globes nomination 2027 hopefuls include ‘The Odyssey,’ ‘Dune: Part Three’",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/golden-globes-nominations-2027-list-movies-tv-shows-rcna612262",
+     "source": "NBC News"
     }
    ]
   },
@@ -152,14 +152,14 @@
      "source": "Cricinfo"
     },
     {
+     "title": "South Africa vs Bangladesh SA vs BAN Live Score 3rd ODI",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-commentary-3rd-odi-newlands-cape-town/liveblog/136526896.cms",
+     "source": "The Times of India"
+    },
+    {
      "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
      "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
      "source": "Decrypt"
-    },
-    {
-     "title": "Runs dry up, defeats pile up",
-     "url": "https://www.thedailystar.net/sports/cricket/news/runs-dry-defeats-pile-4353701",
-     "source": "The Daily Star"
     }
    ]
   },
@@ -226,16 +226,39 @@
      "source": "Charlotte Observer"
     },
     {
-     "title": "Tornado watch issued for Upstate, WNC, Georgia",
-     "url": "https://www.wyff4.com/article/tornado-warning-issued-sc-nc-ga/74624160",
+     "title": "Latest forecast: Tornado Watch in effect for Upstate, WNC, GA",
+     "url": "https://www.wyff4.com/article/severe-threat-south-carolina-sunday/74621120",
      "source": "WYFF"
     }
    ]
   },
   {
    "geo": "CA",
+   "term": "alice cook",
+   "traffic": 100,
+   "started": "Mon, 7 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "title": "Alice Cook, Olympic figure skater and WBZ reporter, dies at 71 of ALS",
+     "url": "https://www.bostonglobe.com/2026/12/06/sports/alice-cook-wbz-reporter-dies/",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "Former WBZ-TV sports reporter Alice Cook dies at 71 from ALS",
+     "url": "https://www.cbsnews.com/boston/news/alice-cook-wbz-sports-reporter-dies/",
+     "source": "CBS News"
+    },
+    {
+     "title": "Alice Cook, ex-Olympic figure skater and sports reporter, dies at 71 after ALS battle",
+     "url": "https://nypost.com/2026/12/07/sports/alice-cook-ex-olympic-figure-skater-and-sports-reporter-dies-at-71-after-als-battle/",
+     "source": "New York Post"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
    "term": "météo",
-   "traffic": 5000,
+   "traffic": 10000,
    "started": "Mon, 7 Dec 2026 03:30:00 -0800",
    "news": [
     {
@@ -326,29 +349,6 @@
   },
   {
    "geo": "CA",
-   "term": "toronto blue jays",
-   "traffic": 500,
-   "started": "Mon, 7 Dec 2026 03:00:00 -0800",
-   "news": [
-    {
-     "title": "Sources: MLBPA to start stipend payments amid lockout",
-     "url": "https://www.espn.com/mlb/story/_/id/50682472/mlbpa-start-stipend-payments-amid-lockout-2028",
-     "source": "ESPN"
-    },
-    {
-     "title": "Commissioner letter to fans December 2026",
-     "url": "https://www.mlb.com/news/featured/commissioner-letter-to-fans-december-2026",
-     "source": "MLB.com"
-    },
-    {
-     "title": "Marlins Owner, MLB Partners Face Growing Questions Over Salary Cap Push",
-     "url": "https://ca.sports.yahoo.com/news/marlins-owner-mlb-partners-face-212036906.html",
-     "source": "Yahoo"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
    "term": "meteo media",
    "traffic": 100,
    "started": "Mon, 7 Dec 2026 02:50:00 -0800",
@@ -367,6 +367,29 @@
      "title": "Weather Alert Sunday: Severe storms with damaging wind, tornadoes and flooding risk",
      "url": "https://newschannel9.com/weather/stormtrack-9-blog/weather-alert-sunday-severe-storms-with-damaging-wind-tornadoes-and-flooding-risk",
      "source": "WTVC"
+    }
+   ]
+  },
+  {
+   "geo": "CA",
+   "term": "cuba",
+   "traffic": 200,
+   "started": "Mon, 7 Dec 2026 02:40:00 -0800",
+   "news": [
+    {
+     "title": "Canadian who flew over Cuba is missing after 2nd flight ends in emergency landing in Florida: police",
+     "url": "https://www.cbc.ca/news/world/canadian-pilot-cuba-florida-missing-9.7450596",
+     "source": "CBC"
+    },
+    {
+     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
+     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Cuba's government condemns leaflet drop over Havana",
+     "url": "https://www.dw.com/en/cubas-government-condemns-leaflet-drop-over-havana/video-80152316",
+     "source": "DW.com"
     }
    ]
   },
@@ -395,31 +418,8 @@
   },
   {
    "geo": "CA",
-   "term": "cuba",
-   "traffic": 200,
-   "started": "Mon, 7 Dec 2026 02:40:00 -0800",
-   "news": [
-    {
-     "title": "Canadian who flew over Cuba, made emergency landing in Florida is missing: police",
-     "url": "https://www.cbc.ca/news/world/canadian-pilot-cuba-florida-missing-9.7450596",
-     "source": "CBC"
-    },
-    {
-     "title": "Canadian pilot angers Cuba by dropping ‘freedom’ leaflets over Havana",
-     "url": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
-     "source": "The Guardian"
-    },
-    {
-     "title": "Cuba's government condemns leaflet drop over Havana",
-     "url": "https://www.dw.com/en/cubas-government-condemns-leaflet-drop-over-havana/video-80152316",
-     "source": "DW.com"
-    }
-   ]
-  },
-  {
-   "geo": "CA",
    "term": "uv",
-   "traffic": 100,
+   "traffic": 200,
    "started": "Mon, 7 Dec 2026 02:30:00 -0800",
    "news": [
     {
@@ -459,6 +459,29 @@
      "title": "Marlyne Barrett, star de \"Chicago Med\" et actrice de \"New York, unité spéciale\", est morte à l’âge de 48 ans",
      "url": "https://www.bfmtv.com/people/hommage/marlyne-barrett-star-de-chicago-med-et-actrice-de-new-york-unite-speciale-est-morte-a-l-age-de-48-ans_AN-202612060262.html",
      "source": "BFM"
+    }
+   ]
+  },
+  {
+   "geo": "GB",
+   "term": "found",
+   "traffic": 10000,
+   "started": "Mon, 7 Dec 2026 03:30:00 -0800",
+   "news": [
+    {
+     "title": "Body of missing Guildford four-year-old found in pond, say police",
+     "url": "https://www.bbc.com/news/articles/c98r74lknvmgo",
+     "source": "BBC"
+    },
+    {
+     "title": "Body of missing four-year-old found in Surrey pond",
+     "url": "https://news.sky.com/story/body-of-missing-four-year-old-found-in-water-surrey-police-say-13603478",
+     "source": "Sky News"
+    },
+    {
+     "title": "Child, 4, found dead in pond in Guildford",
+     "url": "https://www.telegraph.co.uk/news/2026/12/06/child-4-found-dead-in-body-of-water-in-guildford/",
+     "source": "The Telegraph"
     }
    ]
   },
@@ -670,25 +693,25 @@
    ]
   },
   {
-   "geo": "GB",
-   "term": "bus",
-   "traffic": 200,
-   "started": "Mon, 7 Dec 2026 03:10:00 -0800",
+   "geo": "AU",
+   "term": "toowoomba weather",
+   "traffic": 100,
+   "started": "Mon, 7 Dec 2026 03:30:00 -0800",
    "news": [
     {
-     "title": "Bus drivers 'dread' 9.30am rush as abuse from passengers takes toll",
-     "url": "https://www.thewestmorlandgazette.co.uk/news/26790573.kendal-bus-drivers-say-passenger-abuse-become-relentless/",
-     "source": "Westmorland Gazette"
+     "title": "Weather report for Toowoomba",
+     "url": "https://www.couriermail.com.au/questnews/hyperlocal/heres-what-you-can-expect-with-todays-toowoomba-weather/news-story/067d22ee1c5d9518da18bc960f707adc",
+     "source": "The Courier Mail"
     },
     {
-     "title": "Lewisham backs £630,000 bus priority and traffic modelling study",
-     "url": "https://highways-news.com/lewisham-backs-630000-bus-priority-and-traffic-modelling-study/",
-     "source": "Highways News"
+     "title": "Weather report for Toowoomba",
+     "url": "https://www.couriermail.com.au/questnews/hyperlocal/heres-what-you-can-expect-with-todays-toowoomba-weather/news-story/6fb87d82ad6b9bfcb164fe718a518a78",
+     "source": "The Courier Mail"
     },
     {
-     "title": "IKUYO drops EV bus deal after court revaluation lifts the price",
-     "url": "https://tokyobrief.com/articles/ikuyo-drops-ev-bus-deal-after-court-revaluation",
-     "source": "Tokyo Brief"
+     "title": "Weather report for Toowoomba",
+     "url": "https://www.couriermail.com.au/questnews/hyperlocal/heres-what-you-can-expect-with-todays-toowoomba-weather/news-story/c63a031cadef340b978ac5ce8978366c",
+     "source": "The Courier Mail"
     }
    ]
   },
@@ -699,19 +722,19 @@
    "started": "Mon, 7 Dec 2026 03:10:00 -0800",
    "news": [
     {
+     "title": "Guerre en Ukraine : \"Un bon signe\" pour l'Ukraine, les Russes ont retiré tous leurs lanceurs de missiles balistiques Iskander de Crimée",
+     "url": "https://www.lindependant.fr/2026/12/07/guerre-en-ukraine-un-bon-signe-pour-lukraine-les-russes-ont-retire-tous-leurs-lanceurs-de-missiles-balistiques-iskander-de-crimee-13690605.php",
+     "source": "L'Indépendant"
+    },
+    {
      "title": "Le Bon Roi Dagobert à la basilique Saint-Denis : une exposition dans les six chapelles de la crypte",
      "url": "https://www.sortiraparis.com/arts-culture/exposition/articles/360440-le-bon-roi-dagobert-a-la-basilique-saint-denis-une-exposition-dans-les-six-chapelles-de-la-crypte",
      "source": "Sortir à Paris"
     },
     {
-     "title": "Sony WH-1000XM6 : ultra haut de gamme, le casque s’effondre de -37% (dernier jour ⚠️)",
-     "url": "https://www.01net.com/bons-plans/sony-wh-1000xm6-ultra-haut-de-gamme-le-casque-seffondre-de-37-dernier-jour.html",
-     "source": "01net.com"
-    },
-    {
-     "title": "La référence des casques à réduction de bruit est en promo : Ce casque Sony chute chez Boulanger",
-     "url": "https://fr.news.yahoo.com/sport/r%C3%A9f%C3%A9rence-casques-%C3%A0-r%C3%A9duction-bruit-173236192.html",
-     "source": "Yahoo Actualités"
+     "title": "Bon Jovi Locks In Gold Coast For Their Only Queensland Gig",
+     "url": "https://www.theurbanlist.com/goldcoast/a-list/bon-jovi-gold-coast",
+     "source": "Urban List"
     }
    ]
   },
@@ -745,19 +768,19 @@
    "started": "Mon, 7 Dec 2026 03:00:00 -0800",
    "news": [
     {
-     "title": "Pretorius is too busy scoring runs in different formats and positions to overthink",
-     "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-is-too-busy-scoring-runs-in-different-formats-and-positions-to-overthink-1565733",
+     "title": "SA vs BAN 2026/27, SA vs BAN 3rd ODI Match Preview - Deflated Bangladesh desperate to get on the board",
+     "url": "https://www.cricinfo.com/series/bangladesh-in-south-africa-2026-27-1525637/south-africa-vs-bangladesh-3rd-odi-1525666/match-preview",
      "source": "Cricinfo"
     },
     {
-     "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
-     "url": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats",
-     "source": "Al Jazeera"
+     "title": "South Africa vs Bangladesh SA vs BAN Live Score 3rd ODI",
+     "url": "https://timesofindia.indiatimes.com/sports/cricket/south-africa-vs-bangladesh-sa-vs-ban-live-score-updates-commentary-3rd-odi-newlands-cape-town/liveblog/136526896.cms",
+     "source": "The Times of India"
     },
     {
-     "title": "Tristan Stubbs breaks David Miller's record with historic 136 against Bangladesh in 2nd ODI",
-     "url": "https://sports.yahoo.com/general/articles/tristan-stubbs-breaks-david-millers-182500279.html",
-     "source": "Yahoo Sports"
+     "title": "ICC Cricket World Cup Qualifiers Playoff: Jersey vs Uganda",
+     "url": "https://decrypt.co/predict/icc-cricket-world-cup-qualifiers-playoff-jersey-vs-uganda--pwh1s",
+     "source": "Decrypt"
     }
    ]
   },
@@ -898,29 +921,6 @@
      "source": "Early Warning Network"
     }
    ]
-  },
-  {
-   "geo": "AU",
-   "term": "who won big brother australia 2026",
-   "traffic": 2000,
-   "started": "Mon, 7 Dec 2026 01:30:00 -0800",
-   "news": [
-    {
-     "title": "Ryan Macri Has Taken Out The ‘Big Brother Australia’ 2026 Crown",
-     "url": "https://www.marieclaire.com.au/life/entertainment/big-brother-australia-winner-2026-ryan/",
-     "source": "Marie Claire"
-    },
-    {
-     "title": "Big Brother battle looms",
-     "url": "https://tvtonight.com.au/2026/12/big-brother-battle-looms.html",
-     "source": "TV Tonight | Australia's Leading TV Blog"
-    },
-    {
-     "title": "Big Brother’s Tahlia Talks Coming Out, Gay Representation And Her Hopes For Ryan",
-     "url": "https://www.starobserver.com.au/news/big-brothers-tahlia-talks-coming-out-gay-representation-and-her-hopes-for-ryan/245735",
-     "source": "Star Observer"
-    }
-   ]
   }
  ],
  "google_questions": [
@@ -928,37 +928,43 @@
    "seed": "how will ai",
    "gl": "us",
    "rank": 0,
-   "question": "how will ai kill us"
+   "question": "how will ai change the world in the next 5 years"
   },
   {
    "seed": "how will ai",
    "gl": "us",
    "rank": 1,
-   "question": "how will ai change the world"
+   "question": "how will ai kill us"
   },
   {
    "seed": "how will ai",
    "gl": "us",
    "rank": 2,
-   "question": "how will ai kill us reddit"
+   "question": "how will ai change the world"
   },
   {
    "seed": "how will ai",
    "gl": "us",
    "rank": 3,
-   "question": "how will ai take over"
+   "question": "how will ai affect the stock market"
   },
   {
    "seed": "how will ai",
    "gl": "us",
    "rank": 4,
-   "question": "how will ai affect jobs"
+   "question": "how will ai affect accounting jobs"
   },
   {
    "seed": "how will ai",
    "gl": "us",
    "rank": 5,
-   "question": "how will ai make money"
+   "question": "how will ai change the world in 10 years"
+  },
+  {
+   "seed": "how will ai",
+   "gl": "us",
+   "rank": 6,
+   "question": "how will ai companies make money"
   },
   {
    "seed": "how will ai",
@@ -1036,13 +1042,13 @@
    "seed": "will ai replace",
    "gl": "us",
    "rank": 5,
-   "question": "will ai replace software engineers"
+   "question": "will ai replace teachers"
   },
   {
    "seed": "will ai replace",
    "gl": "us",
    "rank": 6,
-   "question": "will ai replace teachers"
+   "question": "will ai replace software engineers"
   },
   {
    "seed": "will ai replace",
@@ -1072,55 +1078,55 @@
    "seed": "will ai replace",
    "gl": "ca",
    "rank": 1,
-   "question": "will ai replace software engineers"
-  },
-  {
-   "seed": "will ai replace",
-   "gl": "ca",
-   "rank": 2,
-   "question": "will ai replace teachers"
-  },
-  {
-   "seed": "will ai replace",
-   "gl": "ca",
-   "rank": 3,
-   "question": "will ai replace doctors"
-  },
-  {
-   "seed": "will ai replace",
-   "gl": "ca",
-   "rank": 4,
-   "question": "will ai replace engineers"
-  },
-  {
-   "seed": "will ai replace",
-   "gl": "ca",
-   "rank": 5,
-   "question": "will ai replace jobs"
-  },
-  {
-   "seed": "will ai replace",
-   "gl": "ca",
-   "rank": 6,
-   "question": "will ai replace radiologists"
-  },
-  {
-   "seed": "will ai replace",
-   "gl": "ca",
-   "rank": 7,
    "question": "will ai replace real estate agents"
   },
   {
    "seed": "will ai replace",
    "gl": "ca",
+   "rank": 2,
+   "question": "will ai replace software engineers"
+  },
+  {
+   "seed": "will ai replace",
+   "gl": "ca",
+   "rank": 3,
+   "question": "will ai replace teachers"
+  },
+  {
+   "seed": "will ai replace",
+   "gl": "ca",
+   "rank": 4,
+   "question": "will ai replace doctors"
+  },
+  {
+   "seed": "will ai replace",
+   "gl": "ca",
+   "rank": 5,
+   "question": "will ai replace teachers in the future"
+  },
+  {
+   "seed": "will ai replace",
+   "gl": "ca",
+   "rank": 6,
+   "question": "will ai replace engineers"
+  },
+  {
+   "seed": "will ai replace",
+   "gl": "ca",
+   "rank": 7,
+   "question": "will ai replace air traffic controllers"
+  },
+  {
+   "seed": "will ai replace",
+   "gl": "ca",
    "rank": 8,
-   "question": "will ai replace pharmacists"
+   "question": "will ai replace cyber security jobs"
   },
   {
    "seed": "will ai replace",
    "gl": "ca",
    "rank": 9,
-   "question": "will ai replace humans"
+   "question": "will ai replace jobs"
   },
   {
    "seed": "is ai going to",
@@ -1132,13 +1138,13 @@
    "seed": "is ai going to",
    "gl": "us",
    "rank": 1,
-   "question": "is ai going to take over the world in 2030"
+   "question": "is ai going to kill us"
   },
   {
    "seed": "is ai going to",
    "gl": "us",
    "rank": 2,
-   "question": "is ai going to kill us"
+   "question": "is ai going to take over"
   },
   {
    "seed": "is ai going to",
@@ -1150,37 +1156,37 @@
    "seed": "is ai going to",
    "gl": "us",
    "rank": 4,
+   "question": "is ai going to take over the world in 2030"
+  },
+  {
+   "seed": "is ai going to",
+   "gl": "us",
+   "rank": 5,
+   "question": "is ai going to replace jobs"
+  },
+  {
+   "seed": "is ai going to",
+   "gl": "us",
+   "rank": 6,
+   "question": "is ai going to destroy the environment"
+  },
+  {
+   "seed": "is ai going to",
+   "gl": "us",
+   "rank": 7,
+   "question": "is ai going to take over accounting"
+  },
+  {
+   "seed": "is ai going to",
+   "gl": "us",
+   "rank": 8,
    "question": "is ai going to take over medical billing and coding"
   },
   {
    "seed": "is ai going to",
    "gl": "us",
-   "rank": 5,
-   "question": "is ai going to take over"
-  },
-  {
-   "seed": "is ai going to",
-   "gl": "us",
-   "rank": 6,
-   "question": "is ai going to take over the world in the future"
-  },
-  {
-   "seed": "is ai going to",
-   "gl": "us",
-   "rank": 7,
-   "question": "is ai going to destroy the environment"
-  },
-  {
-   "seed": "is ai going to",
-   "gl": "us",
-   "rank": 8,
-   "question": "is ai going to take over accounting"
-  },
-  {
-   "seed": "is ai going to",
-   "gl": "us",
    "rank": 9,
-   "question": "is ai going to take over radiology tech jobs"
+   "question": "is ai going to replace accountants"
   },
   {
    "seed": "is ai going to",
@@ -1192,31 +1198,31 @@
    "seed": "is ai going to",
    "gl": "ca",
    "rank": 1,
-   "question": "is ai going to take over the world in 2030"
-  },
-  {
-   "seed": "is ai going to",
-   "gl": "ca",
-   "rank": 2,
    "question": "is ai going to kill us"
   },
   {
    "seed": "is ai going to",
    "gl": "ca",
-   "rank": 3,
+   "rank": 2,
    "question": "is ai going to take our jobs"
   },
   {
    "seed": "is ai going to",
    "gl": "ca",
+   "rank": 3,
+   "question": "is ai going to take over the world in 2030"
+  },
+  {
+   "seed": "is ai going to",
+   "gl": "ca",
    "rank": 4,
-   "question": "is ai going to take over accounting"
+   "question": "is ai going to take over"
   },
   {
    "seed": "is ai going to",
    "gl": "ca",
    "rank": 5,
-   "question": "is ai going to take over"
+   "question": "is ai going to take over accounting"
   },
   {
    "seed": "is ai going to",
@@ -1228,13 +1234,13 @@
    "seed": "is ai going to",
    "gl": "ca",
    "rank": 7,
-   "question": "is ai going to take over jobs"
+   "question": "is ai going to crash"
   },
   {
    "seed": "is ai going to",
    "gl": "ca",
    "rank": 8,
-   "question": "is ai going to replace all jobs"
+   "question": "is ai going to take over the world reddit"
   },
   {
    "seed": "is ai going to",
@@ -1246,121 +1252,121 @@
    "seed": "why is everyone",
    "gl": "us",
    "rank": 0,
-   "question": "why is everyone going for it on 4th down"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "us",
-   "rank": 1,
-   "question": "why is everyone sick right now"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "us",
-   "rank": 2,
-   "question": "why is everyone getting sick right now"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "us",
-   "rank": 3,
-   "question": "why is everyone stocking up on water"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "us",
-   "rank": 4,
-   "question": "why is everyone talking about a blackout"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "us",
-   "rank": 5,
    "question": "why is everyone wearing yellow at the nfr"
   },
   {
    "seed": "why is everyone",
    "gl": "us",
-   "rank": 6,
+   "rank": 1,
    "question": "why is everyone saying washington"
   },
   {
    "seed": "why is everyone",
    "gl": "us",
-   "rank": 7,
-   "question": "why is everyone prepping right now"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "us",
-   "rank": 8,
+   "rank": 2,
    "question": "why is everyone commenting washington on instagram"
   },
   {
    "seed": "why is everyone",
    "gl": "us",
-   "rank": 9,
-   "question": "why is everyone buying water"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "ca",
-   "rank": 0,
-   "question": "why is everyone saying washington"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "ca",
-   "rank": 1,
-   "question": "why is everyone commenting washington"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "ca",
-   "rank": 2,
-   "question": "why is everyone stockpiling"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "ca",
    "rank": 3,
+   "question": "why is everyone stocking up on water"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "us",
+   "rank": 4,
    "question": "why is everyone sick right now"
   },
   {
    "seed": "why is everyone",
-   "gl": "ca",
-   "rank": 4,
-   "question": "why is everyone buying water"
-  },
-  {
-   "seed": "why is everyone",
-   "gl": "ca",
+   "gl": "us",
    "rank": 5,
    "question": "why is everyone so mean to me"
   },
   {
    "seed": "why is everyone",
-   "gl": "ca",
+   "gl": "us",
    "rank": 6,
-   "question": "why is everyone stocking up on water"
+   "question": "why is everyone buying water"
   },
   {
    "seed": "why is everyone",
-   "gl": "ca",
+   "gl": "us",
    "rank": 7,
+   "question": "why is everyone going for it on 4th down"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "us",
+   "rank": 8,
+   "question": "why is everyone talking about a blackout"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "us",
+   "rank": 9,
    "question": "why is everyone prepping right now"
   },
   {
    "seed": "why is everyone",
    "gl": "ca",
+   "rank": 0,
+   "question": "why is everyone sick right now"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 1,
+   "question": "why is everyone saying washington"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 2,
+   "question": "why is everyone commenting washington"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 3,
+   "question": "why is everyone stocking up on water"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 4,
+   "question": "why is everyone stockpiling"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 5,
+   "question": "why is everyone prepping right now"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 6,
+   "question": "why is everyone panic buying water"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
+   "rank": 7,
+   "question": "why is everyone scared of cat in the hat"
+  },
+  {
+   "seed": "why is everyone",
+   "gl": "ca",
    "rank": 8,
-   "question": "why is everyone stocking up"
+   "question": "why is everyone wearing a red flower pin"
   },
   {
    "seed": "why is everyone",
    "gl": "ca",
    "rank": 9,
-   "question": "why is everyone panic buying water"
+   "question": "why is everyone wearing pink today"
   },
   {
    "seed": "what happens if",
@@ -1396,7 +1402,7 @@
    "seed": "what happens if",
    "gl": "us",
    "rank": 5,
-   "question": "what happens if you miss jury duty"
+   "question": "what happens if you get bit by a black widow"
   },
   {
    "seed": "what happens if",
@@ -1408,19 +1414,19 @@
    "seed": "what happens if",
    "gl": "us",
    "rank": 7,
-   "question": "what happens if you don't go to jury duty"
+   "question": "what happens if you don't pay a parking ticket"
   },
   {
    "seed": "what happens if",
    "gl": "us",
    "rank": 8,
-   "question": "what happens if you eat the strawberry in gta vi"
+   "question": "what happens if you miss jury duty"
   },
   {
    "seed": "what happens if",
    "gl": "us",
    "rank": 9,
-   "question": "what happens if you dont shake mattias hand"
+   "question": "what happens if you take too much vitamin d"
   },
   {
    "seed": "what happens if",
@@ -1456,31 +1462,31 @@
    "seed": "what happens if",
    "gl": "ca",
    "rank": 5,
-   "question": "what happens if alberta separates from canada"
-  },
-  {
-   "seed": "what happens if",
-   "gl": "ca",
-   "rank": 6,
    "question": "what happens if trump loses midterms"
   },
   {
    "seed": "what happens if",
    "gl": "ca",
-   "rank": 7,
+   "rank": 6,
    "question": "what happens if you take too much vitamin d"
   },
   {
    "seed": "what happens if",
    "gl": "ca",
-   "rank": 8,
+   "rank": 7,
    "question": "what happens if you don't pay a parking ticket"
   },
   {
    "seed": "what happens if",
    "gl": "ca",
-   "rank": 9,
+   "rank": 8,
    "question": "what happens if a president loses midterm election gemini"
+  },
+  {
+   "seed": "what happens if",
+   "gl": "ca",
+   "rank": 9,
+   "question": "what happens if alberta separates from canada"
   },
   {
    "seed": "how long until",
@@ -1498,49 +1504,49 @@
    "seed": "how long until",
    "gl": "us",
    "rank": 2,
-   "question": "how long until thanksgiving"
+   "question": "how long until a tooth infection kills you"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 3,
-   "question": "how long until"
+   "question": "how long until gta 6 online comes out"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 4,
-   "question": "how long until 4pm"
+   "question": "how long until you see results from working out"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 5,
-   "question": "how long until 3pm"
+   "question": "how long until gta 6 comes out on pc"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 6,
-   "question": "how long until november 19th"
+   "question": "how long until nicotine is out of your system"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 7,
-   "question": "how long until 6pm"
+   "question": "how long until ai takes over the world"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 8,
-   "question": "how long until 6 am"
+   "question": "how long until thanksgiving"
   },
   {
    "seed": "how long until",
    "gl": "us",
    "rank": 9,
-   "question": "how long until 5pm"
+   "question": "how long until flu shot is effective"
   },
   {
    "seed": "how long until",
@@ -1564,19 +1570,19 @@
    "seed": "how long until",
    "gl": "ca",
    "rank": 3,
-   "question": "how long until gta 6 online"
-  },
-  {
-   "seed": "how long until",
-   "gl": "ca",
-   "rank": 4,
    "question": "how long until halloween"
   },
   {
    "seed": "how long until",
    "gl": "ca",
-   "rank": 5,
+   "rank": 4,
    "question": "how long until antibiotics start to work"
+  },
+  {
+   "seed": "how long until",
+   "gl": "ca",
+   "rank": 5,
+   "question": "how long until gta 6 online"
   },
   {
    "seed": "how long until",
@@ -1594,13 +1600,13 @@
    "seed": "how long until",
    "gl": "ca",
    "rank": 8,
-   "question": "how long until gta 6 comes out"
+   "question": "how long until flu shot is effective"
   },
   {
    "seed": "how long until",
    "gl": "ca",
    "rank": 9,
-   "question": "how long until flu shot is effective"
+   "question": "how long until creatine takes effect"
   },
   {
    "seed": "why are young people",
@@ -1642,19 +1648,19 @@
    "seed": "why are young people",
    "gl": "us",
    "rank": 6,
-   "question": "why are young people getting shingles"
-  },
-  {
-   "seed": "why are young people",
-   "gl": "us",
-   "rank": 7,
    "question": "why are young people using canes"
   },
   {
    "seed": "why are young people",
    "gl": "us",
-   "rank": 8,
+   "rank": 7,
    "question": "why are young people not voting"
+  },
+  {
+   "seed": "why are young people",
+   "gl": "us",
+   "rank": 8,
+   "question": "why are young people getting shingles"
   },
   {
    "seed": "why are young people",
@@ -1684,43 +1690,43 @@
    "seed": "why are young people",
    "gl": "ca",
    "rank": 3,
-   "question": "why are young people not voting"
-  },
-  {
-   "seed": "why are young people",
-   "gl": "ca",
-   "rank": 4,
-   "question": "why are young people using canes"
-  },
-  {
-   "seed": "why are young people",
-   "gl": "ca",
-   "rank": 5,
    "question": "why are young people drinking less"
   },
   {
    "seed": "why are young people",
    "gl": "ca",
-   "rank": 6,
-   "question": "why are young people voting conservative"
+   "rank": 4,
+   "question": "why are young people not voting"
   },
   {
    "seed": "why are young people",
    "gl": "ca",
-   "rank": 7,
+   "rank": 5,
+   "question": "why are young people using canes"
+  },
+  {
+   "seed": "why are young people",
+   "gl": "ca",
+   "rank": 6,
    "question": "why are young people getting shingles"
   },
   {
    "seed": "why are young people",
    "gl": "ca",
-   "rank": 8,
+   "rank": 7,
    "question": "why are young people not having kids"
   },
   {
    "seed": "why are young people",
    "gl": "ca",
-   "rank": 9,
+   "rank": 8,
    "question": "why are young people dying"
+  },
+  {
+   "seed": "why are young people",
+   "gl": "ca",
+   "rank": 9,
+   "question": "why are young people having strokes"
   },
   {
    "seed": "is it true that",
@@ -1762,25 +1768,25 @@
    "seed": "is it true that",
    "gl": "us",
    "rank": 6,
-   "question": "is it true that danthy died today"
+   "question": "is it true that opposites attract"
   },
   {
    "seed": "is it true that",
    "gl": "us",
    "rank": 7,
-   "question": "is it true that dan thy is dead"
+   "question": "is it true that danthy died today"
   },
   {
    "seed": "is it true that",
    "gl": "us",
    "rank": 8,
-   "question": "is it true that danthy the youtuber died"
+   "question": "is it true that dan thy is dead"
   },
   {
    "seed": "is it true that",
    "gl": "us",
    "rank": 9,
-   "question": "is it true that marlyne barrett died"
+   "question": "is it true that danthy the youtuber died"
   },
   {
    "seed": "is it true that",
@@ -1828,79 +1834,79 @@
    "seed": "is it true that",
    "gl": "ca",
    "rank": 7,
-   "question": "is it true that latvia is running out of men"
+   "question": "is it true that flights are cheaper on tuesdays"
   },
   {
    "seed": "is it true that",
    "gl": "ca",
    "rank": 8,
-   "question": "is it true that ai uses water"
+   "question": "is it true that some people don't have an inner monologue"
   },
   {
    "seed": "is it true that",
    "gl": "ca",
    "rank": 9,
-   "question": "is it true that some people don't have an inner monologue"
+   "question": "is it true that dogs can only see the color yellow"
   },
   {
    "seed": "what will the world look like in",
    "gl": "us",
    "rank": 0,
-   "question": "what will the world look like in 2050"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 1,
-   "question": "what will the world look like in 2030"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 2,
-   "question": "what will the world look like in 100 years"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 3,
-   "question": "what will the world look like in 2100"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 4,
-   "question": "what will the world look like in 10 years"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 5,
-   "question": "what will the world look like in 50 years"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 6,
-   "question": "what will the world look like in 3000"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 7,
-   "question": "what will the world look like in 2040"
-  },
-  {
-   "seed": "what will the world look like in",
-   "gl": "us",
-   "rank": 8,
    "question": "what will the world look like in 20 years"
   },
   {
    "seed": "what will the world look like in",
    "gl": "us",
+   "rank": 1,
+   "question": "what will the world look like in 2050"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 2,
+   "question": "what will the world look like in 5 years"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 3,
+   "question": "what will the world look like in 30 years"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 4,
+   "question": "what will the world look like in 2100"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 5,
+   "question": "what will the world look like in 500 years"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 6,
+   "question": "what will the world look like in 5 years with ai"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 7,
+   "question": "what will the world look like in 2070"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
+   "rank": 8,
+   "question": "what will the world look like in 100 years"
+  },
+  {
+   "seed": "what will the world look like in",
+   "gl": "us",
    "rank": 9,
-   "question": "what will the world look like in 1000 years"
+   "question": "what will the world look like in 2030"
   },
   {
    "seed": "what will the world look like in",
@@ -1960,7 +1966,7 @@
    "seed": "what will the world look like in",
    "gl": "ca",
    "rank": 9,
-   "question": "what will the world look like in 1000 years"
+   "question": "what will the world look like in 2040"
   },
   {
    "seed": "why is the cost of",
@@ -1990,13 +1996,13 @@
    "seed": "why is the cost of",
    "gl": "us",
    "rank": 4,
-   "question": "why is the cost of diesel so high right now"
+   "question": "why is the cost of living so high in france"
   },
   {
    "seed": "why is the cost of",
    "gl": "us",
    "rank": 5,
-   "question": "why is the cost of living so high in france"
+   "question": "why is the cost of diesel so high right now"
   },
   {
    "seed": "why is the cost of",
@@ -2020,19 +2026,19 @@
    "seed": "why is the cost of",
    "gl": "us",
    "rank": 9,
-   "question": "why is the cost of living so high in massachusetts"
+   "question": "why is the cost of gas so high right now"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 0,
-   "question": "why is the cost of diesel so high"
+   "question": "why is the cost of living so high"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 1,
-   "question": "why is the cost of living so high"
+   "question": "why is the cost of diesel so high"
   },
   {
    "seed": "why is the cost of",
@@ -2050,37 +2056,37 @@
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 4,
-   "question": "why is the cost of diesel going up"
+   "question": "why is the cost of beef so high in canada"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 5,
-   "question": "why is the cost of fuel so high"
+   "question": "why is the cost of diesel fuel so high"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 6,
-   "question": "why is the cost of gas so high"
+   "question": "why is the cost of diesel going up"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 7,
-   "question": "why is the cost of beef so high right now"
+   "question": "why is the cost of fuel so high"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 8,
-   "question": "why is the cost of gold going down"
+   "question": "why is the cost of gas so high"
   },
   {
    "seed": "why is the cost of",
    "gl": "ca",
    "rank": 9,
-   "question": "why is the cost of gas going up"
+   "question": "why is the cost of gold going down"
   },
   {
    "seed": "will robots",
@@ -2146,61 +2152,61 @@
    "seed": "will robots",
    "gl": "ca",
    "rank": 0,
-   "question": "will robots take over the world in 2050"
-  },
-  {
-   "seed": "will robots",
-   "gl": "ca",
-   "rank": 1,
-   "question": "will robots take over the world"
-  },
-  {
-   "seed": "will robots",
-   "gl": "ca",
-   "rank": 2,
-   "question": "will robots take over the world in the future"
-  },
-  {
-   "seed": "will robots",
-   "gl": "ca",
-   "rank": 3,
    "question": "will robots take my job"
   },
   {
    "seed": "will robots",
    "gl": "ca",
+   "rank": 1,
+   "question": "will robots take over the world in 2050"
+  },
+  {
+   "seed": "will robots",
+   "gl": "ca",
+   "rank": 2,
+   "question": "will robots take over the world"
+  },
+  {
+   "seed": "will robots",
+   "gl": "ca",
+   "rank": 3,
+   "question": "will robots take over the world in the future"
+  },
+  {
+   "seed": "will robots",
+   "gl": "ca",
    "rank": 4,
-   "question": "will robots take over the world in 3000"
-  },
-  {
-   "seed": "will robots",
-   "gl": "ca",
-   "rank": 5,
-   "question": "will robots ever take over the world"
-  },
-  {
-   "seed": "will robots",
-   "gl": "ca",
-   "rank": 6,
    "question": "will robots replace humans"
   },
   {
    "seed": "will robots",
    "gl": "ca",
-   "rank": 7,
+   "rank": 5,
+   "question": "will robots take over the world in 3000"
+  },
+  {
+   "seed": "will robots",
+   "gl": "ca",
+   "rank": 6,
    "question": "will robots replace surgeons"
   },
   {
    "seed": "will robots",
    "gl": "ca",
-   "rank": 8,
+   "rank": 7,
    "question": "will robots take my job website"
   },
   {
    "seed": "will robots",
    "gl": "ca",
-   "rank": 9,
+   "rank": 8,
    "question": "will robots replace soldiers"
+  },
+  {
+   "seed": "will robots",
+   "gl": "ca",
+   "rank": 9,
+   "question": "will robots take my job bbc"
   },
   {
    "seed": "how close are we to",
@@ -2278,49 +2284,49 @@
    "seed": "how close are we to",
    "gl": "ca",
    "rank": 2,
-   "question": "how close are we to a cure for celiac disease"
-  },
-  {
-   "seed": "how close are we to",
-   "gl": "ca",
-   "rank": 3,
    "question": "how close are we to agi"
   },
   {
    "seed": "how close are we to",
    "gl": "ca",
-   "rank": 4,
-   "question": "how close are we to a cure for celiac disease 2026"
+   "rank": 3,
+   "question": "how close are we to a cure for celiac disease"
   },
   {
    "seed": "how close are we to",
    "gl": "ca",
-   "rank": 5,
+   "rank": 4,
    "question": "how close are we to world war iii"
   },
   {
    "seed": "how close are we to",
    "gl": "ca",
-   "rank": 6,
-   "question": "how close are we to finding a cure for cancer"
-  },
-  {
-   "seed": "how close are we to",
-   "gl": "ca",
-   "rank": 7,
+   "rank": 5,
    "question": "how close are we to fusion power"
   },
   {
    "seed": "how close are we to",
    "gl": "ca",
-   "rank": 8,
+   "rank": 6,
    "question": "how close are we to quantum computing"
   },
   {
    "seed": "how close are we to",
    "gl": "ca",
+   "rank": 7,
+   "question": "how close are we to nuclear fusion"
+  },
+  {
+   "seed": "how close are we to",
+   "gl": "ca",
+   "rank": 8,
+   "question": "how close are we to midnight"
+  },
+  {
+   "seed": "how close are we to",
+   "gl": "ca",
    "rank": 9,
-   "question": "how close are we to the end of the world"
+   "question": "how close are we to a cure for celiac disease 2026"
   },
   {
    "seed": "what is the future of",
@@ -2350,13 +2356,13 @@
    "seed": "what is the future of",
    "gl": "us",
    "rank": 4,
-   "question": "what is the future of ai going to look like"
+   "question": "what is the future of nvidia"
   },
   {
    "seed": "what is the future of",
    "gl": "us",
    "rank": 5,
-   "question": "what is the future of nvidia"
+   "question": "what is the future of cryptocurrency"
   },
   {
    "seed": "what is the future of",
@@ -2368,19 +2374,19 @@
    "seed": "what is the future of",
    "gl": "us",
    "rank": 7,
-   "question": "what is the future of artificial intelligence"
+   "question": "what is the future of ncis"
   },
   {
    "seed": "what is the future of",
    "gl": "us",
    "rank": 8,
-   "question": "what is the future of social security"
+   "question": "what is the future of artificial intelligence"
   },
   {
    "seed": "what is the future of",
    "gl": "us",
    "rank": 9,
-   "question": "what is the future of medicare advantage plans"
+   "question": "what is the future of social security"
   },
   {
    "seed": "what is the future of",
@@ -2542,13 +2548,13 @@
    "seed": "should i be worried about",
    "gl": "ca",
    "rank": 6,
-   "question": "should i be worried about a burning sensation in my leg"
+   "question": "should i be worried about radon in my home"
   },
   {
    "seed": "should i be worried about",
    "gl": "ca",
    "rank": 7,
-   "question": "should i be worried about radon in my home"
+   "question": "should i be worried about a burning sensation in my leg"
   },
   {
    "seed": "should i be worried about",
@@ -2570,7 +2576,7 @@
    "video_id": "3xXjk9pis8o",
    "url": "https://www.youtube.com/watch?v=3xXjk9pis8o",
    "published": "2026-12-07T05:00:11+00:00",
-   "views": 9959
+   "views": 9978
   },
   {
    "creator": "lexfridman",
@@ -2578,7 +2584,7 @@
    "video_id": "_Hd7iIltxgI",
    "url": "https://www.youtube.com/watch?v=_Hd7iIltxgI",
    "published": "2026-12-07T01:00:11+00:00",
-   "views": 129083
+   "views": 129456
   },
   {
    "creator": "lexfridman",
@@ -2586,7 +2592,7 @@
    "video_id": "IXFsnJFEql8",
    "url": "https://www.youtube.com/watch?v=IXFsnJFEql8",
    "published": "2026-12-06T21:00:10+00:00",
-   "views": 55143
+   "views": 55186
   },
   {
    "creator": "lexfridman",
@@ -2594,7 +2600,7 @@
    "video_id": "1s8CfJk920g",
    "url": "https://www.youtube.com/watch?v=1s8CfJk920g",
    "published": "2026-12-06T17:00:12+00:00",
-   "views": 21734
+   "views": 21748
   },
   {
    "creator": "lexfridman",
@@ -2602,7 +2608,7 @@
    "video_id": "MI128bqabxo",
    "url": "https://www.youtube.com/watch?v=MI128bqabxo",
    "published": "2026-12-06T13:00:11+00:00",
-   "views": 12882
+   "views": 12885
   },
   {
    "creator": "lexfridman",
@@ -2618,7 +2624,7 @@
    "video_id": "1zOb-evR1wg",
    "url": "https://www.youtube.com/watch?v=1zOb-evR1wg",
    "published": "2026-12-06T01:00:09+00:00",
-   "views": 81388
+   "views": 81399
   },
   {
    "creator": "lexfridman",
@@ -2626,7 +2632,7 @@
    "video_id": "ydvlHMp1RSE",
    "url": "https://www.youtube.com/watch?v=ydvlHMp1RSE",
    "published": "2026-12-05T21:00:10+00:00",
-   "views": 50500
+   "views": 50504
   },
   {
    "creator": "lexfridman",
@@ -2634,7 +2640,7 @@
    "video_id": "k3VBU124NYA",
    "url": "https://www.youtube.com/watch?v=k3VBU124NYA",
    "published": "2026-12-05T17:00:11+00:00",
-   "views": 20943
+   "views": 20945
   },
   {
    "creator": "lexfridman",
@@ -2642,7 +2648,7 @@
    "video_id": "oB6K5eLqKXQ",
    "url": "https://www.youtube.com/watch?v=oB6K5eLqKXQ",
    "published": "2026-12-05T13:00:12+00:00",
-   "views": 18307
+   "views": 18310
   },
   {
    "creator": "lexfridman",
@@ -2650,7 +2656,7 @@
    "video_id": "M3lmddzpWfs",
    "url": "https://www.youtube.com/watch?v=M3lmddzpWfs",
    "published": "2026-12-05T05:00:10+00:00",
-   "views": 37620
+   "views": 37622
   },
   {
    "creator": "lexfridman",
@@ -2666,7 +2672,7 @@
    "video_id": "Vdsm7SLrrOw",
    "url": "https://www.youtube.com/watch?v=Vdsm7SLrrOw",
    "published": "2026-12-04T21:00:11+00:00",
-   "views": 13462
+   "views": 13463
   },
   {
    "creator": "lexfridman",
@@ -2690,7 +2696,7 @@
    "video_id": "LSMpwbcAF-Y",
    "url": "https://www.youtube.com/watch?v=LSMpwbcAF-Y",
    "published": "2026-12-02T18:00:22+00:00",
-   "views": 186394
+   "views": 186524
   },
   {
    "creator": "TheDiaryOfACEO",
@@ -2698,7 +2704,7 @@
    "video_id": "1LUMLhe4P68",
    "url": "https://www.youtube.com/watch?v=1LUMLhe4P68",
    "published": "2026-11-29T18:00:10+00:00",
-   "views": 458544
+   "views": 458592
   },
   {
    "creator": "TheDiaryOfACEO",
@@ -2706,7 +2712,7 @@
    "video_id": "1PyYCZYrQUs",
    "url": "https://www.youtube.com/watch?v=1PyYCZYrQUs",
    "published": "2026-11-28T18:00:03+00:00",
-   "views": 302987
+   "views": 303061
   },
   {
    "creator": "TheDiaryOfACEO",
@@ -2714,7 +2720,7 @@
    "video_id": "lyiw9lMsNM8",
    "url": "https://www.youtube.com/watch?v=lyiw9lMsNM8",
    "published": "2026-11-27T18:00:25+00:00",
-   "views": 103428
+   "views": 103435
   },
   {
    "creator": "TheDiaryOfACEO",
@@ -2730,7 +2736,7 @@
    "video_id": "3lW7gLKLwEg",
    "url": "https://www.youtube.com/watch?v=3lW7gLKLwEg",
    "published": "2026-11-24T18:00:36+00:00",
-   "views": 247309
+   "views": 247318
   },
   {
    "creator": "TheDiaryOfACEO",
@@ -2746,7 +2752,7 @@
    "video_id": "bkcXE7LV0jI",
    "url": "https://www.youtube.com/watch?v=bkcXE7LV0jI",
    "published": "2026-11-03T18:00:04+00:00",
-   "views": 329515
+   "views": 329530
   },
   {
    "creator": "TheDiaryOfACEO",
@@ -2754,7 +2760,7 @@
    "video_id": "wWq1bcTM5TE",
    "url": "https://www.youtube.com/watch?v=wWq1bcTM5TE",
    "published": "2026-10-30T18:10:57+00:00",
-   "views": 375834
+   "views": 375837
   },
   {
    "creator": "hubermanlab",
@@ -2762,7 +2768,7 @@
    "video_id": "eUQrj0fTl8Y",
    "url": "https://www.youtube.com/watch?v=eUQrj0fTl8Y",
    "published": "2026-12-03T20:30:48+00:00",
-   "views": 43726
+   "views": 43752
   },
   {
    "creator": "hubermanlab",
@@ -2770,7 +2776,7 @@
    "video_id": "69dViygYEyI",
    "url": "https://www.youtube.com/watch?v=69dViygYEyI",
    "published": "2026-12-03T13:00:27+00:00",
-   "views": 86026
+   "views": 86067
   },
   {
    "creator": "hubermanlab",
@@ -2778,7 +2784,7 @@
    "video_id": "ZXWTTacxvJc",
    "url": "https://www.youtube.com/watch?v=ZXWTTacxvJc",
    "published": "2026-12-01T01:15:38+00:00",
-   "views": 77620
+   "views": 77627
   },
   {
    "creator": "hubermanlab",
@@ -2786,7 +2792,7 @@
    "video_id": "MqVTEJSLqr0",
    "url": "https://www.youtube.com/watch?v=MqVTEJSLqr0",
    "published": "2026-11-30T13:00:34+00:00",
-   "views": 174820
+   "views": 174849
   },
   {
    "creator": "hubermanlab",
@@ -2802,7 +2808,7 @@
    "video_id": "jZoTujYPduM",
    "url": "https://www.youtube.com/watch?v=jZoTujYPduM",
    "published": "2026-11-26T14:00:14+00:00",
-   "views": 306683
+   "views": 306700
   },
   {
    "creator": "hubermanlab",
@@ -2810,7 +2816,7 @@
    "video_id": "KVDs3-zuTyo",
    "url": "https://www.youtube.com/watch?v=KVDs3-zuTyo",
    "published": "2026-11-26T13:00:01+00:00",
-   "views": 166634
+   "views": 166647
   },
   {
    "creator": "hubermanlab",
@@ -2834,7 +2840,7 @@
    "video_id": "brzkTni-nTQ",
    "url": "https://www.youtube.com/watch?v=brzkTni-nTQ",
    "published": "2026-11-23T13:00:08+00:00",
-   "views": 1147218
+   "views": 1147332
   },
   {
    "creator": "hubermanlab",
@@ -2842,7 +2848,7 @@
    "video_id": "8YHTMsy0bT8",
    "url": "https://www.youtube.com/watch?v=8YHTMsy0bT8",
    "published": "2026-11-19T13:00:35+00:00",
-   "views": 221254
+   "views": 221264
   },
   {
    "creator": "hubermanlab",
@@ -2850,7 +2856,7 @@
    "video_id": "7mEK5wZHpto",
    "url": "https://www.youtube.com/watch?v=7mEK5wZHpto",
    "published": "2026-11-16T13:00:40+00:00",
-   "views": 535596
+   "views": 535604
   },
   {
    "creator": "hubermanlab",
@@ -2882,7 +2888,7 @@
    "video_id": "DvsrZqYxJBM",
    "url": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
    "published": "2026-12-04T18:00:16+00:00",
-   "views": 1196455
+   "views": 1196018
   },
   {
    "creator": "joerogan",
@@ -2890,7 +2896,7 @@
    "video_id": "ffeQ-82vDyk",
    "url": "https://www.youtube.com/watch?v=ffeQ-82vDyk",
    "published": "2026-12-03T18:00:00+00:00",
-   "views": 772113
+   "views": 771993
   },
   {
    "creator": "joerogan",
@@ -2898,7 +2904,7 @@
    "video_id": "QE8RUq-qiZI",
    "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
    "published": "2026-12-02T18:00:37+00:00",
-   "views": 1549922
+   "views": 1549699
   },
   {
    "creator": "joerogan",
@@ -2906,7 +2912,7 @@
    "video_id": "E9SJdZ-Ke_M",
    "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
    "published": "2026-12-01T18:00:19+00:00",
-   "views": 2204023
+   "views": 2203739
   },
   {
    "creator": "joerogan",
@@ -2922,7 +2928,7 @@
    "video_id": "-V8jDI2-qgw",
    "url": "https://www.youtube.com/watch?v=-V8jDI2-qgw",
    "published": "2026-11-26T18:00:11+00:00",
-   "views": 1228004
+   "views": 1227980
   },
   {
    "creator": "joerogan",
@@ -2930,7 +2936,7 @@
    "video_id": "4XjqOxsqjLk",
    "url": "https://www.youtube.com/watch?v=4XjqOxsqjLk",
    "published": "2026-11-25T18:00:07+00:00",
-   "views": 1590128
+   "views": 1590088
   },
   {
    "creator": "joerogan",
@@ -2938,7 +2944,7 @@
    "video_id": "48-88TXFLf0",
    "url": "https://www.youtube.com/watch?v=48-88TXFLf0",
    "published": "2026-11-24T18:01:59+00:00",
-   "views": 1559133
+   "views": 1559112
   },
   {
    "creator": "joerogan",
@@ -2946,7 +2952,7 @@
    "video_id": "OXdGzv7aLh8",
    "url": "https://www.youtube.com/watch?v=OXdGzv7aLh8",
    "published": "2026-11-20T18:00:36+00:00",
-   "views": 1511371
+   "views": 1511346
   },
   {
    "creator": "joerogan",
@@ -2954,7 +2960,7 @@
    "video_id": "ZHjNWVhHdJ8",
    "url": "https://www.youtube.com/watch?v=ZHjNWVhHdJ8",
    "published": "2026-11-19T18:00:22+00:00",
-   "views": 1232541
+   "views": 1232531
   },
   {
    "creator": "joerogan",
@@ -2962,7 +2968,7 @@
    "video_id": "aUIfO-vZ_W8",
    "url": "https://www.youtube.com/watch?v=aUIfO-vZ_W8",
    "published": "2026-11-18T18:00:10+00:00",
-   "views": 699112
+   "views": 699073
   },
   {
    "creator": "joerogan",
@@ -2970,7 +2976,7 @@
    "video_id": "cvqaIVwnDPE",
    "url": "https://www.youtube.com/watch?v=cvqaIVwnDPE",
    "published": "2026-11-17T18:00:18+00:00",
-   "views": 1377461
+   "views": 1377454
   },
   {
    "creator": "joerogan",
@@ -2978,7 +2984,7 @@
    "video_id": "9AKWL5iHcSA",
    "url": "https://www.youtube.com/watch?v=9AKWL5iHcSA",
    "published": "2026-11-13T18:30:13+00:00",
-   "views": 4508652
+   "views": 4508622
   },
   {
    "creator": "joerogan",
@@ -2986,7 +2992,7 @@
    "video_id": "jv92XSW5NQE",
    "url": "https://www.youtube.com/watch?v=jv92XSW5NQE",
    "published": "2026-11-12T18:00:27+00:00",
-   "views": 1505104
+   "views": 1505078
   },
   {
    "creator": "joerogan",
@@ -2994,7 +3000,7 @@
    "video_id": "3B2HRPuwylE",
    "url": "https://www.youtube.com/watch?v=3B2HRPuwylE",
    "published": "2026-11-11T18:00:32+00:00",
-   "views": 3305708
+   "views": 3305687
   },
   {
    "creator": "StarTalk",
@@ -3002,7 +3008,7 @@
    "video_id": "gC9FTicGS3k",
    "url": "https://www.youtube.com/watch?v=gC9FTicGS3k",
    "published": "2026-12-06T19:43:53+00:00",
-   "views": 286830
+   "views": 287473
   },
   {
    "creator": "StarTalk",
@@ -3018,7 +3024,7 @@
    "video_id": "m69knyJKQbE",
    "url": "https://www.youtube.com/watch?v=m69knyJKQbE",
    "published": "2026-12-01T19:33:31+00:00",
-   "views": 890151
+   "views": 890557
   },
   {
    "creator": "StarTalk",
@@ -3026,7 +3032,7 @@
    "video_id": "R6q-gNcseAE",
    "url": "https://www.youtube.com/watch?v=R6q-gNcseAE",
    "published": "2026-12-01T18:03:25+00:00",
-   "views": 705137
+   "views": 705284
   },
   {
    "creator": "StarTalk",
@@ -3074,7 +3080,7 @@
    "video_id": "IeKj3a6tNs4",
    "url": "https://www.youtube.com/watch?v=IeKj3a6tNs4",
    "published": "2026-11-21T16:00:26+00:00",
-   "views": 707380
+   "views": 707386
   },
   {
    "creator": "StarTalk",
@@ -3106,7 +3112,7 @@
    "video_id": "kRR6O5X3KsM",
    "url": "https://www.youtube.com/watch?v=kRR6O5X3KsM",
    "published": "2026-11-19T19:13:49+00:00",
-   "views": 379354
+   "views": 379357
   },
   {
    "creator": "StarTalk",
@@ -3354,7 +3360,7 @@
    "video_id": "Spuza-KwTJ4",
    "url": "https://www.youtube.com/watch?v=Spuza-KwTJ4",
    "published": "2026-09-04T11:37:27+00:00",
-   "views": 859612
+   "views": 859618
   },
   {
    "creator": "aiexplained-official",
@@ -3546,7 +3552,7 @@
    "video_id": "oUsHRECFnEo",
    "url": "https://www.youtube.com/watch?v=oUsHRECFnEo",
    "published": "2026-11-24T21:40:28+00:00",
-   "views": 2043906
+   "views": 2043937
   },
   {
    "creator": "mkbhd",
@@ -3578,7 +3584,7 @@
    "video_id": "Q7MpFTrT9Gk",
    "url": "https://www.youtube.com/watch?v=Q7MpFTrT9Gk",
    "published": "2026-09-24T18:12:11+00:00",
-   "views": 943018
+   "views": 943019
   },
   {
    "creator": "mkbhd",
@@ -3658,7 +3664,7 @@
    "video_id": "h4yeLHdcr60",
    "url": "https://www.youtube.com/watch?v=h4yeLHdcr60",
    "published": "2026-12-06T14:30:35+00:00",
-   "views": 38948
+   "views": 38852
   },
   {
    "creator": "TED",
@@ -3666,7 +3672,7 @@
    "video_id": "IlvVo74szfA",
    "url": "https://www.youtube.com/watch?v=IlvVo74szfA",
    "published": "2026-12-05T14:30:10+00:00",
-   "views": 51232
+   "views": 51190
   },
   {
    "creator": "TED",
@@ -3674,7 +3680,7 @@
    "video_id": "bqjTQ-OxjPE",
    "url": "https://www.youtube.com/watch?v=bqjTQ-OxjPE",
    "published": "2026-12-04T18:00:02+00:00",
-   "views": 44544
+   "views": 44541
   },
   {
    "creator": "TED",
@@ -3682,7 +3688,7 @@
    "video_id": "Rjp5uPBnKDE",
    "url": "https://www.youtube.com/watch?v=Rjp5uPBnKDE",
    "published": "2026-12-04T17:58:43+00:00",
-   "views": 2075
+   "views": 2072
   },
   {
    "creator": "TED",
@@ -3690,7 +3696,7 @@
    "video_id": "GXS82L79I4w",
    "url": "https://www.youtube.com/watch?v=GXS82L79I4w",
    "published": "2026-12-04T17:58:30+00:00",
-   "views": 1085
+   "views": 1088
   },
   {
    "creator": "TED",
@@ -3698,7 +3704,7 @@
    "video_id": "1evms36PGyM",
    "url": "https://www.youtube.com/watch?v=1evms36PGyM",
    "published": "2026-12-04T17:58:23+00:00",
-   "views": 2101
+   "views": 2129
   },
   {
    "creator": "TED",
@@ -3706,7 +3712,7 @@
    "video_id": "h9zc_7dqHzs",
    "url": "https://www.youtube.com/watch?v=h9zc_7dqHzs",
    "published": "2026-12-04T17:58:04+00:00",
-   "views": 1073
+   "views": 1075
   },
   {
    "creator": "TED",
@@ -3722,7 +3728,7 @@
    "video_id": "FlZ28HyeMB0",
    "url": "https://www.youtube.com/watch?v=FlZ28HyeMB0",
    "published": "2026-12-04T17:57:35+00:00",
-   "views": 366
+   "views": 353
   },
   {
    "creator": "TED",
@@ -3730,7 +3736,7 @@
    "video_id": "zlSHuY73hmA",
    "url": "https://www.youtube.com/watch?v=zlSHuY73hmA",
    "published": "2026-12-04T17:57:27+00:00",
-   "views": 1486
+   "views": 1488
   },
   {
    "creator": "TED",
@@ -3738,7 +3744,7 @@
    "video_id": "cPB5MuNcb78",
    "url": "https://www.youtube.com/watch?v=cPB5MuNcb78",
    "published": "2026-12-04T17:57:19+00:00",
-   "views": 545
+   "views": 547
   },
   {
    "creator": "TED",
@@ -3746,7 +3752,7 @@
    "video_id": "8sm18iL3NDI",
    "url": "https://www.youtube.com/watch?v=8sm18iL3NDI",
    "published": "2026-12-04T17:57:01+00:00",
-   "views": 360
+   "views": 351
   },
   {
    "creator": "TED",
@@ -3762,7 +3768,7 @@
    "video_id": "xXNG9epdm2Y",
    "url": "https://www.youtube.com/watch?v=xXNG9epdm2Y",
    "published": "2026-12-04T17:56:19+00:00",
-   "views": 583
+   "views": 544
   },
   {
    "creator": "TED",
@@ -3778,7 +3784,7 @@
    "video_id": "N9bqbA_djkg",
    "url": "https://www.youtube.com/watch?v=N9bqbA_djkg",
    "published": "2026-12-03T14:00:03+00:00",
-   "views": 139074
+   "views": 139099
   },
   {
    "creator": "bigthink",
@@ -3786,7 +3792,7 @@
    "video_id": "9Fz9fIYpCO8",
    "url": "https://www.youtube.com/watch?v=9Fz9fIYpCO8",
    "published": "2026-12-02T14:00:33+00:00",
-   "views": 288927
+   "views": 288931
   },
   {
    "creator": "bigthink",
@@ -3794,7 +3800,7 @@
    "video_id": "k1KOdQNae4c",
    "url": "https://www.youtube.com/watch?v=k1KOdQNae4c",
    "published": "2026-12-01T14:00:09+00:00",
-   "views": 305749
+   "views": 305765
   },
   {
    "creator": "bigthink",
@@ -3818,7 +3824,7 @@
    "video_id": "ayZfqZN5Ow4",
    "url": "https://www.youtube.com/watch?v=ayZfqZN5Ow4",
    "published": "2026-11-24T14:00:15+00:00",
-   "views": 261991
+   "views": 261993
   },
   {
    "creator": "bigthink",
@@ -3826,7 +3832,7 @@
    "video_id": "ffuiZ1eKQEo",
    "url": "https://www.youtube.com/watch?v=ffuiZ1eKQEo",
    "published": "2026-11-19T14:00:22+00:00",
-   "views": 140371
+   "views": 140372
   },
   {
    "creator": "bigthink",
@@ -3850,7 +3856,7 @@
    "video_id": "du5nJ4luqMI",
    "url": "https://www.youtube.com/watch?v=du5nJ4luqMI",
    "published": "2026-11-12T14:00:07+00:00",
-   "views": 678441
+   "views": 678448
   },
   {
    "creator": "bigthink",
@@ -3898,7 +3904,7 @@
    "video_id": "RqHAbEFbTog",
    "url": "https://www.youtube.com/watch?v=RqHAbEFbTog",
    "published": "2026-12-07T05:00:30+00:00",
-   "views": 3407
+   "views": 3355
   },
   {
    "creator": "PeterAttiaMD",
@@ -3906,7 +3912,7 @@
    "video_id": "iXVNe9yoIX0",
    "url": "https://www.youtube.com/watch?v=iXVNe9yoIX0",
    "published": "2026-11-30T05:00:20+00:00",
-   "views": 27224
+   "views": 27222
   },
   {
    "creator": "PeterAttiaMD",
@@ -3914,7 +3920,7 @@
    "video_id": "8WDnoTSKQzw",
    "url": "https://www.youtube.com/watch?v=8WDnoTSKQzw",
    "published": "2026-11-23T05:00:36+00:00",
-   "views": 16273
+   "views": 16258
   },
   {
    "creator": "PeterAttiaMD",
@@ -4258,7 +4264,7 @@
    "video_id": "xOzmCZEaZss",
    "url": "https://www.youtube.com/watch?v=xOzmCZEaZss",
    "published": "2026-12-06T15:43:39+00:00",
-   "views": 26435
+   "views": 26481
   },
   {
    "creator": "DrBrianKeating",
@@ -4266,7 +4272,7 @@
    "video_id": "q2o40aa6Zmw",
    "url": "https://www.youtube.com/watch?v=q2o40aa6Zmw",
    "published": "2026-12-04T15:00:20+00:00",
-   "views": 1595
+   "views": 1582
   },
   {
    "creator": "DrBrianKeating",
@@ -4282,7 +4288,7 @@
    "video_id": "Lc2ev75Bbno",
    "url": "https://www.youtube.com/watch?v=Lc2ev75Bbno",
    "published": "2026-12-02T17:44:04+00:00",
-   "views": 3177
+   "views": 3178
   },
   {
    "creator": "DrBrianKeating",
@@ -4290,7 +4296,7 @@
    "video_id": "yTWURoKrWJA",
    "url": "https://www.youtube.com/watch?v=yTWURoKrWJA",
    "published": "2026-12-01T16:29:01+00:00",
-   "views": 113186
+   "views": 113201
   },
   {
    "creator": "DrBrianKeating",
@@ -4306,7 +4312,7 @@
    "video_id": "zX4UY47RQfY",
    "url": "https://www.youtube.com/watch?v=zX4UY47RQfY",
    "published": "2026-11-29T18:04:34+00:00",
-   "views": 1491
+   "views": 1492
   },
   {
    "creator": "DrBrianKeating",
@@ -4330,7 +4336,7 @@
    "video_id": "8lwltYUzZ_M",
    "url": "https://www.youtube.com/watch?v=8lwltYUzZ_M",
    "published": "2026-11-24T21:50:12+00:00",
-   "views": 7642
+   "views": 7644
   },
   {
    "creator": "DrBrianKeating",
@@ -4370,7 +4376,7 @@
    "video_id": "yVUEwprDjGI",
    "url": "https://www.youtube.com/watch?v=yVUEwprDjGI",
    "published": "2026-11-20T12:00:04+00:00",
-   "views": 93455
+   "views": 93460
   },
   {
    "creator": "SabineHossenfelder",
@@ -4650,7 +4656,7 @@
    "video_id": "LIQXGtPzxBA",
    "url": "https://www.youtube.com/watch?v=LIQXGtPzxBA",
    "published": "2026-11-27T15:00:28+00:00",
-   "views": 452030
+   "views": 452012
   },
   {
    "creator": "CNBC",
@@ -4658,7 +4664,7 @@
    "video_id": "z9Cd0WqlFwQ",
    "url": "https://www.youtube.com/watch?v=z9Cd0WqlFwQ",
    "published": "2026-11-25T17:00:09+00:00",
-   "views": 470781
+   "views": 470771
   },
   {
    "creator": "CNBC",
@@ -4666,7 +4672,7 @@
    "video_id": "ngknTtr2toc",
    "url": "https://www.youtube.com/watch?v=ngknTtr2toc",
    "published": "2026-11-24T17:00:09+00:00",
-   "views": 3597
+   "views": 3596
   },
   {
    "creator": "CNBC",
@@ -4682,7 +4688,7 @@
    "video_id": "qcKatHMcxXk",
    "url": "https://www.youtube.com/watch?v=qcKatHMcxXk",
    "published": "2026-11-20T17:00:28+00:00",
-   "views": 2598
+   "views": 2600
   },
   {
    "creator": "CNBC",
@@ -4690,7 +4696,7 @@
    "video_id": "hn3vYhlqEQU",
    "url": "https://www.youtube.com/watch?v=hn3vYhlqEQU",
    "published": "2026-11-18T17:00:32+00:00",
-   "views": 6157
+   "views": 6156
   },
   {
    "creator": "CNBC",
@@ -4698,7 +4704,7 @@
    "video_id": "IjvFq0qRK7I",
    "url": "https://www.youtube.com/watch?v=IjvFq0qRK7I",
    "published": "2026-11-16T17:00:16+00:00",
-   "views": 3258
+   "views": 3259
   },
   {
    "creator": "CNBC",
@@ -4722,7 +4728,7 @@
    "video_id": "r6uBdm733Vg",
    "url": "https://www.youtube.com/watch?v=r6uBdm733Vg",
    "published": "2026-11-11T17:00:38+00:00",
-   "views": 3399
+   "views": 3402
   },
   {
    "creator": "CNBC",
@@ -4738,7 +4744,7 @@
   {
    "title": "LLM UI smells and how to avoid them",
    "points": 992,
-   "comments": 318,
+   "comments": 319,
    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
   },
   {
@@ -4748,12 +4754,6 @@
    "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
   },
   {
-   "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
-   "points": 676,
-   "comments": 368,
-   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
-  },
-  {
    "title": "The bitter lesson for agent memory",
    "points": 639,
    "comments": 187,
@@ -4761,67 +4761,67 @@
   },
   {
    "title": "Cracking the cryptogram in a Zürich law firm's window",
-   "points": 553,
+   "points": 554,
    "comments": 91,
    "url": "https://www.dogatekin.com/blog/zurich-cryptogram/"
   },
   {
    "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-   "points": 534,
+   "points": 537,
    "comments": 112,
    "url": "https://chetaslua.github.io/pelican-ride/"
   },
   {
    "title": "I randomly started caring about coconut water",
    "points": 471,
-   "comments": 312,
+   "comments": 314,
    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html"
   },
   {
    "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-   "points": 459,
+   "points": 460,
    "comments": 126,
    "url": "https://twitter.com/game00dev/status/2129709935953076495"
   },
   {
    "title": "Anonymous Lean proof of resolution of singularities",
-   "points": 421,
+   "points": 423,
    "comments": 278,
    "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html"
   },
   {
    "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "points": 353,
-   "comments": 350,
+   "points": 354,
+   "comments": 355,
    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
   },
   {
    "title": "Intel confirms hyper-threading flaw across multiple CPU generations",
-   "points": 344,
+   "points": 345,
    "comments": 157,
    "url": "https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned"
   },
   {
    "title": "Hardware design rules you should never break",
-   "points": 314,
-   "comments": 87,
+   "points": 320,
+   "comments": 88,
    "url": "https://predictabledesigns.com/hardware-design-rules-never-break/"
   },
   {
    "title": "How fast can you break an elliptic curve?",
-   "points": 280,
+   "points": 281,
    "comments": 81,
    "url": "https://ecdlp.live/"
   },
   {
    "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
    "points": 196,
-   "comments": 66,
+   "comments": 68,
    "url": "https://github.com/matu6968/open-mt7601u-fw"
   },
   {
    "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
-   "points": 175,
+   "points": 177,
    "comments": 62,
    "url": "https://ashutoshai.com/showcase/guides/local-family-medical-companion"
   },
@@ -4833,7 +4833,7 @@
   },
   {
    "title": "FreeCAD 26.3 released, moving to three releases a year",
-   "points": 168,
+   "points": 172,
    "comments": 99,
    "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3"
   },
@@ -4845,14 +4845,14 @@
   },
   {
    "title": "Visited Links Are Purple",
-   "points": 124,
-   "comments": 53,
+   "points": 126,
+   "comments": 54,
    "url": "https://dbushell.com/2026/11/16/visited-links/"
   },
   {
    "title": "Chess Openings",
-   "points": 91,
-   "comments": 40,
+   "points": 93,
+   "comments": 41,
    "url": "https://chess-visualization.joshuadam.com/"
   },
   {
@@ -4863,13 +4863,13 @@
   },
   {
    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
-   "points": 38,
-   "comments": 3,
+   "points": 41,
+   "comments": 4,
    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"
   },
   {
    "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
-   "points": 34,
+   "points": 36,
    "comments": 6,
    "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean"
   },
@@ -4881,37 +4881,43 @@
   },
   {
    "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
-   "points": 31,
+   "points": 32,
    "comments": 1,
    "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
   },
   {
    "title": "Funny Bugs: DMA Myths",
-   "points": 28,
-   "comments": 5,
+   "points": 30,
+   "comments": 6,
    "url": "https://blog.tigris.fr/2026/12/02/funny-bugs-dma-myths/"
   },
   {
+   "title": "No Internet, No Problem: LoRA for an Off-Grid Alpine Hut",
+   "points": 18,
+   "comments": 3,
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+  },
+  {
    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
-   "points": 14,
+   "points": 16,
    "comments": 3,
    "url": "https://wasmdroid.dev/"
   },
   {
-   "title": "No Internet, No Problem: LoRA for an Off-Grid Alpine Hut",
-   "points": 11,
-   "comments": 1,
-   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
-  },
-  {
    "title": "When your kids cut snowflakes this December, teach them prime factorization",
-   "points": 10,
+   "points": 14,
    "comments": 4,
    "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/"
   },
   {
+   "title": "RCE Exploit in TeamViewer",
+   "points": 12,
+   "comments": 1,
+   "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/"
+  },
+  {
    "title": "So all software is free as in money now?",
-   "points": 9,
+   "points": 11,
    "comments": 1,
    "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
   }
@@ -5206,18 +5212,18 @@
      "source_url": "https://explainx.ai"
     },
     {
+     "title": "Is AI Taking My Job Already? - by Paul Musgrave - Paul Musgrave | Substack",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0taDV5ZVVfOElsTTVwNlR0LURTQ0dkYWdacHo2NEdjT201d1lFbEhtQ0xHZk9TS2pQeFNZMlR2Q3BNZ195dmZXUlJCR3Exd3FJY0ZUQXJobTM0X2tDTDRqSmlNVzBxcGtDZkNr?oc=5",
+     "source": "Paul Musgrave | Substack",
+     "date": "Mon, 07 Dec 2026 08:26:02 GMT",
+     "source_url": "https://musgrave.substack.com"
+    },
+    {
      "title": "Worried AI Will Take Your Job? Employers Say It’s Helping Them Hire Entry-Level Workers - Inc.com",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3Q5bGJ4aHROZzdXMlh3a21yVmF0ZmZYcmJoYUlxbXhJck9FSWlPcDhfS0w5ZFNBZzd2RENYOGZ6UUZqRl9GeXp1dHlvbllnVE1YZzJ0bmNIZVNMRjB6OEM5RnRjeTFXODl0Q1BlOW1UanIybW5IdERGbldVenNmQVBNWm1DLUdSYUQwZjhzUkpWNkJUbnFSSlhLM1dLbk5WYXRqRXdVX1JnS1YyVFZKdTljWDZ3LUNJekZlNHhLTlo0R0xJVDdBNw?oc=5",
      "source": "Inc.com",
      "date": "Mon, 07 Dec 2026 10:02:24 GMT",
      "source_url": "https://www.inc.com"
-    },
-    {
-     "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike - The Guardian",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV3psMGYyclFZaVFhV0oxOUtiRlNWX3N0SVZBUkZNREZJM09BQTBmYU1ENWl6eE9leHc5T1Vpb1Q5c2ZucDJsa2ZyRi1QdHduQmR2MnVXMndaRU83bjNUTl9IaDVTeVJUdXI1Um5rMzBpdFdDdDIwN0J5alJTNUt1V2NfWTJfeVp2SEp2UURWSm5lal9OWFNGUWtHV1N0TnA3ak5RTHJESXBPSDNtajdGNTJUNi1KeUJtOTVDS1g3c2ZkR0plYXF0WGw3Q3pEbmFLc05nSnpXNkc?oc=5",
-     "source": "The Guardian",
-     "date": "Sun, 06 Dec 2026 23:47:00 GMT",
-     "source_url": "https://www.theguardian.com"
     }
    ]
   },
@@ -5285,7 +5291,7 @@
   },
   {
    "theme": "housing affordability crisis",
-   "count_7d": 55,
+   "count_7d": 56,
    "headlines": [
     {
      "title": "Ranking Member Maxine Waters Demands Answers Over FHFA’s Mismanagement Amid Housing Affordability Crisis - U.S. House Committee on Financial Services Democrats (.gov)",
@@ -5409,7 +5415,7 @@
   },
   {
    "theme": "loneliness epidemic",
-   "count_7d": 54,
+   "count_7d": 53,
    "headlines": [
     {
      "title": "Column: The male loneliness epidemic is everyone’s problem - The Daily Tar Heel",
@@ -5533,7 +5539,7 @@
   },
   {
    "theme": "aging population pension",
-   "count_7d": 44,
+   "count_7d": 45,
    "headlines": [
     {
      "title": "Brazil’s aging population pits pensions against healthcare - Pension Policy International",
