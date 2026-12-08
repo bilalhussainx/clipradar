@@ -91,7 +91,3 @@ Weights: eligible_now 20, speed 20, pay 15, reliability 15, safety 15, fit 10, a
 - https://www.beehiiv.com/ad-network-offer: status 200, checked 2026-12-08
 - https://www.lilachbullock.com/canadian-creators-facebook-content-monetization/: status 200, checked 2026-12-08, CHANGED 2026-12-08
 - https://www.opus.pro/blog/vyro-vs-whop: status 200, checked 2026-12-08
-
-## Changed since last run (re-score these)
-
-- facebook-content-monetization <https://www.lilachbullock.com/canadian-creators-facebook-content-monetization/>: new numbers [], gone []
