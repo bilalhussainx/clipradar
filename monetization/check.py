@@ -37,8 +37,9 @@ for o in cfg["options"]:
             if rec.get("hash") and rec["hash"] != h:
                 added = sorted(set(nums) - set(rec.get("numbers", [])))
                 removed = sorted(set(rec.get("numbers", [])) - set(nums))
-                changes.append({"option": o["id"], "url": url, "added": added[:10], "removed": removed[:10]})
-                rec["changed"] = today
+                if added or removed:  # ignore layout/ad churn that changes no figures
+                    changes.append({"option": o["id"], "url": url, "added": added[:10], "removed": removed[:10]})
+                    rec["changed"] = today
             rec.update(hash=h, numbers=nums, last_status=200, last_checked=today)
         except Exception as e:  # noqa: BLE001
             rec.update(last_status=repr(e)[:80], last_checked=today)
