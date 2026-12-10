@@ -1,4 +1,4 @@
-# Ways to earn from our views and traffic, ranked (2026-12-09)
+# Ways to earn from our views and traffic, ranked (2026-12-10)
 
 Scored for Big Ideas Clips today: new accounts, Canada, clips of interviews, no ad budget.
 Weights: eligible_now 20, speed 20, pay 15, reliability 15, safety 15, fit 10, automation 5. Scores 0-5, 5 = best for us.
@@ -85,9 +85,9 @@ Weights: eligible_now 20, speed 20, pay 15, reliability 15, safety 15, fit 10, a
 
 ## Watched pages
 
-- https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/: status 200, checked 2026-12-09
-- https://contentrewards.com/article/whop-clipping-alternatives: status 200, checked 2026-12-09
-- https://ttcalculator.net/learn/tiktok-pay-canada-earnings/: status 200, checked 2026-12-09
-- https://www.beehiiv.com/ad-network-offer: status 200, checked 2026-12-09
-- https://www.lilachbullock.com/canadian-creators-facebook-content-monetization/: status 200, checked 2026-12-09, CHANGED 2026-12-08
-- https://www.opus.pro/blog/vyro-vs-whop: status 200, checked 2026-12-09
+- https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/: status 200, checked 2026-12-10
+- https://contentrewards.com/article/whop-clipping-alternatives: status 200, checked 2026-12-10
+- https://ttcalculator.net/learn/tiktok-pay-canada-earnings/: status 200, checked 2026-12-10
+- https://www.beehiiv.com/ad-network-offer: status 200, checked 2026-12-10
+- https://www.lilachbullock.com/canadian-creators-facebook-content-monetization/: status 200, checked 2026-12-10, CHANGED 2026-12-08
+- https://www.opus.pro/blog/vyro-vs-whop: status 200, checked 2026-12-10
