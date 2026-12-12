@@ -111,7 +111,7 @@ def money(v):
     if isinstance(v, (int, float)):
         return float(v)
     s = str(v).replace(",", "").strip()
-    m = re.search(r"\$?\s*([\d.]+)\s*([kKmM]?)", s)
+    m = re.search(r"\$?\s*(\d+(?:\.\d+)?)\s*([kKmM]?)", s)
     if not m:
         return None
     n = float(m.group(1))
@@ -206,6 +206,95 @@ def from_cards(html):
     return found
 
 
+# ---------- step 3: sitemap + per-campaign markdown pages ----------
+# The Discover pages only list ~200 campaigns. sitemap-campaigns.xml lists every live one
+# (786 on Dec 12, 2026) and each has a plain-text page at /c/campaigns/<id>.md.
+
+SITEMAP = "https://contentrewards.com/sitemap-campaigns.xml"
+MD_MAX_PER_RUN = int(os.environ.get("CLIPRADAR_MD_MAX", "250"))
+MONTHS = {m: i for i, m in enumerate("Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(), 1)}
+
+
+def sitemap_ids():
+    xml = fetch(SITEMAP)
+    return list(dict.fromkeys(re.findall(r"/c/campaigns/(" + UUID + r")", xml)))
+
+
+def md_field(text, key):
+    m = re.search(r"^- " + key + r": (.*)$", text, re.M)
+    return re.sub(r"\\(.)", r"\1", m.group(1)).strip() if m else None
+
+
+def parse_md(cid, text, now_dt):
+    """Campaign record from a /c/campaigns/<id>.md page. None if it is not a campaign page."""
+    title = md_field(text, "Campaign")
+    if not title or text.lstrip().startswith("<"):
+        return None
+    brand = md_field(text, "Brand") or ""
+    brand = re.sub(r"^\[([^\]]*)\]\(.*$", r"\1", brand)
+    model = (md_field(text, "Payout model") or "").lower()
+    rate_s = md_field(text, "Rate") or ""
+    total = money(md_field(text, "Budget") or md_field(text, "Pool budget"))
+    left = money(md_field(text, r"Budget left \(estimate\)"))
+    if left is None and "pool" in model:
+        left = total  # a pool is split by views at the end, so all of it is still on offer
+    cats = [c.strip() for c in (md_field(text, "Categories") or "").split(",") if c.strip()]
+    plats = [p.strip().lower() for p in (md_field(text, "Platforms") or "").split(",") if p.strip()]
+    maxes = [money(x) for x in re.findall(r"max payout \$([\d,.]+)", text)]
+    launched = None
+    m = re.match(r"([A-Z][a-z]{2}) (\d{1,2}), (\d{4})", md_field(text, "Launched") or "")
+    if m and m.group(1) in MONTHS:
+        d = datetime(int(m.group(3)), MONTHS[m.group(1)], int(m.group(2)), tzinfo=timezone.utc)
+        # The page gives a date only. For the last two days keep first_seen (more exact) instead.
+        if (now_dt - d).total_seconds() > 2 * 86400:
+            launched = d.isoformat(timespec="seconds")
+    return {
+        "id": cid, "title": title, "brand": brand or None,
+        "type": "pool" if "pool" in model else ("cpm" if "1,000" in model else (model or None)),
+        "category": cats[0] if cats else None, "categories": cats,
+        "rate_per_1k": money(rate_s) if "$" in rate_s else None,
+        "geo_priced": "audience country" in rate_s or "audience country" in text,
+        "budget_total": total, "budget_left": left,
+        "budget_spent": round(total - left, 2) if total is not None and left is not None else None,
+        "creators": None, "max_payout": max(maxes) if maxes else None,
+        "platforms": plats, "launched_at": launched, "status": md_field(text, "Status"),
+        "source": "contentrewards", "detail": "md",
+        "url": f"https://contentrewards.com/c/campaigns/{cid}",
+    }
+
+
+def from_sitemap(have, prev, now):
+    """Campaigns that Discover did not show. Fetches at most MD_MAX_PER_RUN pages per run,
+    new ids first and then the stalest, and reuses the previous record for the rest."""
+    from concurrent.futures import ThreadPoolExecutor
+    ids = [i for i in sitemap_ids() if i not in have]
+    if not ids:
+        return {}
+    now_dt = datetime.fromisoformat(now)
+    ids.sort(key=lambda i: prev.get(i, {}).get("md_checked", ""))  # never checked sorts first
+    todo, rest = ids[:MD_MAX_PER_RUN], ids[MD_MAX_PER_RUN:]
+
+    def one(cid):
+        text = fetch(f"https://contentrewards.com/c/campaigns/{cid}.md", tries=2)
+        c = parse_md(cid, text, now_dt) if text else None
+        if c:
+            c["md_checked"] = now
+        return cid, c
+
+    out = {}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        for cid, c in ex.map(one, todo):
+            if c:
+                out[cid] = c
+            elif cid in prev:
+                out[cid] = prev[cid]
+    for cid in rest:
+        if cid in prev:
+            out[cid] = prev[cid]
+    print(f"sitemap: {len(ids)} not on Discover, fetched {len(todo)}, kept {len(out)}", file=sys.stderr)
+    return out
+
+
 def main():
     os.makedirs(DATA, exist_ok=True)
     os.makedirs(DEBUG, exist_ok=True)
@@ -237,6 +326,12 @@ def main():
     if os.path.exists(snap_path):
         with open(snap_path, encoding="utf-8") as f:
             prev = {c["id"]: c for c in json.load(f).get("campaigns", [])}
+
+    if campaigns:  # only extend a working scrape; the sitemap must never mask a broken Discover parse
+        try:
+            campaigns.update(from_sitemap(campaigns, prev, now))
+        except Exception as e:  # noqa: BLE001
+            print(f"sitemap step failed, continuing with Discover only: {e}", file=sys.stderr)
     from datetime import timedelta
     # On the very first run we cannot know what is new, so treat everything as a week old.
     default_seen = now if prev else (datetime.now(timezone.utc) - timedelta(days=7)).isoformat(timespec="seconds")
