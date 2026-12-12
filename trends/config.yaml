@@ -13,7 +13,9 @@ niche_terms:
          data center, data centers, startup, silicon valley, machine, algorithm, drug, ozempic, glp-1, microplastics]
   adjacent: [jobs, layoffs, economy, recession, inflation, housing, rent, mortgage, cost of living, tariff,
              debt, stock, market, bitcoin, crypto, education, school, college, war, election, billionaire,
-             elon, musk, zuckerberg, altman, bezos, social media, tiktok, youtube, podcast, interview]
+             elon, musk, zuckerberg, altman, bezos, social media, tiktok, youtube, podcast, interview,
+             immigration, immigrants, refugees, carney, poilievre, parliament, ottawa, trump, wildfire, climate change,
+             drought, heat wave, emissions, healthcare, prediction, predictions, 2030, 2035, next 10 years]
 
 # Seed questions for the "what are people asking Google" collector (autocomplete).
 question_seeds:
@@ -31,6 +33,12 @@ question_seeds:
   - how close are we to
   - what is the future of
   - should i be worried about
+  - will canada
+  - why is canada
+  - how will immigration
+  - what will happen to housing
+  - will climate change
+  - will humanoid robots
 
 # Standing "first-world crisis" themes; news volume for each is measured every run.
 crisis_themes:
@@ -48,6 +56,9 @@ crisis_themes:
   - birth rate decline
   - student debt degree worth it
   - microplastics health
+  - Canada immigration levels
+  - humanoid robots
+  - Canada Trump tariffs economy
 
 # Creators to watch: YouTube handles (resolved to channel ids at run time).
 creators:
@@ -72,6 +83,9 @@ creators:
   - SabineHossenfelder
   - TheoVon
   - CNBC
+  - CBCNews
+  - IGN
+  - gameranx
 
 # Reddit blocks GitHub's servers (HTTP 403 on JSON and RSS, Dec 7 2026); collector is off until a proxy exists.
 subreddits_disabled: [Futurology, technology, science, artificial, singularity, space, worldnews, todayilearned, videos, OutOfTheLoop]

@@ -1,9 +1,9 @@
 # Hand-written findings shown at the top of the research hub. The daily brief session updates these.
 updated: 2026-12-07
 platform_health:
-  - [TikTok, 455, working]
-  - [Instagram Reels, 0, "53% of reels at 0; less-clipped show 'It's Personal' median 112"]
-  - [YouTube Shorts, 0, stalled since Dec 3]
+  - ["TikTok", 455, working]
+  - ["Instagram Reels", 0, "53% of reels at 0; less-clipped show 'It's Personal' median 112"]
+  - ["YouTube Shorts", 0, stalled since Dec 3]
 headline: "Instagram and YouTube now bury plain reposted clips. Clips need our own layer to get reach."
 summary: >
   TikTok still distributes our clips (median 455 views), while Instagram (median 0 on 30 reels) and YouTube
@@ -33,3 +33,12 @@ cross_check: >
   Instagram and TikTok Creator Rewards at the bottom. It also says TikTok Creator Rewards is still not launched in
   Canada, and that Facebook monetization needs far more followers than one blog claimed; both are flagged as
   unverified until checked on the official pages.
+niches_updated: 2026-12-12
+niches:
+  # [name, score /25, verdict]
+  - ["Streamer clips via paid campaigns", 20, "New account set. 23 open streamer campaigns at $0.25-2.00/1k (Dec 10) plus a $2.50 one; footage is licensed by the campaign."]
+  - ["Big Ideas widened (AI, robotics, predictions, Canada and world policy explainers)", 19, "Keep as the main channel; add our own layer and AI visuals; fold politics, immigration and climate in as explainers."]
+  - ["Own gameplay - Phantom Blade Zero", 14, "New account set. Original footage beats the repost filters; 4M sold in 3 days. Check S-Game's video policy before monetizing."]
+  - ["Own gameplay - GTA 6", 13, "Huge demand (launched Nov 19, $3.79B day one) but Rockstar allows non-commercial use only and removes spoilers; audience growth, not payouts."]
+  - ["Separate politics or immigration channel", 11, "No. Instagram and Threads don't recommend political content by default and no campaigns pay for it."]
+  - ["Separate climate channel", 11, "No. Lower attention than AI and cost of living; use the energy plus AI data centers angle inside Big Ideas."]

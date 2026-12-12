@@ -221,7 +221,7 @@ questions = sorted(({"question": k, "both_countries": len(v["gl"]) > 1, "best_ra
                    key=lambda x: (-x["niche_fit"], -x["both_countries"], x["best_rank"]))
 
 # ---------- write outputs ----------
-result = {"date": day, "topics": ranked, "creator_momentum": vids[:30], "questions": questions[:60],
+result = {"steam_top": raw.get("steam_top", [])[:25], "date": day, "topics": ranked, "creator_momentum": vids[:30], "questions": questions[:60],
           "wikipedia_top": raw.get("wikipedia_top", [])[:25], "tiktok_hashtags": raw.get("tiktok_hashtags", []),
           "errors": raw.get("errors", [])}
 (OUT / "topics.json").write_text(json.dumps(result, indent=1, ensure_ascii=False))
@@ -259,6 +259,9 @@ L += ["", "## Questions people are typing into Google (on-niche first)", ""]
 L += [f"- {q['question']}{'  (US and CA)' if q['both_countries'] else ''}" for q in questions[:30]]
 L += ["", "## Most-read Wikipedia articles yesterday", ""]
 L += [f"- {a['article']} ({a['views']:,})" for a in raw.get("wikipedia_top", [])[:15]]
+if raw.get("steam_top"):
+    L += ["", "## Most-played games on Steam right now (gaming niche)", ""]
+    L += [f"- {g['game']}: {g['current']:,} playing, peak today {g['peak_today']:,}" for g in raw["steam_top"][:15]]
 if raw.get("tiktok_hashtags"):
     L += ["", "## TikTok trending hashtags (7 days)", "",
           ", ".join(sorted({'#' + h['hashtag'] for h in raw['tiktok_hashtags']}))]

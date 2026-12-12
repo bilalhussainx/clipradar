@@ -224,6 +224,23 @@ def crisis_news():
 
 
 @collector
+def steam_top():
+    """Steam's most-played games right now: which games' clips have a live audience (gaming niche)."""
+    page = get("https://store.steampowered.com/charts/mostplayed")
+    rows = []
+    html = page.body.decode("utf-8", "ignore")
+    # the chart is rendered client-side; fall back to the stats page, which is plain HTML
+    if "player_count" not in html:
+        page = get("https://store.steampowered.com/stats/Steam-Game-and-Player-Statistics")
+    for tr in page.css("tr.player_count_row")[:40]:
+        cells = [c.strip() for c in tr.css("td ::text").getall() if c.strip()]
+        if len(cells) >= 3:
+            rows.append({"game": cells[-1], "current": int(cells[0].replace(",", "") or 0),
+                         "peak_today": int(cells[1].replace(",", "") or 0)})
+    return rows
+
+
+@collector
 def tiktok_hashtags():
     """TikTok Creative Center trending hashtags (JS page, so StealthyFetcher). Best-effort."""
     from scrapling.fetchers import StealthyFetcher
@@ -242,7 +259,7 @@ def tiktok_hashtags():
 def main():
     raw = {"date": TODAY, "generated_utc": dt.datetime.utcnow().isoformat(timespec="seconds")}
     for fn in (google_trending, google_questions, creator_uploads, reddit_top, hacker_news,
-               wikipedia_top, crisis_news, tiktok_hashtags):
+               wikipedia_top, crisis_news, steam_top, tiktok_hashtags):
         raw[fn.__name__] = fn()
     raw["errors"] = errors
     (OUT / "raw.json").write_text(json.dumps(raw, indent=1, ensure_ascii=False))

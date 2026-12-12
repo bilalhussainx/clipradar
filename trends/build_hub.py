@@ -66,6 +66,9 @@ fixes = "".join(f"<li>{e(f)}</li>" for f in I["fixes"])
 ev = "".join(f'<li><a href="{e(u)}">{e(t)}</a></li>' for *t, u in I["evidence"] for t in [", ".join(t)])
 qlist = "".join(f'<li>{e(q["question"])}{" <span class=dim>(US and CA)</span>" if q["both_countries"] else ""}</li>' for q in qs)
 errs = len(T.get("errors", []))
+rows_n = "".join(f'<tr><td>{e(n)}</td><td class=n><span class=score style="--w:{round(sc*4)}%">{sc}/25</span></td><td>{e(v)}</td></tr>'
+                 for n, sc, v in I.get("niches", []))
+games = "".join(f'<li>{e(g["game"])} <span class=dim>{g["current"]:,} playing</span></li>' for g in T.get("steam_top", [])[:10])
 
 page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
 <title>Big Ideas research hub</title>
@@ -101,7 +104,7 @@ th,td{{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}}
 @media(max-width:760px){{.hero,.cols{{grid-template-columns:minmax(0,1fr)}}}}
 @media(max-width:600px){{table{{font-size:13px}}.stack thead{{display:none}}.stack tr{{display:grid;padding-block:10px}}.stack td{{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}}.stack td::before{{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--dim)}}.stack td:empty{{display:none}}}}
 </style><script>new MutationObserver(()=>{{for(const c of document.querySelectorAll('.stack td:not([data-l])')){{let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}}}).observe(document,{{childList:true,subtree:true}})</script></head><body>
-<nav class="nav scroll"><a href=#fix>Fix the stalled platforms</a><a href=#targets>Today's clip targets</a><a href=#trends>Trends</a><a href=#money>Ways to earn</a><a href=#tactics>Growth tactics</a><a href=#data>Data for agents</a></nav>
+<nav class="nav scroll"><a href=#fix>Fix the stalled platforms</a><a href=#targets>Today's clip targets</a><a href=#trends>Trends</a><a href=#niches>Niches</a><a href=#money>Ways to earn</a><a href=#tactics>Growth tactics</a><a href=#data>Data for agents</a></nav>
 <section class="band hero"><div><div class=dim>Big Ideas Clips research hub · trend data from {e(T["date"])} · findings updated {e(I["updated"])}</div>
 <h1>{e(I["headline"])}</h1><p>{e(I["summary"])}</p></div>
 <div><div class=bars>{bars}</div><p class=dim>Median views per post, from the clipping thread's analyst.</p></div></section>
@@ -113,6 +116,10 @@ th,td{{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}}
 <section class=band id=trends><div class=cols><div><h2>Breaking today on Google (US, CA, GB, AU)</h2>
 <table class=stack><thead><tr><th>Topic</th><th class=n>Score</th><th>Where</th><th class=n>Niche fit</th><th>Best source</th></tr></thead><tbody>{rows_br}</tbody></table></div>
 <div><h2>Standing first-world themes</h2><table class=stack><thead><tr><th>Theme</th><th class=n>Score</th><th class=n>Articles, 7 days</th><th>Best source</th></tr></thead><tbody>{rows_th}</tbody></table></div></div></section>
+<section class=band id=niches><h2 class=g>Which niches to run as account sets</h2>
+<p class=dim>Updated {e(I.get("niches_updated", ""))}. Full analysis with sources: /mnt/project-files/trend-research/niche-analysis.md</p>
+<table class=stack><thead><tr><th>Niche</th><th class=n>Score</th><th>Verdict</th></tr></thead><tbody>{rows_n}</tbody></table>
+{"<h2 style='margin-top:32px'>Most-played games on Steam right now</h2><ul class=fixes>" + games + "</ul>" if games else ""}</section>
 <section class=band id=money><h2 class=a>Ways to earn from our views and traffic, ranked</h2>
 <p class=dim>Scored for us today: new accounts, Canada, interview clips, no ad budget. Weights: {e(", ".join(f"{k} {v}" for k, v in W.items()))}. {e(I["cross_check"])}</p>
 <table class=stack><thead><tr><th>Option</th><th class=n>Score /100</th><th>Key numbers</th><th>Sources</th></tr></thead><tbody>{rows_m}</tbody></table></section>
