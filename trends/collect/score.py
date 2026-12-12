@@ -36,8 +36,8 @@ def toks(s):
 
 def niche_fit(text):
     t = " " + (text or "").lower() + " "
-    core = sum(1 for w in CFG["niche_terms"]["core"] if re.search(rf"\b{re.escape(w)}\b", t))
-    adj = sum(1 for w in CFG["niche_terms"]["adjacent"] if re.search(rf"\b{re.escape(w)}\b", t))
+    core = sum(1 for w in CFG["niche_terms"]["core"] if re.search(rf"\b{re.escape(str(w))}\b", t))
+    adj = sum(1 for w in CFG["niche_terms"]["adjacent"] if re.search(rf"\b{re.escape(str(w))}\b", t))
     return min(1.0, core * 0.45 + adj * 0.2)
 
 
@@ -261,7 +261,7 @@ L += ["", "## Most-read Wikipedia articles yesterday", ""]
 L += [f"- {a['article']} ({a['views']:,})" for a in raw.get("wikipedia_top", [])[:15]]
 if raw.get("steam_top"):
     L += ["", "## Most-played games on Steam right now (gaming niche)", ""]
-    L += [f"- {g['game']}: {g['current']:,} playing, peak today {g['peak_today']:,}" for g in raw["steam_top"][:15]]
+    L += [f"- {g['game']}: peak {g['peak_today']:,} players today" for g in raw["steam_top"][:15]]
 if raw.get("tiktok_hashtags"):
     L += ["", "## TikTok trending hashtags (7 days)", "",
           ", ".join(sorted({'#' + h['hashtag'] for h in raw['tiktok_hashtags']}))]

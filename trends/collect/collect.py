@@ -225,18 +225,18 @@ def crisis_news():
 
 @collector
 def steam_top():
-    """Steam's most-played games right now: which games' clips have a live audience (gaming niche)."""
-    page = get("https://store.steampowered.com/charts/mostplayed")
+    """Steam's most-played games (official charts API): which games' clips have a live audience."""
+    ranks = get("https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/").json()["response"]["ranks"][:25]
     rows = []
-    html = page.body.decode("utf-8", "ignore")
-    # the chart is rendered client-side; fall back to the stats page, which is plain HTML
-    if "player_count" not in html:
-        page = get("https://store.steampowered.com/stats/Steam-Game-and-Player-Statistics")
-    for tr in page.css("tr.player_count_row")[:40]:
-        cells = [c.strip() for c in tr.css("td ::text").getall() if c.strip()]
-        if len(cells) >= 3:
-            rows.append({"game": cells[-1], "current": int(cells[0].replace(",", "") or 0),
-                         "peak_today": int(cells[1].replace(",", "") or 0)})
+    for r in ranks:
+        name = str(r["appid"])
+        try:
+            d = get(f"https://store.steampowered.com/api/appdetails?appids={r['appid']}&filters=basic").json()
+            name = d[str(r["appid"])]["data"]["name"]
+        except Exception:  # noqa: BLE001
+            pass
+        rows.append({"game": name, "rank": r["rank"], "current": r.get("peak_in_game", 0), "peak_today": r.get("peak_in_game", 0)})
+        time.sleep(0.4)
     return rows
 
 

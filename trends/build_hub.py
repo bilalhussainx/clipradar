@@ -68,7 +68,7 @@ qlist = "".join(f'<li>{e(q["question"])}{" <span class=dim>(US and CA)</span>" i
 errs = len(T.get("errors", []))
 rows_n = "".join(f'<tr><td>{e(n)}</td><td class=n><span class=score style="--w:{round(sc*4)}%">{sc}/25</span></td><td>{e(v)}</td></tr>'
                  for n, sc, v in I.get("niches", []))
-games = "".join(f'<li>{e(g["game"])} <span class=dim>{g["current"]:,} playing</span></li>' for g in T.get("steam_top", [])[:10])
+games = "".join(f'<li>{e(g["game"])} <span class=dim>peak {g["current"]:,} players</span></li>' for g in T.get("steam_top", [])[:10])
 
 page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
 <title>Big Ideas research hub</title>
