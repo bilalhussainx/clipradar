@@ -46,7 +46,10 @@ def main():
     state = json.load(open(state_p)) if os.path.exists(state_p) else {"pro": [], "digest": ""}
     seen = set(state["pro"])
     first_run = not seen
-    new = [c for c in ranked if c["id"] not in seen and (c.get("budget_left") or 1) > 0]
+    # Only campaigns launched in the last 3 days count as new. Older ones can show up for the
+    # first time when the scraper widens its sources, and they should not be announced as new.
+    new = [c for c in ranked if c["id"] not in seen and (c.get("budget_left") or 1) > 0
+           and (c.get("age_h") if c.get("age_h") is not None else 0) <= 72]
     if first_run:
         print(f"first run: marking {len(new)} existing campaigns as seen, no alerts")
     else:
