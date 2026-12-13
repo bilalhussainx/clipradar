@@ -23,6 +23,7 @@ import html
 import json
 import os
 import re
+import shutil
 from datetime import datetime, timezone
 from email.utils import format_datetime
 
@@ -194,6 +195,8 @@ def main():
         cfg = json.load(f)
     posts = load_posts()
     os.makedirs(OUT, exist_ok=True)
+    if os.path.isdir(os.path.join(BLOG, "assets")):
+        shutil.copytree(os.path.join(BLOG, "assets"), os.path.join(OUT, "assets"), dirs_exist_ok=True)
     base = SITE_URL
     urls = ["brief/", "brief/about/"]
 
@@ -211,10 +214,14 @@ def main():
         body = (f'<article><p class="eyebrow">{E(p.get("topic", "Breakdown"))} · {nice_date(p["date"])} · {mins} min read</p>'
                 f'<h1>{E(p["title"])}</h1><p class="dek">{E(p["dek"])}</p>{srcline}{clip_html(p)}'
                 f'{render(p["body"], src)}</article><div id="subscribe">{subscribe_html(cfg)}</div>')
+        img = f"brief/assets/{p['slug']}.png"
+        has_img = os.path.exists(os.path.join(BLOG, "assets", p["slug"] + ".png"))
         os.makedirs(os.path.join(OUT, p["slug"]), exist_ok=True)
         with open(os.path.join(OUT, p["slug"], "index.html"), "w", encoding="utf-8") as f:
             f.write(page(cfg, f'{p["title"]} | {cfg["name"]}', p["dek"], p["slug"] + "/", body,
-                         f'<meta property="og:type" content="article"><script type="application/ld+json">{ld}</script>',
+                         f'<meta property="og:type" content="article"><script type="application/ld+json">{ld}</script>'
+                         + (f'<meta property="og:image" content="{base}{img}"><meta name="twitter:card" content="summary_large_image">'
+                            f'<meta name="twitter:image" content="{base}{img}">' if has_img else ""),
                          root="../../"))
         urls.append(f"brief/{p['slug']}/")
 
