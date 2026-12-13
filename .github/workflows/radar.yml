@@ -84,5 +84,6 @@ jobs:
     steps:
       - run: |
           sleep 1500
-          others=$(gh run list -w radar.yml --json databaseId,status -q "[.[] | select(.status != \"completed\" and .databaseId != ${{ github.run_id }})] | length")
+          # ignore runs stuck for over an hour (one sat "queued" Dec 7-13 and silently stopped the chain)
+          others=$(gh run list -w radar.yml --json databaseId,status,createdAt -q "[.[] | select(.status != \"completed\" and .databaseId != ${{ github.run_id }} and (.createdAt | fromdateiso8601) > (now - 3600))] | length")
           if [ "$others" = "0" ]; then gh workflow run radar.yml --ref main; else echo "another radar run is pending, not chaining"; fi
