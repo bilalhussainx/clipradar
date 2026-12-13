@@ -198,26 +198,28 @@
      "source_url": "https://www.businessinsider.com"
     },
     {
-     "title": "Report links data center growth to delayed fossil fuel plant closures, higher electricity prices - KWQC",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmlfS25yTmRHYnZ2VUd5TGVtc3l3YlZmWFhwbmtJYWdkMkthRExKbTR0bk9kZFh5ODN5Z1p2Y3VIUW5INXBxQ2FEQjgtb2NrX0puQkhPNnNyRDZqdWwxVUdMTVktWWw2NDdSc2hiRXI4U1hlODFqSGtKcjUwcWxTVWZaWFlDN2F4WlVjN0dJWm12bUhwbmowM0RMNVc2cnZkUFNDRVRfWjVNSW1nRTROY2hDUnRhRkpaRkd1djlTbjZEMFE?oc=5",
-     "source": "KWQC",
-     "source_url": "https://www.kwqc.com"
-    },
-    {
      "title": "Shifting Public Opinion and Energy Concerns Threaten U.S. Data Center Expansion, Analysis Finds - Homeland Security Today",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdG9fajFwV3dLVV9kR2lmRnRfaGxkTU1zR09MMWhiaTdLcHZsNFhqeUdJd01ONFJTcURTQ21hZXYyOGJVUVk3Ni1iSGNWWjJvQjJuUTVTWGszM29nYk51YlFPcHN0ZG5wcHkyM3c5TW5Bcnp3bzdjaGNOYmdEN0NhZkUtVWQyNHRHYmgyX3hRZkhNZEkwd0hXZ1VQS1ZBZ1E0S2dYbHp0VGhjRzhiN0MzOERQT195ZzYxd0EwTEwyUlRzX2I2OWRZZWx6LXJkZlRpSmgzczV4Si1WNTJDb0hqdWpybk5XT3VrX2p6UGFZRWc?oc=5",
      "source": "Homeland Security Today",
      "source_url": "https://www.hstoday.us"
+    },
+    {
+     "title": "Report links data center growth to delayed fossil fuel plant closures, higher electricity prices - KWQC",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmlfS25yTmRHYnZ2VUd5TGVtc3l3YlZmWFhwbmtJYWdkMkthRExKbTR0bk9kZFh5ODN5Z1p2Y3VIUW5INXBxQ2FEQjgtb2NrX0puQkhPNnNyRDZqdWwxVUdMTVktWWw2NDdSc2hiRXI4U1hlODFqSGtKcjUwcWxTVWZaWFlDN2F4WlVjN0dJWm12bUhwbmowM0RMNVc2cnZkUFNDRVRfWjVNSW1nRTROY2hDUnRhRkpaRkd1djlTbjZEMFE?oc=5",
+     "source": "KWQC",
+     "source_url": "https://www.kwqc.com"
     }
    ],
-   "support": [],
+   "support": [
+    "questions"
+   ],
    "scores": {
     "attention": 0.94,
-    "breadth": 0.0,
+    "breadth": 0.12,
     "niche_fit": 1.0,
     "source_quality": 0.83
    },
-   "score": 71.3,
+   "score": 74.4,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONzYwb3NJbVdyNnctQVdUUzhadjNkSzJEczVRa21nN011MUp0ZGNBMDR1bVgzZy1lYkV6SkVKSzFHZVJ1R2VLSURhWTFLbW1MajZGRk1jUUIteVNWTVJOQUFseFl5a21fUHoybFdDY0dHTXNnN2l5a3JwdWdtV1pXZ1JxTEFrTER4ejZ6YzhLOC1Vc2pkTEZNc0thSE5GQi1vQzE0UTRIVmlGWTVzMHNYUTk5Q09idjZzTXlxWW1rT0twcThlNEZXRnE2V2N3S203Wjd3clhtR2lvaDRVZUkzYjNPQ0o2QmRN0gHwAUFVX3lxTE5PWXVvX184RU02Wm45ZEZ5MVNPNjh0aHNTdjNqTnBucmlGVEVfamdieGlOMkxMUDVHNDdQUkd5RWstbWVES0FwYmNmN1ZXUm9peVdGclhsWC1kcDBfcmQzWjNYNUlyRjFtUERvMTNySXU0OVlMMnFic3dMZFJLVURfTGRGX0c2Z0U3Z0JjNHhSZ2pmT2x4eXJSVXdidFB6ZWVUbDgzSlVWTDJVcnY5eTh4bWpaOVNSWXM1VU1wWF9zN1o3cHF4UUJuVGFUTkgzeGQ3WHZLaEZmWlFobjZ2T1RCZWtXUmNmUDh0TVFqUzhLbA?oc=5",
@@ -274,21 +276,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmlfS25yTmRHYnZ2VUd5TGVtc3l3YlZmWFhwbmtJYWdkMkthRExKbTR0bk9kZFh5ODN5Z1p2Y3VIUW5INXBxQ2FEQjgtb2NrX0puQkhPNnNyRDZqdWwxVUdMTVktWWw2NDdSc2hiRXI4U1hlODFqSGtKcjUwcWxTVWZaWFlDN2F4WlVjN0dJWm12bUhwbmowM0RMNVc2cnZkUFNDRVRfWjVNSW1nRTROY2hDUnRhRkpaRkd1djlTbjZEMFE?oc=5",
-     "domain": "kwqc.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Report links data center growth to delayed fossil fuel plant closures, higher electricity prices - KWQC",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdG9fajFwV3dLVV9kR2lmRnRfaGxkTU1zR09MMWhiaTdLcHZsNFhqeUdJd01ONFJTcURTQ21hZXYyOGJVUVk3Ni1iSGNWWjJvQjJuUTVTWGszM29nYk51YlFPcHN0ZG5wcHkyM3c5TW5Bcnp3bzdjaGNOYmdEN0NhZkUtVWQyNHRHYmgyX3hRZkhNZEkwd0hXZ1VQS1ZBZ1E0S2dYbHp0VGhjRzhiN0MzOERQT195ZzYxd0EwTEwyUlRzX2I2OWRZZWx6LXJkZlRpSmgzczV4Si1WNTJDb0hqdWpybk5XT3VrX2p6UGFZRWc?oc=5",
      "domain": "hstoday.us",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Shifting Public Opinion and Energy Concerns Threaten U.S. Data Center Expansion, Analysis Finds - Homeland Security Today",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmlfS25yTmRHYnZ2VUd5TGVtc3l3YlZmWFhwbmtJYWdkMkthRExKbTR0bk9kZFh5ODN5Z1p2Y3VIUW5INXBxQ2FEQjgtb2NrX0puQkhPNnNyRDZqdWwxVUdMTVktWWw2NDdSc2hiRXI4U1hlODFqSGtKcjUwcWxTVWZaWFlDN2F4WlVjN0dJWm12bUhwbmowM0RMNVc2cnZkUFNDRVRfWjVNSW1nRTROY2hDUnRhRkpaRkd1djlTbjZEMFE?oc=5",
+     "domain": "kwqc.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Report links data center growth to delayed fossil fuel plant closures, higher electricity prices - KWQC",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -317,16 +319,16 @@
      "source_url": "https://legis1.com"
     },
     {
-     "title": "Senator wants better microplastics testing as federal report flags gaps - Plastics News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXRxazJWUEpfcnhRVHJTaXZhMzhiLVhFOVp5WmRjSk45Yl8tSk1TbkFPb0lyTGpfVXR2TUw2a1dNeFJTZDlka0FOa3RXRWgwdkxwTjkzV0NSS1FWLVY3aXlOZDl2c1l5RkNGZkk1WnFHLUY4N0t0TjhVdHFibjhNYkJZaU9TUQ?oc=5",
-     "source": "Plastics News",
-     "source_url": "https://www.plasticsnews.com"
-    },
-    {
      "title": "Here’s how the federal government is beginning to deal with microplastics - The Washington Post",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHY5djY0eVpOLVlta1dES0Itb0hpdGNLYTE0VnNGU25XYkx2ZTFVOFhqaU5SV1pITGxGSlZuenl1TzFyUEJ4bWVZX0dUWngwRTFBaVJ0YXU0b01Xdm00N1dqa3AzTkFlUUhOMmd1ZE5fVXg2RmZOMXZBZDZNSDFpajg5Y3B0ZF9UNnBLeThBaU1OWDJYOXhkNFNwMC1tLTBaWEdFSVdkM0c4N0dUMzZsUDVKMVAtZw?oc=5",
      "source": "The Washington Post",
      "source_url": "https://www.washingtonpost.com"
+    },
+    {
+     "title": "Senator wants better microplastics testing as federal report flags gaps - Plastics News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXRxazJWUEpfcnhRVHJTaXZhMzhiLVhFOVp5WmRjSk45Yl8tSk1TbkFPb0lyTGpfVXR2TUw2a1dNeFJTZDlka0FOa3RXRWgwdkxwTjkzV0NSS1FWLVY3aXlOZDl2c1l5RkNGZkk1WnFHLUY4N0t0TjhVdHFibjhNYkJZaU9TUQ?oc=5",
+     "source": "Plastics News",
+     "source_url": "https://www.plasticsnews.com"
     },
     {
      "title": "Microplastics in Me: Commonly Asked Questions - Part I: The Research - Plastic Pollution Coalition",
@@ -378,21 +380,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXRxazJWUEpfcnhRVHJTaXZhMzhiLVhFOVp5WmRjSk45Yl8tSk1TbkFPb0lyTGpfVXR2TUw2a1dNeFJTZDlka0FOa3RXRWgwdkxwTjkzV0NSS1FWLVY3aXlOZDl2c1l5RkNGZkk1WnFHLUY4N0t0TjhVdHFibjhNYkJZaU9TUQ?oc=5",
-     "domain": "plasticsnews.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Senator wants better microplastics testing as federal report flags gaps - Plastics News",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVHY5djY0eVpOLVlta1dES0Itb0hpdGNLYTE0VnNGU25XYkx2ZTFVOFhqaU5SV1pITGxGSlZuenl1TzFyUEJ4bWVZX0dUWngwRTFBaVJ0YXU0b01Xdm00N1dqa3AzTkFlUUhOMmd1ZE5fVXg2RmZOMXZBZDZNSDFpajg5Y3B0ZF9UNnBLeThBaU1OWDJYOXhkNFNwMC1tLTBaWEdFSVdkM0c4N0dUMzZsUDVKMVAtZw?oc=5",
      "domain": "washingtonpost.com",
      "tier": 2,
      "ok": true,
      "quality": 0.71,
      "title": "Here’s how the federal government is beginning to deal with microplastics - The Washington Post",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaXRxazJWUEpfcnhRVHJTaXZhMzhiLVhFOVp5WmRjSk45Yl8tSk1TbkFPb0lyTGpfVXR2TUw2a1dNeFJTZDlka0FOa3RXRWgwdkxwTjkzV0NSS1FWLVY3aXlOZDl2c1l5RkNGZkk1WnFHLUY4N0t0TjhVdHFibjhNYkJZaU9TUQ?oc=5",
+     "domain": "plasticsnews.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Senator wants better microplastics testing as federal report flags gaps - Plastics News",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -457,7 +459,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 128000,
+   "traffic": 126000,
    "news": [
     {
      "title": "AI boom expected to boost California and U.S. economies next year, but uncertainty looms - Los Angeles Times",
@@ -484,16 +486,16 @@
      "source_url": "https://www.morningstar.com"
     },
     {
-     "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
-     "source": "Time Magazine",
-     "source_url": "https://time.com"
-    },
-    {
      "title": "Meet Elon Musk’s version of universal basic income: ‘Universal epic income’ coming in 5 to 10 years - Fortune",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2JSWndKYTg3a1NldjNHSEdZeUtERE8tSm9ZWnRSMXU2Zk9ZejVpb28yTDUycUY5cVZ0cUd1NFlSZlFPX1hjUDB4TkNIQjVTUmNvYXVSYkpic0w3S3c5VkJIemNHUDZrd0F4MHByeUZCdGpZeFlIREszRzRYbGpCTDhTVVd1dzEy?oc=5",
      "source": "Fortune",
      "source_url": "https://fortune.com"
+    },
+    {
+     "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
+     "source": "Time Magazine",
+     "source_url": "https://time.com"
     },
     {
      "title": "10 years of showing our work in health and AI - blog.google",
@@ -556,21 +558,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
-     "domain": "time.com",
-     "tier": 2,
-     "ok": true,
-     "quality": 0.71,
-     "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2JSWndKYTg3a1NldjNHSEdZeUtERE8tSm9ZWnRSMXU2Zk9ZejVpb28yTDUycUY5cVZ0cUd1NFlSZlFPX1hjUDB4TkNIQjVTUmNvYXVSYkpic0w3S3c5VkJIemNHUDZrd0F4MHByeUZCdGpZeFlIREszRzRYbGpCTDhTVVd1dzEy?oc=5",
      "domain": "fortune.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Meet Elon Musk’s version of universal basic income: ‘Universal epic income’ coming in 5 to 10 years - Fortune",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CcE50QUNldDl5ZDRqVG9TazhicHB0UVBVSzNwY256WnhvSzVpNzRsNkNKY01pZWlHVElUMHJJeVJ3bTlrNXJZN0dMU1NIcWNDbDZYaE1GTXd5bDd3TmtfS1NGeWVhT29wX3VMRUJ1bDc5T21CSUU3X0VvLUVxQQ?oc=5",
+     "domain": "time.com",
+     "tier": 2,
+     "ok": true,
+     "quality": 0.71,
+     "title": "Dario Amodei: Person of the Year 2026 - Time Magazine",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -784,12 +786,6 @@
      "source_url": "https://www.safetyandhealthmagazine.com"
     },
     {
-     "title": "Humanoid robot shipments top 38K, with service industry driving growth - TechTarget",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3dIVmFkOUt1bUZ5V0pnM0hGUjlNVVF6MTF3c0JvOFUwQ3gwWDZ4Ukt6ZS1BTXhiMEZBd2RnOXlQbURySnc4VzhoT3FDT2tzS3FIVFplNTZOQUgzdjd4NFlfb2FERmxyVUZPcVN5T1JndWhpc3RiTmtGMjJQN2lUVzNsMHcwTE1RajdfcGlkQ21jS0xyQVNGdHJyaVZLMzhqMG9MMA?oc=5",
-     "source": "TechTarget",
-     "source_url": "https://www.techtarget.com"
-    },
-    {
      "title": "Watch Power On: Amazon’s Bet on Humanoid Robots - Bloomberg",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUk4OXFITVZYMUtHaXdLQm5JSUtBaHBDRG1mSW5vZWxBTUFEM2F2SUdjTWxsQTVldWh4d0xSRlBHcGUzRkpjZkN2RER6aEtNNEVBNmpaa2tYY0Q2R1JPV0lsTG1YSFo0anIwY3FGNk52TVREUy0zeElsOHRQUnRjWUt1QVZZX05aYzJTREJHS1BKeEk?oc=5",
      "source": "Bloomberg",
@@ -806,6 +802,12 @@
      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBXc2g3RGwwYmN6OVU2TlliRG1vWXdkTmZpOS1qNk1HSERKQjBfZjdEb1J0UEtwVEx3OGZfLXhNQi1vdjZMR2hab21uY3VubmtZdE5ndnpPYVVfZmljMEx3cjZXRHBKSWVDRjRnU3ZR?oc=5",
      "source": "Uncharted Territories | Tomas Pueyo",
      "source_url": "https://unchartedterritories.tomaspueyo.com"
+    },
+    {
+     "title": "France’s Armaments Chief Finds One Use for Humanoid Robots: Maintenance Inside Submarines - SLDinfo.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2pjckxnZUt2T0FxczFwek9SdFJSZWZuZTNlTzdpeTdkRFdubXZnYnpGaUlDUjNxUmRoTXVTazEwOU8tVDl5WVVvem9KUDE2em1IM1ZmTk5qdjh4Mlg2a0VzRnZxaWQ1VnRxMDFSajlZeExnVUh0NUtXWF9TbkhoMTdrVjhuTTRvNEhYNXlyeVFYWWpXelctMU4zcFhFemxFUkV0TUpVQ3hvdmlrQXp6RV9FYlEzSUE?oc=5",
+     "source": "SLDinfo.com",
+     "source_url": "https://sldinfo.com"
     }
    ],
    "support": [
@@ -856,15 +858,6 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3dIVmFkOUt1bUZ5V0pnM0hGUjlNVVF6MTF3c0JvOFUwQ3gwWDZ4Ukt6ZS1BTXhiMEZBd2RnOXlQbURySnc4VzhoT3FDT2tzS3FIVFplNTZOQUgzdjd4NFlfb2FERmxyVUZPcVN5T1JndWhpc3RiTmtGMjJQN2lUVzNsMHcwTE1RajdfcGlkQ21jS0xyQVNGdHJyaVZLMzhqMG9MMA?oc=5",
-     "domain": "techtarget.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Humanoid robot shipments top 38K, with service industry driving growth - TechTarget",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSUk4OXFITVZYMUtHaXdLQm5JSUtBaHBDRG1mSW5vZWxBTUFEM2F2SUdjTWxsQTVldWh4d0xSRlBHcGUzRkpjZkN2RER6aEtNNEVBNmpaa2tYY0Q2R1JPV0lsTG1YSFo0anIwY3FGNk52TVREUy0zeElsOHRQUnRjWUt1QVZZX05aYzJTREJHS1BKeEk?oc=5",
      "domain": "bloomberg.com",
      "tier": 1,
@@ -890,6 +883,15 @@
      "quality": 0.53,
      "title": "Humanoid Robots: The End of Drudgery - Uncharted Territories | Tomas Pueyo",
      "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV2pjckxnZUt2T0FxczFwek9SdFJSZWZuZTNlTzdpeTdkRFdubXZnYnpGaUlDUjNxUmRoTXVTazEwOU8tVDl5WVVvem9KUDE2em1IM1ZmTk5qdjh4Mlg2a0VzRnZxaWQ1VnRxMDFSajlZeExnVUh0NUtXWF9TbkhoMTdrVjhuTTRvNEhYNXlyeVFYWWpXelctMU4zcFhFemxFUkV0TUpVQ3hvdmlrQXp6RV9FYlEzSUE?oc=5",
+     "domain": "sldinfo.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "France’s Armaments Chief Finds One Use for Humanoid Robots: Maintenance Inside Submarines - SLDinfo.com",
+     "note": "graded by publisher, Google News link"
     }
    ],
    "best_source": {
@@ -911,16 +913,16 @@
    "traffic": 100000,
    "news": [
     {
-     "title": "Does Social Media Really Cause Adolescent Mental Health Harm? - American Enterprise Institute - AEI",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnktYXJxZHB5cFRfeHBTdmpZNzJCNVhCaWNJVHotYjZ2LUgxRlFFWjhLeDFYWUhGWjEwRUtYZjJUV2NGcTlfVE1hV1l0aHYtSTBNSldnR3ZYLTBCbjl3RkRsQXpZNzR1ZF9UWWNfbHR1bVhyZUNxaDhLSFhNOWpvcUJobGx3SUcydWhNM2liOHZ2NDVKaTlRMnJQZ2ozdw?oc=5",
-     "source": "American Enterprise Institute - AEI",
-     "source_url": "https://www.aei.org"
-    },
-    {
      "title": "The screen-time theory of teenage mental health needs a rethink - The Economist",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdJT0NKdDRvQURuelktVWxKLVFKNTRDUU1kSVhDN2hyc0cwNjJvMVlsRHc5WmxPUHBINFE3cVQySkU2OUNlcjJfQlNncVlucFE3TmtXaUZLWkJlc1FCM3ROX2FuZUhsSWJmZmdUdFpSRVVqbkJkLVRVSEVCYllNZmt5d2V3UkdGX3ZMZ3NDV0Vhb2g2WjRfM1ZteXVhWTBVa2prZUpkdUl4blBDbEdjOWJjX3Vqdw?oc=5",
      "source": "The Economist",
      "source_url": "https://www.economist.com"
+    },
+    {
+     "title": "Does Social Media Really Cause Adolescent Mental Health Harm? - American Enterprise Institute - AEI",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnktYXJxZHB5cFRfeHBTdmpZNzJCNVhCaWNJVHotYjZ2LUgxRlFFWjhLeDFYWUhGWjEwRUtYZjJUV2NGcTlfVE1hV1l0aHYtSTBNSldnR3ZYLTBCbjl3RkRsQXpZNzR1ZF9UWWNfbHR1bVhyZUNxaDhLSFhNOWpvcUJobGx3SUcydWhNM2liOHZ2NDVKaTlRMnJQZ2ozdw?oc=5",
+     "source": "American Enterprise Institute - AEI",
+     "source_url": "https://www.aei.org"
     },
     {
      "title": "24 Orange County school districts sue Facebook, TikTok over youth mental health crisis: report - ABC7 Los Angeles",
@@ -969,21 +971,21 @@
    "score": 60.8,
    "sources_checked": [
     {
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnktYXJxZHB5cFRfeHBTdmpZNzJCNVhCaWNJVHotYjZ2LUgxRlFFWjhLeDFYWUhGWjEwRUtYZjJUV2NGcTlfVE1hV1l0aHYtSTBNSldnR3ZYLTBCbjl3RkRsQXpZNzR1ZF9UWWNfbHR1bVhyZUNxaDhLSFhNOWpvcUJobGx3SUcydWhNM2liOHZ2NDVKaTlRMnJQZ2ozdw?oc=5",
-     "domain": "aei.org",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Does Social Media Really Cause Adolescent Mental Health Harm? - American Enterprise Institute - AEI",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaHdJT0NKdDRvQURuelktVWxKLVFKNTRDUU1kSVhDN2hyc0cwNjJvMVlsRHc5WmxPUHBINFE3cVQySkU2OUNlcjJfQlNncVlucFE3TmtXaUZLWkJlc1FCM3ROX2FuZUhsSWJmZmdUdFpSRVVqbkJkLVRVSEVCYllNZmt5d2V3UkdGX3ZMZ3NDV0Vhb2g2WjRfM1ZteXVhWTBVa2prZUpkdUl4blBDbEdjOWJjX3Vqdw?oc=5",
      "domain": "economist.com",
      "tier": 1,
      "ok": true,
      "quality": 0.83,
      "title": "The screen-time theory of teenage mental health needs a rethink - The Economist",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUnktYXJxZHB5cFRfeHBTdmpZNzJCNVhCaWNJVHotYjZ2LUgxRlFFWjhLeDFYWUhGWjEwRUtYZjJUV2NGcTlfVE1hV1l0aHYtSTBNSldnR3ZYLTBCbjl3RkRsQXpZNzR1ZF9UWWNfbHR1bVhyZUNxaDhLSFhNOWpvcUJobGx3SUcydWhNM2liOHZ2NDVKaTlRMnJQZ2ozdw?oc=5",
+     "domain": "aei.org",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Does Social Media Really Cause Adolescent Mental Health Harm? - American Enterprise Institute - AEI",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1060,16 +1062,16 @@
    "traffic": 66000,
    "news": [
     {
-     "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada - Tax Foundation",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcV9YUUlPTloweDByOWdSSU1RVV9rcTF3WkRrcWZMaVRaZldfWEY0U3dEWTl1ejdDVVRRTjBVSVcybHdFSXAyVjF1cC1icE1CSnFXMUxlem51RjRfdUZHdG5CdFpPT1htT0E?oc=5",
-     "source": "Tax Foundation",
-     "source_url": "https://taxfoundation.org"
-    },
-    {
      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
      "source": "Al Jazeera",
      "source_url": "https://www.aljazeera.com"
+    },
+    {
+     "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada - Tax Foundation",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcV9YUUlPTloweDByOWdSSU1RVV9rcTF3WkRrcWZMaVRaZldfWEY0U3dEWTl1ejdDVVRRTjBVSVcybHdFSXAyVjF1cC1icE1CSnFXMUxlem51RjRfdUZHdG5CdFpPT1htT0E?oc=5",
+     "source": "Tax Foundation",
+     "source_url": "https://taxfoundation.org"
     },
     {
      "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News - Breaking News, Latest News and Videos",
@@ -1084,6 +1086,12 @@
      "source_url": "https://energynow.com"
     },
     {
+     "title": "Modi Hails ‘New Era’ With Canada as Trump’s Tariffs Drive Trade Shift - Newsweek",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
+     "source": "Newsweek",
+     "source_url": "https://www.newsweek.com"
+    },
+    {
      "title": "Trump Must Postpone The January 2027 Tariffs - Forbes",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1VUTEVjT1VJQWtrcVFUN0dxWjFxWmdIN0x0cDh4dVdhQUtGZGtyOXdwenlTV2lsRGZMZVJxbTJqSlBncmNLRU1fZFVDNFNhNGtuSGNMWnBEMU5nMVVoa1U5Um9aMExVUDNpM3FLZDlnQ0QyVGJ0UFBnVHkxWHE3bUhKOVZFMk1iSVFTeTc1ZVM2a1BxSUxxZ2tiX1hTWkE?oc=5",
      "source": "Forbes",
@@ -1094,12 +1102,6 @@
      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Qc0RqWEhwUTJ5Q2xlYXlRQTR2ZE5IREZQZ0tVcXJibm5zRGhFa3ROeGE4SDkybDNYN0dpdWR0YjM4WkItOUVweE9IUmF6TGJ1RlRWTC1SeC1SUFhXSFQ3MXFvbS1rSmpwMVl4M3AtZHhjQ2o5OXY2azNsLVc?oc=5",
      "source": "The New York Times",
      "source_url": "https://www.nytimes.com"
-    },
-    {
-     "title": "Modi Hails ‘New Era’ With Canada as Trump’s Tariffs Drive Trade Shift - Newsweek",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
-     "source": "Newsweek",
-     "source_url": "https://www.newsweek.com"
     },
     {
      "title": "Trump's tariff war fuels Canada’s reset with India - Politico",
@@ -1120,21 +1122,21 @@
    "score": 58.2,
    "sources_checked": [
     {
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcV9YUUlPTloweDByOWdSSU1RVV9rcTF3WkRrcWZMaVRaZldfWEY0U3dEWTl1ejdDVVRRTjBVSVcybHdFSXAyVjF1cC1icE1CSnFXMUxlem51RjRfdUZHdG5CdFpPT1htT0E?oc=5",
-     "domain": "taxfoundation.org",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada - Tax Foundation",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
      "domain": "aljazeera.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxcV9YUUlPTloweDByOWdSSU1RVV9rcTF3WkRrcWZMaVRaZldfWEY0U3dEWTl1ejdDVVRRTjBVSVcybHdFSXAyVjF1cC1icE1CSnFXMUxlem51RjRfdUZHdG5CdFpPT1htT0E?oc=5",
+     "domain": "taxfoundation.org",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Congress Should Repeal the President’s Unjustified Section 338 Tariffs on Canada - Tax Foundation",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1156,6 +1158,15 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
+     "domain": "newsweek.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Modi Hails ‘New Era’ With Canada as Trump’s Tariffs Drive Trade Shift - Newsweek",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQc1VUTEVjT1VJQWtrcVFUN0dxWjFxWmdIN0x0cDh4dVdhQUtGZGtyOXdwenlTV2lsRGZMZVJxbTJqSlBncmNLRU1fZFVDNFNhNGtuSGNMWnBEMU5nMVVoa1U5Um9aMExVUDNpM3FLZDlnQ0QyVGJ0UFBnVHkxWHE3bUhKOVZFMk1iSVFTeTc1ZVM2a1BxSUxxZ2tiX1hTWkE?oc=5",
      "domain": "forbes.com",
      "tier": 2,
@@ -1171,15 +1182,6 @@
      "ok": true,
      "quality": 0.83,
      "title": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War - The New York Times",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
-     "domain": "newsweek.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Modi Hails ‘New Era’ With Canada as Trump’s Tariffs Drive Trade Shift - Newsweek",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1229,16 +1231,16 @@
      "source_url": "https://grist.org"
     },
     {
+     "title": "As climate change worsens extreme rainfall, Georgia communities try to prepare - WABE",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakFoYkxkT05OT21qQ0tiOVlxV0FWYUd6WXgyUHFnZlo4elFmNGM4UDItZkVNbXh0QnlBOHVTY3J5UWRualpZeXZsR0FsXzhSRGJVWEgzT3ZPbEMxRGpreUgzUnVrMDJod3MxM01SQ001djctSjBTZmhWQlhQcTd2X0FDdlA3VVk0NEd5eHpKb0FHclQwMDVEdkc0bFN2ZDRO?oc=5",
+     "source": "WABE",
+     "source_url": "https://www.wabe.org"
+    },
+    {
      "title": "First 11 Months of 2026: Second-Warmest Globally, Warmest for U.S. - Climate Central",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YZmc2dTNtYVNCWmpRVVM4Y2JnWlp1dE1jdGF6MTl3Qml2aUtuUE81T3FVSGxrTURNUEVLbXJHaTlIWF9iRUJ5QnNDV25yQ1NpVmMxM0F5Mll4QlVpaThlclE1M1pwaFVNT0pWT3NHT3luTHFIazJHZE9ldTlOeFU?oc=5",
      "source": "Climate Central",
      "source_url": "https://www.climatecentral.org"
-    },
-    {
-     "title": "Climate change - World Health Organization (WHO)",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yRDB5ek91WkJaaXVUZFFYRUlqQndNd0Y3MDh2VTRrdFNMdkNkZG1FaFEzcEJ0WTY2U3ozMmctU1djSmVaZmpab2RhNy1mLUd5U0U4VTZlWVh2Yk5M?oc=5",
-     "source": "World Health Organization (WHO)",
-     "source_url": "https://www.who.int"
     },
     {
      "title": "Weathering the financial storm of extreme weather - World Finance",
@@ -1247,10 +1249,10 @@
      "source_url": "https://www.worldfinance.com"
     },
     {
-     "title": "As climate change worsens extreme rainfall, Georgia communities try to prepare - WABE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakFoYkxkT05OT21qQ0tiOVlxV0FWYUd6WXgyUHFnZlo4elFmNGM4UDItZkVNbXh0QnlBOHVTY3J5UWRualpZeXZsR0FsXzhSRGJVWEgzT3ZPbEMxRGpreUgzUnVrMDJod3MxM01SQ001djctSjBTZmhWQlhQcTd2X0FDdlA3VVk0NEd5eHpKb0FHclQwMDVEdkc0bFN2ZDRO?oc=5",
-     "source": "WABE",
-     "source_url": "https://www.wabe.org"
+     "title": "Climate change - World Health Organization (WHO)",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yRDB5ek91WkJaaXVUZFFYRUlqQndNd0Y3MDh2VTRrdFNMdkNkZG1FaFEzcEJ0WTY2U3ozMmctU1djSmVaZmpab2RhNy1mLUd5U0U4VTZlWVh2Yk5M?oc=5",
+     "source": "World Health Organization (WHO)",
+     "source_url": "https://www.who.int"
     },
     {
      "title": "Extreme weather killed more than 916,000 people over 30 years, Germanwatch finds - tanahair.net",
@@ -1296,21 +1298,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakFoYkxkT05OT21qQ0tiOVlxV0FWYUd6WXgyUHFnZlo4elFmNGM4UDItZkVNbXh0QnlBOHVTY3J5UWRualpZeXZsR0FsXzhSRGJVWEgzT3ZPbEMxRGpreUgzUnVrMDJod3MxM01SQ001djctSjBTZmhWQlhQcTd2X0FDdlA3VVk0NEd5eHpKb0FHclQwMDVEdkc0bFN2ZDRO?oc=5",
+     "domain": "wabe.org",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "As climate change worsens extreme rainfall, Georgia communities try to prepare - WABE",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YZmc2dTNtYVNCWmpRVVM4Y2JnWlp1dE1jdGF6MTl3Qml2aUtuUE81T3FVSGxrTURNUEVLbXJHaTlIWF9iRUJ5QnNDV25yQ1NpVmMxM0F5Mll4QlVpaThlclE1M1pwaFVNT0pWT3NHT3luTHFIazJHZE9ldTlOeFU?oc=5",
      "domain": "climatecentral.org",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "First 11 Months of 2026: Second-Warmest Globally, Warmest for U.S. - Climate Central",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yRDB5ek91WkJaaXVUZFFYRUlqQndNd0Y3MDh2VTRrdFNMdkNkZG1FaFEzcEJ0WTY2U3ozMmctU1djSmVaZmpab2RhNy1mLUd5U0U4VTZlWVh2Yk5M?oc=5",
-     "domain": "who.int",
-     "tier": 1,
-     "ok": true,
-     "quality": 0.83,
-     "title": "Climate change - World Health Organization (WHO)",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1323,12 +1325,12 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPakFoYkxkT05OT21qQ0tiOVlxV0FWYUd6WXgyUHFnZlo4elFmNGM4UDItZkVNbXh0QnlBOHVTY3J5UWRualpZeXZsR0FsXzhSRGJVWEgzT3ZPbEMxRGpreUgzUnVrMDJod3MxM01SQ001djctSjBTZmhWQlhQcTd2X0FDdlA3VVk0NEd5eHpKb0FHclQwMDVEdkc0bFN2ZDRO?oc=5",
-     "domain": "wabe.org",
-     "tier": 3,
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yRDB5ek91WkJaaXVUZFFYRUlqQndNd0Y3MDh2VTRrdFNMdkNkZG1FaFEzcEJ0WTY2U3ozMmctU1djSmVaZmpab2RhNy1mLUd5U0U4VTZlWVh2Yk5M?oc=5",
+     "domain": "who.int",
+     "tier": 1,
      "ok": true,
-     "quality": 0.53,
-     "title": "As climate change worsens extreme rainfall, Georgia communities try to prepare - WABE",
+     "quality": 0.83,
+     "title": "Climate change - World Health Organization (WHO)",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1396,16 +1398,16 @@
      "source_url": "https://ncnewsline.com"
     },
     {
+     "title": "Rethinking the Patient Experience: The Psychology of Waiting - HCO News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGkzUmlSUHJFTER6MDd2dVFqUS1XbGlxRDBaMG41WVdDQTV0VFpEUzducDY1SVRqbzJHbUJUQVBIOVdCQjctM0pYcTlZR0p5RjQ0NnpCWEVZb3hWLTRXRzQ5OV82NDVwdzJhVU9UTUcwbjhzNEx1YUVlaEp0VGJqOTNkWjZiajc1Ny11QnRqN2NkYThwQkE?oc=5",
+     "source": "HCO News",
+     "source_url": "https://hconews.com"
+    },
+    {
      "title": "Opinion | Medicare for All Fails in Canada - WSJ",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpWjgzNzlSZEhZSUVHZGI3dVE1UFhLZnNiT3BvX3kzUnpxclhJSnQxOFB0OXY1Sk80dE1QU195Q0RrSHpYYTN3cVpGMWc0TXpVWmJMZ3BZYnBRaTFvbFYxQVUtYXFUUUpMNjJrbDM0VG5GMEE4UHZKXw?oc=5",
      "source": "WSJ",
      "source_url": "https://www.wsj.com"
-    },
-    {
-     "title": "Doctors say UPMC cuts will hit Children's Hospital harder than the rest of the system - Pittsburgh Business Times - The Business Journals",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFl1c3hUc1ZvUEpYMWNITHJQOTBleW1TMW5TYm5qWUZkS0s2V29ySnRDekwxRTdTNXEzLXQ3U1V3ajhUU1REaEZtcmNYTjRXTldoTGpOTXh4YmZZLXoxUnp6aUxKekpoTDhiM0tBYjJIc01tcTJsV2NhR1Y0cV9sVmdaUEh3WkNMYWt1UkhoRml0dzk0a1RRcnlNVnB6ajU3Zjdv?oc=5",
-     "source": "The Business Journals",
-     "source_url": "https://www.bizjournals.com"
     }
    ],
    "support": [],
@@ -1472,21 +1474,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGkzUmlSUHJFTER6MDd2dVFqUS1XbGlxRDBaMG41WVdDQTV0VFpEUzducDY1SVRqbzJHbUJUQVBIOVdCQjctM0pYcTlZR0p5RjQ0NnpCWEVZb3hWLTRXRzQ5OV82NDVwdzJhVU9UTUcwbjhzNEx1YUVlaEp0VGJqOTNkWjZiajc1Ny11QnRqN2NkYThwQkE?oc=5",
+     "domain": "hconews.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Rethinking the Patient Experience: The Psychology of Waiting - HCO News",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpWjgzNzlSZEhZSUVHZGI3dVE1UFhLZnNiT3BvX3kzUnpxclhJSnQxOFB0OXY1Sk80dE1QU195Q0RrSHpYYTN3cVpGMWc0TXpVWmJMZ3BZYnBRaTFvbFYxQVUtYXFUUUpMNjJrbDM0VG5GMEE4UHZKXw?oc=5",
      "domain": "wsj.com",
      "tier": 1,
      "ok": true,
      "quality": 0.83,
      "title": "Opinion | Medicare for All Fails in Canada - WSJ",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFl1c3hUc1ZvUEpYMWNITHJQOTBleW1TMW5TYm5qWUZkS0s2V29ySnRDekwxRTdTNXEzLXQ3U1V3ajhUU1REaEZtcmNYTjRXTldoTGpOTXh4YmZZLXoxUnp6aUxKekpoTDhiM0tBYjJIc01tcTJsV2NhR1Y0cV9sVmdaUEh3WkNMYWt1UkhoRml0dzk0a1RRcnlNVnB6ajU3Zjdv?oc=5",
-     "domain": "bizjournals.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Doctors say UPMC cuts will hit Children's Hospital harder than the rest of the system - Pittsburgh Business Times - The Business Journals",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -1539,6 +1541,12 @@
      "source_url": "https://www.nytimes.com"
     },
     {
+     "title": "The US population is now shrinking. That’s a problem. - GZERO Media",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXVzRnI3NVo0aEpsOElMSUgzUVhsM2NhTkVGYS1uem1tdzdXMzZlSGxIN0RhdHJGVVdUMnZ6M0JXODVBZXROaWs1VUJRU2h5UWVwLUJrcXoweGt1TDdYM0tPUGJUenBaTWliUUZKYWxVbnBqM0EzMnBESU5lU2VscXNtYTlBUUlsUjF2SkNXSEhVV2UwS2s1UUtwa3lfUQ?oc=5",
+     "source": "GZERO Media",
+     "source_url": "https://www.gzeromedia.com"
+    },
+    {
      "title": "‘Left to our own fate’: Elderly Algerians battle red tape and hardship - Middle East Eye",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUMtWjRZT0QxaHU3WTMtcWZndEJWLW9sVE9DMkdBSWd1ZnE0eENpTTJyV2xfN0VfenE2S0E4SFkwb2JGbkZCcGs3RzJmRUdHblVrNmJtYWU0a0s1MFAtRzk0bzVnSGdxd0FqVnVoTy1uRFhvSmNSdkljY0RSUjRNQkxuZ0U3Ql9mZ04tSGRBZ0ViMXlkTkNZMVZZcERXSV9l?oc=5",
      "source": "Middle East Eye",
@@ -1549,12 +1557,6 @@
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX3dRZjM1cS1WOHVVZC1EY1RVSk5NbUpVbEM2b2lTYUFqTVF0Y3BabXBLNFQ2dFZTN2h1NU5XLU1tRndnX01vMzhpUGczVmVwQmxhd2JaTUpidjF4X2RpRjZpSkhveXRENnBDOVptXzZPOUJXR3N5bVFuZ2VpeElOY2hvZWlSbEdJOVFEUVVFcUNzS2lHaDRZSkRpOHMyemhKVk9PamFaTHVHZ05DN01n?oc=5",
      "source": "Bloomberg",
      "source_url": "https://www.bloomberg.com"
-    },
-    {
-     "title": "Paying for the Oldest Society: Pension and Tax Reform in an Open-Source Overlapping-Generations Model of Japan - Pension Policy International",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDQ4VzZSWS1PNERNZDdFaWVRQmJ4SEJxRTRfMjY2WTRKLTMzOXFUMkZXeWRfR1pEZm5XMFNmdnVkRjRkWjR3dGRyZ0pIZF91cFZKc2liX3BidUUwQVFxd3pmZlgyV2hnVUhPZ2VaSDNaeWlOdnhoSEJXc05yOGJJNHBvMU1sVFo2REtVT3hKZnllZWNaVzZCTmNBREdJWXJVczhobDExQm5sX0RXcUNuOHBLSy00UTFMOWZjZjdmVzdjWER1RHkzUXZJOGRLa0RKMEFQMnNYTVhsTXlRRjJ0WGw1bnZNRUFD?oc=5",
-     "source": "Pension Policy International",
-     "source_url": "https://www.pensionpolicyinternational.com"
     }
    ],
    "support": [],
@@ -1612,6 +1614,15 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWXVzRnI3NVo0aEpsOElMSUgzUVhsM2NhTkVGYS1uem1tdzdXMzZlSGxIN0RhdHJGVVdUMnZ6M0JXODVBZXROaWs1VUJRU2h5UWVwLUJrcXoweGt1TDdYM0tPUGJUenBaTWliUUZKYWxVbnBqM0EzMnBESU5lU2VscXNtYTlBUUlsUjF2SkNXSEhVV2UwS2s1UUtwa3lfUQ?oc=5",
+     "domain": "gzeromedia.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "The US population is now shrinking. That’s a problem. - GZERO Media",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaUMtWjRZT0QxaHU3WTMtcWZndEJWLW9sVE9DMkdBSWd1ZnE0eENpTTJyV2xfN0VfenE2S0E4SFkwb2JGbkZCcGs3RzJmRUdHblVrNmJtYWU0a0s1MFAtRzk0bzVnSGdxd0FqVnVoTy1uRFhvSmNSdkljY0RSUjRNQkxuZ0U3Ql9mZ04tSGRBZ0ViMXlkTkNZMVZZcERXSV9l?oc=5",
      "domain": "middleeasteye.net",
      "tier": 3,
@@ -1627,15 +1638,6 @@
      "ok": true,
      "quality": 0.83,
      "title": "Aging Population Set to Deepen Global Debt Squeeze, IIF Says - Bloomberg",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTDQ4VzZSWS1PNERNZDdFaWVRQmJ4SEJxRTRfMjY2WTRKLTMzOXFUMkZXeWRfR1pEZm5XMFNmdnVkRjRkWjR3dGRyZ0pIZF91cFZKc2liX3BidUUwQVFxd3pmZlgyV2hnVUhPZ2VaSDNaeWlOdnhoSEJXc05yOGJJNHBvMU1sVFo2REtVT3hKZnllZWNaVzZCTmNBREdJWXJVczhobDExQm5sX0RXcUNuOHBLSy00UTFMOWZjZjdmVzdjWER1RHkzUXZJOGRLa0RKMEFQMnNYTVhsTXlRRjJ0WGw1bnZNRUFD?oc=5",
-     "domain": "pensionpolicyinternational.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Paying for the Oldest Society: Pension and Tax Reform in an Open-Source Overlapping-Generations Model of Japan - Pension Policy Internationa",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -1804,7 +1806,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 96000,
+   "traffic": 94000,
    "news": [
     {
      "title": "The Return of Private Student Loans – Julia R. Cartwright - Law & Liberty",
@@ -1862,7 +1864,7 @@
     "niche_fit": 0.5,
     "source_quality": 0.71
    },
-   "score": 55.0,
+   "score": 54.9,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SVzZvMi1UQ0MxNzdyUzBJeXdyT1R4SWk2aWhiakNkTlZvRThkMXg0Y3UzSE14b2JTT2FxZlY0T2xnTmZwN0VvRXV6OGNQZjREZ0ZPMng5WnlwN1ZmU0tSVXZLc295c19aMlln?oc=5",
@@ -1986,16 +1988,16 @@
      "source_url": "https://timesofindia.indiatimes.com"
     },
     {
-     "title": "Cost of living tops Israelis' civilian concerns, followed by personal security - Knesset survey - The Jerusalem Post",
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZEZjdjhpTEpkUXpRaGdrOXBJbFdQdldSQ2xPU0ZTcTh2QjJZRFozQzczOWNjT2pZYlNvMXFneTZHNGp4SFBiYVliWTZoSE5mUU8yMDVyQVFyWF9o?oc=5",
-     "source": "The Jerusalem Post",
-     "source_url": "https://www.jpost.com"
-    },
-    {
      "title": "Andy Burnham vows 10-year plan will help fix cost of living crisis - The Independent",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLU1NUG1VSS15TmpYdkpHMi1hUlJwSzBNcFJnb1pYY2xXQnlqdEl4T1oxYTNIaDAwVXZSck5wUVdYY2U5QU9GZk9yMlVieG1YaDBOLXdPQ1NUMHFXZUVjMXE0TV94aXdLbkc1U185SVJINHdyWEREWF9scXQzTWNVbzBKOHNobk9XRkpHc0RpcFc0M0dBQ2NqdlN4RDVUT0MxNVdjVjdXVG5Jbkkt?oc=5",
      "source": "The Independent",
      "source_url": "https://www.independent.co.uk"
+    },
+    {
+     "title": "Cost of living tops Israelis' civilian concerns, followed by personal security - Knesset survey - The Jerusalem Post",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZEZjdjhpTEpkUXpRaGdrOXBJbFdQdldSQ2xPU0ZTcTh2QjJZRFozQzczOWNjT2pZYlNvMXFneTZHNGp4SFBiYVliWTZoSE5mUU8yMDVyQVFyWF9o?oc=5",
+     "source": "The Jerusalem Post",
+     "source_url": "https://www.jpost.com"
     },
     {
      "title": "A grocery store at the center of Jackson’s cost-of-living-crisis - The Daily News | Texas' Oldest Newspaper",
@@ -2061,21 +2063,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZEZjdjhpTEpkUXpRaGdrOXBJbFdQdldSQ2xPU0ZTcTh2QjJZRFozQzczOWNjT2pZYlNvMXFneTZHNGp4SFBiYVliWTZoSE5mUU8yMDVyQVFyWF9o?oc=5",
-     "domain": "jpost.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Cost of living tops Israelis' civilian concerns, followed by personal security - Knesset survey - The Jerusalem Post",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLU1NUG1VSS15TmpYdkpHMi1hUlJwSzBNcFJnb1pYY2xXQnlqdEl4T1oxYTNIaDAwVXZSck5wUVdYY2U5QU9GZk9yMlVieG1YaDBOLXdPQ1NUMHFXZUVjMXE0TV94aXdLbkc1U185SVJINHdyWEREWF9scXQzTWNVbzBKOHNobk9XRkpHc0RpcFc0M0dBQ2NqdlN4RDVUT0MxNVdjVjdXVG5Jbkkt?oc=5",
      "domain": "independent.co.uk",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Andy Burnham vows 10-year plan will help fix cost of living crisis - The Independent",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54ZEZjdjhpTEpkUXpRaGdrOXBJbFdQdldSQ2xPU0ZTcTh2QjJZRFozQzczOWNjT2pZYlNvMXFneTZHNGp4SFBiYVliWTZoSE5mUU8yMDVyQVFyWF9o?oc=5",
+     "domain": "jpost.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Cost of living tops Israelis' civilian concerns, followed by personal security - Knesset survey - The Jerusalem Post",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -2137,6 +2139,12 @@
      "source_url": "https://immigcanada.com"
     },
     {
+     "title": "Carney ‘trying to hide’ immigration levels: Michelle Rempel-Garner - National Post",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFowLVREaUQ2cU1tY2xUVER2OUV5S0c3dnN5Q2xsRENGM0pzcjJuZERjbzZJTTF0Y0dZMzdYbWRjXzFkdVJyU3A4bGo5VldSTGRoRTV6RU14Y3pYRDg0aDFVa1duVkZiNHJwaHNjVHRpTkNIVUpqcWtlSklDOVpiUUlQM3Y4ZnNXYTJxTFVIRDdRaGZKWElyQmNIZFlqdw?oc=5",
+     "source": "National Post",
+     "source_url": "https://nationalpost.com"
+    },
+    {
      "title": "BREAKING: Quebec shuts door to PEQ immigration pathway - CIC News",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnk1c0ZQRHhOOXE4ZkZ0WWhWYWhyaHdIeUxnTE5HMEQ5UTFSLVBRNUU3Q3ZBT05Ec2NpeUwtd3dyVDZSRDBoZU1LQnQ1bHZ2TGlxRGY3ekhJY1RhdURZdFVpS19fRHg2UWdIejFybThqYXV5ZW53aXU2djVEd2xhREd5cHhyNXc1NlhnVEdrSWJjSTDSAZgBQVVfeXFMUHd0NWtZSXMzVHBJR0Q1WWlERlBYRWU0bmVpdVBiT2RLRGZCdzNBQks5S19iY1NJelBmeGNpX1FFZWJEQzZpRnVCNEdYcG85b0IwTGFjOFdlUzNXSDM5UFlEbjJfSjRkQllRWjROWkdTT09pWXZ4eFNCZ0szSnRrOUNiWjBObmdoV1BpMU95NFVtdTNVQXYybFA?oc=5",
      "source": "CIC News",
@@ -2147,12 +2155,6 @@
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUzdwWE5wQjBYcGFabFRHMHI0cmpHMFNUenQyRk1XeThZX25xLWlLejg3eFFBZmFPai14VlZaUGxFSG1saFVrOWVLVkx4LXBUNWxjU3pyTmdMSTFwaTU3LVhUM01UeDZpcEQwV29uLUJZOVRreW5CTy1WTlc1cnU4cEVDOURkbDhlODk1d2w1YmU?oc=5",
      "source": "3News",
      "source_url": "https://3news.com"
-    },
-    {
-     "title": "International Students Eye Asia as Canada Cuts Intake - Asian Pacific Post",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFVMQjRoektFZzFEYUFVMGYxcmNwaWtjeVQ4cVJzTXRmcmNqbm5sUmNDYmtVVTcydGNtS1lpUHp3VU1tU1dRUkdRVUcxZER5NGlYWlRFZHJkdVZoTTF6MlZsNXhPV0g3QUxQS1BJSVFLdzdOOVQycjAzc1FtTmxDdGQ0NlVEbzJKdXF2Q2E4ODJxT3VTZkpOc1dHQm1Rakk?oc=5",
-     "source": "Asian Pacific Post",
-     "source_url": "https://asianpacificpost.com"
     }
    ],
    "support": [
@@ -2212,6 +2214,15 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUFowLVREaUQ2cU1tY2xUVER2OUV5S0c3dnN5Q2xsRENGM0pzcjJuZERjbzZJTTF0Y0dZMzdYbWRjXzFkdVJyU3A4bGo5VldSTGRoRTV6RU14Y3pYRDg0aDFVa1duVkZiNHJwaHNjVHRpTkNIVUpqcWtlSklDOVpiUUlQM3Y4ZnNXYTJxTFVIRDdRaGZKWElyQmNIZFlqdw?oc=5",
+     "domain": "nationalpost.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Carney ‘trying to hide’ immigration levels: Michelle Rempel-Garner - National Post",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNnk1c0ZQRHhOOXE4ZkZ0WWhWYWhyaHdIeUxnTE5HMEQ5UTFSLVBRNUU3Q3ZBT05Ec2NpeUwtd3dyVDZSRDBoZU1LQnQ1bHZ2TGlxRGY3ekhJY1RhdURZdFVpS19fRHg2UWdIejFybThqYXV5ZW53aXU2djVEd2xhREd5cHhyNXc1NlhnVEdrSWJjSTDSAZgBQVVfeXFMUHd0NWtZSXMzVHBJR0Q1WWlERlBYRWU0bmVpdVBiT2RLRGZCdzNBQks5S19iY1NJelBmeGNpX1FFZWJEQzZpRnVCNEdYcG85b0IwTGFjOFdlUzNXSDM5UFlEbjJfSjRkQllRWjROWkdTT09pWXZ4eFNCZ0szSnRrOUNiWjBObmdoV1BpMU95NFVtdTNVQXYybFA?oc=5",
      "domain": "cicnews.com",
      "tier": 3,
@@ -2227,15 +2238,6 @@
      "ok": true,
      "quality": 0.53,
      "title": "Canada to admit 380,000 permanent residents a year from 2027 - 3News",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRFVMQjRoektFZzFEYUFVMGYxcmNwaWtjeVQ4cVJzTXRmcmNqbm5sUmNDYmtVVTcydGNtS1lpUHp3VU1tU1dRUkdRVUcxZER5NGlYWlRFZHJkdVZoTTF6MlZsNXhPV0g3QUxQS1BJSVFLdzdOOVQycjAzc1FtTmxDdGQ0NlVEbzJKdXF2Q2E4ODJxT3VTZkpOc1dHQm1Rakk?oc=5",
-     "domain": "asianpacificpost.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "International Students Eye Asia as Canada Cuts Intake - Asian Pacific Post",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -2255,7 +2257,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 98000,
+   "traffic": 100000,
    "news": [
     {
      "title": "The loneliness epidemic is going viral - CBS News",
@@ -2313,7 +2315,7 @@
     "niche_fit": 0.23,
     "source_quality": 0.71
    },
-   "score": 46.8,
+   "score": 46.9,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW1uVllFd0RhZ3JEYnlqWWNJTmhuMjRhSXJaR3pIMnFMRG9NOGlQQnU1YVVYVWZwbl92a0s1aDR4T0F5YmU1ODdFNFpTZGF5NjB2X2l0REdfNmM1Y1BucFNKTmJ5TTBXVlNYVlVYbEl2Q1RPd2thb0tidTFhSnJwNlRDbTlaMGswX0E?oc=5",
@@ -2419,10 +2421,10 @@
      "source_url": "https://www.liberties.eu"
     },
     {
-     "title": "Irish deepfake debate highlights governance risks for businesses deploying AI - Pinsent Masons",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0ZUQW16M3lrejM5U19kTkVtYnFyanQ0c3M0U1dNNkhmRHlrc2Fiem5FTEt6Q0RvWE8xTUVCazJfalpYM1RlZy1ZYW43WGhWakxPek1FN1habGpGTGNLdUxEY0hpZGZmNEJuS3dFUHc4VjB6QkZBMEs5dDUtam1ocjljT1otbEl3NlZrSEVrWFVTZUR5Q2ZNUGNkUC0tVmh2REg4ZkFPV3ZKTFdIY1VBUnoxcU9wQm4zd1JGUw?oc=5",
-     "source": "Pinsent Masons",
-     "source_url": "https://www.pinsentmasons.com"
+     "title": "Editorial: AI-Generated Public Comments Must Be Cut Off - Contra Costa News",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0JiUU5TWHlBejM5bUF1SFZ3ZlUxbDRZcHh4RV9aOFEyWlozMllCQ3ZvWlpFSlN2d0YzWW85TEU3UzVjMWJxTFhxbVZzNmJpc0pGdnR3ekJRYmNhMlkzLVJNVWRJUF80S0tkSDdfSlV1Yk9xRThQbmhUT1VCVjlVdi1yY1hzaEEtWTRVU0dfVnN6VGxOVlE?oc=5",
+     "source": "Contra Costa News",
+     "source_url": "https://contracosta.news"
     },
     {
      "title": "Beyond the Screen: How Misinformation and Disinformation Threaten Our Communities - Dubawa",
@@ -2437,22 +2439,22 @@
      "source_url": "https://ppc.land"
     },
     {
-     "title": "Editorial: AI-Generated Public Comments Must Be Cut Off - Contra Costa News",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0JiUU5TWHlBejM5bUF1SFZ3ZlUxbDRZcHh4RV9aOFEyWlozMllCQ3ZvWlpFSlN2d0YzWW85TEU3UzVjMWJxTFhxbVZzNmJpc0pGdnR3ekJRYmNhMlkzLVJNVWRJUF80S0tkSDdfSlV1Yk9xRThQbmhUT1VCVjlVdi1yY1hzaEEtWTRVU0dfVnN6VGxOVlE?oc=5",
-     "source": "Contra Costa News",
-     "source_url": "https://contracosta.news"
+     "title": "Irish deepfake debate highlights governance risks for businesses deploying AI - Pinsent Masons",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0ZUQW16M3lrejM5U19kTkVtYnFyanQ0c3M0U1dNNkhmRHlrc2Fiem5FTEt6Q0RvWE8xTUVCazJfalpYM1RlZy1ZYW43WGhWakxPek1FN1habGpGTGNLdUxEY0hpZGZmNEJuS3dFUHc4VjB6QkZBMEs5dDUtam1ocjljT1otbEl3NlZrSEVrWFVTZUR5Q2ZNUGNkUC0tVmh2REg4ZkFPV3ZKTFdIY1VBUnoxcU9wQm4zd1JGUw?oc=5",
+     "source": "Pinsent Masons",
+     "source_url": "https://www.pinsentmasons.com"
+    },
+    {
+     "title": "Can INEC Win the Battle Against Electoral Deepfakes? ‎ - Politics Digest",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PNms0YnlnZmhqN2ZzQ2pRSW41bGk2TWtMb1I3cVFPeElHVl9Md2w4YWpNSXVsa2xHY0RRTHl6S0dUMGRSRXNkNzVCVmFNcDBCRWhkVm5jMzFudHdoOHZjZmZ0UW0?oc=5",
+     "source": "Politics Digest",
+     "source_url": "https://politicsdigest.ng"
     },
     {
      "title": "Press Release: Debbie Dingell Introduces Bill to Ban Distribution of AI-Generated Medical Deepfakes - Quiver Quantitative",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMHVURWZVbkRiR0ZpWW5aLUMwS2JPLWYwV2JMTEZZVGhvbldyektZVUtnQmlHTm1peklKU3VpUTd0T1dldlhtMVZHajJaM01xSThvOFcwTFpzVWVvN2JmX1BncnlEZHcxQ3EtVUZ1WlJVa3hYREd2LUVpSWRFR0pqaF9jN2dVV1lnZVpubjVaT2xueDRLVHR3NmtZWThGWlFSQXZ5YTZyT0o5dVJyRHRFYlJiSGNVUTdUSjh1YWl1aDNQNkp3WFhzWFowVDNEN2c?oc=5",
      "source": "Quiver Quantitative",
      "source_url": "https://www.quiverquant.com"
-    },
-    {
-     "title": "2027 polls: INEC warns media against fake news, partisan reporting, deep fakes - ThePointNG",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaHZEOUI5akFZRmViY01Na19TaGNLVjZXUlpndV9KQnFtN1NpQ1VyTDQxRXhYc09KQmRKWXdyb0FpM3RvZ3FVVDBKbGM5Qm4tMDQ2V09TVUFSS0NRTU1nWTRZTFcyMml3ZzViZlZfdjYxQ082b1ZzWVFXMzB6OWNPMVlvUG5IbVNtSzR2RVhOR0YyWHByaDg0VU9HYTZvQlJ5YkRjRkZ3?oc=5",
-     "source": "ThePointNG",
-     "source_url": "https://www.thepointng.com"
     }
    ],
    "support": [],
@@ -2483,12 +2485,12 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0ZUQW16M3lrejM5U19kTkVtYnFyanQ0c3M0U1dNNkhmRHlrc2Fiem5FTEt6Q0RvWE8xTUVCazJfalpYM1RlZy1ZYW43WGhWakxPek1FN1habGpGTGNLdUxEY0hpZGZmNEJuS3dFUHc4VjB6QkZBMEs5dDUtam1ocjljT1otbEl3NlZrSEVrWFVTZUR5Q2ZNUGNkUC0tVmh2REg4ZkFPV3ZKTFdIY1VBUnoxcU9wQm4zd1JGUw?oc=5",
-     "domain": "pinsentmasons.com",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0JiUU5TWHlBejM5bUF1SFZ3ZlUxbDRZcHh4RV9aOFEyWlozMllCQ3ZvWlpFSlN2d0YzWW85TEU3UzVjMWJxTFhxbVZzNmJpc0pGdnR3ekJRYmNhMlkzLVJNVWRJUF80S0tkSDdfSlV1Yk9xRThQbmhUT1VCVjlVdi1yY1hzaEEtWTRVU0dfVnN6VGxOVlE?oc=5",
+     "domain": "contracosta.news",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
-     "title": "Irish deepfake debate highlights governance risks for businesses deploying AI - Pinsent Masons",
+     "title": "Editorial: AI-Generated Public Comments Must Be Cut Off - Contra Costa News",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -2510,12 +2512,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0JiUU5TWHlBejM5bUF1SFZ3ZlUxbDRZcHh4RV9aOFEyWlozMllCQ3ZvWlpFSlN2d0YzWW85TEU3UzVjMWJxTFhxbVZzNmJpc0pGdnR3ekJRYmNhMlkzLVJNVWRJUF80S0tkSDdfSlV1Yk9xRThQbmhUT1VCVjlVdi1yY1hzaEEtWTRVU0dfVnN6VGxOVlE?oc=5",
-     "domain": "contracosta.news",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0ZUQW16M3lrejM5U19kTkVtYnFyanQ0c3M0U1dNNkhmRHlrc2Fiem5FTEt6Q0RvWE8xTUVCazJfalpYM1RlZy1ZYW43WGhWakxPek1FN1habGpGTGNLdUxEY0hpZGZmNEJuS3dFUHc4VjB6QkZBMEs5dDUtam1ocjljT1otbEl3NlZrSEVrWFVTZUR5Q2ZNUGNkUC0tVmh2REg4ZkFPV3ZKTFdIY1VBUnoxcU9wQm4zd1JGUw?oc=5",
+     "domain": "pinsentmasons.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
-     "title": "Editorial: AI-Generated Public Comments Must Be Cut Off - Contra Costa News",
+     "title": "Irish deepfake debate highlights governance risks for businesses deploying AI - Pinsent Masons",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PNms0YnlnZmhqN2ZzQ2pRSW41bGk2TWtMb1I3cVFPeElHVl9Md2w4YWpNSXVsa2xHY0RRTHl6S0dUMGRSRXNkNzVCVmFNcDBCRWhkVm5jMzFudHdoOHZjZmZ0UW0?oc=5",
+     "domain": "politicsdigest.ng",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Can INEC Win the Battle Against Electoral Deepfakes? ‎ - Politics Digest",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -2525,15 +2536,6 @@
      "ok": true,
      "quality": 0.53,
      "title": "Press Release: Debbie Dingell Introduces Bill to Ban Distribution of AI-Generated Medical Deepfakes - Quiver Quantitative",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaHZEOUI5akFZRmViY01Na19TaGNLVjZXUlpndV9KQnFtN1NpQ1VyTDQxRXhYc09KQmRKWXdyb0FpM3RvZ3FVVDBKbGM5Qm4tMDQ2V09TVUFSS0NRTU1nWTRZTFcyMml3ZzViZlZfdjYxQ082b1ZzWVFXMzB6OWNPMVlvUG5IbVNtSzR2RVhOR0YyWHByaDg0VU9HYTZvQlJ5YkRjRkZ3?oc=5",
-     "domain": "thepointng.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "2027 polls: INEC warns media against fake news, partisan reporting, deep fakes - ThePointNG",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -2669,16 +2671,16 @@
      "source_url": "https://www.chilkatvalleynews.com"
     },
     {
-     "title": "Population decline leading to decreases in U.S. Catholic, public school enrollment - EWTN News",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTV2cWhwX290VTg5ZnA0aVBUZHB4RlNqTWpQSUlhUHdpSFNnVFFfcjQ2MTJBMThrM2pBdF9aZVdlQ2w4R0ZoY1gwT244NG10Ml9Iak1FZlQ4MGJHb2lGTlM2bGMxRjdmYU9MeTMwTUtqZFVCdmN6WnlpUXEydk1fcTR0ZkZNLTQ2bHV1bGpXM3Z2UTVqMXZhM00zR19rWFVkTHc2UklCeWg4UHBuaE10eVh1Ulo?oc=5",
-     "source": "EWTN News",
-     "source_url": "https://www.ewtnnews.com"
-    },
-    {
      "title": "Fact Check Team: What's behind the US population decline? - WKRC",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHVMcTdfbFJBMHptV0l2TTRJQVpfcmNUUWhtLURLMXlIeHlMMFlpRUEzb3lCMk52cUFZYzNoNm4wb0dkb2xld2NjU3hPdDZYbTBJRWlhSVNQQzIwUTMyUzNzNko4TWVHWVRCLU1YWlhNRklHdGFvTnVHRDQwbENQUGRsejdVd1lCUnFobzJkd2w0dXpaLXZR?oc=5",
      "source": "WKRC",
      "source_url": "https://local12.com"
+    },
+    {
+     "title": "Population decline leading to decreases in U.S. Catholic, public school enrollment - EWTN News",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTV2cWhwX290VTg5ZnA0aVBUZHB4RlNqTWpQSUlhUHdpSFNnVFFfcjQ2MTJBMThrM2pBdF9aZVdlQ2w4R0ZoY1gwT244NG10Ml9Iak1FZlQ4MGJHb2lGTlM2bGMxRjdmYU9MeTMwTUtqZFVCdmN6WnlpUXEydk1fcTR0ZkZNLTQ2bHV1bGpXM3Z2UTVqMXZhM00zR19rWFVkTHc2UklCeWg4UHBuaE10eVh1Ulo?oc=5",
+     "source": "EWTN News",
+     "source_url": "https://www.ewtnnews.com"
     },
     {
      "title": "Global depopulation crisis: Birth rates fall worldwide - UkrMedia News",
@@ -2742,21 +2744,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTV2cWhwX290VTg5ZnA0aVBUZHB4RlNqTWpQSUlhUHdpSFNnVFFfcjQ2MTJBMThrM2pBdF9aZVdlQ2w4R0ZoY1gwT244NG10Ml9Iak1FZlQ4MGJHb2lGTlM2bGMxRjdmYU9MeTMwTUtqZFVCdmN6WnlpUXEydk1fcTR0ZkZNLTQ2bHV1bGpXM3Z2UTVqMXZhM00zR19rWFVkTHc2UklCeWg4UHBuaE10eVh1Ulo?oc=5",
-     "domain": "ewtnnews.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Population decline leading to decreases in U.S. Catholic, public school enrollment - EWTN News",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaHVMcTdfbFJBMHptV0l2TTRJQVpfcmNUUWhtLURLMXlIeHlMMFlpRUEzb3lCMk52cUFZYzNoNm4wb0dkb2xld2NjU3hPdDZYbTBJRWlhSVNQQzIwUTMyUzNzNko4TWVHWVRCLU1YWlhNRklHdGFvTnVHRDQwbENQUGRsejdVd1lCUnFobzJkd2w0dXpaLXZR?oc=5",
      "domain": "local12.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Fact Check Team: What's behind the US population decline? - WKRC",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNTV2cWhwX290VTg5ZnA0aVBUZHB4RlNqTWpQSUlhUHdpSFNnVFFfcjQ2MTJBMThrM2pBdF9aZVdlQ2w4R0ZoY1gwT244NG10Ml9Iak1FZlQ4MGJHb2lGTlM2bGMxRjdmYU9MeTMwTUtqZFVCdmN6WnlpUXEydk1fcTR0ZkZNLTQ2bHV1bGpXM3Z2UTVqMXZhM00zR19rWFVkTHc2UklCeWg4UHBuaE10eVh1Ulo?oc=5",
+     "domain": "ewtnnews.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Population decline leading to decreases in U.S. Catholic, public school enrollment - EWTN News",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -2794,14 +2796,14 @@
      "source": "Sportsnet.ca"
     },
     {
-     "title": "Week 14 NFL picks against the spread, predictions for every game: Bengals need a win, but Chiefs are playing well",
-     "url": "https://sports.yahoo.com/nfl/betting/article/week-14-nfl-picks-against-the-spread-predictions-for-every-game-bengals-need-a-win-but-chiefs-are-playing-well-140100931.html",
-     "source": "Yahoo Sports"
-    },
-    {
      "title": "FanDuel Sunday: The Chiefs run game will be on display in Cincinnati",
      "url": "https://www.tsn.ca/betting/video/2026/12/13/fanduel-sunday-the-chiefs-run-game-will-be-on-display-in-cincinnati/",
      "source": "TSN"
+    },
+    {
+     "title": "Week 14 NFL picks against the spread, predictions for every game: Bengals need a win, but Chiefs are playing well",
+     "url": "https://sports.yahoo.com/nfl/betting/article/week-14-nfl-picks-against-the-spread-predictions-for-every-game-bengals-need-a-win-but-chiefs-are-playing-well-140100931.html",
+     "source": "Yahoo Sports"
     },
     {
      "title": "How To Watch Chiefs vs Bengals Stripe The Jungle Week 14: TV, Streaming and Radio Information",
@@ -2841,18 +2843,6 @@
      "title": "NFL Week 14 preview: Mahomes vs. Burrow with plenty on the line - Sportsnet.ca"
     },
     {
-     "url": "https://sports.yahoo.com/nfl/betting/article/week-14-nfl-picks-against-the-spread-predictions-for-every-game-bengals-need-a-win-but-chiefs-are-playing-well-140100931.html",
-     "domain": "sports.yahoo.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 1292,
-     "age_days": 0,
-     "outbound_links": 96,
-     "quality": 0.7,
-     "title": "Week 14 NFL picks against the spread, predictions for every game: Bengals need a win, but Chiefs are playing well - Yahoo Sports"
-    },
-    {
      "url": "https://www.tsn.ca/betting/video/2026/12/13/fanduel-sunday-the-chiefs-run-game-will-be-on-display-in-cincinnati/",
      "domain": "tsn.ca",
      "tier": 3,
@@ -2863,6 +2853,18 @@
      "outbound_links": 93,
      "quality": 0.46,
      "title": "FanDuel Sunday: The Chiefs run game will be on display in Cincinnati – TSN"
+    },
+    {
+     "url": "https://sports.yahoo.com/nfl/betting/article/week-14-nfl-picks-against-the-spread-predictions-for-every-game-bengals-need-a-win-but-chiefs-are-playing-well-140100931.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1292,
+     "age_days": 0,
+     "outbound_links": 96,
+     "quality": 0.7,
+     "title": "Week 14 NFL picks against the spread, predictions for every game: Bengals need a win, but Chiefs are playing well - Yahoo Sports"
     }
    ],
    "best_source": {
@@ -2879,90 +2881,85 @@
    }
   },
   {
-   "topic": "strike",
+   "topic": "nfl playoff picture",
    "kind": "google_trend",
    "geos": [
-    "GB"
+    "US"
    ],
-   "traffic": 5000,
+   "traffic": 10000,
    "news": [
     {
-     "title": "Driving tests to be cancelled as examiners join strike",
-     "url": "https://www.thetimes.com/article/driving-tests-strikes-december-christmas-gw7vbsrnc",
-     "source": "The Times"
+     "title": "NFL Week 14 playoff picture: Clinching scenarios, standings",
+     "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+     "source": "ESPN"
     },
     {
-     "title": "Driving tests facing disruption from strike action next week",
-     "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po",
-     "source": "BBC"
+     "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season",
+     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+     "source": "NFL.com"
     },
     {
-     "title": "Driving examiner strike: 17 December 2026",
-     "url": "https://www.gov.uk/government/news/driving-examiner-strike-17-december-2026",
-     "source": "GOV.UK"
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+     "source": "NBC Sports"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.7,
+    "attention": 0.75,
     "breadth": 0.0,
     "niche_fit": 0.0,
-    "source_quality": 0.89
+    "source_quality": 0.67
    },
-   "score": 33.3,
+   "score": 33.1,
    "sources_checked": [
     {
-     "url": "https://www.thetimes.com/article/driving-tests-strikes-december-christmas-gw7vbsrnc",
-     "domain": "thetimes.com",
+     "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
+     "domain": "espn.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+     "domain": "nfl.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 16,
-     "age_days": 1,
-     "outbound_links": 14,
-     "quality": 0.44,
-     "title": "Driving tests to be cancelled as examiners join strike"
+     "words": 148,
+     "age_days": 4,
+     "outbound_links": 99,
+     "quality": 0.47,
+     "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season | Latest NFL News, Analysis & Updates | NFL.com"
     },
     {
-     "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po",
-     "domain": "bbc.co.uk",
-     "tier": 1,
-     "ok": true,
-     "status": 200,
-     "words": 354,
-     "age_days": 1,
-     "outbound_links": 60,
-     "quality": 0.89,
-     "title": "Driving tests facing disruption from strike action next week - BBC News"
-    },
-    {
-     "url": "https://www.gov.uk/government/news/driving-examiner-strike-17-december-2026",
-     "domain": "gov.uk",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+     "domain": "nbcsports.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 724,
-     "age_days": 2,
-     "outbound_links": 5,
-     "quality": 0.61,
-     "title": "Driving examiner strike: 17 December 2026 - GOV.UK"
+     "words": 519,
+     "age_days": 0,
+     "outbound_links": 30,
+     "quality": 0.67,
+     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14 - NBC Sports"
     }
    ],
    "best_source": {
-    "url": "https://www.bbc.co.uk/news/articles/c6y0x4zdyx2po",
-    "domain": "bbc.co.uk",
-    "tier": 1,
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
+    "domain": "nbcsports.com",
+    "tier": 3,
     "ok": true,
     "status": 200,
-    "words": 354,
-    "age_days": 1,
-    "outbound_links": 60,
-    "quality": 0.89,
-    "title": "Driving tests facing disruption from strike action next week - BBC News"
+    "words": 519,
+    "age_days": 0,
+    "outbound_links": 30,
+    "quality": 0.67,
+    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14 - NBC Sports"
    }
   },
   {
-   "topic": "bucs",
+   "topic": "san francisco 49ers schedule",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -2970,161 +2967,246 @@
    "traffic": 2000,
    "news": [
     {
-     "title": "Bucs' social media team freaks out players with one simple question: 'This is a f—ing set up'",
-     "url": "https://www.foxnews.com/outkick-sports/bucs-social-media-freaks-players-simple-question-f-ing-set-up",
-     "source": "Fox News"
+     "title": "Deebo Samuel Sr., Puni ACTIVE vs. Rams; Week 14 Inactives #LARvsSF",
+     "url": "https://www.49ers.com/news/deebo-samuel-sr-puni-active-vs-rams-week-14-inactives-larvssf",
+     "source": "49ers.com"
     },
     {
-     "title": "What Buccaneers Need To Do To Win NFC South Division Over Panthers",
-     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html",
+     "title": "Deebo Samuel, Mike Evans, Myles Garrett all active for 49ers-Rams",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-myles-garrett-all-active-for-49ers-rams",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "How healthy is 49ers offense for Rams game?",
+     "url": "https://sports.yahoo.com/nfl/articles/healthy-49ers-offense-rams-game-160219176.html",
      "source": "Yahoo Sports"
+    }
+   ],
+   "support": [
+    "youtube"
+   ],
+   "scores": {
+    "attention": 0.62,
+    "breadth": 0.12,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 31.9,
+   "sources_checked": [
+    {
+     "url": "https://www.49ers.com/news/deebo-samuel-sr-puni-active-vs-rams-week-14-inactives-larvssf",
+     "domain": "49ers.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 499,
+     "age_days": 0,
+     "outbound_links": 59,
+     "quality": 0.66,
+     "title": "Deebo Samuel Sr., Puni ACTIVE vs. Rams; Week 14 Inactives #LARvsSF"
     },
     {
-     "title": "5 moments that could come back to haunt the Bucs",
-     "url": "https://www.tampabay.com/viewpoints/2026/12/08/tampa-bay-bucs-mnf-panthers-jalon-daniels-mike-evans/",
-     "source": "Tampa Bay Times"
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-mike-evans-myles-garrett-all-active-for-49ers-rams",
+     "domain": "nbcsports.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 185,
+     "age_days": 0,
+     "outbound_links": 30,
+     "quality": 0.53,
+     "title": "Deebo Samuel, Mike Evans, Myles Garrett all active for 49ers-Rams - NBC Sports"
+    },
+    {
+     "url": "https://sports.yahoo.com/nfl/articles/healthy-49ers-offense-rams-game-160219176.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 841,
+     "age_days": 0,
+     "outbound_links": 108,
+     "quality": 0.7,
+     "title": "How healthy is 49ers offense for Rams game? - Yahoo Sports"
+    }
+   ],
+   "best_source": {
+    "url": "https://sports.yahoo.com/nfl/articles/healthy-49ers-offense-rams-game-160219176.html",
+    "domain": "sports.yahoo.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 841,
+    "age_days": 0,
+    "outbound_links": 108,
+    "quality": 0.7,
+    "title": "How healthy is 49ers offense for Rams game? - Yahoo Sports"
+   }
+  },
+  {
+   "topic": "van veen",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "World Darts Championship results: Connor Scutt thanks wife for win; shock defeat for Chris Dobey",
+     "url": "https://www.bbc.com/sport/darts/articles/c6grevyvjjn4o",
+     "source": "BBC"
+    },
+    {
+     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
+     "url": "https://www.pdc.tv/news/2026/december/13/2026-27-paddy-power-world-darts-championship---day-three-latest/",
+     "source": "PDC"
+    },
+    {
+     "title": "World Darts Championship Day Three Tips: Back Van Veen to avoid a Nightmare start plus Sunday's Accas of 9/1 & 5/1",
+     "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-daily-betting-tips-day-three-sunday-preview-predictions-best-bets-111226-1063.html",
+     "source": "Betfair"
     }
    ],
    "support": [],
    "scores": {
     "attention": 0.62,
     "breadth": 0.0,
-    "niche_fit": 0.1,
-    "source_quality": 0.7
+    "niche_fit": 0.0,
+    "source_quality": 1.0
    },
    "score": 31.8,
    "sources_checked": [
     {
-     "url": "https://www.foxnews.com/outkick-sports/bucs-social-media-freaks-players-simple-question-f-ing-set-up",
-     "domain": "foxnews.com",
-     "tier": 3,
+     "url": "https://www.bbc.com/sport/darts/articles/c6grevyvjjn4o",
+     "domain": "bbc.com",
+     "tier": 1,
      "ok": true,
      "status": 200,
-     "words": 472,
+     "words": 689,
      "age_days": 0,
-     "outbound_links": 85,
-     "quality": 0.65,
-     "title": "Bucs' social media team freaks out players with one simple question: 'This is a f—ing set up' | OutKick"
+     "outbound_links": 30,
+     "quality": 1.0,
+     "title": "World Darts Championship results: Connor Scutt thanks wife for win; shock defeat for Chris Dobey - BBC Sport"
     },
     {
-     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html",
-     "domain": "sports.yahoo.com",
+     "url": "https://www.pdc.tv/news/2026/december/13/2026-27-paddy-power-world-darts-championship---day-three-latest/",
+     "domain": "pdc.tv",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 596,
+     "words": 0,
+     "age_days": null,
+     "outbound_links": 1,
+     "quality": 0.36,
+     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets"
+    },
+    {
+     "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-daily-betting-tips-day-three-sunday-preview-predictions-best-bets-111226-1063.html",
+     "domain": "betting.betfair.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1211,
      "age_days": 0,
-     "outbound_links": 96,
+     "outbound_links": 107,
      "quality": 0.7,
-     "title": "What Buccaneers Need To Do To Win NFC South Division Over Panthers - Yahoo Sports"
-    },
-    {
-     "url": "https://www.tampabay.com/viewpoints/2026/12/08/tampa-bay-bucs-mnf-panthers-jalon-daniels-mike-evans/",
-     "domain": "tampabay.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 92,
-     "age_days": 4,
-     "outbound_links": 41,
-     "quality": 0.45,
-     "title": "5 moments that could come back to haunt the Bucs"
+     "title": "PDC World Darts Championship Day Three Betting Tips Predictions & Acca"
     }
    ],
    "best_source": {
-    "url": "https://sports.yahoo.com/nfl/articles/buccaneers-win-nfc-south-division-193322659.html",
-    "domain": "sports.yahoo.com",
-    "tier": 3,
+    "url": "https://www.bbc.com/sport/darts/articles/c6grevyvjjn4o",
+    "domain": "bbc.com",
+    "tier": 1,
     "ok": true,
     "status": 200,
-    "words": 596,
+    "words": 689,
     "age_days": 0,
-    "outbound_links": 96,
-    "quality": 0.7,
-    "title": "What Buccaneers Need To Do To Win NFC South Division Over Panthers - Yahoo Sports"
+    "outbound_links": 30,
+    "quality": 1.0,
+    "title": "World Darts Championship results: Connor Scutt thanks wife for win; shock defeat for Chris Dobey - BBC Sport"
    }
   },
   {
-   "topic": "joe burrow",
+   "topic": "premier league games",
    "kind": "google_trend",
    "geos": [
-    "US"
+    "GB"
    ],
-   "traffic": 5000,
+   "traffic": 2000,
    "news": [
     {
-     "title": "Karlaftis recovers Burrow's fumble after football slips out of QB's hand in backfield",
-     "url": "https://www.nfl.com/videos/karlaftis-recovers-burrow-s-fumble-after-football-slips-out-of-qb-s-hand-in-backfield",
-     "source": "NFL.com"
+     "title": "Match Summary",
+     "url": "https://www.bbc.co.uk/sport/football/live/crx20pngwyd5t",
+     "source": "BBC"
     },
     {
-     "title": "Tom Brady says Joe Burrow fumble caused '100 percent (by) rain'",
-     "url": "https://sports.yahoo.com/nfl/articles/tom-brady-says-joe-burrow-191159769.html",
-     "source": "Yahoo Sports"
+     "title": "Manchester United go 15 league games without a clean sheet for first time in 56 years, The Athletic reports",
+     "url": "https://digg.com/sports/e35p92fc",
+     "source": "Digg"
     },
     {
-     "title": "'He's Gonna Try To Kill You' - Bengals Safety Highlights How Joe Burrow Attacks Secondaries",
-     "url": "https://www.si.com/nfl/bengals/onsi/he-s-gonna-try-to-kill-you-bengals-safety-highlights-how-joe-burrow-attacks-secondaries-01m8td8a1ftk",
-     "source": "Sports Illustrated"
+     "title": "Mateta goal makes it 15 straight Premier League games without a clean sheet for Man United",
+     "url": "https://m.dongqiudi.com/en/news/418379",
+     "source": "懂球帝"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.7,
+    "attention": 0.62,
     "breadth": 0.0,
     "niche_fit": 0.0,
-    "source_quality": 0.56
+    "source_quality": 0.98
    },
-   "score": 30.0,
+   "score": 31.6,
    "sources_checked": [
     {
-     "url": "https://www.nfl.com/videos/karlaftis-recovers-burrow-s-fumble-after-football-slips-out-of-qb-s-hand-in-backfield",
-     "domain": "nfl.com",
-     "tier": 3,
+     "url": "https://www.bbc.co.uk/sport/football/live/crx20pngwyd5t",
+     "domain": "bbc.co.uk",
+     "tier": 1,
      "ok": true,
      "status": 200,
-     "words": 446,
-     "age_days": 0,
-     "outbound_links": 4,
-     "quality": 0.56,
-     "title": "Kansas City Chiefs defensive end George Karlaftis recovers Cincinnati Bengals quarterback Joe Burrow’s fumble after football slips out of QB"
+     "words": 2267,
+     "age_days": 2,
+     "outbound_links": 59,
+     "quality": 0.98,
+     "title": "Premier League LIVE: Build-up, team news, match stats, score updates & live text commentary from across the Premier League - BBC Sport"
     },
     {
-     "url": "https://sports.yahoo.com/nfl/articles/tom-brady-says-joe-burrow-191159769.html",
-     "domain": "sports.yahoo.com",
+     "url": "https://digg.com/sports/e35p92fc",
+     "domain": "digg.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 210,
+     "words": 192,
      "age_days": 0,
-     "outbound_links": 105,
-     "quality": 0.54,
-     "title": "Tom Brady says Joe Burrow fumble caused '100 percent (by) rain' - Yahoo Sports"
+     "outbound_links": 21,
+     "quality": 0.53,
+     "title": "Mateta doubles Palace’s lead as Man United’s clean-sheet drought rolls on · Digg"
     },
     {
-     "url": "https://www.si.com/nfl/bengals/onsi/he-s-gonna-try-to-kill-you-bengals-safety-highlights-how-joe-burrow-attacks-secondaries-01m8td8a1ftk",
-     "domain": "si.com",
+     "url": "https://m.dongqiudi.com/en/news/418379",
+     "domain": "m.dongqiudi.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 468,
-     "age_days": 8,
-     "outbound_links": 54,
-     "quality": 0.56,
-     "title": "'He's Gonna Try To Kill You' - Bengals Safety Highlights How Joe Burrow Attacks Secondaries"
+     "words": 384,
+     "age_days": 0,
+     "outbound_links": 12,
+     "quality": 0.59,
+     "title": "Mateta goal makes it 15 straight Premier League games without a clean sheet for Man United | All Football"
     }
    ],
    "best_source": {
-    "url": "https://www.nfl.com/videos/karlaftis-recovers-burrow-s-fumble-after-football-slips-out-of-qb-s-hand-in-backfield",
-    "domain": "nfl.com",
-    "tier": 3,
+    "url": "https://www.bbc.co.uk/sport/football/live/crx20pngwyd5t",
+    "domain": "bbc.co.uk",
+    "tier": 1,
     "ok": true,
     "status": 200,
-    "words": 446,
-    "age_days": 0,
-    "outbound_links": 4,
-    "quality": 0.56,
-    "title": "Kansas City Chiefs defensive end George Karlaftis recovers Cincinnati Bengals quarterback Joe Burrow’s fumble after football slips out of QB"
+    "words": 2267,
+    "age_days": 2,
+    "outbound_links": 59,
+    "quality": 0.98,
+    "title": "Premier League LIVE: Build-up, team news, match stats, score updates & live text commentary from across the Premier League - BBC Sport"
    }
   },
   {
@@ -3133,7 +3215,7 @@
    "geos": [
     "US"
    ],
-   "traffic": 2000,
+   "traffic": 5000,
    "news": [
     {
      "title": "Pacers vs Pistons Game Preview - Sunday, December 13",
@@ -3153,12 +3235,12 @@
    ],
    "support": [],
    "scores": {
-    "attention": 0.62,
+    "attention": 0.7,
     "breadth": 0.0,
     "niche_fit": 0.0,
     "source_quality": 0.69
    },
-   "score": 28.7,
+   "score": 31.3,
    "sources_checked": [
     {
      "url": "https://www.nba.com/pacers/news/preview-pacers-pistons-261213",
@@ -3211,264 +3293,7 @@
    }
   },
   {
-   "topic": "nfl standings eagles",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "There are so many bad things happening to Eagles in disaster 1st half vs. Colts",
-     "url": "https://sports.yahoo.com/nfl/articles/many-bad-things-happening-eagles-205019962.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Eagles' Jalen Carter: Returns to fourth quarter",
-     "url": "https://www.cbssports.com/fantasy/football/news/eagles-jalen-carter-returns-to-fourth-quarter/",
-     "source": "CBS Sports"
-    },
-    {
-     "title": "Injuries stack up for the Eagles defense in the first half against the Colts",
-     "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193517/injuries-stack-up-for-the-eagles-defense-in-the-first-half-against-the-colts",
-     "source": "Bleeding Green Nation"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.69
-   },
-   "score": 28.7,
-   "sources_checked": [
-    {
-     "url": "https://sports.yahoo.com/nfl/articles/many-bad-things-happening-eagles-205019962.html",
-     "domain": "sports.yahoo.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 255,
-     "age_days": 0,
-     "outbound_links": 102,
-     "quality": 0.56,
-     "title": "There are so many bad things happening to Eagles in disaster 1st half vs. Colts - Yahoo Sports"
-    },
-    {
-     "url": "https://www.cbssports.com/fantasy/football/news/eagles-jalen-carter-returns-to-fourth-quarter/",
-     "domain": "cbssports.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 140,
-     "age_days": 0,
-     "outbound_links": 77,
-     "quality": 0.51,
-     "title": "Eagles' Jalen Carter: Returns to fourth quarter - CBS Sports"
-    },
-    {
-     "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193517/injuries-stack-up-for-the-eagles-defense-in-the-first-half-against-the-colts",
-     "domain": "bleedinggreennation.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 571,
-     "age_days": 0,
-     "outbound_links": 101,
-     "quality": 0.69,
-     "title": "Injuries stack up for the Eagles defense in the first half against the Colts | Bleeding Green Nation"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/193517/injuries-stack-up-for-the-eagles-defense-in-the-first-half-against-the-colts",
-    "domain": "bleedinggreennation.com",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 571,
-    "age_days": 0,
-    "outbound_links": 101,
-    "quality": 0.69,
-    "title": "Injuries stack up for the Eagles defense in the first half against the Colts | Bleeding Green Nation"
-   }
-  },
-  {
-   "topic": "playoff picture",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "NFL Week 14 playoff picture: Clinching scenarios, standings",
-     "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
-     "source": "ESPN"
-    },
-    {
-     "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season",
-     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
-     "source": "NFL.com"
-    },
-    {
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
-     "source": "NBC Sports"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.67
-   },
-   "score": 28.5,
-   "sources_checked": [
-    {
-     "url": "https://www.espn.com/nfl/story/_/id/50733737/nfl-playoff-picture-2026-clinching-scenarios-week-14",
-     "domain": "espn.com",
-     "tier": 3,
-     "ok": false,
-     "status": 202
-    },
-    {
-     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
-     "domain": "nfl.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 148,
-     "age_days": 4,
-     "outbound_links": 99,
-     "quality": 0.47,
-     "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season | Latest NFL News, Analysis & Updates | NFL.com"
-    },
-    {
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
-     "domain": "nbcsports.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 519,
-     "age_days": 0,
-     "outbound_links": 30,
-     "quality": 0.67,
-     "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14 - NBC Sports"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-14",
-    "domain": "nbcsports.com",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 519,
-    "age_days": 0,
-    "outbound_links": 30,
-    "quality": 0.67,
-    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 14 - NBC Sports"
-   }
-  },
-  {
-   "topic": "afc standings",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "NFL Playoff Picture 2026-27, Standings, Bracket Scenarios After Patriots' Loss vs. Vikings",
-     "url": "https://bleacherreport.com/articles/25543885-nfl-playoff-picture-2026-27-standings-bracket-scenarios-after-patriots-loss-vs-vikings",
-     "source": "Bleacher Report"
-    },
-    {
-     "title": "Aaron Rodgers Could Make NFL Return With AFC Contender After QB Injury News",
-     "url": "https://sports.yahoo.com/nfl/articles/aaron-rodgers-could-nfl-return-195724494.html",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Minnesota Vikings vs. New England Patriots Live Score and Stats - December 10, 2026 Gametracker",
-     "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261210_MIN@NE/",
-     "source": "CBS Sports"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 24.8
-  },
-  {
-   "topic": "van veen",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "World Darts Championship results: Connor Scutt thanks wife for win; shock defeat for Chris Dobey",
-     "url": "https://www.bbc.com/sport/darts/articles/c6grevyvjjn4o",
-     "source": "BBC"
-    },
-    {
-     "title": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-     "url": "https://www.pdc.tv/news/2026/december/13/2026-27-paddy-power-world-darts-championship---day-three-latest/",
-     "source": "PDC"
-    },
-    {
-     "title": "World Darts Championship Day Three Tips: Back Van Veen to avoid a Nightmare start plus Sunday's Accas of 9/1 & 5/1",
-     "url": "https://betting.betfair.com/other-sports/darts/2027-world-darts-championship-daily-betting-tips-day-three-sunday-preview-predictions-best-bets-111226-1063.html",
-     "source": "Betfair"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 24.8
-  },
-  {
-   "topic": "premier league games",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 2000,
-   "news": [
-    {
-     "title": "Manchester United go 15 league games without a clean sheet for first time in 56 years, The Athletic reports",
-     "url": "https://digg.com/sports/e35p92fc",
-     "source": "Digg"
-    },
-    {
-     "title": "Mateta goal makes it 15 straight Premier League games without a clean sheet for Man United",
-     "url": "https://m.dongqiudi.com/en/news/418379",
-     "source": "懂球帝"
-    },
-    {
-     "title": "Crystal Palace 2-1 Man Utd: Jean-Philippe Mateta double condemns Mauricio Pochettino's side to defeat as Palace claim vital win",
-     "url": "https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win",
-     "source": "Sky Sports"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 24.8
-  },
-  {
-   "topic": "adonai mitchell",
+   "topic": "cade otton",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3476,19 +3301,92 @@
    "traffic": 1000,
    "news": [
     {
-     "title": "Fantasy Football Usage Report: Pat Bryant’s breakout provides much-needed lift for Broncos",
-     "url": "https://www.nbcsports.com/fantasy/football/news/fantasy-football-usage-report-pat-bryants-breakout-provides-much-needed-lift-for-broncos",
-     "source": "NBC Sports"
+     "title": "Fantasy football last-minute pickups: Mendoza, Allen among top options",
+     "url": "https://www.espn.com/fantasy/football/story/_/id/50732231/fantasy-football-streamers-last-minute-pickups-week-14",
+     "source": "ESPN"
     },
     {
-     "title": "Week 14 Fantasy Football Start ‘Em, Sit ‘Em: Pat Bryant vs. Adonai Mitchell",
-     "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/week-14-fantasy-football-start-em-sit-em-pat-bryant-vs-adonai-mitchell",
+     "title": "Andrew Armstrong or Fernando Mendoza: Who Should I Start in Week 14? Fantasy Football",
+     "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-andrew-armstrong-fernando-mendoza",
+     "source": "RotoBaller"
+    },
+    {
+     "title": "Fantasy Football Top 5 Underrated NFL DFS GPP Plays for Week 14: Stack Fernando Mendoza Against the Chargers",
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-top-5-underrated-141925649.html",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.68
+   },
+   "score": 26.6,
+   "sources_checked": [
+    {
+     "url": "https://www.espn.com/fantasy/football/story/_/id/50732231/fantasy-football-streamers-last-minute-pickups-week-14",
+     "domain": "espn.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-andrew-armstrong-fernando-mendoza",
+     "domain": "rotoballer.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-top-5-underrated-141925649.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 757,
+     "age_days": 2,
+     "outbound_links": 120,
+     "quality": 0.68,
+     "title": "Fantasy Football Top 5 Underrated NFL DFS GPP Plays for Week 14: Stack Fernando Mendoza Against the Chargers - Yahoo Sports"
+    }
+   ],
+   "best_source": {
+    "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-top-5-underrated-141925649.html",
+    "domain": "sports.yahoo.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 757,
+    "age_days": 2,
+    "outbound_links": 120,
+    "quality": 0.68,
+    "title": "Fantasy Football Top 5 Underrated NFL DFS GPP Plays for Week 14: Stack Fernando Mendoza Against the Chargers - Yahoo Sports"
+   }
+  },
+  {
+   "topic": "nfl draft order",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "2027 NFL draft questions: What to know on top prospects, QBs, risers, early picks",
+     "url": "https://www.espn.com/nfl/draft2027/story/_/id/50670168/2027-nfl-draft-questions-top-prospects-qb-risers-picks",
+     "source": "ESPN"
+    },
+    {
+     "title": "NFL draft order update: Dolphins, Chargers flailing toward Week 16 showdown",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-draft-order-dolphins-chargers-203037002.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "2027 NFL Mock Draft 4.0: Four Quarterbacks Are Selected in the First 11 Picks",
+     "url": "https://www.si.com/nfl/2027-nfl-mock-draft-four-quarterbacks-selected-first-11-picks",
      "source": "Sports Illustrated"
-    },
-    {
-     "title": "Why Broncos WR Pat Bryant’s career-best day vs. Dolphins was easy to see coming",
-     "url": "https://www.nytimes.com/athletic/7848695/2026/12/09/pat-bryant-broncos-receiver-breakout/",
-     "source": "The New York Times"
     }
    ],
    "support": [],
@@ -3532,39 +3430,55 @@
    "score": 22.8
   },
   {
-   "topic": "premier league fixtures",
+   "topic": "clive owen",
    "kind": "google_trend",
    "geos": [
     "GB"
    ],
-   "traffic": 1000,
+   "traffic": 200,
    "news": [
     {
-     "title": "Play Fantasy during Festive Fixtures in new global league",
-     "url": "https://www.premierleague.com/en/news/4783040/play-fantasy-during-festive-fixtures-in-new-global-league",
-     "source": "Premier League"
+     "title": "Clive Owen Leads Intense Trailer for New World War II Thriller",
+     "url": "https://www.imdb.com/news/ni66152703/?ref_=nmnw_art_perm",
+     "source": "IMDb"
     },
     {
-     "title": "Arsenal’s next five Premier League fixtures compared to Man City after big twist",
-     "url": "https://www.standard.co.uk/sport/football/arsenal-fc-fixtures-compared-man-city-premier-league-b1308854.html",
-     "source": "London Evening Standard"
+     "title": "‘The Night Of Broken Glass’ Trailer: Clive Owen Investigates A Murder Amid The Horrors Of Nazi Germany",
+     "url": "https://punchdrunkcritics.com/2026/12/broken-glass-69264/",
+     "source": "Punch Drunk Critics"
     },
     {
-     "title": "Alan Smith Predicts Whether Arsenal Or Man City Will Be Top Of The Premier League On New Year's Day - Exclusive",
-     "url": "https://goonernews.com/blog/arsenal-news-alan-smith-exclusive-arsenal-man-city-new-years-day-prediction/",
-     "source": "GoonerNews.com | Latest Arsenal News and Transfers"
+     "title": "Check Out The Official Trailer For The Upcoming The Night Of Broken Glass (Kristallnacht)",
+     "url": "https://thefutureoftheforce.com/2026/12/11/check-out-the-official-trailer-for-the-upcoming-the-night-of-broken-glass-kristallnacht/",
+     "source": "Future of the Force"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.57,
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.1
+   },
+   "score": 21.2
+  },
+  {
+   "topic": "will lutz",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
     "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 22.8
+   "score": 20.8
   },
   {
-   "topic": "ethan burke",
+   "topic": "sean payton",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3572,19 +3486,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "News & Notes: Trey Hendrickson’s Impact ‘Transcends the Numbers’",
-     "url": "https://www.baltimoreravens.com/news/trey-hendrickson-transcends-numbers-harland-bower-strongly-backs-zion-young-ethan-burke-blossoming-jakobi-lane-shrinking-targets-todd-bowles-blitz-chaos",
-     "source": "Baltimore Ravens"
+     "title": "Why the debate for NY rookies Bailey, Reese is about preference, not production",
+     "url": "https://www.espn.com/nfl/story/_/id/50708433/david-bailey-vs-arvell-reese-rookie-year",
+     "source": "ESPN"
     },
     {
-     "title": "How Trey Hendrickson is helping Ethan Burke and Zion Young develop",
-     "url": "https://ravenswire.usatoday.com/story/sports/nfl/ravens/2026/12/11/ravens-ethan-burke-zion-young-trey-hendrickson-development/93182133007/",
-     "source": "Ravens Wire"
+     "title": "Broncos' pass-protection challenge: Corralling the emerging David Bailey – Denver Sports",
+     "url": "https://denversports.com/nfl/denver-broncos/broncos-challenge-bailey",
+     "source": "Denver Sports 104.3 The Fan"
     },
     {
-     "title": "Do the Ravens Need More From Trey Hendrickson?",
-     "url": "https://www.audacy.com/1057thefan/video/do-the-ravens-need-more-from-trey-hendrickson-xc4htwm",
-     "source": "Audacy"
+     "title": "David Bailey’s standout Jets output goes well beyond the obvious",
+     "url": "https://nypost.com/2026/12/11/sports/david-baileys-standout-jets-output-goes-well-beyond-the-obvious/",
+     "source": "New York Post"
     }
    ],
    "support": [],
@@ -3596,7 +3510,7 @@
    "score": 20.8
   },
   {
-   "topic": "ladd mcconkey",
+   "topic": "bucs game today",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3604,51 +3518,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Fantasy football Week 14 WR preview: Ladd McConkey could be the missing piece to a championship run",
-     "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-14-wr-preview/",
+     "title": "Bucs-Ravens Inactives | Chris Godwin Jr. Sidelined for Sunday's Game",
+     "url": "https://www.buccaneers.com/news/bucs-ravens-inactives-chris-godwin-jr-sidelined-sundays-game",
+     "source": "Tampa Bay Buccaneers"
+    },
+    {
+     "title": "Buccaneers Get Important Chris Godwin Injury News Right Before Week 14",
+     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-important-chris-godwin-injury-172241014.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Buccaneers' Chris Godwin: Inactive for Week 14",
+     "url": "https://www.cbssports.com/fantasy/football/news/buccaneers-chris-godwin-inactive-for-week-14/",
      "source": "CBS Sports"
-    },
-    {
-     "title": "Making life hard for Ladd McConkey is task No. 1 for Raiders' defense in Week 14",
-     "url": "https://justblogbaby.com/making-life-hard-for-ladd-mcconkey-is-task-no-1-for-raiders-defense-in-week-14",
-     "source": "Just Blog Baby"
-    },
-    {
-     "title": "Ladd McConkey Player Props Week 14: Anytime TD Props and Odds vs. the Raiders",
-     "url": "https://www.bleachernation.com/picks/2026/12/11/ladd-mcconkey-player-props-week-14-anytime-td-props-and-odds-vs-the-raiders/",
-     "source": "Bleacher Nation"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.51,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 20.8
-  },
-  {
-   "topic": "detención",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "\"Estamos secuestrados\": el llamado de auxilio de los inmigrantes detenidos en Krome",
-     "url": "https://www.univision.com/noticias/inmigracion/estamos-secuestrados-el-llamado-de-auxilio-de-los-inmigrantes-detenidos-en-krome",
-     "source": "Univision"
-    },
-    {
-     "title": "Inmigrantes cubanos detenidos en Miami acusan detenciones irregulares",
-     "url": "https://www.telemundo.com/noticias/noticias-telemundo-en-la-noche/inmigracion/video/inmigrantes-cubanos-detenidos-en-miami-acusan-detenciones-irregulares-tmvo13253851",
-     "source": "Telemundo"
-    },
-    {
-     "title": "“S.O.S”: Video muestra protesta en el centro de detención Krome",
-     "url": "https://www.telemundo51.com/noticias/local/s-o-s-video-muestra-protesta-en-el-centro-de-detencion-krome/2859739/",
-     "source": "Telemundo Miami (51)"
     }
    ],
    "support": [],
@@ -3692,6 +3574,38 @@
    "score": 20.8
   },
   {
+   "topic": "nfl standings",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Playoff-clinching scenarios for Week 14 of 2026 NFL season",
+     "url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
+     "source": "NFL.com"
+    },
+    {
+     "title": "NFL results: New England Patriots sweep Buffalo Bills as San Francisco 49ers win again",
+     "url": "https://www.bbc.co.uk/sport/american-football/articles/c6kgd9ey7j0xo",
+     "source": "BBC"
+    },
+    {
+     "title": "How the 49ers can clinch the NFC West in Week 14 vs. Rams",
+     "url": "https://sports.yahoo.com/nfl/articles/49ers-clinch-nfc-west-week-144403425.html",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
    "topic": "gian van veen",
    "kind": "google_trend",
    "geos": [
@@ -3713,38 +3627,6 @@
      "title": "LIVE. Kim Huybrechts kent zijn potentiële tegenstander in tweede ronde - Chris Dobey verrassend uitgeschakeld",
      "url": "https://www.hln.be/darts/live-kim-huybrechts-kent-zijn-potentiele-tegenstander-in-tweede-ronde-chris-dobey-verrassend-uitgeschakeld~a579ba6f/",
      "source": "HLN"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.51,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 20.8
-  },
-  {
-   "topic": "man i",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "The man I embraced that day after Bondi was a stranger. A year later, I now see the face of a friend",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/14/the-man-i-embraced-that-day-after-bondi-was-a-stranger-a-year-later-i-now-see-the-face-of-a-friend-ntwnfb",
-     "source": "The Guardian"
-    },
-    {
-     "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-     "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno",
-     "source": "BBC"
-    },
-    {
-     "title": "Live: Bondi 'shattered some innocence' Minns says as Australia marks terror anniversary",
-     "url": "https://www.abc.net.au/news/2026-12-14/bondi-beach-anniversary-one-year-live-coverage/107495084",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
     }
    ],
    "support": [],
@@ -3820,6 +3702,65 @@
    "score": 20.8
   },
   {
+   "topic": "fake pilot disruption boston flight",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Passenger Dressed As A Pilot Was Told To Use The Coach Bathroom — So He Declared Himself In Charge Of The Plane",
+     "url": "https://viewfromthewing.com/passenger-dressed-as-a-pilot-was-told-to-use-the-coach-bathroom-so-he-declared-himself-in-charge-of-the-plane/",
+     "source": "View from the Wing"
+    },
+    {
+     "title": "Pilots Request Police After Man Dressed As Pilot On Boston-Bound 737 Insists He's \"In Charge\"",
+     "url": "https://simpleflying.com/copa-airlines-passenger-dressed-as-pilot-737-boston-police/",
+     "source": "Simple Flying"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "lamar jackson injury",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Lamar Jackson Injury Update, Latest Timeline on Ravens QB Potential Return Detailed in New Rumors",
+     "url": "https://bleacherreport.com/articles/25533248-lamar-jackson-injury-update-latest-timeline-ravens-qb-potential-return-detailed-new-rumors",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Lamar Jackson HOPE RESURFACES in new report, Baltimore Ravens make MULTIPLE intriguing moves",
+     "url": "https://www.11alive.com/video/sports/locked-on/lo-baltimore/ravens-show/lamar-jackson-hope-resurfaces-in-new-report-baltimore-ravens-make-multiple-intriguing-moves/535-147f8192-2b00-4478-a19e-2263caeeb42f",
+     "source": "11Alive.com"
+    },
+    {
+     "title": "Pelissero: Ravens not closing door on Jackson return",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-12/pelissero-ravens-not-closing-door-on-jackson-return",
+     "source": "NBC Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
    "topic": "dolphins",
    "kind": "google_trend",
    "geos": [
@@ -3865,14 +3806,14 @@
      "source": "TSN"
     },
     {
-     "title": "Gameday: Raptors @ Thunder, December 13",
-     "url": "https://raptorsrepublic.com/2026/12/13/gameday-raptors-thunder-december-13/",
-     "source": "Raptors Republic"
-    },
-    {
      "title": "Toronto Raptors @ Oklahoma City Thunder Odds",
      "url": "https://sportsbook.fanduel.com/basketball/nba/toronto-raptors-@-oklahoma-city-thunder-36432289",
      "source": "FanDuel Sportsbook"
+    },
+    {
+     "title": "Gameday: Raptors @ Thunder, December 13",
+     "url": "https://raptorsrepublic.com/2026/12/13/gameday-raptors-thunder-december-13/",
+     "source": "Raptors Republic"
     }
    ],
    "support": [],
@@ -3916,7 +3857,7 @@
    "score": 18.2
   },
   {
-   "topic": "premier league relegation odds",
+   "topic": "strike tv series",
    "kind": "google_trend",
    "geos": [
     "GB"
@@ -3924,19 +3865,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Premier League Relegation: Arsenal Backed As Bets Surge 400%",
-     "url": "https://www.oddschecker.com/insight/football/cng104-20261213-premier-league-relegation-arsenal-backed-as-bets-surge-400",
-     "source": "Oddschecker"
-    },
-    {
-     "title": "Why rest of the Premier League should fear Man Utd going down",
-     "url": "https://www.telegraph.co.uk/football/2026/12/13/why-manchester-united-collapse-damages-premier-league/",
-     "source": "The Telegraph"
-    },
-    {
-     "title": "United in trouble, questions over City — will season deliver relegation shock?",
-     "url": "https://www.thetimes.com/sport/football/article/premier-league-relegation-campaign-season-zxgj8wnd0",
+     "title": "I’m hooked on JK Rowling’s TV drama — call it the Harry Potter effect",
+     "url": "https://www.thetimes.com/culture/tv-radio/article/i-watched-this-with-the-same-intensity-i-reserved-for-harry-potter-as-a-child-7z6x929s3",
      "source": "The Times"
+    },
+    {
+     "title": "Jk Rowling's R-Rated 7-Part Crime Thriller Is One of the Biggest Shows on Streaming",
+     "url": "https://www.imdb.com/news/ni66152191/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "HBO’s Acclaimed British Crime Series Surges Back Into the U.S. Top 10",
+     "url": "https://collider.com/strike-the-running-grave-hbo-max-streaming-success-december-2026/",
+     "source": "Collider"
     }
    ],
    "support": [],
@@ -3948,7 +3889,7 @@
    "score": 18.2
   },
   {
-   "topic": "porto - estrela amadora",
+   "topic": "bernardo silva",
    "kind": "google_trend",
    "geos": [
     "GB"
@@ -3956,51 +3897,83 @@
    "traffic": 200,
    "news": [
     {
-     "title": "FC Porto-Estrela da Amadora: campeão nacional quer regressar às vitórias",
-     "url": "https://www.abola.pt/futebol/jogo/fc-porto-estrela-da-amadora-11216377/liveblog",
-     "source": "A Bola"
-    },
-    {
-     "title": "Cláudio Ramos: \"Já estive do outro lado...sei o quão motivados estão\"",
-     "url": "https://www.sporttv.pt/noticias/910376/claudio-ramos-ja-estive-do-outro-ladosei-o-quao-motivados-estao",
-     "source": "Sport TV"
-    },
-    {
-     "title": "João Costa: «É um privilégio enorme fazer parte deste grupo de guarda-redes»",
-     "url": "https://sapo.pt/artigo/joao-costa-e-um-privilegio-enorme-fazer-parte-deste-grupo-de-guarda-redes-6b1efc999d23ce4b8abbfaa8",
-     "source": "SAPO"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "grant thornton invitational prize money",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Here’s the prize money payout for each golfer at the 2026 Grant Thornton Invitational",
-     "url": "https://www.golfdigest.com/story/heres-prize-money-payout-each-golfer-at-2026-grant-thornton-invitational",
-     "source": "Golf Digest"
-    },
-    {
-     "title": "Grant Thornton Invitational: Format, field, schedule as Nelly Korda again headlines mixed LPGA Tour and PGA Tour team event",
-     "url": "https://www.skysports.com/golf/news/13622311/grant-thornton-invitational-format-field-schedule-as-nelly-korda-again-headlines-mixed-lpga-tour-and-pga-tour-team-event",
+     "title": "WSL: Maya Le Tissier scores penalty before conceding own goal in 100th appearance",
+     "url": "https://www.skysports.com/football/video/13623324/wsl-maya-le-tissier-scores-penalty-before-own-goal-in-100th-appearance",
      "source": "Sky Sports"
     },
     {
-     "title": "Grant Thornton Invitational: How to watch, TV times, leaderboard updates",
-     "url": "https://www.pgatour.com/article/news/latest/2026/12/07/how-to-watch-grant-thornton-invitational-tv-times-coverage-details-leaderboard-updates",
-     "source": "PGA Tour"
+     "title": "Real Madrid’s Jose Mourinho jokes about Manchester City charges, says he’s more concerned about Negreira Case",
+     "url": "https://www.nytimes.com/athletic/7848257/2026/12/08/jose-mourinho-madrid-city-charges-negreira-case/",
+     "source": "The New York Times"
+    },
+    {
+     "title": "'They don't know in England what is happening in Spain': Mourinho reignites Negreira row before Arsenal battle",
+     "url": "https://www.goal.com/en/news/video-they-don-t-know-in-england-what-is-happening-in-spain-mourinho-reignites-negreira-row-before-arsenal-battle/blta6b526badf3d6d8b",
+     "source": "Goal.com"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "chicago bears standings",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "NFC North teams are now 29-6 out of division, 36-13 overall",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-now-29-6-out-of-division-36-13-overall",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Chicago Bears look better than Minnesota Vikings in NFC North",
+     "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-look-better-minnesota-133528492.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Who will win the NFC North? | 'NFL GameDay Preview'",
+     "url": "https://www.nfl.com/videos/who-will-win-the-nfc-north-nfl-gameday-preview",
+     "source": "NFL.com"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "bill nighy",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+     "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Singers, sinners and absolute numpties: Bill Nighy’s 20 best performances – ranked!",
+     "url": "https://www.imdb.com/news/ni66148884/?ref_=nwc_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Bill Nighy: ‘Martin Amis is funny in a way that no one else is’",
+     "url": "https://www.thetimes.com/culture/books/article/bill-nighy-interview-actor-martin-amis-yellow-dog-audiobook-narrator-phnrxqdnm",
+     "source": "The Times"
     }
    ],
    "support": [],
@@ -4121,14 +4094,14 @@
      "source": "企鹅体育"
     },
     {
+     "title": "又要换帅吗？卡里克本赛季带队15场仅3胜后下课，波帅目前7场1胜",
+     "url": "http://m.zhibo8.com/news/web/zuqiu/2026-12-14/6b1f0b4c8f8d2native.htm",
+     "source": "直播吧手机版"
+    },
+    {
      "title": "曼联英超第19濒降级 市值反涨51%_足球新闻",
      "url": "https://m.dongqiudi.com/xinwen/407635",
      "source": "懂球帝"
-    },
-    {
-     "title": "电讯报：若曼联降级会损害英超商业价值，欧洲其他联赛将成赢家",
-     "url": "http://m.zhibo8.com/news/web/zuqiu/2026-12-13/6b1eb528a4aa4native.htm",
-     "source": "直播吧手机版"
     }
    ],
    "support": [],
@@ -4158,9 +4131,9 @@
      "source": "https://www.youlyou.com/"
     },
     {
-     "title": "برشلونة يتابع مباراة ريال مدريد وأوساسونا بهذا الهدف ..!",
-     "url": "https://twaslnews1.twaslnews.com/9483975/",
-     "source": "شبكة تواصل الإخبارية"
+     "title": "قنوات مشاهدة مباراة ريال مدريد في الدوري الأسباني اليوم أوساسونا",
+     "url": "https://www.akhbrna.ae/sports/qnwat-mshahda-mbaraa-ryal-mdryd/",
+     "source": "صحيفة اخبارنا"
     }
    ],
    "support": [],
@@ -4371,9 +4344,9 @@
    "video_id": "RklEOuDwM5w",
    "url": "https://www.youtube.com/watch?v=RklEOuDwM5w",
    "published": "2026-12-12T00:50:04+00:00",
-   "views": 2419044,
+   "views": 2420043,
    "hours": 45,
-   "views_per_hour": 54081,
+   "views_per_hour": 54009,
    "niche_fit": 0.0,
    "pace_x": 12.4
   },
@@ -4383,9 +4356,9 @@
    "video_id": "nFXdIX-gfaY",
    "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY",
    "published": "2026-12-10T23:55:40+00:00",
-   "views": 2290144,
+   "views": 2288236,
    "hours": 70,
-   "views_per_hour": 32887,
+   "views_per_hour": 32823,
    "niche_fit": 0.0,
    "pace_x": 36.5
   },
@@ -4395,9 +4368,9 @@
    "video_id": "zBhEoGRhM0s",
    "url": "https://www.youtube.com/watch?v=zBhEoGRhM0s",
    "published": "2026-12-11T18:00:10+00:00",
-   "views": 1680008,
+   "views": 1684975,
    "hours": 52,
-   "views_per_hour": 32582,
+   "views_per_hour": 32629,
    "niche_fit": 0.0,
    "pace_x": 8.1
   },
@@ -4407,11 +4380,11 @@
    "video_id": "Hvn5UytSA8U",
    "url": "https://www.youtube.com/watch?v=Hvn5UytSA8U",
    "published": "2026-12-13T19:18:05+00:00",
-   "views": 69533,
+   "views": 75989,
    "hours": 2,
-   "views_per_hour": 30724,
+   "views_per_hour": 32457,
    "niche_fit": 0.0,
-   "pace_x": 7.0
+   "pace_x": 7.5
   },
   {
    "creator": "StarTalk",
@@ -4419,9 +4392,9 @@
    "video_id": "ejuC3R4LAsE",
    "url": "https://www.youtube.com/watch?v=ejuC3R4LAsE",
    "published": "2026-12-08T23:04:10+00:00",
-   "views": 1646081,
-   "hours": 118,
-   "views_per_hour": 13892,
+   "views": 1645551,
+   "hours": 119,
+   "views_per_hour": 13878,
    "niche_fit": 0.0,
    "pace_x": 15.4
   },
@@ -4431,11 +4404,11 @@
    "video_id": "6Soz5BFPEvU",
    "url": "https://www.youtube.com/watch?v=6Soz5BFPEvU",
    "published": "2026-12-09T13:00:32+00:00",
-   "views": 1290772,
+   "views": 1291192,
    "hours": 105,
-   "views_per_hour": 12345,
+   "views_per_hour": 12340,
    "niche_fit": 0.0,
-   "pace_x": 32.2
+   "pace_x": 32.1
   },
   {
    "creator": "joerogan",
@@ -4443,7 +4416,7 @@
    "video_id": "l_bK8d5cq-Y",
    "url": "https://www.youtube.com/watch?v=l_bK8d5cq-Y",
    "published": "2026-12-09T18:00:28+00:00",
-   "views": 1202362,
+   "views": 1203248,
    "hours": 100,
    "views_per_hour": 12077,
    "niche_fit": 0.0,
@@ -4455,9 +4428,9 @@
    "video_id": "gC9FTicGS3k",
    "url": "https://www.youtube.com/watch?v=gC9FTicGS3k",
    "published": "2026-12-06T19:43:53+00:00",
-   "views": 724380,
+   "views": 724258,
    "hours": 170,
-   "views_per_hour": 4265,
+   "views_per_hour": 4263,
    "niche_fit": 0.9,
    "pace_x": 4.7
   },
@@ -4467,9 +4440,9 @@
    "video_id": "6TInC-zUQW8",
    "url": "https://www.youtube.com/watch?v=6TInC-zUQW8",
    "published": "2026-12-13T14:15:34+00:00",
-   "views": 81761,
+   "views": 82295,
    "hours": 7,
-   "views_per_hour": 11192,
+   "views_per_hour": 11146,
    "niche_fit": 0.0,
    "pace_x": 2.6
   },
@@ -4479,9 +4452,9 @@
    "video_id": "m69knyJKQbE",
    "url": "https://www.youtube.com/watch?v=m69knyJKQbE",
    "published": "2026-12-01T19:33:31+00:00",
-   "views": 1150160,
+   "views": 1150085,
    "hours": 290,
-   "views_per_hour": 3966,
+   "views_per_hour": 3965,
    "niche_fit": 0.9,
    "pace_x": 4.4
   },
@@ -4491,9 +4464,9 @@
    "video_id": "tgPtV0SSfV4",
    "url": "https://www.youtube.com/watch?v=tgPtV0SSfV4",
    "published": "2026-12-08T14:00:26+00:00",
-   "views": 725820,
+   "views": 725851,
    "hours": 128,
-   "views_per_hour": 5690,
+   "views_per_hour": 5687,
    "niche_fit": 0.45,
    "pace_x": 9.8
   },
@@ -4503,9 +4476,9 @@
    "video_id": "_Hd7iIltxgI",
    "url": "https://www.youtube.com/watch?v=_Hd7iIltxgI",
    "published": "2026-12-07T01:00:11+00:00",
-   "views": 634706,
+   "views": 634876,
    "hours": 165,
-   "views_per_hour": 3857,
+   "views_per_hour": 3856,
    "niche_fit": 0.9,
    "pace_x": 7.5
   },
@@ -4515,11 +4488,11 @@
    "video_id": "sacgkyWTtQg",
    "url": "https://www.youtube.com/watch?v=sacgkyWTtQg",
    "published": "2026-12-13T15:28:53+00:00",
-   "views": 60531,
+   "views": 60009,
    "hours": 6,
-   "views_per_hour": 9951,
+   "views_per_hour": 9740,
    "niche_fit": 0.0,
-   "pace_x": 6.3
+   "pace_x": 6.2
   },
   {
    "creator": "joerogan",
@@ -4527,9 +4500,9 @@
    "video_id": "DvsrZqYxJBM",
    "url": "https://www.youtube.com/watch?v=DvsrZqYxJBM",
    "published": "2026-12-04T18:00:16+00:00",
-   "views": 1917202,
+   "views": 1917560,
    "hours": 220,
-   "views_per_hour": 8732,
+   "views_per_hour": 8731,
    "niche_fit": 0.0,
    "pace_x": 2.2
   },
@@ -4539,9 +4512,9 @@
    "video_id": "E9SJdZ-Ke_M",
    "url": "https://www.youtube.com/watch?v=E9SJdZ-Ke_M",
    "published": "2026-12-01T18:00:19+00:00",
-   "views": 2494512,
+   "views": 2494809,
    "hours": 292,
-   "views_per_hour": 8556,
+   "views_per_hour": 8554,
    "niche_fit": 0.0,
    "pace_x": 2.1
   },
@@ -4551,9 +4524,9 @@
    "video_id": "y5R8AwlhW3g",
    "url": "https://www.youtube.com/watch?v=y5R8AwlhW3g",
    "published": "2026-12-12T15:25:03+00:00",
-   "views": 238544,
+   "views": 239052,
    "hours": 30,
-   "views_per_hour": 7913,
+   "views_per_hour": 7909,
    "niche_fit": 0.0,
    "pace_x": 1.8
   },
@@ -4563,9 +4536,9 @@
    "video_id": "R6q-gNcseAE",
    "url": "https://www.youtube.com/watch?v=R6q-gNcseAE",
    "published": "2026-12-01T18:03:25+00:00",
-   "views": 805824,
+   "views": 805756,
    "hours": 292,
-   "views_per_hour": 2764,
+   "views_per_hour": 2763,
    "niche_fit": 0.9,
    "pace_x": 3.1
   },
@@ -4575,9 +4548,9 @@
    "video_id": "QE8RUq-qiZI",
    "url": "https://www.youtube.com/watch?v=QE8RUq-qiZI",
    "published": "2026-12-02T18:00:37+00:00",
-   "views": 2034948,
+   "views": 2035461,
    "hours": 268,
-   "views_per_hour": 7606,
+   "views_per_hour": 7605,
    "niche_fit": 0.0,
    "pace_x": 1.9
   },
@@ -4587,9 +4560,9 @@
    "video_id": "7jWv2pUEPwU",
    "url": "https://www.youtube.com/watch?v=7jWv2pUEPwU",
    "published": "2026-12-05T15:00:36+00:00",
-   "views": 1454245,
+   "views": 1454190,
    "hours": 199,
-   "views_per_hour": 7324,
+   "views_per_hour": 7321,
    "niche_fit": 0.0,
    "pace_x": 250.1
   },
@@ -4599,9 +4572,9 @@
    "video_id": "FcEc58KJBBk",
    "url": "https://www.youtube.com/watch?v=FcEc58KJBBk",
    "published": "2026-12-12T16:27:39+00:00",
-   "views": 204966,
+   "views": 205360,
    "hours": 29,
-   "views_per_hour": 7043,
+   "views_per_hour": 7037,
    "niche_fit": 0.0,
    "pace_x": 1.6
   },
@@ -4611,9 +4584,9 @@
    "video_id": "3SgEFvDzIxs",
    "url": "https://www.youtube.com/watch?v=3SgEFvDzIxs",
    "published": "2026-12-10T18:00:02+00:00",
-   "views": 459392,
+   "views": 459811,
    "hours": 76,
-   "views_per_hour": 6080,
+   "views_per_hour": 6079,
    "niche_fit": 0.0,
    "pace_x": 1.5
   },
@@ -4625,7 +4598,7 @@
    "published": "2026-12-12T11:00:01+00:00",
    "views": 209283,
    "hours": 35,
-   "views_per_hour": 6055,
+   "views_per_hour": 6041,
    "niche_fit": 0.0,
    "pace_x": 1.4
   },
@@ -4635,9 +4608,9 @@
    "video_id": "MKX3kSzLhKw",
    "url": "https://www.youtube.com/watch?v=MKX3kSzLhKw",
    "published": "2026-12-08T21:00:12+00:00",
-   "views": 364475,
+   "views": 364506,
    "hours": 121,
-   "views_per_hour": 3023,
+   "views_per_hour": 3021,
    "niche_fit": 0.45,
    "pace_x": 5.9
   },
@@ -4647,9 +4620,9 @@
    "video_id": "r4hGJRSq5oo",
    "url": "https://www.youtube.com/watch?v=r4hGJRSq5oo",
    "published": "2026-12-12T19:37:57+00:00",
-   "views": 142000,
+   "views": 142125,
    "hours": 26,
-   "views_per_hour": 5476,
+   "views_per_hour": 5464,
    "niche_fit": 0.0,
    "pace_x": 1.3
   },
@@ -4659,9 +4632,9 @@
    "video_id": "gwFNkDfe__k",
    "url": "https://www.youtube.com/watch?v=gwFNkDfe__k",
    "published": "2026-12-12T16:14:08+00:00",
-   "views": 154514,
+   "views": 154480,
    "hours": 29,
-   "views_per_hour": 5268,
+   "views_per_hour": 5253,
    "niche_fit": 0.0,
    "pace_x": 3.3
   },
@@ -4671,23 +4644,11 @@
    "video_id": "ZdqQHPIZ4m4",
    "url": "https://www.youtube.com/watch?v=ZdqQHPIZ4m4",
    "published": "2026-12-11T14:00:29+00:00",
-   "views": 279553,
+   "views": 279797,
    "hours": 56,
-   "views_per_hour": 5032,
+   "views_per_hour": 5029,
    "niche_fit": 0.0,
    "pace_x": 7.7
-  },
-  {
-   "creator": "CBCNews",
-   "title": "Should Canadians be concerned about new ties with India?",
-   "video_id": "Q8F9wQNjVEM",
-   "url": "https://www.youtube.com/watch?v=Q8F9wQNjVEM",
-   "published": "2026-12-13T18:00:12+00:00",
-   "views": 16699,
-   "hours": 4,
-   "views_per_hour": 4689,
-   "niche_fit": 0.0,
-   "pace_x": 3.0
   },
   {
    "creator": "TheoVon",
@@ -4695,23 +4656,23 @@
    "video_id": "jtKlDhK9jng",
    "url": "https://www.youtube.com/watch?v=jtKlDhK9jng",
    "published": "2026-12-04T00:39:30+00:00",
-   "views": 1099064,
+   "views": 1099085,
    "hours": 237,
-   "views_per_hour": 4639,
+   "views_per_hour": 4638,
    "niche_fit": 0.0,
    "pace_x": 12.1
   },
   {
-   "creator": "TED",
-   "title": "How lab-grown skin could change healthcare | Abbas Shafiee | TEDxBrisbane",
-   "video_id": "51RoJS-2cZY",
-   "url": "https://www.youtube.com/watch?v=51RoJS-2cZY",
-   "published": "2026-12-13T14:30:06+00:00",
-   "views": 22356,
-   "hours": 7,
-   "views_per_hour": 3165,
-   "niche_fit": 0.2,
-   "pace_x": 162.2
+   "creator": "CBCNews",
+   "title": "Should Canadians be concerned about new ties with India?",
+   "video_id": "Q8F9wQNjVEM",
+   "url": "https://www.youtube.com/watch?v=Q8F9wQNjVEM",
+   "published": "2026-12-13T18:00:12+00:00",
+   "views": 16505,
+   "hours": 4,
+   "views_per_hour": 4535,
+   "niche_fit": 0.0,
+   "pace_x": 2.9
   },
   {
    "creator": "DwarkeshPatel",
@@ -4721,9 +4682,21 @@
    "published": "2026-12-12T19:27:56+00:00",
    "views": 60619,
    "hours": 26,
-   "views_per_hour": 2323,
+   "views_per_hour": 2316,
    "niche_fit": 0.45,
    "pace_x": 30.4
+  },
+  {
+   "creator": "TED",
+   "title": "How lab-grown skin could change healthcare | Abbas Shafiee | TEDxBrisbane",
+   "video_id": "51RoJS-2cZY",
+   "url": "https://www.youtube.com/watch?v=51RoJS-2cZY",
+   "published": "2026-12-13T14:30:06+00:00",
+   "views": 22430,
+   "hours": 7,
+   "views_per_hour": 3141,
+   "niche_fit": 0.2,
+   "pace_x": 161.2
   }
  ],
  "questions": [
@@ -4742,13 +4715,13 @@
   {
    "question": "will ai replace cyber security jobs",
    "both_countries": false,
-   "best_rank": 4,
+   "best_rank": 3,
    "niche_fit": 1.0
   },
   {
    "question": "is ai going to take over radiology tech jobs",
    "both_countries": false,
-   "best_rank": 8,
+   "best_rank": 9,
    "niche_fit": 1.0
   },
   {
@@ -4758,15 +4731,15 @@
    "niche_fit": 0.9
   },
   {
-   "question": "what is the future of artificial intelligence",
+   "question": "what is the future of nvidia",
    "both_countries": false,
-   "best_rank": 0,
+   "best_rank": 1,
    "niche_fit": 0.9
   },
   {
-   "question": "what is the future of nvidia",
+   "question": "what is the future of ai going to look like",
    "both_countries": false,
-   "best_rank": 2,
+   "best_rank": 4,
    "niche_fit": 0.9
   },
   {
@@ -4782,25 +4755,31 @@
    "niche_fit": 0.9
   },
   {
-   "question": "what is the future of ai going to look like",
+   "question": "how will ai affect the future",
    "both_countries": false,
-   "best_rank": 5,
+   "best_rank": 7,
    "niche_fit": 0.9
   },
   {
-   "question": "will ai replace pilots in the future",
+   "question": "how will ai data centers make money",
    "both_countries": false,
-   "best_rank": 6,
+   "best_rank": 7,
    "niche_fit": 0.9
   },
   {
    "question": "will ai replace teachers in the future",
    "both_countries": false,
-   "best_rank": 6,
+   "best_rank": 7,
    "niche_fit": 0.9
   },
   {
    "question": "is ai going to find a cure for cancer",
+   "both_countries": false,
+   "best_rank": 7,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of artificial intelligence",
    "both_countries": false,
    "best_rank": 7,
    "niche_fit": 0.9
@@ -4818,15 +4797,15 @@
    "niche_fit": 0.8500000000000001
   },
   {
-   "question": "will climate change be irreversible by 2030",
+   "question": "what is the future of the stock market",
    "both_countries": false,
    "best_rank": 6,
    "niche_fit": 0.8500000000000001
   },
   {
-   "question": "what is the future of the stock market",
+   "question": "will climate change be irreversible by 2030",
    "both_countries": false,
-   "best_rank": 8,
+   "best_rank": 6,
    "niche_fit": 0.8500000000000001
   },
   {
@@ -4842,7 +4821,7 @@
    "niche_fit": 0.65
   },
   {
-   "question": "will climate change end the world",
+   "question": "will climate change get better",
    "both_countries": true,
    "best_rank": 0,
    "niche_fit": 0.65
@@ -4854,7 +4833,7 @@
    "niche_fit": 0.65
   },
   {
-   "question": "will climate change ever get better",
+   "question": "will climate change end the world",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.65
@@ -4908,21 +4887,15 @@
    "niche_fit": 0.65
   },
   {
-   "question": "will climate change get better",
+   "question": "will climate change kill us by 2050",
    "both_countries": true,
    "best_rank": 7,
    "niche_fit": 0.65
   },
   {
-   "question": "will climate change kill us by 2050",
+   "question": "will climate change cause an ice age",
    "both_countries": true,
    "best_rank": 8,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "will ai replace software engineers in 2030",
-   "both_countries": false,
-   "best_rank": 2,
    "niche_fit": 0.65
   },
   {
@@ -4944,15 +4917,9 @@
    "niche_fit": 0.65
   },
   {
-   "question": "will climate change cause an ice age",
+   "question": "will climate change ever get better",
    "both_countries": false,
-   "best_rank": 7,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "how will ai create more jobs",
-   "both_countries": false,
-   "best_rank": 8,
+   "best_rank": 6,
    "niche_fit": 0.65
   },
   {
@@ -4962,31 +4929,25 @@
    "niche_fit": 0.65
   },
   {
+   "question": "will climate change end the world in 5 years",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai create more jobs",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.65
+  },
+  {
    "question": "will ai replace jobs",
    "both_countries": false,
    "best_rank": 9,
    "niche_fit": 0.65
   },
   {
-   "question": "is ai going to take over teaching jobs",
-   "both_countries": false,
-   "best_rank": 9,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "is ai going to replace all jobs",
-   "both_countries": false,
-   "best_rank": 9,
-   "niche_fit": 0.65
-  },
-  {
    "question": "what is the future of telus stock",
-   "both_countries": false,
-   "best_rank": 9,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "will climate change end the world in 5 years",
    "both_countries": false,
    "best_rank": 9,
    "niche_fit": 0.65
@@ -5004,7 +4965,7 @@
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace lawyers",
+   "question": "will ai replace accountants",
    "both_countries": true,
    "best_rank": 0,
    "niche_fit": 0.45
@@ -5028,7 +4989,7 @@
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace accountants",
+   "question": "will ai replace lawyers",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.45
@@ -5085,6 +5046,18 @@
    "question": "will ai replace software engineers",
    "both_countries": true,
    "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to agi",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace doctors",
+   "both_countries": true,
+   "best_rank": 4,
    "niche_fit": 0.45
   }
  ],
