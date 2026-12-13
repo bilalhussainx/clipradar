@@ -275,8 +275,12 @@ if raw.get("steam_top"):
     L += ["", "## Most-played games on Steam right now (gaming niche)", ""]
     L += [f"- {g['game']}: peak {g['peak_today']:,} players today" for g in raw["steam_top"][:15]]
 if raw.get("tiktok_hashtags"):
-    L += ["", "## TikTok trending hashtags (7 days)", "",
-          ", ".join(sorted({'#' + h['hashtag'] for h in raw['tiktok_hashtags']}))]
+    L += ["", "## TikTok trending hashtags (7 days, Creative Center via Apify)", "",
+          "| Region | Hashtag | Industry list | Stage | Views |", "|---|---|---|---|---|"]
+    tt = sorted(raw["tiktok_hashtags"], key=lambda h: (h.get("stage") != "rising", -(h.get("views") or 0)))
+    L += [f"| {h.get('region','')} | #{h['hashtag']} | {h.get('industry') or ''} | {h.get('stage') or ''} | "
+          f"{h['views']:,} |" if isinstance(h.get('views'), (int, float)) else
+          f"| {h.get('region','')} | #{h['hashtag']} | {h.get('industry') or ''} | {h.get('stage') or ''} | |" for h in tt[:40]]
 if raw.get("errors"):
     L += ["", "## Collector problems this run", ""] + [f"- {e['collector']}: {e['error']}" for e in raw["errors"][:30]]
 (OUT / "report.md").write_text("\n".join(L) + "\n")

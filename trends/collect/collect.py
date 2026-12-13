@@ -242,36 +242,47 @@ def steam_top():
 
 @collector
 def tiktok_hashtags():
-    """TikTok Creative Center trending hashtags via the Apify actor clockworks/tiktok-trends-scraper.
+    """TikTok Creative Center trending hashtags via the Apify actor khadinakbar/tiktok-trending-hashtags-scraper.
 
-    Runs only when the APIFY_TOKEN secret is set. 20 hashtags x (CA, US) a day = ~1,200 results a month,
-    about $4.50 at the free tier's $0.0037/result, inside Apify's free $5 monthly credit.
-    (Scraping the Creative Center page directly with StealthyFetcher returned nothing, Dec 7-12.)
+    Runs only when the APIFY_TOKEN secret is set, and only once a day (later runs reuse tiktok.json),
+    so cost stays inside Apify's free $5 monthly credit: CA + US, up to 30 hashtags each, merged across
+    industry lists, at $0.002 per hashtag = about $0.12 a day, $3.60 a month.
+    (clockworks/tiktok-trends-scraper returned 0 items on Dec 13: TikTok now shows ~3 public tags per list.)
     """
     import os
+    cache = OUT / "tiktok.json"
+    if cache.exists():
+        rows = json.loads(cache.read_text())
+        print(f"[apify] reusing today's {len(rows)} TikTok hashtags")
+        return rows
     token = os.environ.get("APIFY_TOKEN")
     if not token:
         return []
+    url = "https://api.apify.com/v2/acts/khadinakbar~tiktok-trending-hashtags-scraper/run-sync-get-dataset-items?timeout=280"
+    body = {"countries": ["CA", "US"], "timePeriod": "7", "industry": "All Industries",
+            "allIndustryLists": True, "maxResults": 30}
+    r = Fetcher.post(url, json=body, headers={"Authorization": f"Bearer {token}"}, timeout=320)
+    if r.status not in (200, 201):
+        raise RuntimeError(f"apify HTTP {r.status}")
+    items = r.json()
+    if isinstance(items, dict):
+        items = items.get("items") or items.get("data") or [items]
+    print(f"[apify] {len(items)} items; first: {json.dumps(items[0], ensure_ascii=False)[:500] if items else '-'}")
     rows = []
-    url = "https://api.apify.com/v2/acts/clockworks~tiktok-trends-scraper/run-sync-get-dataset-items?timeout=240"
-    for region in ("CA", "US"):
-        body = {"adsScrapeHashtags": True, "resultsPerPage": 20, "adsCountryCode": region, "adsTimeRange": "7"}
-        r = Fetcher.post(url, json=body, headers={"Authorization": f"Bearer {token}"}, timeout=300)
-        if r.status not in (200, 201):
-            raise RuntimeError(f"apify HTTP {r.status}")
-        items = r.json()
-        if isinstance(items, dict):
-            items = items.get("items") or items.get("data") or [items]
-        print(f"[apify] {region}: {len(items)} items; first: {json.dumps(items[0], ensure_ascii=False)[:600] if items else '-'}")
-        for it in items:
-            if not isinstance(it, dict):
-                continue
-            name = it.get("name") or it.get("hashtagName") or it.get("hashtag") or it.get("title")
-            if name:
-                rows.append({"region": region, "hashtag": str(name).lstrip("#"), "rank": it.get("rank"),
-                             "industry": it.get("industryName") or it.get("industry"),
-                             "views": it.get("videoViews") or it.get("viewCount"),
-                             "text": str(name)})
+    for it in items:
+        if not isinstance(it, dict):
+            continue
+        name = it.get("hashtag_name") or it.get("hashtag") or it.get("name") or it.get("hashtagName")
+        if not name:
+            continue
+        rows.append({"region": it.get("country_code") or it.get("country") or "",
+                     "hashtag": str(name).lstrip("#"), "rank": it.get("rank"),
+                     "industry": it.get("industry_name") or it.get("industry"),
+                     "views": it.get("video_views") or it.get("videoViews"),
+                     "posts": it.get("post_count"), "stage": it.get("trend_stage"),
+                     "text": str(name)})
+    if rows:
+        cache.write_text(json.dumps(rows, ensure_ascii=False, indent=1))
     return rows
 
 
