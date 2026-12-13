@@ -1,0 +1,17 @@
+{
+  "name": "Big Ideas Brief",
+  "kicker": "From the team behind Big Ideas Clips",
+  "tagline": "We watch the whole thing so the clip makes sense.",
+  "description": "Full breakdowns of the interviews and documentaries behind viral clips on AI, science, space and the future: what was actually said, in order, and whether the numbers hold up.",
+  "channels": [
+    {"name": "YouTube", "url": "https://www.youtube.com/@bigideasclipsdaily"},
+    {"name": "TikTok", "url": "https://www.tiktok.com/@pod.clips.daily5"},
+    {"name": "Instagram", "url": "https://www.instagram.com/podclipsideas/"}
+  ],
+  "newsletter": {
+    "headline": "Get the next breakdown",
+    "pitch": "One email when a new breakdown is out: the claim, the context and the numbers, in five minutes. Free.",
+    "url": "",
+    "embed_url": ""
+  }
+}

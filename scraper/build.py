@@ -176,7 +176,7 @@ def main():
             f'<meta property="og:type" content="website"><meta property="og:url" content="{url}">'
             f'<meta name="twitter:card" content="summary"><script type="application/ld+json">{ld}</script>')
         page = TEMPLATE.format(cta=cta, rows=rows, lock_rows=lock_rows, updated=updated, n=len(sub_live), new=len(sub_lock),
-                               total_left=fmt_money(left), pro=PRO_URL, delay=int(PRO_DELAY_H), canonical=head,
+                               total_left=fmt_money(left), pro=PRO_URL, delay=int(PRO_DELAY_H), canonical=head, brief=root + "brief/",
                                title=html.escape(title), desc=html.escape(desc), h1=html.escape(h1), summary=summary,
                                nav=nav.replace("{root}", root))
         os.makedirs(os.path.join(SITE, path), exist_ok=True)
@@ -197,6 +197,8 @@ def main():
     with open(os.path.join(SITE, "pro-welcome.html"), "w", encoding="utf-8") as f:
         f.write(WELCOME.format(join=join))
     print(f"built site: {len(visible)} visible, {len(locked)} locked, pages: {built}")
+    import blog  # Big Ideas Brief pages, feed and sitemap entries (blog/posts/*.md)
+    blog.main()
 
 
 TEMPLATE = """<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -243,7 +245,7 @@ details{{margin:24px 0}} footer{{margin:32px 0;color:var(--mut);font-size:13px}}
 <p>35% pay per 1K views, 35% budget left divided by clippers already in, 15% freshness, 15% runway (how long the budget lasts at today's spend rate). A $1/1K campaign with $10K left and 9 clippers beats a $3/1K campaign that is 98% spent.</p></details>
 <details><summary><b>What is clipping?</b></summary>
 <p>Brands and creators fund campaigns that pay you per 1,000 views when you post short clips of their content on TikTok, Instagram, YouTube Shorts or X. Content Rewards reports over 3 million sign-ups and $18M+ paid out. ClipRadar is independent and not affiliated with Content Rewards or Whop.</p></details>
-<footer>ClipRadar. Data from public campaign pages, refreshed every 30 minutes. Always check a campaign's own rules before posting.</footer>
+<footer>ClipRadar. Data from public campaign pages, refreshed every 30 minutes. Always check a campaign's own rules before posting. See how we break down the sources behind our own clips on <a href="{brief}" style="color:inherit">Big Ideas Brief</a>.</footer>
 </main>
 <script>
 document.querySelectorAll('th[data-k]').forEach(th=>th.onclick=()=>{{
