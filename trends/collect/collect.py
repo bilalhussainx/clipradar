@@ -259,7 +259,13 @@ def tiktok_hashtags():
         r = Fetcher.post(url, json=body, headers={"Authorization": f"Bearer {token}"}, timeout=300)
         if r.status not in (200, 201):
             raise RuntimeError(f"apify HTTP {r.status}")
-        for it in r.json():
+        items = r.json()
+        if isinstance(items, dict):
+            items = items.get("items") or items.get("data") or [items]
+        print(f"[apify] {region}: {len(items)} items; first: {json.dumps(items[0], ensure_ascii=False)[:600] if items else '-'}")
+        for it in items:
+            if not isinstance(it, dict):
+                continue
             name = it.get("name") or it.get("hashtagName") or it.get("hashtag") or it.get("title")
             if name:
                 rows.append({"region": region, "hashtag": str(name).lstrip("#"), "rank": it.get("rank"),
