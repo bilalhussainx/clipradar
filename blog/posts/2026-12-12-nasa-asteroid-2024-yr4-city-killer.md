@@ -4,13 +4,26 @@
  "dek": "NASA's 20 minute documentary on asteroid 2024 YR4 shows the first live run of the world's asteroid warning system. Here is what happened, in order, and what has changed since it was filmed.",
  "date": "2026-12-12",
  "topic": "Space",
- "source": {"title": "Planetary Defenders: This Is Not an Exercise", "channel": "NASA", "length": "20 min", "url": "https://www.youtube.com/watch?v=5b3n-u_0QAI"},
- "clips": [{
+ "source": {
+  "title": "Planetary Defenders: This Is Not an Exercise",
+  "channel": "NASA",
+  "length": "20 min",
+  "url": "https://www.youtube.com/watch?v=5b3n-u_0QAI"
+ },
+ "clips": [
+  {
    "title": "You can't stop an asteroid you don't see coming",
    "note": "Our cut of the film's closing argument, from about 17 minutes in. It makes more sense once you know how close the search came to running out of time.",
    "youtube_id": "Ggn3x-b07pI",
-   "links": {"YouTube": "https://www.youtube.com/watch?v=Ggn3x-b07pI", "TikTok": "https://www.tiktok.com/@pod.clips.daily5", "Instagram": "https://www.instagram.com/podclipsideas/"}
- }]
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=Ggn3x-b07pI",
+    "TikTok": "https://www.tiktok.com/@pod.clips.daily5",
+    "Instagram": "https://www.instagram.com/podclipsideas/"
+   }
+  }
+ ],
+ "card": "The two months a city killer asteroid was a real threat",
+ "card_sub": "How NASA made the risk go away, and what changed since."
 }
 ---
 ## The short version

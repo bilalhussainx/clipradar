@@ -4,13 +4,26 @@
  "dek": "The former Google X executive spends 45 minutes arguing that mass AI layoffs cannot work, that the AI boom is a bubble, and that the Global South is better placed than the West. We checked his numbers.",
  "date": "2026-12-13",
  "topic": "AI and jobs",
- "source": {"title": "Mo Gawdat: How AI Could Reshape the Future of the Global South", "channel": "Global Southing", "length": "45 min", "url": "https://www.youtube.com/watch?v=Qi5IFEi1xrE"},
- "clips": [{
+ "source": {
+  "title": "Mo Gawdat: How AI Could Reshape the Future of the Global South",
+  "channel": "Global Southing",
+  "length": "45 min",
+  "url": "https://www.youtube.com/watch?v=Qi5IFEi1xrE"
+ },
+ "clips": [
+  {
    "title": "Fire everyone and 71% of GDP collapses",
    "note": "Our 27 second cut, from about 29 minutes in. It is the centre of his case, but it sits inside a longer argument that the clip cannot carry.",
    "youtube_id": "36Egd11Y554",
-   "links": {"YouTube": "https://youtube.com/shorts/36Egd11Y554", "TikTok": "https://www.tiktok.com/@pod.clips.daily5/video/7718873172090703122", "Instagram": "https://www.instagram.com/reel/Dg5ohlwKD4H/"}
- }]
+   "links": {
+    "YouTube": "https://youtube.com/shorts/36Egd11Y554",
+    "TikTok": "https://www.tiktok.com/@pod.clips.daily5/video/7718873172090703122",
+    "Instagram": "https://www.instagram.com/reel/Dg5ohlwKD4H/"
+   }
+  }
+ ],
+ "card": "Fire everyone for AI and the economy goes with them",
+ "card_sub": "Mo Gawdat's full argument, with his numbers checked."
 }
 ---
 ## The short version
