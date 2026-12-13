@@ -207,6 +207,18 @@ for v in raw.get("creator_uploads", []):
         continue
     v = dict(v, hours=round(hours), views_per_hour=round(v["views"] / hours), niche_fit=niche_fit(v["title"]))
     vids.append(v)
+# outlier pace (Viewstats/1of10-style): this video's views per hour vs the creator's median across their feed
+by_creator = defaultdict(list)
+for v in raw.get("creator_uploads", []):
+    try:
+        pub = dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))
+        by_creator[v["creator"]].append(v["views"] / max(1.0, (now - pub).total_seconds() / 3600))
+    except ValueError:
+        pass
+for v in vids:
+    hist = sorted(by_creator.get(v["creator"], [])) or [1]
+    med = hist[len(hist) // 2] or 1
+    v["pace_x"] = round(v["views_per_hour"] / med, 1)
 vids.sort(key=lambda v: -(v["views_per_hour"] * (0.5 + v["niche_fit"])))
 
 # ---------- 5. questions people are typing ----------
@@ -252,9 +264,9 @@ L += [row(i, t) for i, t in enumerate(breaking[:25], 1)]
 L += ["", "## Standing first-world themes (news volume, last 7 days)", ""] + hdr
 L += [row(i, t) for i, t in enumerate([t for t in ranked if t["kind"] == "crisis_theme"], 1)]
 L += ["", "## Big-creator uploads gaining fastest (clip sources)", "",
-      "| Creator | Video | Views | Views/hour | Niche fit |", "|---|---|---|---|---|"]
+      "| Creator | Video | Views | Views/hour | Pace vs creator | Niche fit |", "|---|---|---|---|---|---|"]
 for v in vids[:20]:
-    L.append(f"| {v['creator']} | [{v['title'][:80]}]({v['url']}) | {v['views']:,} | {v['views_per_hour']:,} | {v['niche_fit']} |")
+    L.append(f"| {v['creator']} | [{v['title'][:80]}]({v['url']}) | {v['views']:,} | {v['views_per_hour']:,} | {v.get('pace_x', '-')}x | {v['niche_fit']} |")
 L += ["", "## Questions people are typing into Google (on-niche first)", ""]
 L += [f"- {q['question']}{'  (US and CA)' if q['both_countries'] else ''}" for q in questions[:30]]
 L += ["", "## Most-read Wikipedia articles yesterday", ""]

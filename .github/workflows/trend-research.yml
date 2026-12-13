@@ -21,8 +21,8 @@ jobs:
       - name: Install Scrapling
         run: |
           pip install -q -r trends/requirements.txt
-          scrapling install || echo "browser install failed; StealthyFetcher collectors will be skipped"
       - name: Collect trends
+        env: { APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}" }
         run: mkdir -p trends/out && python trends/collect/collect.py 2>&1 | tee trends/out/last-run.log
       - name: Score topics and sources
         run: python trends/collect/score.py 2>&1 | tee -a trends/out/last-run.log

@@ -242,17 +242,30 @@ def steam_top():
 
 @collector
 def tiktok_hashtags():
-    """TikTok Creative Center trending hashtags (JS page, so StealthyFetcher). Best-effort."""
-    from scrapling.fetchers import StealthyFetcher
+    """TikTok Creative Center trending hashtags via the Apify actor clockworks/tiktok-trends-scraper.
+
+    Runs only when the APIFY_TOKEN secret is set. 20 hashtags x (CA, US) a day = ~1,200 results a month,
+    about $4.50 at the free tier's $0.0037/result, inside Apify's free $5 monthly credit.
+    (Scraping the Creative Center page directly with StealthyFetcher returned nothing, Dec 7-12.)
+    """
+    import os
+    token = os.environ.get("APIFY_TOKEN")
+    if not token:
+        return []
     rows = []
-    for region in ("US", "CA"):
-        url = f"https://ads.tiktok.com/business/creativecenter/inspiration/popular/hashtag/pc/en?region={region}&period=7"
-        page = StealthyFetcher.fetch(url, headless=True, network_idle=True, timeout=60000)
-        for card in page.css('[class*="CardPc_container"], [class*="hashtag"] a')[:40]:
-            t = card.get_all_text(separator=" ").strip()
-            m = re.search(r"#\s*([\wÀ-ɏ]+)", t)
-            if m:
-                rows.append({"region": region, "hashtag": m.group(1), "text": t[:160]})
+    url = "https://api.apify.com/v2/acts/clockworks~tiktok-trends-scraper/run-sync-get-dataset-items?timeout=240"
+    for region in ("CA", "US"):
+        body = {"adsScrapeHashtags": True, "resultsPerPage": 20, "adsCountryCode": region, "adsTimeRange": "7"}
+        r = Fetcher.post(url, json=body, headers={"Authorization": f"Bearer {token}"}, timeout=300)
+        if r.status not in (200, 201):
+            raise RuntimeError(f"apify HTTP {r.status}")
+        for it in r.json():
+            name = it.get("name") or it.get("hashtagName") or it.get("hashtag") or it.get("title")
+            if name:
+                rows.append({"region": region, "hashtag": str(name).lstrip("#"), "rank": it.get("rank"),
+                             "industry": it.get("industryName") or it.get("industry"),
+                             "views": it.get("videoViews") or it.get("viewCount"),
+                             "text": str(name)})
     return rows
 
 

@@ -42,7 +42,7 @@ def src(t):
 
 rows_vid = "".join(
     f'<tr><td>{e(v["creator"])}</td><td><a href="{e(v["url"])}">{e(v["title"][:90])}</a></td>'
-    f'<td class=n>{v["views"]:,}</td><td class=n>{v["views_per_hour"]:,}</td><td class=n>{v["niche_fit"]}</td></tr>'
+    f'<td class=n>{v["views"]:,}</td><td class=n>{v["views_per_hour"]:,}</td><td class=n>{v.get("pace_x", "-")}x</td><td class=n>{v["niche_fit"]}</td></tr>'
     for v in vids)
 rows_br = "".join(
     f'<tr><td>{e(t["topic"])}</td><td class=n>{t["score"]}</td><td>{e(", ".join(t["geos"]))}</td>'
@@ -111,7 +111,7 @@ th,td{{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}}
 <section class=band id=fix><h2 class=r>What to change so Instagram and YouTube show our clips again</h2><ol class=fixes>{fixes}</ol>
 <p class=dim>Sources:</p><ul class=dim>{ev}</ul></section>
 <section class=band id=targets><h2 class=g>Today's clip targets: big-creator uploads gaining fastest, on our niche</h2>
-<table class=stack><thead><tr><th>Creator</th><th>Video</th><th class=n>Views</th><th class=n>Views per hour</th><th class=n>Niche fit</th></tr></thead><tbody>{rows_vid}</tbody></table>
+<table class=stack><thead><tr><th>Creator</th><th>Video</th><th class=n>Views</th><th class=n>Views per hour</th><th class=n>Pace vs creator</th><th class=n>Niche fit</th></tr></thead><tbody>{rows_vid}</tbody></table>
 <h2 class=g style="margin-top:32px">Hooks: questions people are typing into Google now</h2><ul class=fixes>{qlist}</ul></section>
 <section class=band id=trends><div class=cols><div><h2>Breaking today on Google (US, CA, GB, AU)</h2>
 <table class=stack><thead><tr><th>Topic</th><th class=n>Score</th><th>Where</th><th class=n>Niche fit</th><th>Best source</th></tr></thead><tbody>{rows_br}</tbody></table></div>
