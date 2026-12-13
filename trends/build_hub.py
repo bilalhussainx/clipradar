@@ -68,6 +68,9 @@ qlist = "".join(f'<li>{e(q["question"])}{" <span class=dim>(US and CA)</span>" i
 errs = len(T.get("errors", []))
 rows_n = "".join(f'<tr><td>{e(n)}</td><td class=n><span class=score style="--w:{round(sc*4)}%">{sc}/25</span></td><td>{e(v)}</td></tr>'
                  for n, sc, v in I.get("niches", []))
+_tt = sorted(T.get("tiktok_hashtags", []), key=lambda h: (h.get("stage") != "rising", -(h.get("views") or 0)))
+tiktok = "".join(f'<li>#{e(h["hashtag"])} <span class=dim>{e(h.get("region") or "")} · {e(h.get("industry") or "")} · {e(h.get("stage") or "")}'
+                 + (f' · {h["views"]:,} views' if isinstance(h.get("views"), (int, float)) else "") + '</span></li>' for h in _tt[:15])
 games = "".join(f'<li>{e(g["game"])} <span class=dim>peak {g["current"]:,} players</span></li>' for g in T.get("steam_top", [])[:10])
 
 page = f"""<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">
@@ -119,7 +122,8 @@ th,td{{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}}
 <section class=band id=niches><h2 class=g>Which niches to run as account sets</h2>
 <p class=dim>Updated {e(I.get("niches_updated", ""))}. Full analysis with sources: /mnt/project-files/trend-research/niche-analysis.md</p>
 <table class=stack><thead><tr><th>Niche</th><th class=n>Score</th><th>Verdict</th></tr></thead><tbody>{rows_n}</tbody></table>
-{"<h2 style='margin-top:32px'>Most-played games on Steam right now</h2><ul class=fixes>" + games + "</ul>" if games else ""}</section>
+{"<h2 style='margin-top:32px'>Most-played games on Steam right now</h2><ul class=fixes>" + games + "</ul>" if games else ""}
+{"<h2 style='margin-top:32px'>TikTok trending hashtags, Canada and US (rising first)</h2><ul class=fixes>" + tiktok + "</ul>" if tiktok else ""}</section>
 <section class=band id=money><h2 class=a>Ways to earn from our views and traffic, ranked</h2>
 <p class=dim>Scored for us today: new accounts, Canada, interview clips, no ad budget. Weights: {e(", ".join(f"{k} {v}" for k, v in W.items()))}. {e(I["cross_check"])}</p>
 <table class=stack><thead><tr><th>Option</th><th class=n>Score /100</th><th>Key numbers</th><th>Sources</th></tr></thead><tbody>{rows_m}</tbody></table></section>
