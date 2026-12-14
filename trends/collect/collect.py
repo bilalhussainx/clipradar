@@ -251,10 +251,20 @@ def tiktok_hashtags():
     """
     import os
     cache = OUT / "tiktok.json"
-    if cache.exists():
-        rows = json.loads(cache.read_text())
-        print(f"[apify] reusing today's {len(rows)} TikTok hashtags")
-        return rows
+    # Reuse any list fetched in the last 20 hours (runs are 12:22, 3:22, 7:22 PM Toronto; the UTC date
+    # flips before the 7:22 PM run, so a per-date cache alone would fetch twice a day).
+    now = dt.datetime.utcnow()
+    for prev in sorted((ROOT / "out").glob("*/tiktok.json"), reverse=True)[:2]:
+        try:
+            old = json.loads(prev.read_text())
+            when = dt.datetime.fromisoformat(old[0]["fetched_utc"]) if old and old[0].get("fetched_utc") else None
+        except Exception:
+            continue
+        if old and (when is None and prev.parent.name == TODAY or when and now - when < dt.timedelta(hours=20)):
+            print(f"[apify] reusing {len(old)} TikTok hashtags from {prev.parent.name}")
+            if prev != cache:
+                cache.write_text(prev.read_text())
+            return old
     token = os.environ.get("APIFY_TOKEN")
     if not token:
         return []
@@ -280,7 +290,7 @@ def tiktok_hashtags():
                      "industry": it.get("industry_name") or it.get("industry"),
                      "views": it.get("video_views") or it.get("videoViews"),
                      "posts": it.get("post_count"), "stage": it.get("trend_stage"),
-                     "text": str(name)})
+                     "text": str(name), "fetched_utc": now.isoformat(timespec="seconds")})
     if rows:
         cache.write_text(json.dumps(rows, ensure_ascii=False, indent=1))
     return rows
