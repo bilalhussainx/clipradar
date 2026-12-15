@@ -1,0 +1,44 @@
+# Hand-written findings shown at the top of the research hub. The daily brief session updates these.
+updated: 2026-12-07
+platform_health:
+  - ["TikTok", 455, working]
+  - ["Instagram Reels", 0, "53% of reels at 0; less-clipped show 'It's Personal' median 112"]
+  - ["YouTube Shorts", 0, stalled since Dec 3]
+headline: "Instagram and YouTube now bury plain reposted clips. Clips need our own layer to get reach."
+summary: >
+  TikTok still distributes our clips (median 455 views), while Instagram (median 0 on 30 reels) and YouTube
+  Shorts (near 0 since Dec 3) have stalled. Both platforms changed their rules this year: YouTube said on
+  Oct 1, 2026 that Shorts recommendations will cut reach for channels that mainly re-upload other creators'
+  videos, and that voice-over describing the clip, minor technical edits and template changes do not count as
+  original. Meta's original-content guidelines say clips with only minor changes are "unoriginal", get
+  deprioritized, and accounts that keep posting them can be made non-recommendable. Captions on top of a raw
+  podcast cut are not enough on either platform.
+fixes:
+  - "Clip under-clipped sources. The clipping analyst found heavily-clipped shows (Ben Lamm, Joe Gorga) get 0 views on Instagram while a less-clipped show gets a median of 112: duplicate-footage detection is the likeliest filter. Fresh uploads from the trend board (first hours after release) are the least-clipped footage available."
+  - "Where the campaign brief allows it (not Colossal, which bans voice-over and needs the speaker in second one), open with our own 2-4 second cold open: a one-line thesis on screen and in voice (the question people are Googling, e.g. 'Will AI replace accountants?'), then the guest's answer."
+  - "Add a visible layer of our own: a source card (chart, headline, paper) cut in at the claim, a closing verdict line, and a series title. This is the 'insight or critique' Meta and YouTube name as original."
+  - "Stitch two moments or two guests into one argument (e.g. Kokotajlo vs a skeptic) instead of one continuous cut."
+  - "Stop posting the identical file to all three. TikTok can take the clean cut; Instagram and YouTube get the commented edit."
+  - "Credit and tag the show in the caption. Prefer campaign-approved source footage (Content Rewards briefs) where the rights holder wants clips."
+  - "Check YouTube Studio for a reused-content or spam notice, and Instagram Account Status for 'not eligible to be recommended'. If either is flagged, pause reposts there for a week and post only commented edits."
+evidence:
+  - [YouTube Shorts originality update, Oct 1 2026 (PPC Land), "https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/"]
+  - [Search Engine Journal on the same update, "https://searchenginejournal.com/youtube-original-shorts-reposted-clips-reach/591774/"]
+  - [Meta defines original content (MediaPost), "https://www.mediapost.com/publications/article/413530/meta-defines-original-content-tests-protection.html"]
+  - [Meta, combating unoriginal content, "https://creators.facebook.com/blog/combating-unoriginal-content"]
+  - [Instagram, rewarding original creators, "https://creators.instagram.com/blog/rewarding-original-creators-on-instagram"]
+cross_check: >
+  Gemini deep research (Dec 7, in Bilal's Gemini) agreed on the order: Content Rewards first (92/100), direct
+  retainers second (86), AI/SaaS affiliates (78), Vyro (70), newsletter (68); Facebook, YouTube Shorts revenue,
+  Instagram and TikTok Creator Rewards at the bottom. It also says TikTok Creator Rewards is still not launched in
+  Canada, and that Facebook monetization needs far more followers than one blog claimed; both are flagged as
+  unverified until checked on the official pages.
+niches_updated: 2026-12-12
+niches:
+  # [name, score /25, verdict]
+  - ["Streamer clips via paid campaigns", 20, "New account set. 23 open streamer campaigns at $0.25-2.00/1k (Dec 10) plus a $2.50 one; footage is licensed by the campaign."]
+  - ["Big Ideas widened (AI, robotics, predictions, Canada and world policy explainers)", 19, "Keep as the main channel; add our own layer and AI visuals; fold politics, immigration and climate in as explainers."]
+  - ["Own gameplay - Phantom Blade Zero", 14, "New account set. Original footage beats the repost filters; 4M sold in 3 days. Check S-Game's video policy before monetizing."]
+  - ["Own gameplay - GTA 6", 13, "Huge demand (launched Nov 19, $3.79B day one) but Rockstar allows non-commercial use only and removes spoilers; audience growth, not payouts."]
+  - ["Separate politics or immigration channel", 11, "No. Instagram and Threads don't recommend political content by default and no campaigns pay for it."]
+  - ["Separate climate channel", 11, "No. Lower attention than AI and cost of living; use the energy plus AI data centers angle inside Big Ideas."]

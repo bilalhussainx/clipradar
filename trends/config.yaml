@@ -1,0 +1,100 @@
+# Trend research config. Edit freely; the workflow reads this every run.
+geos: [US, CA, GB, AU]          # first-world audiences that pay the best CPMs
+niche: "Big Ideas Clips - science, tech and future interview clips"
+
+# Words that mark a topic as on-niche for Big Ideas Clips (weight 1.0) or adjacent (0.5)
+niche_terms:
+  core: [ai, artificial intelligence, chatgpt, openai, anthropic, claude, gemini, robot, robotics, automation,
+         space, nasa, spacex, mars, moon, quantum, physics, brain, neuroscience, longevity, aging, health,
+         science, study, scientists, research, climate, energy, nuclear, fusion, battery, ev, tesla,
+         future, technology, tech, chip, nvidia, computer, internet, cyber, hack, privacy, ufo, uap, alien,
+         universe, black hole, asteroid, gene, crispr, vaccine, virus, cancer, sleep, dopamine,
+         cell, cells, biology, nobel, spacecraft, planet, mercury, evolution, ocean, synthetic, agi, superintelligence,
+         data center, data centers, startup, silicon valley, machine, algorithm, drug, ozempic, glp-1, microplastics]
+  adjacent: [jobs, layoffs, economy, recession, inflation, housing, rent, mortgage, cost of living, tariff,
+             debt, stock, market, bitcoin, crypto, education, school, college, war, election, billionaire,
+             elon, musk, zuckerberg, altman, bezos, social media, tiktok, youtube, podcast, interview,
+             immigration, immigrants, refugees, carney, poilievre, parliament, ottawa, trump, wildfire, climate change,
+             drought, heat wave, emissions, healthcare, prediction, predictions, 2030, 2035, next 10 years]
+
+# Seed questions for the "what are people asking Google" collector (autocomplete).
+question_seeds:
+  - how will ai
+  - will ai replace
+  - is ai going to
+  - why is everyone
+  - what happens if
+  - how long until
+  - why are young people
+  - is it true that
+  - what will the world look like in
+  - why is the cost of
+  - will robots
+  - how close are we to
+  - what is the future of
+  - should i be worried about
+  - will canada
+  - why is canada
+  - how will immigration
+  - what will happen to housing
+  - will climate change
+  - will humanoid robots
+
+# Standing "first-world crisis" themes; news volume for each is measured every run.
+crisis_themes:
+  - AI taking jobs
+  - AI in the next 10 years
+  - housing affordability crisis
+  - cost of living crisis
+  - loneliness epidemic
+  - youth mental health social media
+  - aging population pension
+  - energy prices power grid AI data centers
+  - climate extreme weather
+  - healthcare wait times
+  - deepfakes misinformation election
+  - birth rate decline
+  - student debt degree worth it
+  - microplastics health
+  - Canada immigration levels
+  - humanoid robots
+  - Canada Trump tariffs economy
+
+# Creators to watch: YouTube handles (resolved to channel ids at run time).
+creators:
+  - lexfridman
+  - TheDiaryOfACEO
+  - hubermanlab
+  - joerogan
+  - StarTalk
+  - veritasium
+  - DwarkeshPatel
+  - aiexplained-official
+  - ColdFusion
+  - mkbhd
+  - TED
+  - bigthink
+  - theallinpod
+  - PeterAttiaMD
+  - kurzgesagt
+  - MrBeast
+  - profgalloway
+  - DrBrianKeating
+  - SabineHossenfelder
+  - TheoVon
+  - CNBC
+  - CBCNews
+  - IGN
+  - gameranx
+
+# Reddit blocks GitHub's servers (HTTP 403 on JSON and RSS, Dec 7 2026); collector is off until a proxy exists.
+subreddits_disabled: [Futurology, technology, science, artificial, singularity, space, worldnews, todayilearned, videos, OutOfTheLoop]
+
+# Domain credibility tiers used to score sources (anything else = tier 3).
+source_tiers:
+  1: [reuters.com, apnews.com, bbc.com, bbc.co.uk, nature.com, science.org, nytimes.com, ft.com, wsj.com, bloomberg.com,
+      economist.com, theguardian.com, cbc.ca, npr.org, pewresearch.org, who.int, nih.gov, nasa.gov, mit.edu, stanford.edu,
+      technologyreview.com, arstechnica.com, theverge.com, wired.com, statcan.gc.ca, bls.gov, imf.org, oecd.org, arxiv.org]
+  2: [cnbc.com, cnn.com, axios.com, techcrunch.com, businessinsider.com, forbes.com, theatlantic.com, vox.com, nbcnews.com,
+      abcnews.go.com, cbsnews.com, washingtonpost.com, globalnews.ca, ctvnews.ca, theglobeandmail.com, newscientist.com,
+      scientificamerican.com, livescience.com, space.com, engadget.com, venturebeat.com, semafor.com, politico.com, time.com]
