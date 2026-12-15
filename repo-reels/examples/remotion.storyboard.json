@@ -1,0 +1,172 @@
+{
+  "angle": "The video you are watching is a React app: Remotion turns components into MP4s, and that is why agents can make videos now.",
+  "short": {
+    "scenes": [
+      {
+        "type": "hook",
+        "voice": "This whole video was written as code. Not edited. Written.",
+        "onscreen": "This video is React code",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "repo_card",
+        "voice": "The tool is Remotion. Almost eighty thousand developers have starred it, and it does one thing: it makes videos with React.",
+        "onscreen": "Videos with React",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "code",
+        "voice": "Here's the trick. A video is just a function of the frame number. Ask for the current frame, and draw whatever that moment should look like.",
+        "onscreen": "Frame in, picture out",
+        "code_path": "packages/template-helloworld/src/HelloWorld.tsx", "code_start_line": 17, "code_end_line": 30, "highlight_lines": [21],
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "features",
+        "voice": "So anything you can build on a web page becomes a video. Captions, charts, code, and you can batch render thousands of them.",
+        "onscreen": "If it renders, it records",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": ["Captions and charts", "Real code on screen", "Batch rendering"],
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "terminal",
+        "voice": "If you have Node installed, starting takes one command in your terminal.",
+        "onscreen": "One command to start",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": ["npx create-video@latest"], "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "verdict",
+        "voice": "Our take: eight out of ten. Perfect if you make lots of videos from data or with an AI agent. The catch: it's free for individuals and small teams, but bigger companies need a paid licence.",
+        "onscreen": "8 out of 10",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": 8, "verdict_for": "Video from data, or from AI agents", "verdict_catch": "Bigger companies need a paid licence"
+      },
+      {
+        "type": "cta",
+        "voice": "Follow for one repo a day that saves you a weekend. Which repo should I turn into a video next?",
+        "onscreen": "Which repo is next?",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      }
+    ]
+  },
+  "long": {
+    "scenes": [
+      {
+        "type": "hook",
+        "voice": "Every frame of this video was written as code. No timeline, no editor. And the library that made it is one most people have never heard of.",
+        "onscreen": "This video is React code",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "repo_card",
+        "voice": "It's called Remotion, by remotion-dev. Almost eighty thousand stars and around seven thousand forks. Most of it is TypeScript, with a slice of Rust doing the heavy lifting underneath.",
+        "onscreen": "Remotion",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "problem",
+        "voice": "The problem it solves: video editors are built for one video at a time. If you need a hundred versions, or a video built from live data, dragging clips on a timeline doesn't scale.",
+        "onscreen": "Editors don't scale",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "file_tree",
+        "voice": "The repo is a big monorepo. Everything lives in packages: the core library, the renderer, the studio, and a long list of starter templates. We'll start with the simplest one, hello world.",
+        "onscreen": "Where everything lives",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": ["packages/template-helloworld/", "packages/renderer/", "packages/studio/"], "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "code",
+        "voice": "Here's the whole idea in a few lines. A video is a React component. It asks for the current frame and the video's length, and returns what the screen should show at that exact moment.",
+        "onscreen": "A video is a component",
+        "code_path": "packages/template-helloworld/src/HelloWorld.tsx", "code_start_line": 12, "code_end_line": 25, "highlight_lines": [21, 22],
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "code",
+        "voice": "Animation is just math on that frame number. Interpolate maps frames to values. Here, the content fades from fully visible to invisible over the last few frames of the video.",
+        "onscreen": "Animation is math",
+        "code_path": "packages/template-helloworld/src/HelloWorld.tsx", "code_start_line": 26, "code_end_line": 41, "highlight_lines": [31, 32, 33, 34, 35, 36],
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "code",
+        "voice": "Then you register compositions. Each one is a video with a size, a frame rate and a length. Its default props are the data, so the same component can render a thousand different videos.",
+        "onscreen": "Props are the data",
+        "code_path": "packages/template-helloworld/src/Root.tsx", "code_start_line": 8, "code_end_line": 23, "highlight_lines": [13, 14, 15, 16, 17, 18],
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "features",
+        "voice": "The README pitches three ways to use it: make videos with an agent, edit them interactively in the studio, or keep everything as code. And for teams, batch render on your own servers.",
+        "onscreen": "Three ways to make video",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": ["With an AI agent", "In the studio", "As pure code", "Batch rendering"],
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "terminal",
+        "voice": "To try it, you need Node installed. One command scaffolds a project, and you pick a template.",
+        "onscreen": "Try it in a minute",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": ["npx create-video@latest"], "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "problem",
+        "voice": "Where it gets harder: rendering runs a real browser for every frame, so long videos take real time and real CPU. Plan for that before you promise anyone a thousand videos an hour.",
+        "onscreen": "Rendering costs CPU",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      },
+      {
+        "type": "verdict",
+        "voice": "Our take: eight out of ten. If you make videos from data, or you want an AI agent to make them, nothing open is this complete, and the docs run to over twelve hundred pages. The catch is the licence. It's free for individuals and companies of up to three people. Bigger for-profit teams need a company licence.",
+        "onscreen": "8 out of 10",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": 8, "verdict_for": "Video from data, or from AI agents", "verdict_catch": "Companies over three people need a licence"
+      },
+      {
+        "type": "cta",
+        "voice": "Follow for one repo a day that saves you a weekend. And tell me in the comments: which repo should I turn into a video next?",
+        "onscreen": "Which repo is next?",
+        "code_path": null, "code_start_line": null, "code_end_line": null, "highlight_lines": null,
+        "tree_highlight": null, "commands": null, "bullets": null,
+        "verdict_score": null, "verdict_for": null, "verdict_catch": null
+      }
+    ]
+  },
+  "platforms": {
+    "tiktok_caption": "This video was written in React. Not edited, written. Here's the repo behind it.",
+    "instagram_caption": "Every frame of this Reel is code. Remotion turns React components into videos, and it's why AI agents can make videos now. Our verdict inside.",
+    "hashtags": ["opensource", "github", "react", "remotion", "aitools"],
+    "youtube_short_title": "This video is React code (Remotion in 40 seconds)",
+    "youtube_long_title": "Remotion: how a React component becomes a video",
+    "youtube_description": "Remotion turns React components into real MP4 videos: a video is a function of the frame number, so anything you can draw on a web page can be rendered, batch rendered, or made by an AI agent.\n\nOur take: 8/10. The most complete open option for video from data or from agents. The catch is the licence: free for individuals and companies of up to three people, a company licence above that.\n\nRepo: https://github.com/remotion-dev/remotion\n\nNot affiliated with the repo's authors. Narration is AI-generated.",
+    "pinned_comment": "Which GitHub repo should we turn into a video next? Drop the link."
+  }
+}
