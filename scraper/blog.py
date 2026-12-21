@@ -7,6 +7,7 @@ JSON front matter block. Also writes an RSS feed and adds the pages to sitemap.x
 Post format:
     ---
     { "title": "...", "dek": "...", "date": "2026-12-13", "source": {...}, "clips": [...] }
+    source.seen is optional ("watched end to end" by default; "read end to end" for a repo or document).
     ---
     ## Heading
     Paragraph with **bold**, *italic* and [links](https://...).
@@ -204,7 +205,7 @@ def main():
         src = p.get("source") or {}
         mins = max(1, round(p["words"] / 220))
         srcline = (f'<p class="source">Source: <a href="{E(src.get("url", ""))}" rel="noopener">{E(src.get("title", ""))}</a>'
-                   f' · {E(src.get("channel", ""))} · {E(src.get("length", ""))} watched end to end</p>') if src else ""
+                   f' · {E(src.get("channel", ""))} · {E(src.get("length", ""))} {E(src.get("seen", "watched end to end"))}</p>') if src else ""
         ld = json.dumps({"@context": "https://schema.org", "@type": "Article", "headline": p["title"],
                          "description": p["dek"], "datePublished": p["date"], "dateModified": p.get("updated", p["date"]),
                          "author": {"@type": "Organization", "name": "Big Ideas Clips"},
@@ -228,7 +229,7 @@ def main():
     cards = "".join(
         f'<a class="card" href="{E(p["slug"])}/"><span class="eyebrow">{E(p.get("topic", "Breakdown"))} · {nice_date(p["date"])}</span>'
         f'<h2>{E(p["title"])}</h2><p>{E(p["dek"])}</p>'
-        f'<span class="source">{E((p.get("source") or {}).get("channel", ""))} · {E((p.get("source") or {}).get("length", ""))} watched</span></a>'
+        f'<span class="source">{E((p.get("source") or {}).get("channel", ""))} · {E((p.get("source") or {}).get("length", ""))} {E((p.get("source") or {}).get("seen", "watched").split()[0])}</span></a>'
         for p in posts)
     home = (f'<section class="hero"><p class="eyebrow">{E(cfg["kicker"])}</p><h1>{E(cfg["tagline"])}</h1>'
             f'<p class="dek">{E(cfg["description"])}</p></section><div class="cards">{cards}</div>'

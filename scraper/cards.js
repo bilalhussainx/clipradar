@@ -5,7 +5,7 @@ const { chromium } = require('playwright');
 const root = path.join(__dirname, '..', 'blog');
 const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 const html = (p, w, h, pin) => `<html><body style="margin:0;width:${w}px;height:${h}px;background:#0B1026;color:#fff;font-family:Georgia,serif;display:flex;flex-direction:column;justify-content:space-between;padding:${pin ? 90 : 64}px;box-sizing:border-box">
-<div style="font:700 ${pin ? 30 : 24}px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#FBBF24">${esc(p.topic || 'Breakdown')} · ${esc(p.source.length)} watched end to end</div>
+<div style="font:700 ${pin ? 30 : 24}px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#FBBF24">${esc(p.topic || 'Breakdown')} · ${esc(p.source.length)} ${esc(p.source.seen || 'watched end to end')}</div>
 <div><div style="font-size:${pin ? 84 : 60}px;line-height:1.1;font-weight:700">${esc(p.card || p.title)}</div>
 <div style="margin-top:28px;font:${pin ? 36 : 28}px/1.4 system-ui,sans-serif;color:#b9c2dc">${esc(p.card_sub || 'What was actually said, in order, and whether the numbers hold up.')}</div></div>
 <div style="display:flex;align-items:center;gap:14px;font:700 ${pin ? 34 : 26}px system-ui,sans-serif"><span style="width:18px;height:18px;border-radius:50%;background:#22D3EE;display:inline-block"></span>Big Ideas Brief</div></body></html>`;

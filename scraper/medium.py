@@ -73,7 +73,7 @@ def main(path):
     parts = [f'<h3>{E(meta.get("title", ""), quote=False)}</h3>',
              f'<p><em>{E(meta.get("dek", ""), quote=False)}</em></p>']
     if src.get("url"):
-        parts.append(f'<p>Source: <a href="{E(src["url"])}">{E(src.get("title", ""))}</a>, {E(src.get("channel", ""))}, {E(src.get("length", ""))}. We watched all of it.</p>')
+        parts.append(f'<p>Source: <a href="{E(src["url"])}">{E(src.get("title", ""))}</a>, {E(src.get("channel", ""))}, {E(src.get("length", ""))}. We {E(src.get("seen", "watched").split()[0])} all of it.</p>')
     for c in meta.get("clips", []):
         links = ", ".join(f'<a href="{E(u)}">{E(k)}</a>' for k, u in c.get("links", {}).items())
         parts.append(f'<p><strong>The clip:</strong> {E(c.get("title", ""))}. Watch it on {links}.</p>')
