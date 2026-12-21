@@ -4,13 +4,13 @@ import { C, MONO, useLayout } from "../theme";
 import { ReelScene, Tok } from "../types";
 import { Panel, Kicker } from "./Panel";
 
-// Real lines from the repo, typed in over the first ~55% of the scene, highlighted lines glow.
+// Real lines from the repo, a third already there at the cut, the rest typed in over the first half of the scene, highlighted lines glow.
 export const CodeScene: React.FC<{ scene: ReelScene; frames: number }> = ({ scene, frames }) => {
   const frame = useCurrentFrame();
   const L = useLayout();
   const lines: Tok[][] = scene.code_tokens ?? [];
   const totalChars = lines.reduce((a, l) => a + l.reduce((b, t) => b + t.t.length, 0) + 1, 0);
-  const shown = interpolate(frame, [4, Math.max(10, frames * 0.55)], [0, totalChars], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const shown = interpolate(frame, [0, Math.max(10, frames * 0.5)], [totalChars * 0.35, totalChars], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const glow = interpolate(frame, [frames * 0.5, frames * 0.62], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const width = L.vertical ? L.right - L.left + 60 : Math.min(1500, L.right - L.left);
   const longest = Math.max(20, ...lines.map((l) => l.reduce((b, t) => b + t.t.replace(/\t/g, "  ").length, 0)));

@@ -1,4 +1,4 @@
-// Step 2: Claude Opus 5.5 writes the storyboard (both cuts + platform copy) as strict JSON.
+// Step 2: Claude Opus 5.6 writes the storyboard (both cuts + platform copy) as strict JSON.
 import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import fs from "node:fs";
@@ -42,7 +42,7 @@ function repoBrief(data) {
 export async function writeStoryboard(data, { promptPath, extraDirection = "" } = {}) {
   const client = new Anthropic();
   const response = await client.beta.messages.parse({
-    model: "claude-opus-5-5",
+    model: "claude-opus-5-6",
     max_tokens: 32000,
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",

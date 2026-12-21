@@ -13,7 +13,7 @@ export const BigText: React.FC<{ text: string; size: number; delay?: number }> =
       {words.map((w, i) => {
         const s = spring({ frame: frame - delay - i * 3, fps, config: { damping: 14, mass: 0.6 } });
         return (
-          <span key={i} style={{ display: "inline-block", marginRight: "0.25em", opacity: s, transform: `translateY(${(1 - s) * 30}px) scale(${0.9 + s * 0.1})`,
+          <span key={i} style={{ display: "inline-block", marginRight: "0.25em", opacity: 0.35 + s * 0.65, transform: `translateY(${(1 - s) * 30}px) scale(${0.9 + s * 0.1})`,
             color: i === words.length - 1 ? C.accent : C.text }}>{w}</span>
         );
       })}

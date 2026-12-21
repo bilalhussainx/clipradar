@@ -74,7 +74,7 @@ async function main() {
   else {
     const { storyboard, usage } = await writeStoryboard(data, { promptPath: args.prompt, extraDirection: args.direction });
     sb = storyboard;
-    log(`   Opus 5.5 tokens in ${usage.input_tokens} (+cache ${usage.cache_read_input_tokens ?? 0}), out ${usage.output_tokens}`);
+    log(`   Opus 5.6 tokens in ${usage.input_tokens} (+cache ${usage.cache_read_input_tokens ?? 0}), out ${usage.output_tokens}`);
   }
   fs.writeFileSync(sbFile, JSON.stringify(sb, null, 2));
 

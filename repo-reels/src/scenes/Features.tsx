@@ -15,7 +15,7 @@ export const FeaturesScene: React.FC<{ scene: ReelScene; frames: number }> = ({ 
       display: "flex", flexDirection: "column", justifyContent: "center", gap: L.vertical ? 40 : 30 }}>
       {scene.onscreen ? <Kicker text={scene.onscreen} size={L.vertical ? 44 : 38} /> : null}
       {bullets.map((b, i) => {
-        const s = spring({ frame: frame - 4 - i * step, fps, config: { damping: 13 } });
+        const s = spring({ frame: frame + 8 - i * step, fps, config: { damping: 13 } });
         return (
           <div key={i} style={{ display: "flex", alignItems: "center", gap: 28, opacity: s, transform: `translateX(${(1 - s) * 60}px)` }}>
             <div style={{ width: L.vertical ? 72 : 60, height: L.vertical ? 72 : 60, borderRadius: 18, background: C.accent, color: C.bg, flexShrink: 0,

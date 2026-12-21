@@ -9,7 +9,7 @@ export const TerminalScene: React.FC<{ scene: ReelScene; frames: number }> = ({ 
   const L = useLayout();
   const cmds = scene.commands ?? [];
   const total = cmds.reduce((a, c) => a + c.length, 0);
-  const typed = interpolate(frame, [6, Math.max(12, frames * 0.6)], [0, total], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const typed = interpolate(frame, [0, Math.max(12, frames * 0.5)], [0, total], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const width = L.vertical ? L.right - L.left + 60 : 1300;
   const longest = Math.max(16, ...cmds.map((c) => c.length + 2));
   const fontSize = Math.max(24, Math.min(40, ((width - 80) / longest) / 0.6));

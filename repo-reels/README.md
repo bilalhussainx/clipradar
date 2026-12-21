@@ -5,7 +5,7 @@ GitHub repo in, finished videos out: a 9:16 cut for TikTok, Reels and Shorts, a 
 ```
 repo URL
   → 1 fetch     clone (depth 1) + GitHub API: stars, languages, README, licence, file tree, key file excerpts
-  → 2 script    Claude Opus 5.5 writes a storyboard for both cuts (strict JSON, lib/schema.mjs)
+  → 2 script    Claude Opus 5.6 writes a storyboard for both cuts (strict JSON, lib/schema.mjs)
                  every code scene is checked against the clone; made-up files or lines are dropped
   → 3 voice     Deepgram Aura-2 (DEEPGRAM_API_KEY) or Piper (free, offline) per scene, word timings for captions
   → 4 render    Remotion: src/Reel.tsx, scenes in src/scenes/, -14 LUFS loudness pass with ffmpeg
@@ -40,7 +40,7 @@ required **OUR TAKE** verdict (score, who it's for, the honest catch), and a fol
 The verdict is the commentary layer the Big Ideas house rule asks for on every video. Replace or extend the prompt
 with `--prompt` without touching code.
 
-The call uses `claude-opus-5-5`, adaptive thinking at effort `high`, structured outputs (zod schema), prompt caching
+The call uses `claude-opus-5-6`, adaptive thinking at effort `high`, structured outputs (zod schema), prompt caching
 on the system prompt, and server-side refusal fallbacks (`fallbacks: "default"`). One storyboard should cost roughly
 $0.25 to $0.50 at $4 / $20 per million tokens (an estimate: 30-60k tokens in, 6-12k out).
 
@@ -48,7 +48,7 @@ $0.25 to $0.50 at $4 / $20 per million tokens (an estimate: 30-60k tokens in, 6-
 
 | type | shows |
 |---|---|
-| hook | big claim word by word + owner avatar + star counter |
+| hook | big claim, owner, star count and the repo's own code scrolling, all there in frame 0 |
 | repo_card | GitHub-style card: description, stars, forks, licence, language bar |
 | problem | the pain, one line |
 | file_tree | real top-level layout, highlighted paths glow |

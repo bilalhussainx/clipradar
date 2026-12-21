@@ -28,7 +28,7 @@ export const TreeScene: React.FC<{ scene: ReelScene; props: ReelProps }> = ({ sc
       {scene.onscreen ? <Kicker text={scene.onscreen} size={L.vertical ? 40 : 34} /> : null}
       <Panel title={`${props.meta.name}/`} width={width} fontSize={fontSize}>
         {rows.map((line, i) => {
-          const s = spring({ frame: frame - 3 - i * 2, fps, config: { damping: 16 } });
+          const s = spring({ frame: frame + 10 - i * 2, fps, config: { damping: 16 } });
           const depth = line.replace(/\/$/, "").split("/").length - 1;
           const name = line.replace(/\/$/, "").split("/").pop() + (line.endsWith("/") ? "/" : "");
           const hot = isHot(line);

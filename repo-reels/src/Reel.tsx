@@ -66,10 +66,12 @@ const SceneBody: React.FC<{ scene: ReelScene; props: ReelProps; frames: number }
   }
 };
 
-const Enter: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+// Scenes cut in at once and settle over a few frames. The old 7-frame fade left an empty frame at every cut, and at 0:00.
+const Enter: React.FC<{ children: React.ReactNode; first: boolean }> = ({ children, first }) => {
   const frame = useCurrentFrame();
-  const o = interpolate(frame, [0, 7], [0, 1], { extrapolateRight: "clamp" });
-  const y = interpolate(frame, [0, 9], [40, 0], { extrapolateRight: "clamp" });
+  if (first) return <AbsoluteFill>{children}</AbsoluteFill>;
+  const o = interpolate(frame, [0, 3], [0.55, 1], { extrapolateRight: "clamp" });
+  const y = interpolate(frame, [0, 6], [26, 0], { extrapolateRight: "clamp" });
   return <AbsoluteFill style={{ opacity: o, transform: `translateY(${y}px)` }}>{children}</AbsoluteFill>;
 };
 
@@ -85,7 +87,7 @@ export const Reel: React.FC<ReelProps> = (props) => {
         from += frames;
         return (
           <Sequence key={i} from={start} durationInFrames={frames} name={`${i + 1}-${scene.type}`}>
-            <Enter><SceneBody scene={scene} props={props} frames={frames} /></Enter>
+            <Enter first={i === 0}><SceneBody scene={scene} props={props} frames={frames} /></Enter>
             {scene.audio ? <Audio src={staticFile(scene.audio)} /> : null}
             <Captions words={scene.words} />
           </Sequence>
