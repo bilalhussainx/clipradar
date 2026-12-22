@@ -19,6 +19,13 @@ Post format:
     found: What we found
     source: Label | https://...
     :::
+    ```text
+    A prompt or code. Shown exactly as written, with a Copy button.
+    ```
+
+Pages that are not posts live in blog/pages/<name>.md in the same format. They are
+served at brief/<name>/ and stay out of the home page and the feed. "noindex": true
+also keeps a page out of the sitemap and out of search engines.
 """
 import html
 import json
@@ -38,10 +45,12 @@ E = html.escape
 
 def inline(s):
     s = E(s, quote=False)
+    codes = []  # `code` is set aside first, so nothing inside it is treated as markup
+    s = re.sub(r"`([^`]+)`", lambda m: codes.append(m.group(1)) or f"\0{len(codes) - 1}\0", s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2" rel="noopener">\1</a>', s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![*\w])\*([^*]+)\*(?![*\w])", r"<em>\1</em>", s)
-    return s
+    return re.sub(r"\0(\d+)\0", lambda m: f"<code>{codes[int(m.group(1))]}</code>", s)
 
 
 def ts_seconds(ts):
@@ -77,6 +86,13 @@ def render(md, src):
         ln = lines[i].rstrip()
         if not ln.strip():
             i += 1
+        elif ln.startswith("```"):
+            j = i + 1
+            while j < len(lines) and not lines[j].startswith("```"):
+                j += 1
+            code = E("\n".join(lines[i + 1:j]), quote=False)
+            out.append(f'<div class="code"><button type="button" class="copy">Copy</button><pre><code>{code}</code></pre></div>')
+            i = j + 1
         elif ln.startswith(":::check"):
             j = i + 1
             while j < len(lines) and lines[j].strip() != ":::":
@@ -107,16 +123,18 @@ def render(md, src):
             out.append(f'<ol class="timeline">{"".join(items)}</ol>' if timeline else f'<ul>{"".join(items)}</ul>')
         else:
             buf = []
-            while i < len(lines) and lines[i].strip() and not re.match(r"(## |> |- |:::)", lines[i]):
+            while i < len(lines) and lines[i].strip() and not re.match(r"(## |> |- |:::|```)", lines[i]):
                 buf.append(lines[i].strip())
                 i += 1
             out.append(f"<p>{inline(' '.join(buf))}</p>")
     return "\n".join(out)
 
 
-def load_posts():
+def load_posts(folder="posts"):
     posts = []
-    pdir = os.path.join(BLOG, "posts")
+    pdir = os.path.join(BLOG, folder)
+    if not os.path.isdir(pdir):
+        return posts
     for name in sorted(os.listdir(pdir)):
         if not name.endswith(".md"):
             continue
@@ -129,7 +147,7 @@ def load_posts():
         meta["words"] = len(body.split())
         if not meta.get("draft"):
             posts.append(meta)
-    posts.sort(key=lambda p: (p["date"], p["slug"]), reverse=True)
+    posts.sort(key=lambda p: (p.get("date", ""), p["slug"]), reverse=True)
     return posts
 
 
@@ -141,13 +159,15 @@ def follow_html(cfg):
     return "".join(f'<a class="chip" href="{E(c["url"])}" rel="noopener">{E(c["name"])}</a>' for c in cfg["channels"])
 
 
-def subscribe_html(cfg):
-    n = cfg.get("newsletter") or {}
+def subscribe_html(cfg, over=None):
+    n = {**(cfg.get("newsletter") or {}), **(over or {})}
+    if n.get("url") and n.get("utm"):
+        n["url"] += f'?utm_source=brief&utm_medium=page&utm_campaign={n["utm"]}'
     if n.get("embed_url"):
         form = (f'<iframe class="nl" src="{E(n["embed_url"])}" title="Subscribe to {E(cfg["name"])}" '
                 f'loading="lazy" frameborder="0" scrolling="no"></iframe>')
     elif n.get("url"):
-        form = f'<a class="btn" href="{E(n["url"])}" rel="noopener">Subscribe free</a>'
+        form = f'<a class="btn" href="{E(n["url"])}" rel="noopener">{E(n.get("button", "Subscribe free"))}</a>'
     else:
         form = ""
     return (f'<aside class="sub"><h3>{E(n.get("headline", "Get the next breakdown"))}</h3>'
@@ -226,6 +246,18 @@ def main():
                          root="../../"))
         urls.append(f"brief/{p['slug']}/")
 
+    for p in load_posts("pages"):
+        body = (f'<article><p class="eyebrow">{E(p.get("eyebrow", ""))}</p><h1>{E(p["title"])}</h1>'
+                f'<p class="dek">{E(p["dek"])}</p>{render(p["body"], None)}</article>'
+                f'<div id="subscribe">{"" if p.get("noindex") else subscribe_html(cfg, p.get("subscribe"))}</div>'
+                f'<script>{COPY_JS}</script>')
+        os.makedirs(os.path.join(OUT, p["slug"]), exist_ok=True)
+        with open(os.path.join(OUT, p["slug"], "index.html"), "w", encoding="utf-8") as f:
+            f.write(page(cfg, f'{p["title"]} | {cfg["name"]}', p["dek"], p["slug"] + "/", body,
+                         '<meta name="robots" content="noindex">' if p.get("noindex") else "", root="../../"))
+        if not p.get("noindex"):
+            urls.append(f"brief/{p['slug']}/")
+
     cards = "".join(
         f'<a class="card" href="{E(p["slug"])}/"><span class="eyebrow">{E(p.get("topic", "Breakdown"))} · {nice_date(p["date"])}</span>'
         f'<h2>{E(p["title"])}</h2><p>{E(p["dek"])}</p>'
@@ -267,6 +299,18 @@ def main():
     print(f"built brief: {len(posts)} posts")
 
 
+COPY_JS = """
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+  const text = b.parentNode.querySelector('code').textContent;
+  try { await navigator.clipboard.writeText(text); }
+  catch (e) { // apps' built-in browsers often block the clipboard API
+    const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select();
+    document.execCommand('copy'); t.remove();
+  }
+  b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1800);
+}));
+"""
+
 CSS = """
 :root{--bg:#0d0f14;--fg:#eceef3;--mut:#9aa1b3;--card:#151922;--acc:#f2b84b;--line:#252b3a;--ok:#5ef0a0;--warn:#f2b84b;--bad:#ff8577}
 @media (prefers-color-scheme: light){:root{--bg:#faf8f4;--fg:#16181d;--mut:#5f6577;--card:#fff;--acc:#9a5b00;--line:#e6e1d8;--ok:#0b7a43;--warn:#9a5b00;--bad:#b3261e}}
@@ -305,6 +349,10 @@ blockquote{margin:22px 0;padding:2px 0 2px 18px;border-left:3px solid var(--acc)
 .sub{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin:44px 0;font:16px/1.5 system-ui,sans-serif}
 .sub p{color:var(--mut);margin:0 0 12px} .nl{width:100%;height:60px;border:0}
 .btn{display:inline-block;background:var(--acc);color:var(--bg);font-weight:700;padding:11px 18px;border-radius:9px;text-decoration:none}
+code{font:.86em/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.code{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;margin:16px 0 26px}
+.code pre{margin:0;padding:58px 18px 18px;max-height:440px;overflow:auto;white-space:pre-wrap} .code code{font-size:14px;line-height:1.6}
+.copy{position:absolute;top:10px;right:10px;min-height:40px;padding:0 18px;border:0;border-radius:9px;background:var(--acc);color:var(--bg);font:700 15px/1 system-ui,sans-serif;cursor:pointer}
 footer{padding-top:8px;padding-bottom:40px;font:13px/1.6 system-ui,sans-serif;color:var(--mut);border-top:1px solid var(--line);margin-top:20px}
 """
 
