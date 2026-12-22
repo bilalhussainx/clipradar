@@ -40,10 +40,10 @@ RULES = {
         "per_user_cooldown_hours": 24,
     },
     "tiktok": {
-        "reply_message": "Here you go! The full prompt is behind the link in our bio. Free, and no email needed.",
-        "reply_messages": ["It's yours. Tap the link in our bio and press Copy. Free, no email needed.",
-                           "Sent you to the right place: link in our bio, the prompt is at the top.",
-                           "The prompt is on the page in our bio. Tell us what you make with it!"],
+        # our TikTok profile has no website field, so this points to the YouTube channel, which carries the link
+        "reply_message": "Here you go! TikTok won't let us link it here. It's the link on our YouTube channel page, @podclipsideas. Free, no email needed.",
+        "reply_messages": ["It's yours. Open @podclipsideas on YouTube and tap the link on the channel page. Free, no email needed.",
+                           "The prompt is on our YouTube channel page: @podclipsideas, tap Free prompts. Tell us what you make with it!"],
         "triggers": ["comment"],
         "per_user_cooldown_hours": 24,
     },
