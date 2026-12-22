@@ -4,659 +4,659 @@
   "hashtag": "winterbreak",
   "rank": 1,
   "industry": "All Industries",
-  "views": 12718931,
-  "posts": 2822,
+  "views": 14054356,
+  "posts": 3177,
   "stage": "peaking",
   "text": "winterbreak",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "doomsday",
   "rank": 2,
   "industry": "All Industries",
-  "views": 82676941,
-  "posts": 10697,
+  "views": 99698245,
+  "posts": 13333,
   "stage": "rising",
   "text": "doomsday",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "avengersdoomsday",
   "rank": 3,
   "industry": "All Industries",
-  "views": 113476047,
-  "posts": 6433,
+  "views": 128570903,
+  "posts": 7509,
   "stage": "rising",
   "text": "avengersdoomsday",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "english",
   "rank": 1,
   "industry": "Education",
-  "views": 6143727,
-  "posts": 519,
+  "views": 6015894,
+  "posts": 515,
   "stage": "fading",
   "text": "english",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "exam",
   "rank": 2,
   "industry": "Education",
-  "views": 8331492,
-  "posts": 1123,
-  "stage": "peaking",
+  "views": 8323770,
+  "posts": 1096,
+  "stage": "fading",
   "text": "exam",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "teacher",
   "rank": 3,
   "industry": "Education",
-  "views": 16904028,
-  "posts": 956,
-  "stage": "rising",
+  "views": 17585530,
+  "posts": 966,
+  "stage": "peaking",
   "text": "teacher",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "tesla",
   "rank": 1,
   "industry": "Vehicles & Transportation",
-  "views": 4485243,
-  "posts": 562,
+  "views": 4254245,
+  "posts": 575,
   "stage": "fading",
   "text": "tesla",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "snowmobile",
   "rank": 2,
   "industry": "Vehicles & Transportation",
-  "views": 3788893,
-  "posts": 533,
-  "stage": "peaking",
+  "views": 3841215,
+  "posts": 554,
+  "stage": "rising",
   "text": "snowmobile",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "detailing",
   "rank": 3,
   "industry": "Vehicles & Transportation",
-  "views": 1974692,
+  "views": 1984457,
   "posts": 595,
-  "stage": "rising",
+  "stage": "peaking",
   "text": "detailing",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
+ },
+ {
+  "region": "CA",
+  "hashtag": "babyface",
+  "rank": 1,
+  "industry": "Parenting & Kids",
+  "views": 1472834,
+  "posts": 534,
+  "stage": "steady",
+  "text": "babyface",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "momcozy",
-  "rank": 1,
-  "industry": "Parenting & Kids",
-  "views": 2048116,
-  "posts": 2982,
-  "stage": "steady",
-  "text": "momcozy",
-  "fetched_utc": "2026-12-21T20:56:46"
- },
- {
-  "region": "CA",
-  "hashtag": "babymusthaves",
   "rank": 2,
   "industry": "Parenting & Kids",
-  "views": 1236175,
-  "posts": 2700,
-  "stage": "peaking",
-  "text": "babymusthaves",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "views": 1843645,
+  "posts": 2787,
+  "stage": "fading",
+  "text": "momcozy",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "pregnant",
   "rank": 3,
   "industry": "Parenting & Kids",
-  "views": 18831430,
-  "posts": 3353,
-  "stage": "steady",
+  "views": 18626706,
+  "posts": 3166,
+  "stage": "fading",
   "text": "pregnant",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "stocks",
   "rank": 1,
   "industry": "Financial Services",
-  "views": 1558499,
-  "posts": 856,
-  "stage": "peaking",
+  "views": 2147153,
+  "posts": 871,
+  "stage": "rising",
   "text": "stocks",
-  "fetched_utc": "2026-12-21T20:56:46"
- },
- {
-  "region": "CA",
-  "hashtag": "moneytok",
-  "rank": 2,
-  "industry": "Financial Services",
-  "views": 2089973,
-  "posts": 1297,
-  "stage": "peaking",
-  "text": "moneytok",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "stockmarket",
+  "rank": 2,
+  "industry": "Financial Services",
+  "views": 1718132,
+  "posts": 1001,
+  "stage": "fading",
+  "text": "stockmarket",
+  "fetched_utc": "2026-12-22T20:51:14"
+ },
+ {
+  "region": "CA",
+  "hashtag": "moneytok",
   "rank": 3,
   "industry": "Financial Services",
-  "views": 1744401,
-  "posts": 985,
-  "stage": "peaking",
-  "text": "stockmarket",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "views": 2193997,
+  "posts": 1279,
+  "stage": "fading",
+  "text": "moneytok",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "gifted",
   "rank": 1,
   "industry": "Beauty & Personal Care",
-  "views": 2099415,
-  "posts": 603,
-  "stage": "peaking",
+  "views": 2131892,
+  "posts": 636,
+  "stage": "steady",
   "text": "gifted",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
-  "hashtag": "newhair",
+  "hashtag": "nails",
   "rank": 2,
   "industry": "Beauty & Personal Care",
-  "views": 1491983,
-  "posts": 601,
+  "views": 20650783,
+  "posts": 4859,
   "stage": "rising",
-  "text": "newhair",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "text": "nails",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "christmasnails",
   "rank": 3,
   "industry": "Beauty & Personal Care",
-  "views": 8254027,
-  "posts": 2504,
-  "stage": "rising",
+  "views": 8851726,
+  "posts": 2556,
+  "stage": "peaking",
   "text": "christmasnails",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "technology",
   "rank": 1,
   "industry": "Technology",
-  "views": 4089811,
-  "posts": 1566,
-  "stage": "rising",
+  "views": 4165708,
+  "posts": 1594,
+  "stage": "peaking",
   "text": "technology",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "tech",
   "rank": 2,
   "industry": "Technology",
-  "views": 14045865,
-  "posts": 2262,
-  "stage": "rising",
+  "views": 13935797,
+  "posts": 2301,
+  "stage": "peaking",
   "text": "tech",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "techtok",
   "rank": 3,
   "industry": "Technology",
-  "views": 8801511,
-  "posts": 2317,
-  "stage": "peaking",
+  "views": 8907813,
+  "posts": 2389,
+  "stage": "rising",
   "text": "techtok",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "winterwonderland",
   "rank": 1,
   "industry": "Travel",
-  "views": 1501637,
-  "posts": 594,
+  "views": 1509828,
+  "posts": 643,
   "stage": "rising",
   "text": "winterwonderland",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "whistler",
   "rank": 2,
   "industry": "Travel",
-  "views": 1125236,
-  "posts": 509,
-  "stage": "peaking",
+  "views": 1146914,
+  "posts": 541,
+  "stage": "fading",
   "text": "whistler",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "newyorkcity",
   "rank": 3,
   "industry": "Travel",
-  "views": 5990082,
-  "posts": 541,
-  "stage": "steady",
+  "views": 5925141,
+  "posts": 553,
+  "stage": "fading",
   "text": "newyorkcity",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "homehacks",
   "rank": 1,
   "industry": "Household Products",
-  "views": 1816972,
-  "posts": 601,
+  "views": 1750647,
+  "posts": 607,
   "stage": "peaking",
   "text": "homehacks",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "clean",
   "rank": 2,
   "industry": "Household Products",
-  "views": 12988822,
-  "posts": 5657,
+  "views": 13035175,
+  "posts": 5697,
   "stage": "rising",
   "text": "clean",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
-  "hashtag": "cleaning",
+  "hashtag": "cleantok",
   "rank": 3,
   "industry": "Household Products",
-  "views": 9368133,
-  "posts": 591,
+  "views": 10390018,
+  "posts": 961,
   "stage": "fading",
-  "text": "cleaning",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "text": "cleantok",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "rescuedog",
   "rank": 1,
   "industry": "Pets",
-  "views": 2505588,
-  "posts": 520,
-  "stage": "steady",
+  "views": 2588654,
+  "posts": 504,
+  "stage": "fading",
   "text": "rescuedog",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "funnycat",
   "rank": 2,
   "industry": "Pets",
-  "views": 3301926,
-  "posts": 541,
-  "stage": "peaking",
+  "views": 3682880,
+  "posts": 542,
+  "stage": "steady",
   "text": "funnycat",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "CA",
   "hashtag": "cutedog",
   "rank": 3,
   "industry": "Pets",
-  "views": 2248835,
-  "posts": 537,
-  "stage": "fading",
+  "views": 2376787,
+  "posts": 553,
+  "stage": "steady",
   "text": "cutedog",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "silverpalace",
   "rank": 1,
   "industry": "All Industries",
-  "views": 75811726,
-  "posts": 103190,
-  "stage": "steady",
+  "views": 88473053,
+  "posts": 104725,
+  "stage": "fading",
   "text": "silverpalace",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
-  "hashtag": "buckyirving",
+  "hashtag": "zerotohero",
   "rank": 1,
-  "industry": "Sports & Outdoors",
-  "views": 79603137,
-  "posts": 11308,
+  "industry": "Entertainment",
+  "views": 22629656,
+  "posts": 21202,
   "stage": "peaking",
-  "text": "buckyirving",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "text": "zerotohero",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "livemonetization",
-  "rank": 1,
+  "rank": 2,
   "industry": "Entertainment",
-  "views": 27507378,
-  "posts": 28181,
-  "stage": "peaking",
+  "views": 30419262,
+  "posts": 32336,
+  "stage": "steady",
   "text": "livemonetization",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "christmasprogram",
   "rank": 1,
   "industry": "Education",
-  "views": 10259474,
-  "posts": 983,
-  "stage": "peaking",
+  "views": 9914297,
+  "posts": 971,
+  "stage": "fading",
   "text": "christmasprogram",
-  "fetched_utc": "2026-12-21T20:56:46"
- },
- {
-  "region": "US",
-  "hashtag": "сессия",
-  "rank": 2,
-  "industry": "Education",
-  "views": 16075694,
-  "posts": 870,
-  "stage": "peaking",
-  "text": "сессия",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "teacherappreciation",
-  "rank": 3,
+  "rank": 2,
   "industry": "Education",
-  "views": 1792263,
-  "posts": 757,
+  "views": 1784513,
+  "posts": 763,
   "stage": "peaking",
   "text": "teacherappreciation",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
+ },
+ {
+  "region": "US",
+  "hashtag": "collegeacceptance",
+  "rank": 3,
+  "industry": "Education",
+  "views": 12875129,
+  "posts": 673,
+  "stage": "fading",
+  "text": "collegeacceptance",
+  "fetched_utc": "2026-12-22T20:51:14"
+ },
+ {
+  "region": "US",
+  "hashtag": "kord",
+  "rank": 1,
+  "industry": "Vehicles & Transportation",
+  "views": 7537938,
+  "posts": 1185,
+  "stage": "peaking",
+  "text": "kord",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "astra",
-  "rank": 1,
-  "industry": "Vehicles & Transportation",
-  "views": 20156107,
-  "posts": 1094,
-  "stage": "peaking",
-  "text": "astra",
-  "fetched_utc": "2026-12-21T20:56:46"
- },
- {
-  "region": "US",
-  "hashtag": "roadrage",
   "rank": 2,
   "industry": "Vehicles & Transportation",
-  "views": 73656492,
-  "posts": 4580,
+  "views": 22245886,
+  "posts": 1141,
   "stage": "peaking",
-  "text": "roadrage",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "text": "astra",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "didi",
   "rank": 3,
   "industry": "Vehicles & Transportation",
-  "views": 6463333,
-  "posts": 828,
+  "views": 7197399,
+  "posts": 1028,
   "stage": "rising",
   "text": "didi",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "pregnancylife",
   "rank": 1,
   "industry": "Parenting & Kids",
-  "views": 11070392,
-  "posts": 3936,
+  "views": 11386476,
+  "posts": 4223,
   "stage": "peaking",
   "text": "pregnancylife",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "pregnancywoes",
   "rank": 2,
   "industry": "Parenting & Kids",
-  "views": 10404485,
-  "posts": 3479,
+  "views": 10811447,
+  "posts": 3631,
   "stage": "peaking",
   "text": "pregnancywoes",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "cavityproblems",
   "rank": 3,
   "industry": "Parenting & Kids",
-  "views": 6375476,
-  "posts": 2560,
-  "stage": "steady",
+  "views": 6408797,
+  "posts": 2584,
+  "stage": "fading",
   "text": "cavityproblems",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "metas2027",
   "rank": 1,
   "industry": "Financial Services",
-  "views": 796624,
-  "posts": 739,
-  "stage": "peaking",
+  "views": 796223,
+  "posts": 768,
+  "stage": "fading",
   "text": "metas2027",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "planneraddict",
   "rank": 2,
   "industry": "Financial Services",
-  "views": 2709987,
-  "posts": 511,
+  "views": 2820671,
+  "posts": 517,
   "stage": "fading",
   "text": "planneraddict",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "christmasbudget",
   "rank": 3,
   "industry": "Financial Services",
-  "views": 2390403,
-  "posts": 501,
-  "stage": "rising",
+  "views": 2429528,
+  "posts": 505,
+  "stage": "peaking",
   "text": "christmasbudget",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "dentalscam",
   "rank": 1,
   "industry": "Beauty & Personal Care",
-  "views": 7267133,
-  "posts": 5316,
-  "stage": "peaking",
+  "views": 7729733,
+  "posts": 5704,
+  "stage": "steady",
   "text": "dentalscam",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "teethwhiteninghacks",
   "rank": 2,
   "industry": "Beauty & Personal Care",
-  "views": 7161065,
-  "posts": 5249,
-  "stage": "peaking",
+  "views": 7608529,
+  "posts": 5542,
+  "stage": "steady",
   "text": "teethwhiteninghacks",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "hygienisttips",
   "rank": 3,
   "industry": "Beauty & Personal Care",
-  "views": 7138737,
-  "posts": 5040,
-  "stage": "peaking",
+  "views": 7604373,
+  "posts": 5402,
+  "stage": "steady",
   "text": "hygienisttips",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "temufinds",
   "rank": 1,
   "industry": "Technology",
-  "views": 51615394,
-  "posts": 6645,
+  "views": 48759128,
+  "posts": 6545,
   "stage": "fading",
   "text": "temufinds",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
-  "hashtag": "howtotok",
+  "hashtag": "recorder",
   "rank": 2,
   "industry": "Technology",
-  "views": 7630795,
-  "posts": 2229,
-  "stage": "fading",
-  "text": "howtotok",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "views": 2764664,
+  "posts": 796,
+  "stage": "rising",
+  "text": "recorder",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "nokia",
   "rank": 3,
   "industry": "Technology",
-  "views": 9809353,
-  "posts": 625,
-  "stage": "peaking",
+  "views": 10781191,
+  "posts": 751,
+  "stage": "rising",
   "text": "nokia",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "wintercomfort",
   "rank": 1,
   "industry": "Household Appliances",
-  "views": 911838,
-  "posts": 594,
-  "stage": "peaking",
+  "views": 827441,
+  "posts": 590,
+  "stage": "fading",
   "text": "wintercomfort",
-  "fetched_utc": "2026-12-21T20:56:46"
- },
- {
-  "region": "US",
-  "hashtag": "aspiradora",
-  "rank": 2,
-  "industry": "Household Appliances",
-  "views": 1435211,
-  "posts": 548,
-  "stage": "rising",
-  "text": "aspiradora",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "kitchentool",
-  "rank": 3,
+  "rank": 2,
   "industry": "Household Appliances",
-  "views": 556294,
-  "posts": 557,
+  "views": 590273,
+  "posts": 580,
   "stage": "peaking",
   "text": "kitchentool",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
-  "hashtag": "travelwrapped",
-  "rank": 1,
-  "industry": "Travel",
-  "views": 4250984,
-  "posts": 2867,
-  "stage": "fading",
-  "text": "travelwrapped",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "hashtag": "castironcooking",
+  "rank": 3,
+  "industry": "Household Appliances",
+  "views": 2901581,
+  "posts": 582,
+  "stage": "rising",
+  "text": "castironcooking",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "silverpalacegame",
-  "rank": 2,
+  "rank": 1,
   "industry": "Travel",
-  "views": 10658635,
-  "posts": 2799,
+  "views": 13065072,
+  "posts": 3110,
   "stage": "peaking",
   "text": "silverpalacegame",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
+ },
+ {
+  "region": "US",
+  "hashtag": "pyramid",
+  "rank": 2,
+  "industry": "Travel",
+  "views": 19588145,
+  "posts": 1494,
+  "stage": "rising",
+  "text": "pyramid",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "firstsnowfall",
   "rank": 3,
   "industry": "Travel",
-  "views": 1888464,
-  "posts": 1560,
+  "views": 1884522,
+  "posts": 1503,
   "stage": "fading",
   "text": "firstsnowfall",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
   "hashtag": "washing",
   "rank": 1,
   "industry": "Household Products",
-  "views": 6314085,
-  "posts": 1102,
-  "stage": "fading",
+  "views": 5158466,
+  "posts": 1169,
+  "stage": "peaking",
   "text": "washing",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
-  "hashtag": "weeklyreset",
-  "rank": 2,
+  "hashtag": "walmartclearance",
+  "rank": 3,
   "industry": "Household Products",
-  "views": 1244134,
-  "posts": 558,
-  "stage": "fading",
-  "text": "weeklyreset",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "views": 2886089,
+  "posts": 620,
+  "stage": "peaking",
+  "text": "walmartclearance",
+  "fetched_utc": "2026-12-22T20:51:14"
  },
  {
   "region": "US",
-  "hashtag": "animalmoments",
+  "hashtag": "farmgirl",
   "rank": 1,
   "industry": "Pets",
-  "views": 1396362,
-  "posts": 1318,
+  "views": 1867418,
+  "posts": 1403,
   "stage": "rising",
-  "text": "animalmoments",
-  "fetched_utc": "2026-12-21T20:56:46"
+  "text": "farmgirl",
+  "fetched_utc": "2026-12-22T20:51:14"
  }
 ]

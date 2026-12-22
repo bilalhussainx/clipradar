@@ -6,111 +6,111 @@ Niche: Big Ideas Clips - science, tech and future interview clips. Score = atten
 
 | # | Topic | Score | Where | Niche fit | Best source |
 |---|---|---|---|---|---|
-| 1 | us canada trade deal | 42.3 | CA +youtube | 0.3 | [theglobeandmail.com](https://www.theglobeandmail.com/opinion/article-we-have-trade-deal-trump-ignores-why-negotiate-another/) q=0.84 |
-| 2 | white | 40.6 | GB | 0.0 | [bbc.co.uk](https://www.bbc.co.uk/weather/articles/c60rrwgerpzno) q=0.96 |
-| 3 | export control | 40.2 | AU | 0.5 | [theguardian.com](https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips) q=1.0 |
-| 4 | robert downey jr | 36.3 | US +wikipedia | 0.0 | [cnn.com](https://www.cnn.com/2026/12/21/business/dunesday-provides-a-boon-for-mall-retailers-during-the-holidays) q=0.88 |
-| 5 | chiefs vs patriots | 35.8 | AU, GB | 0.2 | [patriots.com](https://www.patriots.com/news/game-preview-patriots-at-chiefs-nfl-week-15) q=0.68 |
-| 6 | patriots vs chiefs | 35.0 | CA | 0.23 | [ca.sports.yahoo.com](https://ca.sports.yahoo.com/news/patriots-playoff-help-ahead-chiefs-184451925.html) q=0.65 |
-| 7 | what is mers | 35.0 | CA | 0.45 | [ctvnews.ca](https://www.ctvnews.ca/health/article/china-tells-who-of-first-mers-cases-since-2015-including-death/) q=0.63 |
-| 8 | nazare storm diane | 34.7 | GB | 0.45 | [sports.yahoo.com](https://sports.yahoo.com/general/articles/nic-von-rupp-monster-nazar-190502570.html) q=0.6 |
-| 9 | gta vi game | 27.6 | US | 0.23 | - |
-| 10 | kim kardashian | 25.9 | US +youtube | 0.0 | - |
-| 11 | pdc world championship 2027 | 25.6 | GB +hn,questions,wikipedia | 0.0 | - |
-| 12 | servicio de control de inmigración y aduanas | 24.8 | US | 0.0 | - |
-| 13 | bucks vs spurs | 23.8 | CA | 0.1 | - |
-| 14 | spurs vs bucks | 23.8 | AU | 0.1 | - |
-| 15 | heat vs bulls | 23.8 | AU | 0.1 | - |
-| 16 | rosa delauro | 22.8 | US | 0.0 | - |
-| 17 | sam konstas | 22.8 | AU | 0.0 | - |
-| 18 | mariah carey net worth | 21.3 | GB +wikipedia | 0.0 | - |
-| 19 | hornets vs 76ers | 21.2 | GB | 0.1 | - |
-| 20 | cavaliers vs knicks | 21.2 | GB | 0.1 | - |
-| 21 | lauren boebert | 21.2 | GB | 0.1 | - |
-| 22 | nets vs trail blazers | 21.2 | AU | 0.1 | - |
-| 23 | magic vs kings | 21.2 | AU | 0.1 | - |
-| 24 | ailee | 20.8 | US | 0.0 | - |
-| 25 | bronny james | 18.2 | US | 0.0 | - |
+| 1 | spcx | 51.4 | US | 0.5 | [bbc.com](https://www.bbc.com/news/live/c6y9948vyq7xt) q=1.0 |
+| 2 | robinhood | 47.6 | US | 0.5 | [cbsnews.com](https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/) q=0.82 |
+| 3 | spacex stock | 41.7 | CA | 0.65 | [ms.now](https://www.ms.now/opinion/elon-musk-spacex-donation-democrats-congress) q=0.7 |
+| 4 | spacex | 41.1 | AU | 0.45 | [bbc.com](https://www.bbc.com/news/videos/cqg77970yn5lo) q=0.98 |
+| 5 | weather | 41.0 | AU | 0.0 | [theguardian.com](https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather) q=1.0 |
+| 6 | weather tomorrow | 40.2 | GB | 0.0 | [theguardian.com](https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms) q=0.92 |
+| 7 | inter vs lazio | 37.1 | AU, CA | 0.1 | [techradar.com](https://www.techradar.com/entertainment/football/inter-milan-vs-lazio-free-supercoppa-italiana-final-2026-free) q=0.7 |
+| 8 | lucy guo | 35.0 | CA | 0.43 | [newsbreak.com](https://www.newsbreak.com/benzinga-520061/5085561242086-billionaire-lucy-guo-pledges-a-wish-a-day-until-christmas-we-re-in-a-position-to-help-so-why-not) q=0.7 |
+| 9 | gary anderson | 27.4 | GB | 0.0 | - |
+| 10 | sporting vs estoril | 26.0 | CA, US | 0.0 | - |
+| 11 | barnet vs leicester city | 25.4 | AU, CA | 0.1 | - |
+| 12 | rockstar games | 25.0 | CA | 0.23 | - |
+| 13 | connor mcdavid wife | 24.8 | CA | 0.0 | - |
+| 14 | freedom of dudley jude bellingham | 24.8 | GB | 0.0 | - |
+| 15 | cedar park | 22.8 | US | 0.0 | - |
+| 16 | brian wright football | 22.8 | US | 0.0 | - |
+| 17 | inter – lazio | 22.8 | CA | 0.0 | - |
+| 18 | pensioner | 21.2 | AU | 0.1 | - |
+| 19 | blizzard warning | 20.8 | US | 0.0 | - |
+| 20 | morgan freeman | 20.8 | US | 0.0 | - |
+| 21 | seven year tennis doping ban | 20.8 | US | 0.0 | - |
+| 22 | prince harry meghan | 20.8 | GB | 0.0 | - |
+| 23 | 天气 | 20.8 | AU | 0.0 | - |
+| 24 | sporting cp | 19.2 | GB | 0.1 | - |
+| 25 | chris johnson | 18.2 | US | 0.0 | - |
 
 ## Standing first-world themes (news volume, last 7 days)
 
 | # | Topic | Score | Where | Niche fit | Best source |
 |---|---|---|---|---|---|
-| 1 | energy prices power grid AI data centers | 71.7 | news +questions | 1.0 | [houstonpublicmedia.org](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ0JCUm9uZ2dhUHR6dkg2LTFtODZSU214ejFWOF9NcjFjTTIwQk1rMHhsX000Y1pMUVQxU0RmazdacFNTSmJwOXYxNXpBQ01sZnRtczFoN1QxVXM2aExIek84dDZIVDlmMUgwblRSNHpuSTJOOFZhcEg0blRVZWtkd1JqVlN0eU1rNnpfTmpobUc0enVHTmhRX2ZYcGNfYVp2Y0trNFFyNjBXbHdBMnMyeDE5LXFHb0JpM2t1bjRpQWhrX0FEd1JUcDE0M3I2dnNieWZrYk5TUGRuaFpZNVQtXzNfVWN3Q1l4bXM3X2R4N2tRS3NsOW1fM1E0cFpUdnp0TmYzWGU5bnN1SzjSAZMCQVVfeXFMTzktVHI4UTQweHl4cGswTWlDN2JKZURjOU1lbnlUbkxkcUY4RkFoSXJwUktvNjU3NHpIYmVGcjN3enhLRUhQdFlad0QxVndodnNJUklaVjBIVjRnS3VCbGJQc1VLejBUbVFHUHAxYzlDSDBWMnFSbUJ4ak1IOTNDck1DS05zcmxUZHVEVVNQaV8tZE95UDJOajBzSVg1eTU3WmFJdFJLakR4dlpHQTljcFpZYUFvbEI1MDNNd3N6NGV1SU9Hcmh3d3JsZEx5LVNmenpDWDRZSHhwWE04dGdack9OZDkxZDFRQmp0aUdETEVTTTBKOWc1TjhCMS1nMVU5Z1UzLUk0b3FnLXlCVTBIWGItUWs?oc=5) q=0.53 |
-| 2 | microplastics health | 65.4 | news | 0.9 | [newschannel9.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTXd5QTVBa0ZUX3N1LVdCNVBFNnhTejdsYUNncTE2dElEZWpuOFhPbEtDY3pTa0k5TGJ2YUdJaE4ydlJwVEpGaF9vb1ZXTmI5LWV5NldLSXpYa2N6NEdhSFZmVmF4THl5b2wzN0ZiWGl3Z1RPWWRMQ2hwem5pOG5kbGVDU0tab1dFOUp6X241VDZocUVhNTJjY0FKSGpBYlR1ZGFRX2taSzNkdUxraGJVMmRSZDAxZjJfbUtRd1R2Z3hKSzAxUVdCRzNYSVh0MkU?oc=5) q=0.53 |
-| 3 | AI in the next 10 years | 63.9 | news +questions | 0.65 | [ft.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwWHBPX3JreGhpeTF0T2lVa0xqSlZxSkJDTlliLXBLZjdJZU9HdXhRYWFIa0xzang3MlRnRWpKdWZHcHdpNHRnNHBPZFlZMEZ4T3ZEQWI4TXhqdFpReUtCMF9tRWdOcEJuRUcySU5Ha2g?oc=5) q=0.83 |
-| 4 | AI taking jobs | 62.8 | news | 0.65 | [reuters.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5) q=0.83 |
-| 5 | youth mental health social media | 62.7 | news +youtube | 0.65 | [ft.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOakNzQ0k2Mk9ZWGdnZDdRV0hETkhBR2N4ZWZtV3NaM25SUmtKMzhsQVpaVURuS0dyQlEyd2xmSUFEYU9MSmltcEFKOU5wbjVVQU9id0Q1bEtIaXVpdElXaWNieEx6a1dqclNjeU5PZ0NLOVNwRkprYnk1NElEdzRvRWhuSGs?oc=5) q=0.83 |
-| 6 | humanoid robots | 58.4 | news +questions | 0.5 | [spectrum.ieee.org](https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5) q=0.53 |
+| 1 | energy prices power grid AI data centers | 68.9 | news | 1.0 | [houstonpublicmedia.org](https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ0JCUm9uZ2dhUHR6dkg2LTFtODZSU214ejFWOF9NcjFjTTIwQk1rMHhsX000Y1pMUVQxU0RmazdacFNTSmJwOXYxNXpBQ01sZnRtczFoN1QxVXM2aExIek84dDZIVDlmMUgwblRSNHpuSTJOOFZhcEg0blRVZWtkd1JqVlN0eU1rNnpfTmpobUc0enVHTmhRX2ZYcGNfYVp2Y0trNFFyNjBXbHdBMnMyeDE5LXFHb0JpM2t1bjRpQWhrX0FEd1JUcDE0M3I2dnNieWZrYk5TUGRuaFpZNVQtXzNfVWN3Q1l4bXM3X2R4N2tRS3NsOW1fM1E0cFpUdnp0TmYzWGU5bnN1SzjSAZMCQVVfeXFMTzktVHI4UTQweHl4cGswTWlDN2JKZURjOU1lbnlUbkxkcUY4RkFoSXJwUktvNjU3NHpIYmVGcjN3enhLRUhQdFlad0QxVndodnNJUklaVjBIVjRnS3VCbGJQc1VLejBUbVFHUHAxYzlDSDBWMnFSbUJ4ak1IOTNDck1DS05zcmxUZHVEVVNQaV8tZE95UDJOajBzSVg1eTU3WmFJdFJLakR4dlpHQTljcFpZYUFvbEI1MDNNd3N6NGV1SU9Hcmh3d3JsZEx5LVNmenpDWDRZSHhwWE04dGdack9OZDkxZDFRQmp0aUdETEVTTTBKOWc1TjhCMS1nMVU5Z1UzLUk0b3FnLXlCVTBIWGItUWs?oc=5) q=0.53 |
+| 2 | microplastics health | 65.5 | news | 0.9 | [usrtk.org](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWItVEVaRWFhYUVNQU50ZkNETExvSUJ2ZUI1dFA4V0xGRDlNaWptaHlxNnBCUHhuTFlnMThSTF9YV1F0RTl2M1Bpdkh0WVRmZDB0X1BycXdEaklQd3BsX28wdndkQ1BiSVVqT0VPY1Azb3hCOEI5MUwyUVNFUUpKNDJRbUsxVmVnNUF0bmo3TjFBLWI5RjJfVGxDOS1zeURqVDRTVm9rNTI?oc=5) q=0.53 |
+| 3 | AI in the next 10 years | 63.3 | news +questions | 0.65 | [ft.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwWHBPX3JreGhpeTF0T2lVa0xqSlZxSkJDTlliLXBLZjdJZU9HdXhRYWFIa0xzang3MlRnRWpKdWZHcHdpNHRnNHBPZFlZMEZ4T3ZEQWI4TXhqdFpReUtCMF9tRWdOcEJuRUcySU5Ha2g?oc=5) q=0.83 |
+| 4 | youth mental health social media | 62.7 | news +youtube | 0.65 | [ft.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxOakNzQ0k2Mk9ZWGdnZDdRV0hETkhBR2N4ZWZtV3NaM25SUmtKMzhsQVpaVURuS0dyQlEyd2xmSUFEYU9MSmltcEFKOU5wbjVVQU9id0Q1bEtIaXVpdElXaWNieEx6a1dqclNjeU5PZ0NLOVNwRkprYnk1NElEdzRvRWhuSGs?oc=5) q=0.83 |
+| 5 | AI taking jobs | 61.9 | news | 0.65 | [reuters.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5) q=0.83 |
+| 6 | humanoid robots | 58.4 | news +questions | 0.5 | [scmp.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5) q=0.53 |
 | 7 | climate extreme weather | 58.0 | news | 0.5 | [reuters.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOX0hpRzRCTnJVRHZEanlVckRUZEJROVFHMVpBWFlYdE5qVVhVWGhGMzBqc1FBSnNSNlVhdlpsTHo2ejRCNVR6Q2FqWlNyaV8tcnBtcmdPUkM1MVZEcUgxeXA0SWhyQ0h4dGNLZWhwaGt1aEx0OFYxNzFlNDBQanVyWERzUmJOVk1Pc3Z0Q1dSMGNPRjdENEpjNGhoa0hEREtkYS1YOHRB?oc=5) q=0.83 |
-| 8 | aging population pension | 54.6 | news | 0.45 | [reuters.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5) q=0.83 |
-| 9 | Canada Trump tariffs economy | 53.9 | news | 0.4 | [nytimes.com](https://news.google.com/rss/articles/CBMigwFBVV95cUxQajEzY1hNbzh1TGI5cF9ZdWZOM0hHbEV2bm4yYmdSYmFQVTRzYzd2dDBfYlM5MEpXSU1uN3JHdWtPVnltSS1HQlpQMFlKZ0pyWWdwX19saUlKYkVnNl9PRkg0SGttTm0zVUtlZF9jVDhTSWFlcWtac2E5VnItRzU3MkNvbw?oc=5) q=0.83 |
-| 10 | student debt degree worth it | 52.2 | news | 0.4 | [forbes.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkRkSlVoa1RhRkdwTFVwTUJoY2ZqMWF6ZFNpTzktZ2x6OUZ6ck1veU9rcmdBTmU5N1Y3MGxNejNFaUk5SERhYTN4MmtKcjJCQ2c3NlBtN1JKVkllcVcxNWNQdHBtemZza2dTSnVPWmx3Sk5tUnRBemhmZEtrRGQ0VzRjdGlpZUV3eW5hdUxleDZ1Zw?oc=5) q=0.71 |
-| 11 | cost of living crisis | 51.1 | news +questions | 0.2 | [ft.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3dLWHFmNnhMNERNZEdZNzFQakY0clB6c2RwVE12cFl3MkdUZDZQVFB6cUFhVFJhcXFPb0o5WUtEclJKRDNhSVc5ZGx2dHlEUURJTkdLZk5SSmpFcUtiQnNLSC04ckJyNUhIMWVNLTlwdnVzRWVTakVMMEVxQWlOT3VwWjU?oc=5) q=0.83 |
-| 12 | birth rate decline | 50.2 | news | 0.3 | [bbc.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yNEczS0MzaFpSUEpJZ19SLXMybWdGcXRobXJndzI5RHlYVnJ5MGJuX3JSWTZGb1hxYjJJWWd2Z2NqRm1GZ25JNHR4X19CUzVxWEhSbE9LZnhLT0E?oc=5) q=0.83 |
-| 13 | deepfakes misinformation election | 49.9 | news | 0.5 | [marketplace.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGMzajBINmNycFBSN1h0RTNpUFE3YjBwa3MxMi0tZU01cWRvUjJBUzdER1hqUHpsMEpkeGEzQkpQeGJ5ZVdscEgyYUZaWkk2bTV2VUs5MG50Y1ZIcEtfVkdneUNDaU9OUVQxS2t1eUVyS3RTQkliWVUzSlhNMXBEUHg0c1ZMQ1JkUG85S0ZrOGgyemVoWk9vbHJUMVgtNDV3aGRRSmYyYw?oc=5) q=0.53 |
-| 14 | loneliness epidemic | 48.2 | news | 0.23 | [nature.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85bllqYmZDM2dRak0zYmFCRnRPaUxZT0FiWHFtQldzMVdXTHcyUUpuNVJFcFZEbUV2X1djNmtBb001Qm9zcllMRjZjX0Q5OFNLNUdEWlR4aUVLYlBsV1Bv?oc=5) q=0.83 |
-| 15 | Canada immigration levels | 46.7 | news +questions | 0.2 | [canada.ca](https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWmU3T2toc0gxdDkwdnByMHIwOFJSNG5UMUNVUVhSMVNnU3BnMVMwa0hHa0xsNUc4SEJXVm5ncklqbVZ1MlRaV2dhUG9OdHFOYTZSWWF5REFGSDFZUzBBYXh3UDN3MnVjVExMdzNJOFRoSF9jNTcybHFHVDIwa2RIbVltc3pjMlp3UFhQWGNhTXExaVgzSG5pcFNjMEFlZmVxMGZKb1U4VVBnbXdjNjFjS256VWl1Rm1yUE5CcDF6WGNnZ1VDNnpBOGhXNE5VRmt1dTRTaGE2NGdvVlJ4ZEJ1M2UtUHI?oc=5) q=0.53 |
-| 16 | housing affordability crisis | 44.7 | news | 0.2 | [floridaphoenix.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNd1FPejQ2aThXSExIejMzWG9BSmxkUnk3bGhONVo3SG90Uk5sOXVyM1ZjQlRsVDViQzZ2UjdIbGduRFIxSjF3R0NGamp1S2tQbzFvbDhyOVZsYkdrSV9zMmdldTM4Qk1VMG84ZXQ2NlJPN1MxOWItRk1wZm1TWGc5TFcyYTFMdFdTX05BQ2tGZ0c4VEdxSVBYdUdtZVYwbVpQdTVWd0l4aTNudUE5?oc=5) q=0.53 |
-| 17 | healthcare wait times | 44.4 | news | 0.2 | [wsj.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0ZPeEozNFFndFdvUF9sRW5uY1BXR2pDS043QUlVUlR4Q1N4aXQ2SDJwVDJ0Q3VDSnE4RGtwbjI2cldSQ293NUtkb1RpaTNEVDlrWGExSG1HajA3NE5TLVdkcVplYndhRHJZRjZkbFExRzJRdGNtOTJqZ2RnSWV4UE82Q0JYQTg?oc=5) q=0.83 |
+| 8 | cost of living crisis | 58.0 | news +questions,youtube | 0.33 | [ft.com](https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3dLWHFmNnhMNERNZEdZNzFQakY0clB6c2RwVE12cFl3MkdUZDZQVFB6cUFhVFJhcXFPb0o5WUtEclJKRDNhSVc5ZGx2dHlEUURJTkdLZk5SSmpFcUtiQnNLSC04ckJyNUhIMWVNLTlwdnVzRWVTakVMMEVxQWlOT3VwWjU?oc=5) q=0.83 |
+| 9 | Canada Trump tariffs economy | 56.8 | news | 0.5 | [wsj.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNNFZCaFdmaGNWcGkyeUZ1dm5KZ0g2TVZCTEl0WkRvVVg0UzJ3aVJZdjF0bWtPZWY3TW1JeFNTWnhOUHFlVzMyZXlSNVRUaUg2YTZDbmtlLUk3OWJKaHJPSmlyaXRHNUNsa0JQdkZfTUx1N05DbTVaT2FkTm5uRFBDWlJVbmZGdUsyMnNHVFlvN3hwZWRORzFvWWV2YURlRXBLUFRBLXRVQWowaUM5NG5BZk9QSHJ6MW9HU2c?oc=5) q=0.83 |
+| 10 | loneliness epidemic | 55.0 | news | 0.45 | [nature.com](https://news.google.com/rss/articles/CBMiX0FVX3lxTE85bllqYmZDM2dRak0zYmFCRnRPaUxZT0FiWHFtQldzMVdXTHcyUUpuNVJFcFZEbUV2X1djNmtBb001Qm9zcllMRjZjX0Q5OFNLNUdEWlR4aUVLYlBsV1Bv?oc=5) q=0.83 |
+| 11 | healthcare wait times | 54.9 | news | 0.5 | [wsj.com](https://news.google.com/rss/articles/CBMihwFBVV95cUxQc0ZPeEozNFFndFdvUF9sRW5uY1BXR2pDS043QUlVUlR4Q1N4aXQ2SDJwVDJ0Q3VDSnE4RGtwbjI2cldSQ293NUtkb1RpaTNEVDlrWGExSG1HajA3NE5TLVdkcVplYndhRHJZRjZkbFExRzJRdGNtOTJqZ2RnSWV4UE82Q0JYQTg?oc=5) q=0.83 |
+| 12 | aging population pension | 54.7 | news | 0.45 | [reuters.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUI1SnNnNl90SEJRNlFHcHBlS1pMTE5ET3pyT0toYWZBV1loY3FuV21oaGUzdFRLVlctMEFTcXhkMjBnYzFIQW1aQ3R6SkJranFDYmV4clJhaGExOXpHLVpJSzlxVTE2dkhVVUFqTmxVVVZrbTRHZEVFZlRwcXNyS2ZTdXNoemxmdzkxQ0R0U1h4U1hpMDVHR29uQkhPN2d1b3VZVHZSNWd5ZlB1Vm1ybjVyN3RRTjR0T3kwag?oc=5) q=0.83 |
+| 13 | student debt degree worth it | 54.7 | news | 0.5 | [forbes.com](https://news.google.com/rss/articles/CBMikgFBVV95cUxPNkRkSlVoa1RhRkdwTFVwTUJoY2ZqMWF6ZFNpTzktZ2x6OUZ6ck1veU9rcmdBTmU5N1Y3MGxNejNFaUk5SERhYTN4MmtKcjJCQ2c3NlBtN1JKVkllcVcxNWNQdHBtemZza2dTSnVPWmx3Sk5tUnRBemhmZEtrRGQ0VzRjdGlpZUV3eW5hdUxleDZ1Zw?oc=5) q=0.71 |
+| 14 | Canada immigration levels | 50.5 | news +questions | 0.33 | [thirdway.org](https://news.google.com/rss/articles/CBMif0FVX3lxTE1EenVabGF0NjB6anNUem1IYUZtX3g0VEo1ZHE1eHhaNUpScnJKaEFFSUdGazJVeERTWExNTDhlclRnenVibEFpWDJFYWozakZVOHhJdFU4U3pwZVQ3STdhbkMzSmNjSHBOQjZRSEUtYUJaTzE5Znlsa3Y2X290MXc?oc=5) q=0.53 |
+| 15 | birth rate decline | 50.2 | news | 0.3 | [bbc.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yNEczS0MzaFpSUEpJZ19SLXMybWdGcXRobXJndzI5RHlYVnJ5MGJuX3JSWTZGb1hxYjJJWWd2Z2NqRm1GZ25JNHR4X19CUzVxWEhSbE9LZnhLT0E?oc=5) q=0.83 |
+| 16 | deepfakes misinformation election | 48.6 | news | 0.43 | [marketplace.org](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVGMzajBINmNycFBSN1h0RTNpUFE3YjBwa3MxMi0tZU01cWRvUjJBUzdER1hqUHpsMEpkeGEzQkpQeGJ5ZVdscEgyYUZaWkk2bTV2VUs5MG50Y1ZIcEtfVkdneUNDaU9OUVQxS2t1eUVyS3RTQkliWVUzSlhNMXBEUHg0c1ZMQ1JkUG85S0ZrOGgyemVoWk9vbHJUMVgtNDV3aGRRSmYyYw?oc=5) q=0.53 |
+| 17 | housing affordability crisis | 44.5 | news | 0.2 | [nul.org](https://news.google.com/rss/articles/CBMieEFVX3lxTFBPUnptcnYyQzc2V3dERklBTjJRRlNZUExJSEFkbmpPNkFHRHlVVHdsWGphMTc5WVRCMzlGREp5T1R5SGw2Q2FvbDJCbmE1LXk5eVhQT3I4Q0ItV3piSWx6ZUQtMEJ2am9NY3dIcmZoYno0ZXNjVTJaZA?oc=5) q=0.53 |
 
 ## Big-creator uploads gaining fastest (clip sources)
 
 | Creator | Video | Views | Views/hour | Pace vs creator | Niche fit |
 |---|---|---|---|---|---|
-| TheoVon | [Thomas Massie | This Past Weekend w/ Theo Von #702](https://www.youtube.com/watch?v=sRqkUKovHFA) | 1,686,814 | 23,125 | 54.9x | 0.0 |
-| StarTalk | [(Super)natural Science, with Charles Liu](https://www.youtube.com/watch?v=Kl-ZMbY6Px4) | 688,426 | 12,063 | 6.8x | 0.45 |
-| joerogan | [Joe Rogan Experience #2598 - Dave Smith](https://www.youtube.com/watch?v=0TmGbz-qYeo) | 1,426,724 | 13,842 | 2.8x | 0.0 |
-| StarTalk | [It’s Not a Matter Of If, But When...](https://www.youtube.com/watch?v=nFXdIX-gfaY) | 3,490,579 | 13,165 | 7.5x | 0.0 |
-| lexfridman | [100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fr](https://www.youtube.com/watch?v=8dHMivj4wmA) | 56,205 | 4,657 | 6.4x | 0.9 |
-| joerogan | [Joe Rogan Experience #2599 - Lucy Biggers](https://www.youtube.com/watch?v=BEKh_IK_lMA) | 999,661 | 12,642 | 2.6x | 0.0 |
-| joerogan | [Joe Rogan Experience #2597 - Timothy Alberino](https://www.youtube.com/watch?v=N89O4mRcFa0) | 1,555,483 | 12,242 | 2.5x | 0.0 |
-| IGN | [Rainbow Six Siege x Doom: Official Teaser Trailer](https://www.youtube.com/watch?v=1DIk-AHV9As) | 60,763 | 11,985 | 3.6x | 0.0 |
-| lexfridman | [How AI will change human civilization | Anthropic Engineering & Claude Code Team](https://www.youtube.com/watch?v=OjZOXyOKvu0) | 29,683 | 3,679 | 5.0x | 1.0 |
-| joerogan | [JRE MMA Show #190 with Arman Tsarukyan](https://www.youtube.com/watch?v=zBhEoGRhM0s) | 2,669,308 | 10,804 | 2.2x | 0.0 |
-| StarTalk | [The Universe Your Eyes Can’t See](https://www.youtube.com/watch?v=uRAVoamdcmY) | 490,115 | 5,021 | 2.8x | 0.45 |
-| hubermanlab | [How Psychedelics Change Your Brain | Dr. Gül Dölen](https://www.youtube.com/watch?v=P6OZG0k3w_U) | 57,474 | 4,763 | 7.4x | 0.45 |
-| IGN | [Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane](https://www.youtube.com/watch?v=hwiIG7dgICw) | 26,368 | 8,594 | 2.6x | 0.0 |
-| TheoVon | [Gary Owen | This Past Weekend w/ Theo Von #701](https://www.youtube.com/watch?v=vvuQqGprMRY) | 1,290,694 | 8,270 | 19.6x | 0.0 |
-| joerogan | [Joe Rogan Experience #2596 - William Shatner](https://www.youtube.com/watch?v=pnnw0oOLBJU) | 1,244,570 | 8,238 | 1.7x | 0.0 |
-| IGN | [Lexie Shoaibi (Mandy in GTA 6) didn't know she was in GTA 6 while filming GTA 6.](https://www.youtube.com/watch?v=GQvcdDW-M_4) | 11,327 | 7,890 | 2.4x | 0.0 |
-| TheDiaryOfACEO | [Your Phone Is Rewiring Your Brain: 6 Dopamine Experts Explain](https://www.youtube.com/watch?v=4GXI9Ss_A5o) | 83,103 | 2,675 | 3.8x | 0.9 |
-| CBCNews | [A message from U.S. President Donald Trump's point man in Ottawa | Power & Polit](https://www.youtube.com/watch?v=OQKfzNOFz8g) | 4,433 | 4,060 | 4.6x | 0.4 |
-| TheDiaryOfACEO | [You Might Have ADHD: 6 Experts Explain Focus & The Distracted Brain](https://www.youtube.com/watch?v=Oa_IUempmRM) | 199,594 | 3,624 | 5.1x | 0.45 |
-| CBCNews | [Could Carney's Putin condemnation have a global impact?](https://www.youtube.com/watch?v=amdNoka-WSA) | 138,881 | 4,697 | 5.4x | 0.2 |
+| IGN | [The Legend of Zelda Movie - Official Trailer (2027)](https://www.youtube.com/watch?v=FnahrPO4Mnk) | 674,367 | 103,018 | 41.0x | 0.0 |
+| joerogan | [Joe Rogan Experience #2600 - Matt McCusker](https://www.youtube.com/watch?v=PRnW9EGr7Rk) | 120,765 | 42,071 | 8.7x | 0.0 |
+| lexfridman | [100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fr](https://www.youtube.com/watch?v=8dHMivj4wmA) | 303,570 | 9,525 | 10.0x | 0.9 |
+| IGN | [The Legend of Zelda (Movie) Direct Live Watch Party](https://www.youtube.com/watch?v=xfwO_gGsdIs) | 155,423 | 25,393 | 10.1x | 0.0 |
+| TheoVon | [Thomas Massie | This Past Weekend w/ Theo Von #702](https://www.youtube.com/watch?v=sRqkUKovHFA) | 1,850,805 | 19,956 | 56.6x | 0.0 |
+| StarTalk | [(Super)natural Science, with Charles Liu](https://www.youtube.com/watch?v=Kl-ZMbY6Px4) | 759,695 | 9,883 | 5.8x | 0.45 |
+| IGN | [Tomb Raider: Legacy of Atlantis - Official The Narrative Layer Behind the Scenes](https://www.youtube.com/watch?v=8fI0DYtT_HA) | 87,894 | 16,366 | 6.5x | 0.0 |
+| StarTalk | [It’s Not a Matter Of If, But When...](https://www.youtube.com/watch?v=nFXdIX-gfaY) | 3,551,723 | 12,464 | 7.3x | 0.0 |
+| joerogan | [Joe Rogan Experience #2598 - Dave Smith](https://www.youtube.com/watch?v=0TmGbz-qYeo) | 1,509,441 | 12,285 | 2.5x | 0.0 |
+| IGN | [Pragmata - Official Cup Noodles Pack Trailer](https://www.youtube.com/watch?v=gLswxlE4pnY) | 53,660 | 12,275 | 4.9x | 0.0 |
+| lexfridman | [The hardest unsolved problems in human civilization | Anthropic Engineering Team](https://www.youtube.com/watch?v=Jd7iHs_TWjA) | 118,937 | 5,985 | 6.3x | 0.45 |
+| joerogan | [Joe Rogan Experience #2599 - Lucy Biggers](https://www.youtube.com/watch?v=BEKh_IK_lMA) | 1,106,599 | 11,192 | 2.3x | 0.0 |
+| joerogan | [Joe Rogan Experience #2597 - Timothy Alberino](https://www.youtube.com/watch?v=N89O4mRcFa0) | 1,597,469 | 10,877 | 2.3x | 0.0 |
+| joerogan | [JRE MMA Show #190 with Arman Tsarukyan](https://www.youtube.com/watch?v=zBhEoGRhM0s) | 2,699,102 | 10,114 | 2.1x | 0.0 |
+| IGN | [Fable Is Returning at the Best Possible Moment After GTA 6](https://www.youtube.com/watch?v=A72vxiqfx-o) | 33,224 | 8,589 | 3.4x | 0.0 |
+| StarTalk | [The Universe Your Eyes Can’t See](https://www.youtube.com/watch?v=uRAVoamdcmY) | 524,906 | 4,470 | 2.6x | 0.45 |
+| TheDiaryOfACEO | [You Might Have ADHD: 6 Experts Explain Focus & The Distracted Brain](https://www.youtube.com/watch?v=Oa_IUempmRM) | 311,348 | 4,158 | 6.6x | 0.45 |
+| CBCNews | [A message from U.S. President Donald Trump's point man in Ottawa | Power & Polit](https://www.youtube.com/watch?v=OQKfzNOFz8g) | 90,388 | 4,326 | 4.6x | 0.4 |
+| TheoVon | [Gary Owen | This Past Weekend w/ Theo Von #701](https://www.youtube.com/watch?v=vvuQqGprMRY) | 1,329,271 | 7,558 | 21.5x | 0.0 |
+| joerogan | [Joe Rogan Experience #2596 - William Shatner](https://www.youtube.com/watch?v=pnnw0oOLBJU) | 1,275,087 | 7,462 | 1.5x | 0.0 |
 
 ## Questions people are typing into Google (on-niche first)
 
 - what is the future of nvidia stock  (US and CA)
-- what is the future of cyber security in next 10 years  (US and CA)
+- how will ai affect the stock market in the future
 - will ai replace cyber security jobs
+- what is the future of cyber security in next 10 years
 - is ai going to take over radiology tech jobs
 - what is the future of ai  (US and CA)
 - what is the future of ai going to look like  (US and CA)
-- will ai replace teachers in the future  (US and CA)
 - what is the future of nvidia
 - what is the future of data science in next 5 years
-- how will ai data centers make money
-- what is the future of artificial intelligence
-- is ai going to take over the world in the future
-- is ai going to find a cure for cancer
+- will ai replace teachers in the future
+- is ai going to cure cancer
 - what is the future of quantum computing
-- how will ai affect the future
+- how will ai change the future
 - will ai replace lawyers in the future
+- how close are we to nuclear fusion
 - how will ai affect the stock market  (US and CA)
-- what is the future of the stock market
 - will climate change be irreversible by 2030
 - how will immigration change in the future  (US and CA)
-- will climate change cause human extinction  (US and CA)
-- will climate change end the world  (US and CA)
 - will climate change ever get better  (US and CA)
+- will climate change end the world  (US and CA)
+- will climate change cause human extinction  (US and CA)
+- will climate change kill us by 2100  (US and CA)
 - is ai going to take over the world in 2030  (US and CA)
 - what is the future of bitcoin  (US and CA)
 - will climate change be irreversible in 3 years  (US and CA)
 - how will ai impact the job market  (US and CA)
 - should i be worried about nuclear war  (US and CA)
-- will climate change kill us by 2100  (US and CA)
+- how will ai affect accounting jobs  (US and CA)
 - is ai going to take over jobs  (US and CA)
+- will climate change kill us  (US and CA)
 
 ## Most-read Wikipedia articles yesterday
 
@@ -132,66 +132,66 @@ Niche: Big Ideas Clips - science, tech and future interview clips. Score = atten
 
 ## Most-played games on Steam right now (gaming niche)
 
-- Counter-Strike 2: peak 1,329,991 players today
-- PUBG: BATTLEGROUNDS: peak 835,362 players today
-- Dota 2: peak 880,269 players today
-- Wallpaper Engine: peak 121,630 players today
-- Path of Exile 2: peak 592,303 players today
-- ROB RUN: peak 430,085 players today
-- Deadlock: peak 207,412 players today
-- Apex Legends™: peak 205,683 players today
-- Slay the Spire 2: peak 120,832 players today
-- War Thunder: peak 122,493 players today
-- Tom Clancy's Rainbow Six Siege: peak 92,626 players today
-- Call of Duty®: peak 92,473 players today
-- Marvel Rivals: peak 75,122 players today
-- Stardew Valley: peak 107,878 players today
-- Warframe: peak 91,456 players today
+- Counter-Strike 2: peak 1,182,415 players today
+- Dota 2: peak 774,961 players today
+- PUBG: BATTLEGROUNDS: peak 810,945 players today
+- Wallpaper Engine: peak 111,997 players today
+- Path of Exile 2: peak 519,730 players today
+- ROB RUN: peak 407,123 players today
+- Deadlock: peak 189,358 players today
+- Apex Legends™: peak 194,982 players today
+- Slay the Spire 2: peak 116,212 players today
+- War Thunder: peak 101,448 players today
+- Tom Clancy's Rainbow Six Siege: peak 87,120 players today
+- Marvel Rivals: peak 76,471 players today
+- Call of Duty®: peak 77,887 players today
+- Warframe: peak 87,386 players today
+- Stardew Valley: peak 104,914 players today
 
 ## TikTok trending hashtags (7 days, Creative Center via Apify)
 
 | Region | Hashtag | Industry list | Stage | Views |
 |---|---|---|---|---|
-| CA | #avengersdoomsday | All Industries | rising | 113,476,047 |
-| CA | #doomsday | All Industries | rising | 82,676,941 |
-| CA | #teacher | Education | rising | 16,904,028 |
-| CA | #tech | Technology | rising | 14,045,865 |
-| CA | #clean | Household Products | rising | 12,988,822 |
-| CA | #christmasnails | Beauty & Personal Care | rising | 8,254,027 |
-| US | #didi | Vehicles & Transportation | rising | 6,463,333 |
-| CA | #technology | Technology | rising | 4,089,811 |
-| US | #christmasbudget | Financial Services | rising | 2,390,403 |
-| CA | #detailing | Vehicles & Transportation | rising | 1,974,692 |
-| CA | #winterwonderland | Travel | rising | 1,501,637 |
-| CA | #newhair | Beauty & Personal Care | rising | 1,491,983 |
-| US | #aspiradora | Household Appliances | rising | 1,435,211 |
-| US | #animalmoments | Pets | rising | 1,396,362 |
-| US | #buckyirving | Sports & Outdoors | peaking | 79,603,137 |
-| US | #silverpalace | All Industries | steady | 75,811,726 |
-| US | #roadrage | Vehicles & Transportation | peaking | 73,656,492 |
-| US | #temufinds | Technology | fading | 51,615,394 |
-| US | #livemonetization | Entertainment | peaking | 27,507,378 |
-| US | #astra | Vehicles & Transportation | peaking | 20,156,107 |
-| CA | #pregnant | Parenting & Kids | steady | 18,831,430 |
-| US | #сессия | Education | peaking | 16,075,694 |
-| CA | #winterbreak | All Industries | peaking | 12,718,931 |
-| US | #pregnancylife | Parenting & Kids | peaking | 11,070,392 |
-| US | #silverpalacegame | Travel | peaking | 10,658,635 |
-| US | #pregnancywoes | Parenting & Kids | peaking | 10,404,485 |
-| US | #christmasprogram | Education | peaking | 10,259,474 |
-| US | #nokia | Technology | peaking | 9,809,353 |
-| CA | #cleaning | Household Products | fading | 9,368,133 |
-| CA | #techtok | Technology | peaking | 8,801,511 |
-| CA | #exam | Education | peaking | 8,331,492 |
-| US | #howtotok | Technology | fading | 7,630,795 |
-| US | #dentalscam | Beauty & Personal Care | peaking | 7,267,133 |
-| US | #teethwhiteninghacks | Beauty & Personal Care | peaking | 7,161,065 |
-| US | #hygienisttips | Beauty & Personal Care | peaking | 7,138,737 |
-| US | #cavityproblems | Parenting & Kids | steady | 6,375,476 |
-| US | #washing | Household Products | fading | 6,314,085 |
-| CA | #english | Education | fading | 6,143,727 |
-| CA | #newyorkcity | Travel | steady | 5,990,082 |
-| CA | #tesla | Vehicles & Transportation | fading | 4,485,243 |
+| CA | #avengersdoomsday | All Industries | rising | 128,570,903 |
+| CA | #doomsday | All Industries | rising | 99,698,245 |
+| CA | #nails | Beauty & Personal Care | rising | 20,650,783 |
+| US | #pyramid | Travel | rising | 19,588,145 |
+| CA | #clean | Household Products | rising | 13,035,175 |
+| US | #nokia | Technology | rising | 10,781,191 |
+| CA | #techtok | Technology | rising | 8,907,813 |
+| US | #didi | Vehicles & Transportation | rising | 7,197,399 |
+| CA | #snowmobile | Vehicles & Transportation | rising | 3,841,215 |
+| US | #castironcooking | Household Appliances | rising | 2,901,581 |
+| US | #recorder | Technology | rising | 2,764,664 |
+| CA | #stocks | Financial Services | rising | 2,147,153 |
+| US | #farmgirl | Pets | rising | 1,867,418 |
+| CA | #winterwonderland | Travel | rising | 1,509,828 |
+| US | #silverpalace | All Industries | fading | 88,473,053 |
+| US | #temufinds | Technology | fading | 48,759,128 |
+| US | #livemonetization | Entertainment | steady | 30,419,262 |
+| US | #zerotohero | Entertainment | peaking | 22,629,656 |
+| US | #astra | Vehicles & Transportation | peaking | 22,245,886 |
+| CA | #pregnant | Parenting & Kids | fading | 18,626,706 |
+| CA | #teacher | Education | peaking | 17,585,530 |
+| CA | #winterbreak | All Industries | peaking | 14,054,356 |
+| CA | #tech | Technology | peaking | 13,935,797 |
+| US | #silverpalacegame | Travel | peaking | 13,065,072 |
+| US | #collegeacceptance | Education | fading | 12,875,129 |
+| US | #pregnancylife | Parenting & Kids | peaking | 11,386,476 |
+| US | #pregnancywoes | Parenting & Kids | peaking | 10,811,447 |
+| CA | #cleantok | Household Products | fading | 10,390,018 |
+| US | #christmasprogram | Education | fading | 9,914,297 |
+| CA | #christmasnails | Beauty & Personal Care | peaking | 8,851,726 |
+| CA | #exam | Education | fading | 8,323,770 |
+| US | #dentalscam | Beauty & Personal Care | steady | 7,729,733 |
+| US | #teethwhiteninghacks | Beauty & Personal Care | steady | 7,608,529 |
+| US | #hygienisttips | Beauty & Personal Care | steady | 7,604,373 |
+| US | #kord | Vehicles & Transportation | peaking | 7,537,938 |
+| US | #cavityproblems | Parenting & Kids | fading | 6,408,797 |
+| CA | #english | Education | fading | 6,015,894 |
+| CA | #newyorkcity | Travel | fading | 5,925,141 |
+| US | #washing | Household Products | peaking | 5,158,466 |
+| CA | #tesla | Vehicles & Transportation | fading | 4,254,245 |
 
 ## Collector problems this run
 
