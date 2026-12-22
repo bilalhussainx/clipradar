@@ -1,0 +1,17 @@
+# What the video-idea workflow looks for on each platform. Edit freely; every run reads this file.
+niche: "Big Ideas Clips: AI, space, science, money, the next 10 years, Canada and the world"
+max_age_days: 10
+apify_monthly_stop_usd: 4.50     # the free plan gives $5 a month; collecting stops here, so nothing is ever billed
+
+tiktok:                          # Apify actor deepmine/tiktok-search-api, $0.00015 a video
+  per_query: 25
+  min_views: 20000
+  queries: [ai news, ai agents, asteroid, space discovery, science explained, future prediction, cost of living canada, philosophy]
+instagram:                       # Apify actor memo23/instagram-reels-search-scraper, $0.0015 a reel
+  per_query: 8                   # on the free plan only the first 3 reels of a run come with a full caption
+  min_views: 20000
+  queries: [artificial intelligence, space, science, canada]
+youtube:                         # Scrapling reads the public search page, free
+  per_query: 20
+  min_views: 5000
+  queries: [ai news, ai agents, asteroid, space discovery, science explained, future prediction, canada economy, philosophy]

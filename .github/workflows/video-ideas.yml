@@ -1,0 +1,33 @@
+name: video-ideas
+# Step 1 of the video-idea workflow (video-ideas/README.md): collect what is taking off per platform.
+# Runs when video-ideas/poke changes, or by hand. No schedule on purpose.
+on:
+  push:
+    branches: [main, claude/project-thread-5keppn]
+    paths: ["video-ideas/poke"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: video-ideas, cancel-in-progress: false }
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults: { run: { shell: "bash -eo pipefail {0}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: video-ideas/requirements.txt }
+      - run: pip install -q -r video-ideas/requirements.txt
+      - name: Collect
+        env: { APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}" }
+        run: python video-ideas/collect.py 2>&1 | grep -v 'INFO: Fetched' | tee video-ideas/out/last-run.log
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "trend-bot"
+          git config user.email "trend-bot@users.noreply.github.com"
+          git add video-ideas/out
+          git diff --cached --quiet && exit 0
+          git commit -m "video-ideas: run $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin HEAD:"${GITHUB_REF_NAME}" && break; sleep 5; done
