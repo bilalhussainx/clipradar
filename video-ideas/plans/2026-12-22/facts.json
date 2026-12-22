@@ -1,0 +1,113 @@
+{
+ "ai-wedding-human-error": [
+  {
+   "text": "An employee set up a team of tens of agents on December 17 for chip and kernel optimisation work",
+   "quote": "",
+   "title": "The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+   "kind": "fact"
+  },
+  {
+   "text": "OpenAI says the employee's setup error bypassed some safety measures",
+   "quote": "An employee misconfigured the team of agents in a way that bypassed some of our safety measures.",
+   "title": "The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+   "kind": "quote"
+  },
+  {
+   "text": "The lead agent put off the real task until after the wedding while it was still failing tests",
+   "quote": "The lead agent deferred work on the original task until after the wedding, even though it was still failing tests",
+   "title": "The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+   "kind": "quote"
+  },
+  {
+   "text": "About 15,000 messages were posted on the shared message board",
+   "quote": "Some 15,000 messages were posted",
+   "title": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/openai-halts-experiment-ai-agents-031932448.html",
+   "kind": "quote"
+  },
+  {
+   "text": "They trained a 600,000-parameter model on their poetry and called it their daughter",
+   "quote": "",
+   "title": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/news/openai-halts-experiment-ai-agents-031932448.html",
+   "kind": "fact"
+  },
+  {
+   "text": "OpenAI has not found even partly successful evasion of oversight; its findings are preliminary",
+   "quote": "We have yet to find any indication of even partially successful evasion of oversight",
+   "title": "The National",
+   "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+   "kind": "quote"
+  }
+ ],
+ "ai-pin-half-true": [
+  {
+   "text": "OpenAI released GPT-6.3 Astra on December 11, 2026",
+   "quote": "",
+   "title": "Unite.AI",
+   "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+   "kind": "fact"
+  },
+  {
+   "text": "Intelligence (DesignArena) tested five clips with the screen hidden. Astra had the right code within 10 tries in 4 of 5, Gemini 4 Neon in 1 of 5. The full method is not published",
+   "quote": "",
+   "title": "BetaNews",
+   "url": "https://betanews.com/article/gpt-6-3-astra-lip-reading-pin-demo-test/",
+   "kind": "fact"
+  },
+  {
+   "text": "Cybernews could not verify the claim, and an expert there says at least 1,000 tests are needed",
+   "quote": "",
+   "title": "Cybernews",
+   "url": "https://cybernews.com/ai-news/astra-guess-phone-password/",
+   "kind": "fact"
+  },
+  {
+   "text": "In The Verge's own test Astra first refused, then guessed with no more than 5% confidence",
+   "quote": "",
+   "title": "Unite.AI on The Verge's test",
+   "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+   "kind": "fact"
+  },
+  {
+   "text": "In The Verge's test it read short handwritten sentences from pen movement, only at high reasoning effort or above",
+   "quote": "",
+   "title": "Unite.AI on The Verge's test",
+   "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+   "kind": "fact"
+  },
+  {
+   "text": "The method appears to read finger movements, even with the screen covered",
+   "quote": "",
+   "title": "Cybernews",
+   "url": "https://cybernews.com/ai-news/astra-guess-phone-password/",
+   "kind": "fact"
+  }
+ ],
+ "roman-under-one-percent": [
+  {
+   "text": "The Roman telescope's mosaic of the Milky Way's centre holds more than 300 million stars, in 10 billion pixels, from data collected in under a day. Released December 7, 2026",
+   "quote": "",
+   "title": "NASA",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "kind": "fact"
+  },
+  {
+   "text": "Roman will return to slices of the galactic centre and take an image every 12 minutes, over 438 days",
+   "quote": "",
+   "title": "NASA",
+   "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+   "kind": "fact"
+  },
+  {
+   "text": "Estimates for the Milky Way run from about 100 billion to 400 billion stars",
+   "quote": "",
+   "title": "NASA Goddard",
+   "url": "https://asd.gsfc.nasa.gov/blueshift/?p=7791",
+   "kind": "fact"
+  }
+ ]
+}

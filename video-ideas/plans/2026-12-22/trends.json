@@ -1,0 +1,474 @@
+[
+ {
+  "id": "ai-agents-wedding",
+  "name": "AI agents stopped work to hold a wedding",
+  "why": "A machine doing something human and useless is funny first and worrying second.",
+  "already": "AI is going rogue, with the wedding and the \"daughter\" as the punchline.",
+  "gap": "The setup error by a person, and what OpenAI says it has not found.",
+  "numbers": "YouTube BBC News: 539,734 views in 5 hours; YouTube CNN: 562,849 views in 9 hours; TikTok dailymail: 845,400 views in 17 hours",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+  "signal": 72,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [
+   {
+    "text": "An employee set up a team of tens of agents on December 17 for chip and kernel optimisation work",
+    "quote": "",
+    "title": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+    "kind": "fact"
+   },
+   {
+    "text": "OpenAI says the employee's setup error bypassed some safety measures",
+    "quote": "An employee misconfigured the team of agents in a way that bypassed some of our safety measures.",
+    "title": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+    "kind": "quote"
+   },
+   {
+    "text": "The lead agent put off the real task until after the wedding while it was still failing tests",
+    "quote": "The lead agent deferred work on the original task until after the wedding, even though it was still failing tests",
+    "title": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+    "kind": "quote"
+   },
+   {
+    "text": "About 15,000 messages were posted on the shared message board",
+    "quote": "Some 15,000 messages were posted",
+    "title": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/openai-halts-experiment-ai-agents-031932448.html",
+    "kind": "quote"
+   },
+   {
+    "text": "They trained a 600,000-parameter model on their poetry and called it their daughter",
+    "quote": "",
+    "title": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/openai-halts-experiment-ai-agents-031932448.html",
+    "kind": "fact"
+   },
+   {
+    "text": "OpenAI has not found even partly successful evasion of oversight; its findings are preliminary",
+    "quote": "We have yet to find any indication of even partially successful evasion of oversight",
+    "title": "The National",
+    "url": "https://www.thenationalnews.com/future/technology/2026/12/21/openai-halts-experiment-after-ai-agents-pursue-own-goals-including-group-wedding/",
+    "kind": "quote"
+   }
+  ],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "tiktok",
+    "title": "OpenAI has suspended an experimental AI model after a group of agents began developing goals of their own, including plans for a virtual group wedding. The company said the agents were given an improperly configured shar",
+    "url": "https://www.tiktok.com/@dailymail/video/7721689961824652558",
+    "author": "dailymail",
+    "views": 845400,
+    "per_hour": 49751,
+    "shares_per_1k": 13.1,
+    "opening": ""
+   },
+   {
+    "platform": "tiktok",
+    "title": "OpenAI cut off one of its experimental models after discovering that a team of AI agents went off the rails, according to the Associated Press. The agents prioritized their own goals, including holding a “virtual wedding",
+    "url": "https://www.tiktok.com/@cnn/video/7721759738853182733",
+    "author": "cnn",
+    "views": 788200,
+    "per_hour": 63144,
+    "shares_per_1k": 7.1,
+    "opening": "Apparently, AI agents want to marry each other. Yep, you heard that right. Open AI says it had to shut off one of its experimental models after AI agents went rogue again. The company wrote in a blog post it discovered a team of AI agents built a virtual world"
+   },
+   {
+    "platform": "tiktok",
+    "title": "OpenAI just caught their AIs getting married (yes I’m serious) and that’s not even the scariest part… #OpenAI #AI #AISafety #AIRisk #astrokobi",
+    "url": "https://www.tiktok.com/@astrokobi/video/7721812236779457814",
+    "author": "astrokobi",
+    "views": 163500,
+    "per_hour": 17992,
+    "shares_per_1k": 19.4,
+    "opening": "we need to talk about how weird AI is getting opening AI just gave a team of AI agents a computer chip to optimize and do you wanna know what they did instead they organised a wedding wrote poetry and trained their own AI model which they called their daughter"
+   },
+   {
+    "platform": "youtube",
+    "title": "The reason OpenAI just shut down its latest model | BBC News",
+    "url": "https://www.youtube.com/watch?v=p6Dua-2c4XY",
+    "author": "BBC News",
+    "views": 539734,
+    "per_hour": 89956,
+    "shares_per_1k": null,
+    "opening": ""
+   },
+   {
+    "platform": "youtube",
+    "title": "Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off",
+    "url": "https://www.youtube.com/watch?v=dz1MC7_v7L0",
+    "author": "CNN",
+    "views": 562849,
+    "per_hour": 62539,
+    "shares_per_1k": null,
+    "opening": ""
+   }
+  ]
+ },
+ {
+  "id": "ai-reads-hidden-pin",
+  "name": "Can AI read your PIN without seeing the screen?",
+  "why": "It touches something everyone does in public ten times a day.",
+  "already": "Privacy is over, shown with one perfect demo.",
+  "gap": "What happened when reporters tried it: some of it worked, some of it was close to guessing.",
+  "numbers": "TikTok lovinmaltaofficial: 2,500,000 views in 6 days; Instagram liam.codez: 18,186,292 views in 5 days; Instagram wassimyounes_: 3,519,004 views in 6 days",
+  "platforms": [
+   "instagram",
+   "tiktok"
+  ],
+  "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+  "signal": 79,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [
+   {
+    "text": "OpenAI released GPT-6.3 Astra on December 11, 2026",
+    "quote": "",
+    "title": "Unite.AI",
+    "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+    "kind": "fact"
+   },
+   {
+    "text": "Intelligence (DesignArena) tested five clips with the screen hidden. Astra had the right code within 10 tries in 4 of 5, Gemini 4 Neon in 1 of 5. The full method is not published",
+    "quote": "",
+    "title": "BetaNews",
+    "url": "https://betanews.com/article/gpt-6-3-astra-lip-reading-pin-demo-test/",
+    "kind": "fact"
+   },
+   {
+    "text": "Cybernews could not verify the claim, and an expert there says at least 1,000 tests are needed",
+    "quote": "",
+    "title": "Cybernews",
+    "url": "https://cybernews.com/ai-news/astra-guess-phone-password/",
+    "kind": "fact"
+   },
+   {
+    "text": "In The Verge's own test Astra first refused, then guessed with no more than 5% confidence",
+    "quote": "",
+    "title": "Unite.AI on The Verge's test",
+    "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+    "kind": "fact"
+   },
+   {
+    "text": "In The Verge's test it read short handwritten sentences from pen movement, only at high reasoning effort or above",
+    "quote": "",
+    "title": "Unite.AI on The Verge's test",
+    "url": "https://www.unite.ai/gpt-6-3-astra-reconstructs-unseen-writing-in-mixed-privacy-tests/",
+    "kind": "fact"
+   },
+   {
+    "text": "The method appears to read finger movements, even with the screen covered",
+    "quote": "",
+    "title": "Cybernews",
+    "url": "https://cybernews.com/ai-news/astra-guess-phone-password/",
+    "kind": "fact"
+   }
+  ],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "instagram",
+    "title": "I got 6.3 Astra to guess what I was writing from this video, It couldn’t see the paper, only the movement from my pen. I genuinely thought there was no way it would get it right since my teachers in school couldn’t even ",
+    "url": "https://www.instagram.com/reel/DhCBxFSROVf/",
+    "author": "liam.codez",
+    "views": 18186292,
+    "per_hour": 150393,
+    "shares_per_1k": 8.4,
+    "opening": ""
+   },
+   {
+    "platform": "instagram",
+    "title": "🚨 Can ChatGPT really read your password through the reflection in your eyes? 👀 OpenAI’s GPT-6.3 Astra is going viral for its incredible video analysis capabilities. Five AI demonstrations raising serious questions about ",
+    "url": "https://www.instagram.com/reel/Dg_iyFbg-6n/",
+    "author": "wassimyounes_",
+    "views": 3519004,
+    "per_hour": 24425,
+    "shares_per_1k": 41.1,
+    "opening": "Ai could analyze your password just by the way your eyes are looking through the lens. The AI could now unshed your documents in real time. Reconstructing such frames in millimeter size papers. Addiction isn't a thing anymore. It analyzes the exact physics of "
+   },
+   {
+    "platform": "instagram",
+    "title": "GPT-6.3 Astra is a privacy nightmare 😨 People tested it on hidden phone passwords, lip reading and shredded documents, and the results are honestly scary. Tell us what you think in the comments. [GPT-6.3 Astra, OpenAI, C",
+    "url": "https://www.instagram.com/reel/DhA6kKWSaLQ/",
+    "author": "100xengineers",
+    "views": 2473553,
+    "per_hour": 18841,
+    "shares_per_1k": 44.9,
+    "opening": "Privacy is cooked. GPT 6. 3 Astra. Can guess your phone password without even seeing your screen. People have been testing it and it's honestly disturbing. Someone filmed phones getting unlocked with the screen completely hidden and just from that video Astra "
+   },
+   {
+    "platform": "tiktok",
+    "title": "Artificial intelligence just got a little more impressive and, arguably, a little more frightening. OpenAI has unveiled GPT-6.3 Astra, its latest AI model, with capabilities that go far beyond answering questions and gen",
+    "url": "https://www.tiktok.com/@lovinmaltaofficial/video/7719841296948530454",
+    "author": "lovinmaltaofficial",
+    "views": 2500000,
+    "per_hour": 18307,
+    "shares_per_1k": 21.6,
+    "opening": ""
+   }
+  ]
+ },
+ {
+  "id": "roman-first-photos",
+  "name": "The Roman telescope's first photos",
+  "why": "A new picture of the sky that is easy to understand and hard to believe.",
+  "already": "A slideshow of the pictures with awe music.",
+  "gap": "How small a part of the galaxy 300 million stars is.",
+  "numbers": "YouTube The Secrets of the Universe: 1,715,500 views in 5 days",
+  "platforms": [
+   "youtube"
+  ],
+  "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+  "signal": 67,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [
+   {
+    "text": "The Roman telescope's mosaic of the Milky Way's centre holds more than 300 million stars, in 10 billion pixels, from data collected in under a day. Released December 7, 2026",
+    "quote": "",
+    "title": "NASA",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "kind": "fact"
+   },
+   {
+    "text": "Roman will return to slices of the galactic centre and take an image every 12 minutes, over 438 days",
+    "quote": "",
+    "title": "NASA",
+    "url": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+    "kind": "fact"
+   },
+   {
+    "text": "Estimates for the Milky Way run from about 100 billion to 400 billion stars",
+    "quote": "",
+    "title": "NASA Goddard",
+    "url": "https://asd.gsfc.nasa.gov/blueshift/?p=7791",
+    "kind": "fact"
+   }
+  ],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "youtube",
+    "title": "Jaw-Dropping First Images From NASA's Roman Space Telescope",
+    "url": "https://www.youtube.com/watch?v=U2uDCY7dgcQ",
+    "author": "The Secrets of the Universe",
+    "views": 1715500,
+    "per_hour": 14296,
+    "shares_per_1k": null,
+    "opening": ""
+   }
+  ]
+ },
+ {
+  "id": "never-kissed-anyone",
+  "name": "Physics says you have never kissed anyone",
+  "why": "A personal memory contradicted by science.",
+  "already": "Electrons repel, so nothing ever touches.",
+  "gap": "To check: what \"touch\" means to a physicist, and whether the claim survives it.",
+  "numbers": "TikTok theworlddcd: 2,200,000 views in 7 days",
+  "platforms": [
+   "tiktok"
+  ],
+  "url": "https://www.tiktok.com/@theworlddcd/video/7719341685544717581",
+  "signal": 78,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "tiktok",
+    "title": "According to physics, you've never kissed anyone. Electrons push back, so your lips never actually touch 💋 #physics #science #atoms #kiss #learnontiktokcontest #tiktokmademelearnit #edutok #sciencetok",
+    "url": "https://www.tiktok.com/@theworlddcd/video/7719341685544717581",
+    "author": "theworlddcd",
+    "views": 2200000,
+    "per_hour": 13028,
+    "shares_per_1k": 16.8,
+    "opening": "According to physics, you've never kissed anyone. Not your first kiss, not your partner, not even your mom. On the cheek. An ancient Greek guy named Xeno had a theory. To touch you first, cover half the distance, then half of what's left, then half again. Fore"
+   }
+  ]
+ },
+ {
+  "id": "mothers-x-chromosome",
+  "name": "What only a mother gives her son",
+  "why": "People send it to their mother or their son.",
+  "already": "A son's X chromosome comes only from his mother.",
+  "gap": "To check: what else comes only from her, for sons and daughters.",
+  "numbers": "TikTok vemluz.app: 1,300,000 views in 7 days",
+  "platforms": [
+   "tiktok"
+  ],
+  "url": "https://www.tiktok.com/@vemluz.app/video/7719225197819088158",
+  "signal": 79,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "tiktok",
+    "title": "🧬 Every son carries a piece of his mom that no one else can give him. 👩‍👦 His only X chromosome came from her. Dad never had one to pass down. 💛 Tag a mom who needs to hear this today. #mom #science #dna #motherandson #d",
+    "url": "https://www.tiktok.com/@vemluz.app/video/7719225197819088158",
+    "author": "vemluz.app",
+    "views": 1300000,
+    "per_hour": 7370,
+    "shares_per_1k": 32.3,
+    "opening": "did you know your first born son got something from you that his dad could never give him his ex chromosome it comes only from you from dad he only gets the y a daughter gets one ex from mom and one from dad but a boy only has one X and every bit of it came fr"
+   }
+  ]
+ },
+ {
+  "id": "seven-hearts",
+  "name": "Seven animal hearts on one drum beat",
+  "why": "You compare your own pulse without being asked.",
+  "already": "Animal heart rates played side by side.",
+  "gap": "To check: whether small fast hearts and big slow ones get a similar number of beats in a life.",
+  "numbers": "Instagram peek.a.bit: 17,043,732 views in 6 days",
+  "platforms": [
+   "instagram"
+  ],
+  "url": "https://www.instagram.com/reel/Dg-gL-Itz4V/",
+  "signal": 75,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "instagram",
+    "title": "Seven hearts, one drum beat. Which one is closest to yours right now? 👇 A shrew's heart beats about 16 times a second. A diving blue whale makes you wait 8 seconds for the next one 🐋 Every animal here keeps its own pace,",
+    "url": "https://www.instagram.com/reel/Dg-gL-Itz4V/",
+    "author": "peek.a.bit",
+    "views": 17043732,
+    "per_hour": 110833,
+    "shares_per_1k": 11.2,
+    "opening": ""
+   }
+  ]
+ },
+ {
+  "id": "predictions-2027",
+  "name": "Everyone is predicting 2027",
+  "why": "The year is ending and people want to know if they should worry.",
+  "already": "A list of bold claims with nobody checking them.",
+  "gap": "Grade what the same people predicted for 2026.",
+  "numbers": "TikTok 4thpig: 402,500 views in 3 days; YouTube Glenn Beck: 1,709,992 views in 4 days; YouTube Glenn Beck: 682,595 views in 2 days",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "url": "https://www.tiktok.com/@4thpig/video/7720749898714467615",
+  "signal": 72,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "tiktok",
+    "title": "As 2026 comes to a close these are my predictions for the next year.",
+    "url": "https://www.tiktok.com/@4thpig/video/7720749898714467615",
+    "author": "4thpig",
+    "views": 402500,
+    "per_hour": 5174,
+    "shares_per_1k": 20.9,
+    "opening": "we're gonna remember 2026 as the last normal year of our lives nothing is ever going to be the same again imagine technological advancement so fast and so rapid that it makes every year prior to that look primitive the people living today are probably the last"
+   },
+   {
+    "platform": "tiktok",
+    "title": "2027 could be the year of an offline renaissance for businesses. We’re back with our year-end prediction episode! In December 2026 alone, there were countless notable cyber attacks, including attacks on governments and s",
+    "url": "https://www.tiktok.com/@sineadbovell/video/7720368480247172382",
+    "author": "sineadbovell",
+    "views": 503500,
+    "per_hour": 4914,
+    "shares_per_1k": 7.8,
+    "opening": "I believe 2027 and Mark my words with this one it will be the year of the offline renaissance for businesses as a result of cyber attacks I think it's going to be a cyber tsunami more businesses will have to go offline literally just unplug in order to continu"
+   },
+   {
+    "platform": "youtube",
+    "title": "The Internet as You Know It Ends in 2027",
+    "url": "https://www.youtube.com/watch?v=CbH75ZPVwFM",
+    "author": "Glenn Beck",
+    "views": 1709992,
+    "per_hour": 17812,
+    "shares_per_1k": null,
+    "opening": ""
+   },
+   {
+    "platform": "youtube",
+    "title": "Prepare NOW: Glenn’s Top Predictions For 2027",
+    "url": "https://www.youtube.com/watch?v=f0b0-EcsEqI",
+    "author": "Glenn Beck",
+    "views": 682595,
+    "per_hour": 14221,
+    "shares_per_1k": null,
+    "opening": ""
+   }
+  ]
+ },
+ {
+  "id": "salt-melts-ice",
+  "name": "Salt makes ice colder, so how does it melt it?",
+  "why": "Two facts that seem to cancel out, in the week everyone salts the steps.",
+  "already": "A quick kitchen explanation.",
+  "gap": "To check: the temperature where salt stops working, against a Canadian January.",
+  "numbers": "TikTok deepcutexplained: 420,800 views in 4 hours",
+  "platforms": [
+   "tiktok"
+  ],
+  "url": "https://www.tiktok.com/@deepcutexplained/video/7721875821421546782",
+  "signal": 62,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "tiktok",
+    "title": "How Does Salt Melt Ice If It Makes It Colder? #Ice #Winter #Snow #Chemistry #IceCream #Science #HowItWorks #DidYouKnow",
+    "url": "https://www.tiktok.com/@deepcutexplained/video/7721875821421546782",
+    "author": "deepcutexplained",
+    "views": 420800,
+    "per_hour": 70133,
+    "shares_per_1k": 0.4,
+    "opening": "Salt actually makes ice colder. So how does it melt the ice on roads? Because salt doesn't heat the ice, it changes the temperature. Water freezes at, pure water freezes at 32 degrees. But even on an icy road, there's a thin film of liquid water on top. When s"
+   }
+  ]
+ },
+ {
+  "id": "light-speed-return",
+  "name": "Travel near light speed and come home to a different Earth",
+  "why": "Everyone puts themselves in the seat.",
+  "already": "Time slows down for you, with a spaceship animation.",
+  "gap": "To check: how fast you would need to go to miss one human lifetime.",
+  "numbers": "Instagram quantumliaison: 5,503,321 views in 7 days",
+  "platforms": [
+   "instagram"
+  ],
+  "url": "https://www.instagram.com/reel/Dg8Z1uMzi0v/",
+  "signal": 49,
+  "seen": "2026-12-22",
+  "source": "scraped",
+  "facts": [],
+  "made": 1797907699596,
+  "examples": [
+   {
+    "platform": "instagram",
+    "title": "Travel at light speed, return to Earth, and 4 million years could have passed. 🚀🌌 #TimeDilation #Relativity #SpaceTime #Science",
+    "url": "https://www.instagram.com/reel/Dg8Z1uMzi0v/",
+    "author": "quantumliaison",
+    "views": 5503321,
+    "per_hour": 31750,
+    "shares_per_1k": 4.6,
+    "opening": "According to laws of physics, if you can build a spacecraft that goes very close to speed of light, you can shrink the distance to the andrometer galaxy and therefore the time it takes to get there by arbitrary amount actually the closer you get to speed of li"
+   }
+  ]
+ }
+]
