@@ -1,6 +1,6 @@
-# What is taking off, 2026-12-22 02:40 UTC
+# What is taking off, 2026-12-22 02:45 UTC
 
-Apify use this month: $0.53 of the free $5.
+TikTok and Instagram kept from the earlier run today. Apify use this month: $0.53 of the free $5.
 
 ## tiktok (63 videos)
 
@@ -71,8 +71,38 @@ Apify use this month: $0.53 of the free $5.
 | 22.5 | 60,000 | 178 | 337 | 3.3 | - | space | [(caption hidden on the free plan)](https://www.instagram.com/reel/Dg74oGqBUo6/) by stellar_dream_art |
 | 16.1 | 500,000 | 203 | 2,458 | 4.0 | - | artificial intelligence | [(caption hidden on the free plan)](https://www.instagram.com/reel/Dg5LS_-Tbrw/) by theaiculture.io |
 
-## youtube (0 videos)
+## youtube (149 videos)
 
 | Score | Views | Age h | Views/h | Shares/1k | Views/followers | Search | Video |
 |---|---|---|---|---|---|---|---|
+| 72.5 | 539,734 | 5 | 89,956 | - | - | ai agents | [The reason OpenAI just shut down its latest model / BBC News](https://www.youtube.com/watch?v=p6Dua-2c4XY) by BBC News |
+| 72.2 | 1,638,405 | 24 | 68,267 | - | - | canada economy | [DECODED - Who Really Benefits From India's Massive Trade Deals With US & EU? / Akash Banerjee](https://www.youtube.com/watch?v=x8EajDAowcU) by The Deshbhakt |
+| 71.9 | 562,849 | 9 | 62,539 | - | - | ai agents | [Rogue model holds virtual wedding, creates daughter: OpenAI cuts it off](https://www.youtube.com/watch?v=dz1MC7_v7L0) by CNN |
+| 71.6 | 2,579,037 | 48 | 53,730 | - | - | space discovery | [Starship - Don't Panic](https://www.youtube.com/watch?v=ySV9CaDPTak) by SpaceX |
+| 71.3 | 4,038,708 | 96 | 42,070 | - | - | ai news | [No one sees how bad this is about to get](https://www.youtube.com/watch?v=IH68Qi0nZb8) by Max Fisher |
+| 71.0 | 2,990,483 | 72 | 41,534 | - | - | ai news | [How a college student used AI to reassemble thousands of shredded Epstein document pieces](https://www.youtube.com/watch?v=-10cRlg4pSk) by CBS News |
+| 70.7 | 856,760 | 24 | 35,698 | - | - | space discovery | [The Moon NASA Is Afraid To Touch! Europa's Hidden Ocean Horror!](https://www.youtube.com/watch?v=gpZ2aEeDZLk) by Gaurav Katare |
+| 70.4 | 805,170 | 24 | 33,549 | - | - | ai agents | [Future of Programming, AI, Anthropic, Claude & Claude Code / Lex Fridman Podcast #507](https://www.youtube.com/watch?v=Ghu6Od2nCuA) by Lex Fridman |
+| 70.1 | 706,616 | 24 | 29,442 | - | - | canada economy | [Trump LOSES IT In Tantrum Over Canada Countermove With Insane Ban Escalation](https://www.youtube.com/watch?v=KMR-G9sNLPw) by Democracy Watch |
+| 69.8 | 586,815 | 24 | 24,451 | - | - | canada economy | [WHY GIVE 250 BILLION DOLLARS TO INDIA? / Canadians don't have Food to Eat / By Prashant Dhawan](https://www.youtube.com/watch?v=-StrDCsQcZM) by Adda247 Skills and StudyIQ IAS |
+| 69.5 | 429,802 | 18 | 23,878 | - | - | ai agents | [OpenAI Shuts Down AI Agents After 'Wedding' and Creation of 'Daughter' / Firstpost Live / 4K](https://www.youtube.com/watch?v=JX3KQppiFVo) by Firstpost |
+| 69.2 | 1,107,995 | 48 | 23,083 | - | - | ai news | [Google के बड़े AI रिसर्चर ने दिया इस्तीफा, क्यों बताया AI को इंसानों के लिए खतरा?](https://www.youtube.com/watch?v=A4trv6T9j7w) by The Lallantop |
+| 68.9 | 1,601,710 | 72 | 22,246 | - | - | space discovery | [Space Secrets You NEVER KNEW!](https://www.youtube.com/watch?v=kPZRyZ35VZA) by Stay Wild Reacts |
+| 68.5 | 3,429,898 | 168 | 20,416 | - | - | ai news | ["Food, Water, and Electricity Could Be Cut Off Within 60 Days"..Microsoft President's Chilling Wa...](https://www.youtube.com/watch?v=1vt5pCeBozs) by SBS 뉴스 |
+| 68.2 | 1,878,495 | 96 | 19,568 | - | - | ai agents | [Build A Million-Dollar Business Using AI Agents & Automations / Vaibhav Sisinty / FO602 Raj Shamani](https://www.youtube.com/watch?v=Vq4w8JAWjtE) by Raj Shamani and Vaibhav Sisinty |
+| 67.9 | 1,709,992 | 96 | 17,812 | - | - | ai agents | [The Internet as You Know It Ends in 2027](https://www.youtube.com/watch?v=CbH75ZPVwFM) by Glenn Beck |
+| 67.6 | 815,855 | 48 | 16,997 | - | - | ai news | [‘AI CHERNOBYL’: Ex-Google engineer issues WARNING](https://www.youtube.com/watch?v=gLWdo3amWio) by Fox News |
+| 67.3 | 385,493 | 24 | 16,062 | - | - | asteroid | [Can I SAVE EARTH from this asteroid?](https://www.youtube.com/watch?v=5CCXEONovRI) by Real Civil Engineer |
+| 67.0 | 695,350 | 48 | 14,486 | - | - | ai news | [USB drives and emergency cash: How to prepare for a cyberattack](https://www.youtube.com/watch?v=o9G9lgNtnhQ) by Global News |
+| 66.7 | 1,715,500 | 120 | 14,296 | - | - | space discovery | [Jaw-Dropping First Images From NASA's Roman Space Telescope](https://www.youtube.com/watch?v=U2uDCY7dgcQ) by The Secrets of the Universe |
+| 66.4 | 682,595 | 48 | 14,221 | - | - | future prediction | [Prepare NOW: Glenn’s Top Predictions For 2027](https://www.youtube.com/watch?v=f0b0-EcsEqI) by Glenn Beck |
+| 66.1 | 664,824 | 48 | 13,850 | - | - | future prediction | [Pati Brahmachari Upcoming Prediction / December 20 / Vishal picks Parvati over Amrita](https://www.youtube.com/watch?v=g8XGYTFK7VY) by Daily Drama Twist Box |
+| 65.8 | 661,598 | 48 | 13,783 | - | - | ai agents | [I Gave $1,000 to AI Agents and Let Them Invest It: Here’s How It Went / WSJ News](https://www.youtube.com/watch?v=prI3EDaCISQ) by WSJ News |
+| 65.5 | 1,307,137 | 96 | 13,616 | - | - | ai news | [Big New Announcement with Dario Amodei (EXCLUSIVE)](https://www.youtube.com/watch?v=GZ5yON9Bhpk) by Cleo Abram |
+| 65.2 | 1,633,315 | 120 | 13,611 | - | - | philosophy | [グランドセイコー_Creator's Modern Life & Philosophy Fashion story](https://www.youtube.com/watch?v=MVYVYr3gBlU) by Grand Seiko Japan【公式】 |
+| 64.9 | 1,253,897 | 96 | 13,061 | - | - | ai news | [Are AI Agents Killing Smartphone Apps? ⚡️ Future of AI Phones 2027 (Apple, Meta & India)](https://www.youtube.com/watch?v=6eHgDr2QnOQ) by Trakin AI Hindi and Trakin Tech |
+| 64.6 | 844,921 | 72 | 11,735 | - | - | ai news | [Exposing the Nigerian student behind a global AI scam / Visual investigations](https://www.youtube.com/watch?v=o4F8j8a364g) by CBC News |
+| 64.3 | 1,342,737 | 120 | 11,189 | - | - | ai news | [AI Can Break the Internet, Top Tech Executive Warns / The Palki Sharma Show / IGR](https://www.youtube.com/watch?v=eedVlm5lbfA) by India Global Review |
+| 64.0 | 537,046 | 48 | 11,188 | - | - | space discovery | [SpaceX Has Changed the Plan for Starship Flight 16!](https://www.youtube.com/watch?v=qg1FpKYTYtU) by Marcus House |
+| 63.7 | 1,233,885 | 120 | 10,282 | - | - | space discovery | [Jupiter's Moon Europa Is Nothing Like We Expected](https://www.youtube.com/watch?v=vPKpaM4msQU) by Astrum |
 
