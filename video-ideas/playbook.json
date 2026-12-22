@@ -1,0 +1,62 @@
+{
+  "id": "main",
+  "updated": "2026-12-22",
+  "channel": "Big Ideas Clips. Curious adults 25 to 54 who want to understand AI, space, science, money and the next ten years. Voice: calm, exact, a little dry, never hyped. We add a sourced check and our own verdict to what everyone is already sharing.",
+  "proven": [
+    "Our best TikToks share one shape: a surprising fact, one concrete number and real stakes. NASA asteroid 3,876 views, jewellery theft 2,600, woolly mammoth delay 1,326, against a usual 500.",
+    "Slow AI-narrated explainers failed on every platform (TikTok 129 to 233 views, YouTube Shorts 16% watched). The opening was too slow.",
+    "On YouTube and Instagram a plain re-post gets held back. Every video needs our own thesis, new information or verdict."
+  ],
+  "rules": [
+    "The hook works with the sound off and lands inside 2 seconds. No greeting, no channel name, no 'did you know'.",
+    "Never copy the trending video. Keep the question people care about and change the angle, the evidence or the format.",
+    "Every number, quote and claim about a real person or company has a source link that says it. If the source is a single report, say 'according to'.",
+    "A forecast is called a forecast. An imagined scene is called imagined.",
+    "Pay off the hook before the last quarter. A hook the video can't pay off is not allowed.",
+    "One idea per video. Something changes on screen at least every 3 seconds.",
+    "No engagement bait such as 'like if' or 'comment yes'. Ask a question a person would really answer.",
+    "No tragedy, minors, health scares or named private people as entertainment."
+  ],
+  "hooks": [
+    { "id": "test", "name": "Test the viewer", "how": "Give the viewer a question they can answer in their head before the next line.", "example": "What shape is this? Say it before I do.", "best": "tiktok, instagram" },
+    { "id": "contradiction", "name": "Two facts that can't both be true", "how": "Put them side by side and stop.", "example": "It passed every safety test. They shut it down anyway.", "best": "tiktok, youtube" },
+    { "id": "number", "name": "One number, no context", "how": "Show the figure first and make them wait a beat for what it counts.", "example": "Fifteen thousand messages. None of them were for us.", "best": "tiktok, youtube" },
+    { "id": "receipt", "name": "Show the receipt", "how": "Open on the exact line in the document, highlighted.", "example": "Read the third line of this report.", "best": "youtube, instagram" },
+    { "id": "correction", "name": "You were told it wrong", "how": "Name the version everyone is sharing, then say what it leaves out.", "example": "Everyone posted this story. Almost everyone left out page four.", "best": "tiktok, youtube" },
+    { "id": "stakes", "name": "What it changes for you", "how": "Start from the viewer's own rent, job or sky, not from the news.", "example": "This decides who reads your job application.", "best": "instagram, youtube" },
+    { "id": "scale", "name": "Impossible scale", "how": "Start on something ordinary and zoom until it breaks the mind.", "example": "This dot is Earth. Keep watching the dot.", "best": "instagram, tiktok" },
+    { "id": "clock", "name": "A clock is running", "how": "A real date or deadline, on screen, counting.", "example": "You have until 2029 to see this with your own eyes.", "best": "tiktok, youtube" },
+    { "id": "confession", "name": "The insider admits it", "how": "A named person's own surprising words, exact and sourced.", "example": "He built it. Here is what he says scares him.", "best": "tiktok, youtube" },
+    { "id": "meaning", "name": "A picture that changes meaning", "how": "Show an image, then turn it so it becomes something else.", "example": "You're looking at a cube. You always were.", "best": "instagram, tiktok" }
+  ],
+  "narratives": [
+    { "id": "case", "name": "Case file", "beats": "hook, what happened, the piece nobody mentions, what it means, verdict stamp", "best": "news with one strong document" },
+    { "id": "contradict", "name": "Contradiction, then proof", "beats": "two clashing facts, why both look true, the evidence, which one wins, back to the first line", "best": "myths and viral claims" },
+    { "id": "prediction", "name": "Prediction check", "beats": "who said what and when, what happened since, the grade, what they say now", "best": "experts and dated forecasts" },
+    { "id": "ladder", "name": "Ladder of scale", "beats": "one ordinary thing, ten times bigger, a thousand times, the limit, back to you", "best": "space, money, AI computing" },
+    { "id": "journey", "name": "Someone's journey", "beats": "a person in a moment, what they wanted, what went wrong, what they saw, the line it leaves", "best": "history and philosophy" },
+    { "id": "steps", "name": "How it really works", "beats": "the strange result, step one, step two, the step that surprises, so what", "best": "AI and science mechanisms" },
+    { "id": "countdown", "name": "Three things, worst last", "beats": "promise of three, first, second, third that changes the first, verdict", "best": "round-ups with uneven stakes" }
+  ],
+  "devices": [
+    { "id": "guess", "name": "Guess before the answer", "how": "A two-second gap on screen before the reveal.", "earns": "watch time, comments", "best": "tiktok, instagram" },
+    { "id": "loop", "name": "Seamless loop", "how": "The last frame and line lead into the first.", "earns": "replays", "best": "tiktok, youtube" },
+    { "id": "sides", "name": "Pick a side", "how": "Two defensible positions, ours stated, a real question at the end.", "earns": "comments", "best": "tiktok, youtube" },
+    { "id": "send", "name": "Made to be sent", "how": "End on one line that describes a friend everybody has.", "earns": "shares in messages", "best": "instagram" },
+    { "id": "save", "name": "Worth saving", "how": "One frame that holds the whole answer as a card.", "earns": "saves", "best": "instagram" },
+    { "id": "detail", "name": "Hidden detail", "how": "Plant something in frame one that only makes sense at the end.", "earns": "rewatches, comments", "best": "tiktok" },
+    { "id": "grade", "name": "Grade it on record", "how": "Stamp a verdict with a date and promise to come back to it.", "earns": "follows", "best": "youtube, tiktok" }
+  ],
+  "platforms": {
+    "tiktok": { "aspect": "9:16", "seconds": "25 to 45, or 61 to 75 for a full story", "note": "Reaches strangers best for us. Our audience is over half South African, so don't lean on Canada-only references. Label AI-generated video." },
+    "instagram": { "aspect": "9:16", "seconds": "15 to 35", "note": "Instagram's head says sends per reach is one of the most important signals for a new creator. One clean idea people forward. Works on mute." },
+    "youtube": { "aspect": "9:16", "seconds": "30 to 55", "note": "Judged on viewed against swiped away, and on originality since Oct 1 2026. Say the claim in the first two seconds, title it as a question people search." }
+  },
+  "evidence": [
+    { "claim": "In 6.2 million short videos, Instagram Reels led in shares at every account size, and TikTok had up to 42% more views than Reels", "title": "Metricool, short video report 2026", "url": "https://metricool.com/short-video-report/" },
+    { "claim": "YouTube reports the share of people who chose to view a Short against swiping away, and has not published signal weights", "title": "OutlierKit, YouTube's own words on Shorts", "url": "https://outlierkit.com/resources/youtube-shorts-algorithm/" },
+    { "claim": "Sends per reach is probably one of the most important metrics for a new creator", "title": "Adam Mosseri, via Uppbeat", "url": "https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri" },
+    { "claim": "YouTube reduces the reach of re-uploads that add nothing of your own", "title": "YouTube, Oct 1 2026", "url": "https://support.google.com/youtube/blog/470890423/prioritizing-original-content-on-shorts?hl=en" }
+  ],
+  "evidence_note": "The hook, narrative and device lists are our own working set, not a measured ranking. Results from our posts should change them."
+}
