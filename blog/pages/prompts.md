@@ -15,7 +15,7 @@
 
 Makes a 12-second vertical launch film out of code: no camera and no video model. It is the prompt behind the coffee timer ad at the start of our video.
 
-You need [Claude Code](https://claude.com/claude-code), Node 22.19 or newer and ffmpeg. In an empty folder, run `npx skills add heygen-com/hyperframes` and `npx impeccable install`, then open Claude Code there. Change the four lines in square brackets and leave the rest alone the first time.
+You need [Claude Code](https://claude.com/claude-code), Node 22.19 or newer and ffmpeg. In an empty folder, run `npx skills add heygen-com/hyperframes` and `npx impeccable install`, then open Claude Code there. If the first command asks which skills to add, tick the HyperFrames ones; if either asks where to install, pick this project and Claude Code. If the second one can't download, use `npx skills add pbakaus/impeccable` instead. Change the four lines in square brackets and leave the rest alone the first time. We ran it once in an empty folder on December 21, 2026: it gave a finished 12-second film with no sound.
 
 ```text
 Make a 12-second vertical launch film (1080x1920, 30 fps) as one HyperFrames
