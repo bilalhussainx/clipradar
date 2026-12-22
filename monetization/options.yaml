@@ -1,0 +1,126 @@
+# Ways to earn from views and traffic, scored for Big Ideas Clips as it is today:
+# new accounts (TikTok @pod.clips.daily5, IG pod.clips.daily.5, YT @bigideasclipsdaily), based in Canada,
+# clips of other people's interviews, $0 ad budget. Scores are 0-5 (5 = best for us).
+# check.py re-reads every `watch` page with Scrapling each run, flags changes, and re-ranks.
+# When a watched page changes, re-score that option by hand (or in the daily brief session) and note the date.
+
+weights: {eligible_now: 20, speed: 20, pay: 15, reliability: 15, safety: 15, fit: 10, automation: 5}
+
+options:
+  - id: content-rewards-cpm
+    name: Content Rewards (Whop) CPM clipping campaigns
+    scores: {eligible_now: 5, speed: 4, pay: 3, reliability: 3, safety: 4, fit: 3, automation: 4}
+    numbers: "$1-3 per 1,000 views on featured CPM campaigns; 10% creator fee on CPM; $1 minimum withdrawal; link must be submitted within 30 minutes of posting; per-clip payout caps; budgets run out"
+    evidence:
+      - https://www.opus.pro/blog/vyro-vs-whop
+      - https://contentrewards.com/article/whop-clipping-alternatives
+    watch: [https://contentrewards.com/article/whop-clipping-alternatives]
+    verdict: "Best first dollar. Already connected. Win = pick campaigns whose brief fits science/tech, post inside the 30-minute window, avoid capped-out budgets."
+    reviewed: 2026-12-07
+
+  - id: vyro
+    name: Vyro clipping campaigns
+    scores: {eligible_now: 4, speed: 3, pay: 3, reliability: 3, safety: 4, fit: 3, automation: 3}
+    numbers: "$1.40-2.00 per 1,000 verified views (Nov 23 2026 snapshot); a post earns only after 5,000 views; paid 7-10 days after campaign ends; weekly withdrawal from $10"
+    evidence:
+      - https://www.opus.pro/blog/vyro-vs-whop
+      - https://contentrewards.com/article/whop-clipping-alternatives
+    watch: [https://www.opus.pro/blog/vyro-vs-whop]
+    verdict: "Second platform for the same clips. The 5,000-view floor punishes new accounts, so post here only clips already past ~3k views elsewhere."
+    reviewed: 2026-12-07
+
+  - id: clipster
+    name: Clipster campaigns
+    scores: {eligible_now: 4, speed: 2, pay: 3, reliability: 3, safety: 4, fit: 2, automation: 3}
+    numbers: "Per-campaign rates; $50 minimum withdrawal; 5% withdrawal fee; posts must stay up 30 days after campaign end"
+    evidence: [https://contentrewards.com/article/whop-clipping-alternatives]
+    watch: []
+    verdict: "Third platform. The $50 floor means it only pays once volume exists."
+    reviewed: 2026-12-07
+
+  - id: podcast-retainers
+    name: Direct clipping retainers for podcasters (second stream)
+    scores: {eligible_now: 5, speed: 2, pay: 5, reliability: 4, safety: 5, fit: 5, automation: 3}
+    numbers: "$300-600/month per show; no view threshold; outreach already running (8 shows pitched Nov 27-28)"
+    evidence: [/mnt/project-files/second-stream/]
+    watch: []
+    verdict: "Highest $ per hour and immune to platform thresholds. Our own channel's view counts become the sales proof."
+    reviewed: 2026-12-07
+
+  - id: newsletter-affiliate
+    name: Own audience funnel - bio link to a free 'Big Ideas' newsletter, monetized with AI-tool affiliates and newsletter ads
+    scores: {eligible_now: 4, speed: 1, pay: 3, reliability: 4, safety: 5, fit: 5, automation: 4}
+    numbers: "beehiiv ad network included from the Lite plan; beehiiv's own calculator implies ~$0.08 per subscriber per month at 50k subs; no minimum subscriber count stated. Start on a free plan and add paid features only after ~1,000 subs."
+    evidence: [https://www.beehiiv.com/ad-network-offer]
+    watch: [https://www.beehiiv.com/ad-network-offer]
+    verdict: "Slow, but it is the only option where the audience is ours and survives a platform ban. Set up once views exist; costs $0 until then."
+    reviewed: 2026-12-07
+
+  - id: facebook-content-monetization
+    name: Facebook Reels content monetization
+    scores: {eligible_now: 1, speed: 2, pay: 2, reliability: 3, safety: 2, fit: 3, automation: 4}
+    numbers: "Canada is eligible; needs 1,000 Page followers plus 5,000 watch-minutes in 60 days; 'original content, not reposted' rule makes raw podcast clips risky; Creator Fast Track pays $1-3k/month only to 100k+ follower creators"
+    evidence:
+      - https://www.lilachbullock.com/canadian-creators-facebook-content-monetization/
+      - https://techcrunch.com/2026/03/18/facebook-launches-a-new-monetization-program-to-attract-popular-creators-from-tiktok-youtube/
+    watch: [https://www.lilachbullock.com/canadian-creators-facebook-content-monetization/]
+    verdict: "Cheap extra distribution (Upload-Post can add a Page), but plan on $0 from it until clips carry our own commentary/edit."
+    reviewed: 2026-12-07
+
+  - id: youtube-shorts-ypp
+    name: YouTube Partner Program - Shorts ad revenue share
+    scores: {eligible_now: 0, speed: 0, pay: 1, reliability: 4, safety: 3, fit: 4, automation: 4}
+    numbers: "Today: 1,000 subs + 10M Shorts views in 90 days. From Feb 1 2027 new applicants need 20M Shorts views in 90 days (or 8,000 watch hours), and Shorts revenue share needs 10M qualified Shorts views every 90 days. Reused content also faces the reused-content policy."
+    evidence:
+      - https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/
+      - https://www.mediapost.com/publications/article/417147/youtube-doubles-eligibility-requirements-for-creator
+    watch: [https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/]
+    verdict: "Out of reach for months. Treat YouTube as distribution for campaigns and retainers, not as a payer."
+    reviewed: 2026-12-07
+
+  - id: tiktok-creator-rewards
+    name: TikTok Creator Rewards Program
+    scores: {eligible_now: 0, speed: 1, pay: 3, reliability: 2, safety: 2, fit: 3, automation: 3}
+    numbers: "Needs 10,000 followers, 100,000 views in 30 days and videos over 1 minute. Canada availability is disputed: CBC reported it was not offered in Canada, a 2026 calculator site claims it is. Check the in-app Creator tools page before planning on it."
+    evidence:
+      - https://www.cbc.ca/news/tiktok-creator-rewards-canada-1.7235487
+      - https://ttcalculator.net/learn/tiktok-pay-canada-earnings/
+    watch: [https://ttcalculator.net/learn/tiktok-pay-canada-earnings/]
+    verdict: "Unverified for Canada and far off in followers. Revisit at 10k followers."
+    reviewed: 2026-12-07
+
+traffic_tactics:
+  # Genuine growth only. Bought or botted views/followers get campaign payouts refused and accounts banned
+  # (Vyro bans botted views; Content Rewards reviews every submission), so they are excluded on purpose.
+  - name: Trend-jack within 24 hours - clip the moment from a big creator's new upload that matches a Google-trending topic
+    impact: 5
+    effort: 3
+    how: "Use today's trend board: 'Big-creator uploads gaining fastest' x 'Top topics'. First clips on a fresh upload ride search and suggested traffic."
+  - name: Hook in the first second, captions burned in, payoff before second 20
+    impact: 5
+    effort: 2
+    how: "Open on the most surprising sentence, on-screen text that states the claim, cut dead air. Shorts/TikTok test new videos on a small audience first and expand on retention."
+  - name: Answer the exact questions people are Googling as the on-screen title and caption
+    impact: 4
+    effort: 1
+    how: "Copy wording from 'Questions people are typing'. TikTok and YouTube search reward matching phrasing."
+  - name: Series formats with a repeating title ('AI in 10 years, part 3')
+    impact: 4
+    effort: 2
+    how: "Gives viewers a reason to follow and lets the reviewer agent compare like with like."
+  - name: Post per-platform variants (different hook text, caption, hashtags) instead of identical copies
+    impact: 3
+    effort: 2
+    how: "Upload-Post per-platform captions; reviewer agent tracks which variant wins."
+  - name: Reply-to-comment and stitch/duet of our own winners
+    impact: 3
+    effort: 2
+    how: "Turn the top comment on a winning clip into the next clip's hook."
+  - name: Cadence - warm-up 2/day rising to 6/day per platform (already approved), never batch-dump
+    impact: 3
+    effort: 1
+    how: "Spread posts; keep the 30-minute Content Rewards submission window in mind."
+  - name: Credit the source show and creator in caption, tag them
+    impact: 2
+    effort: 1
+    how: "Lowers takedown risk and sometimes gets reshared by the show."
