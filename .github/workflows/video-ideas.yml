@@ -21,7 +21,8 @@ jobs:
       - run: pip install -q -r video-ideas/requirements.txt
       - name: Collect
         env: { APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}" }
-        run: python video-ideas/collect.py 2>&1 | grep -v 'INFO: Fetched' | tee video-ideas/out/last-run.log
+        run: |
+          python video-ideas/collect.py 2>&1 | grep -v 'INFO: Fetched' | tee video-ideas/out/last-run.log
       - name: Commit results
         if: always()
         run: |
