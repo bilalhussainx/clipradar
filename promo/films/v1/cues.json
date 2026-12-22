@@ -1,0 +1,16 @@
+[
+{"id":"a1","at":0.15},
+{"id":"a2","at":3.3},
+{"id":"b1","at":6.1,"cap":"Four tools can get you there,|and people keep mixing them up."},
+{"id":"c1","at":9.6,"cap":"Impeccable is the taste."},
+{"id":"c2","at":11.1,"cap":"We fed it a typical AI landing page.|It found 23 problems."},
+{"id":"d1","at":16.6,"cap":"21st.dev is the parts bin."},
+{"id":"d2","at":19.1,"cap":"Your agent searches 12,000 React components.|Searching is free.|Taking the code is paid."},
+{"id":"e1","at":25.1,"cap":"HyperFrames is the camera."},
+{"id":"e2","at":26.7,"cap":"HeyGen open sourced it.|It turns plain HTML into video,|one frame at a time.|It filmed the video you're watching."},
+{"id":"f1","at":34.6,"cap":"Remotion is a camera too,|but for React."},
+{"id":"f2","at":37.15,"cap":"One template, and every customer gets their own video."},
+{"id":"g1","at":40.6,"cap":"So don't install all four."},
+{"id":"g2","at":42.2,"cap":"Take Impeccable, plus one camera.|That's the whole stack."},
+{"id":"h1","at":45.6,"cap":"Comment PROMPT,|and I'll send you|the one behind that ad."}
+]
