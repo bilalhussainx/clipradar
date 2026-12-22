@@ -142,87 +142,84 @@ is weak, and rebuild only those two.
 
 ## 2. The storyboard app
 
-Builds the kind of app from our second video: every shot is a card, new assets grow out of old ones, and you comment and press Recreate to run one shot again. It takes several sessions, because it stops and shows you each part. Expect to spend more on Claude for this one than for the ad.
+Describes the editor you see in our second video: every shot is a card, new assets are made from old ones, and you comment and press Recreate to write one shot again.
+
+You need [Claude Code](https://claude.com/claude-code), Node 20 or newer, ffmpeg, and an Anthropic API key in your own `.env` file, because the Recreate button calls Claude and each press costs a little. Paste the prompt in an empty folder and change the two lines in capitals. This is a big build. It stops after each stage, so expect several rounds of your own comments before it feels right.
 
 ```text
-Build a storyboard app I can run on my own computer. I plan a video on it, comment
-on it like a designer's board, and press Recreate on any part I don't like. It is
-also the video editor, so the finished MP4 comes out of the same place.
+Build me a web app called "Storyboard editor". It makes short films that are drawn entirely by code, and it lets me fix one shot at a time by leaving a comment and pressing Recreate.
 
-WHO USES IT: [one person making 60-second vertical videos about software]
-WHAT IT MAKES: [1080x1920, 30 fps MP4, with voice, captions and music]
-LOOK OF THE APP: [quiet, paper-white, one accent colour, big thumbnails]
+MY FILM IS ABOUT: (one sentence)
+IT SHOULD LOOK LIKE: (materials, colours, light, mood, in plain words)
 
-STEP 0. DO NOT WRITE CODE YET
-Ask me up to eight questions, one at a time, each with the answer you would pick.
-Then write plan.md: the screens, the data, the order you will build in, and how
-each part will be tested. Stop and wait for me to say "build".
+Work in this order. Show me each stage running before you start the next one.
 
-THE FIVE THINGS IT IS MADE OF. Keep them as plain JSON files in one folder per
-project, so I can read them, back them up, and undo with git.
-1. Shot: number, length, what is on screen, what is said, why the viewer stays,
-   its assets, its versions, and which version is in use.
-2. Asset: an image, a drawing in code, a voice line, a sound or a piece of music.
-   Every asset remembers how it was made (prompt, tool, settings) and its parents.
-3. Link: a line from one card to another, with a type: "made from", "used in",
-   "turns into" (a transition) or "same as" (keep these two consistent).
-4. Comment: pinned to a shot, an asset, a point on a picture or a second of video.
-   It is open, being worked on, or done, and it shows which version answered it.
-5. Run: one press of Recreate. It stores what went in, what came out, how long it
-   took, what it cost, and the error if it failed.
+## 1. The film engine
 
-SCREEN 1. THE BOARD
-- Shots are cards in story order. Drag to reorder. Assets sit under the shots that
-  use them. Links are lines I can draw by dragging from one card to another.
-- "New from this": pick one or more assets, say what I want, and get a new asset
-  that keeps their look. The new one is linked to its parents by itself.
-- Clicking a link shows what will change if I change the thing at its start.
-- Every card shows its state: idea, draft, needs work, or approved.
+- One function draws any moment of the film: `seek(t)`. The same `t` must always give the same picture. No `Math.random`, no clocks, no state left over from the frame before. Use seeded noise.
+- Use WebGL2 fragment shaders for places, light and solid objects, and a 2D canvas layer on top for lines, dots and type.
+- A film is a list of shots. A shot is plain data plus one small function:
+  `{ id, name, start, seconds, prompt, assets, draw(f) }`
+  where `f` gives it seconds since the shot began, progress from 0 to 1, the frame size, and helpers for spoken word times.
+- Join shots so it feels like one camera move. The last frame of a shot should be able to hand over to the first frame of the next, for example by travelling into a dark shape and coming out somewhere new.
+- It must work at 9:16 and 16:9 from the same code. Place things relative to the short side of the frame.
 
-SCREEN 2. ONE SHOT
-- A player that loops the shot, its script line, its assets and its versions side
-  by side. I click on the picture to leave a comment exactly there.
-- RECREATE. Before it runs, show me the exact instruction it will send, built from
-  the shot, its links, its approved neighbours and the open comments. Let me edit
-  that text. Then run only this shot.
-- Never overwrite. A new result is a new version next to the old one, and I pick.
-- Approved shots are locked. If a change would touch one, ask me first.
+## 2. Voice, words and music
 
-SCREEN 3. THE EDIT
-- A timeline with four tracks: picture, voice, captions, music and sound.
-- Trim, split, reorder, change speed, move a caption, change a level, and slide a
-  cut so it lands on a beat or a word. Undo and redo work on everything.
-- What I see in the preview is exactly what the export contains.
-- Export the MP4, plus an SRT, a cover frame and the project folder.
+- Read a voice track and a JSON file of word timings from `/audio`. Shots may ask "when does word 4 of line 2 start?" and animate on that moment.
+- Draw captions from the same timings, two to four words at a time, with the spoken word highlighted. Keep them clear of the areas that TikTok, Reels and Shorts cover with buttons.
+- Keep voice, music and effects as three tracks with their own volume.
 
-HOW RECREATE WORKS
-- A small local server keeps a queue and runs one job at a time.
-- Drawing, motion and layout are code: HTML that draws any second of the shot from
-  the time alone, rendered with HyperFrames. A job asks Claude Code (claude -p) to
-  change that one shot's files, renders it, checks it, then shows it to me.
-- Keep each outside tool behind one small adapter file, so I can swap the image,
-  voice or render tool later. Start with an adapter that needs no paid key.
-- Show the price before any paid call, and add it to a running total for the
-  project. Nothing paid ever runs by itself.
-- Keys stay in .env on the server and never reach the browser.
+## 3. The editor
 
-EVERY RESULT IS CHECKED BEFORE I SEE IT
-Save one frame every half second as a contact sheet and look for: blank frames,
-words cut off or on screen too briefly to read, overlaps, a jump at the start or
-end where it meets its neighbours, and a voice line that outlasts its shot. Try to
-fix it once. If it still fails, show me the sheet and say what is wrong.
+Four pages: Edit, Storyboard, Assets, Ideas.
 
-BUILD ORDER. Stop after each one and show me it working in the browser.
-A. The files, and the board with cards, drag, links and comments. No AI yet.
-B. One shot from idea to rendered clip, with versions.
-C. Recreate, with the instruction preview, the queue, the checks and costs.
-D. "New from this" with parents, and locks on approved shots.
-E. The edit screen and export.
+**Edit**
+- A large player that draws the film live, with play, scrub and a timeline of shots under it.
+- Clicking the picture pins a comment to that spot, that shot and that second.
+- A side panel for the selected shot: its prompt (editable), its open comments, a **Recreate this shot** button, and its earlier versions.
+- On the timeline I can split, trim, duplicate, reorder and remove shots, with undo and redo.
+- A Look tab: overall style, light and framing, for this shot or the whole film.
+- A Layers tab: add text or an asset on top of a shot, with position, size and timing.
 
-DONE MEANS I can do this without help: make a three-shot video, comment "too grey,
-bigger sun" on shot 2, press Recreate, watch only shot 2 change, trim shot 3, and
-export an MP4 that plays. Write that as an automated browser test, run it, and
-show me the screenshots.
+**Storyboard**
+- Every shot is a card with a real frame from the film, its name, its time, what happens, and the words spoken over it. Each card has Open and Recreate.
+
+**Assets**
+- Every reusable thing the film draws (a shape, a chain, a page, a planet) is an asset with a live preview, a few colours and sliders, and a list of the shots that use it.
+- "Make a new one from this" copies an asset so I can change the copy. Linking the copy to a shot changes that shot only.
+- "Describe a new one" asks Claude to write it.
+
+**Ideas**
+- I type an idea and get six different opening lines, each with a first picture and the reason it would stop someone scrolling. Then a storyboard I can send to the timeline.
+
+## 4. What Recreate must do
+
+1. Send Claude only what it needs: a one-page guide to the engine, this shot's current code, its prompt, my open comments with where I clicked, the words spoken during it, and one line about the shot before and after.
+2. Ask for JSON: `{ prompt, src, changes }`. `src` is the new draw function and nothing else.
+3. Test the result before I see it. Compile it, draw at least five moments of it off screen, and refuse it if it throws, draws a blank or nearly black frame, or never moves. On a failure, send the error back once and try again.
+4. Show me the old and new versions with a switch between them. Nothing changes until I press Keep. Discard throws it away.
+5. Save every kept version. Mark the comments it dealt with as done.
+6. Never touch any other shot.
+
+Keep the API key on the server. Run generated code only inside the drawing sandbox: no network, no page access.
+
+## 5. Checks before you call anything finished
+
+- **Every shot:** draw five moments of each and look at them yourself. Fix blank openings, cut-off words, text over busy detail, and anything that does not move for more than two seconds.
+- **Every join:** draw nine frames across each shot change and look for a dip to black or a jump.
+- **The hook:** the first frame has to make sense with the sound off, and raise a question in under three seconds.
+- **The flow:** write one line per shot saying why the viewer stays for the next one. If you cannot, change the shot.
+- Add a "Check every shot" button that runs the automatic part of this list.
+
+## 6. Export
+
+- Export MP4 from the browser at 1080p with sound and captions, one click each for 9:16 and 16:9.
+- Also a command line script that draws the film frame by frame in headless Chromium and pipes it to ffmpeg, for the full-quality version.
+
+Store projects, comments and versions in SQLite. Plain JavaScript modules, no framework unless you can say why you need one. Keep the interface quiet: one accent colour, readable at a glance, works in light and dark, and usable on a phone for reading and commenting.
+
+Start with stage 1: the engine and three shots of my film.
 ```
 
 ## Which tools to install

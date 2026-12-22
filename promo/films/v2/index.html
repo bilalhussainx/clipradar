@@ -9,5 +9,5 @@ let ready = false;
 tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => ready && render(clock.t) });
 window.__timelines = { root: tl };
 const img = (n) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[n] = i; ok(); }; i.onerror = no; i.src = n + ".png"; });
-Promise.all([document.fonts.load("800 90px Archivo"), document.fonts.load("900 90px BigShoulders")]).then(() => { ready = true; render(clock.t); window.READY = true; });
+Promise.all([document.fonts.load("800 90px Archivo"), document.fonts.load("900 90px BigShoulders"), img("editor")]).then(() => { ready = true; render(clock.t); window.READY = true; });
 </script></body></html>

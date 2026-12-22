@@ -1,6 +1,6 @@
 // "283 agents, 17 toolboxes": 54 s vertical film drawn as a factory cut open in elevation.
 const PAPER = "#dfe9e6", INK = "#1d2030", GROUND = "#2c2a52", WALL = "#f6f8f4", RED = "#ea4b2d", SUN = "#f7b733", TEAL = "#1fa08f", BODY = "#9db4c9", SLAB = "#6f7ea3", GREY = "#b9c4cb";
-const DUR = 54;
+const DUR = 54, IMG = {};
 const BS = "BigShoulders";
 let g; const setG = (c) => (g = c);
 const LW = 6;
@@ -239,20 +239,27 @@ function sceneE(t) {
   }
   if (own <= 0) return;
   const press = S(t, 47.0, 47.12) - S(t, 47.2, 47.4), run = seg(t, 47.25, 48.6), only = S(t, 47.9, 48.2);
+  // the real editor first, then the drawn board takes over to explain it
+  const drop = eo(seg(t, 40.3, 40.75)), away = S(t, 42.95, 43.3);
+  if (away < 1) {
+    const k = S(t, 41.75, 42.35), sw = lerp(1440, 1000, k), sx = lerp(0, 34, k), sy = lerp(0, 235, k), X = 60, Y = 340 - 1300 * (1 - drop) - 1700 * away, W = 960, H = 960;
+    line([[X + 60, Y - 1500], [X + 60, Y]], 6, INK); line([[X + W - 60, Y - 1500], [X + W - 60, Y]], 6, INK);
+    box(X, Y, W, H, INK, { r: 14, sh: 14, lw: 10 }); g.save(); rr(g, X + 5, Y + 5, W - 10, H - 10, 10); g.clip(); g.imageSmoothingQuality = "high"; g.drawImage(IMG.editor, sx, sy, sw, sw, X, Y, W, H); g.restore(); rr(g, X, Y, W, H, 14); ink(10);
+  }
   plaque("STORYBOARD", 70, 200, 88, { c: INK, tc: SUN, p: own });
   // links grow from the first asset to the ones made from it
   const lk = [[0, 1], [1, 2], [0, 3], [3, 4]];
   lk.forEach(([a, b], i) => { const p = S(t, 43.55 + i * 0.32, 43.95 + i * 0.32); if (p <= 0) return; const A = CARD[a], B = CARD[b], h = A[1] === B[1]; const s = h ? [A[0] + CW, A[1] + 150] : [A[0] + 135, A[1] + CH], e = h ? [B[0], B[1] + 150] : [B[0] + 135, B[1]]; pipe([s, [lerp(s[0], e[0], p), lerp(s[1], e[1], p)]], 26, RED); });
   CARD.forEach(([x, y], i) => {
-    const p = seg(t, 40.24 + i * 0.1, 40.7 + i * 0.1); if (p <= 0) return;
-    const grown = i === 0 ? seg(t, 42.0, 42.35) : i < 5 ? seg(t, 43.95 + (i - 1) * 0.32, 44.35 + (i - 1) * 0.32) : seg(t, 45.0, 45.3), dy = -1100 * (1 - eo(p)), hot = i === 4;
+    const p = seg(t, 42.95 + i * 0.05, 43.35 + i * 0.05); if (p <= 0) return;
+    const grown = i === 0 ? seg(t, 43.3, 43.55) : i < 5 ? seg(t, 43.95 + (i - 1) * 0.32, 44.35 + (i - 1) * 0.32) : seg(t, 45.0, 45.3), dy = -1100 * (1 - eo(p)), hot = i === 4;
     const flip = hot && run > 0 && run < 1 ? Math.cos(run * Math.PI * 4) : 1;
     g.save(); g.translate(x + CW / 2, y + dy + CH / 2); g.scale(Math.max(0.03, Math.abs(flip)), 1); g.globalAlpha = hot ? 1 : 1 - only * 0.0;
     if (p < 1) line([[0, -1500], [0, -CH / 2]], 6, INK);
     box(-CW / 2, -CH / 2, CW, CH, WALL, { r: 10, sh: hot ? 14 : 9, lw: hot && t > 45.9 ? 11 : 7 });
     if (grown > 0) { g.fillStyle = "#cfd9dc"; g.fillRect(-CW / 2 + 18, -CH / 2 + 18, CW - 36, 236); g.save(); g.beginPath(); g.rect(-CW / 2 + 18, -CH / 2 + 18, (CW - 36) * grown, 236); g.clip(); art(i, -CW / 2 + 18, -CH / 2 + 18, CW - 36, 236, hot && run > 0.5 ? 1 : 0); g.restore(); g.beginPath(); g.rect(-CW / 2 + 18, -CH / 2 + 18, CW - 36, 236); ink(5); }
     else { g.beginPath(); g.rect(-CW / 2 + 18, -CH / 2 + 18, CW - 36, 236); g.fillStyle = "#cfd9dc"; g.fill(); ink(5); }
-    rise(g, `Shot ${i + 1}`, -CW / 2 + 20, CH / 2 - 28, 66, seg(t, 41.95 + i * 0.1, 42.15 + i * 0.1), { f: BS, w: 900, ls: 0 });
+    rise(g, `Shot ${i + 1}`, -CW / 2 + 20, CH / 2 - 28, 66, seg(t, 43.25 + i * 0.05, 43.42 + i * 0.05), { f: BS, w: 900, ls: 0 });
     if (hot && run >= 1) { g.beginPath(); g.arc(CW / 2 - 48, CH / 2 - 50, 30, 0, 7); fill(TEAL); ink(5); line([[CW / 2 - 62, CH / 2 - 50], [CW / 2 - 52, CH / 2 - 38], [CW / 2 - 34, CH / 2 - 62]], 9, "#fff"); }
     if (!hot && only > 0) { g.fillStyle = `rgba(223,233,230,${0.62 * only})`; rr(g, -CW / 2 - 6, -CH / 2 - 6, CW + 12, CH + 12, 10); g.fill(); }
     g.restore();
