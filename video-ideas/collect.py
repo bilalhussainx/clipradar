@@ -12,8 +12,8 @@ import os
 import pathlib
 import re
 import sys
-import time
 import urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 
 import yaml
 
@@ -36,11 +36,13 @@ def number(text):
 
 
 def hours_from_text(text):
-    """'3 days ago' -> 72.0"""
-    m = re.search(r"(\d+)\s+(minute|hour|day|week|month|year)", str(text or ""))
+    """'3 days ago' or '3d ago' -> 72.0"""
+    m = re.search(r"(\d+)\s*(minute|min|hour|hr|h|day|d|week|wk|w|month|mo|year|yr|y|m)s?\b", str(text or ""), re.I)
     if not m:
         return None
-    return int(m.group(1)) * {"minute": 1 / 60, "hour": 1, "day": 24, "week": 168, "month": 730, "year": 8760}[m.group(2)]
+    unit = m.group(2).lower()
+    size = 730 if unit.startswith("mo") else {"m": 1 / 60, "h": 1, "d": 24, "w": 168, "y": 8760}[unit[0]]
+    return int(m.group(1)) * size
 
 
 def hours_since(iso):
@@ -79,19 +81,27 @@ def parse_youtube(html, query):
         raise RuntimeError("no ytInitialData on the page")
     rows = []
     for v in walk(json.loads(m.group(1)), "videoRenderer"):
+        # the spoken label reads "Title by Channel 12,345 views 3 days ago 58 seconds"; it fills in when a field is missing
+        spoken = str((((v.get("title") or {}).get("accessibility") or {}).get("accessibilityData") or {}).get("label") or "")
+        shown = re.findall(r"[\d.,]+[KMB]? views", spoken)
+        aged = re.findall(r"\d+ (?:minute|hour|day|week|month|year)s? ago", spoken)
         rows.append({
             "platform": "youtube", "query": query, "url": f"https://www.youtube.com/watch?v={v.get('videoId')}",
             "text": first_words(runs(v.get("title"))), "author": runs(v.get("ownerText")),
-            "views": number(runs(v.get("viewCountText"))), "hours": hours_from_text(runs(v.get("publishedTimeText"))),
+            "views": number(runs(v.get("viewCountText"))) or number(runs(v.get("shortViewCountText"))) or number(shown[-1] if shown else None),
+            "hours": hours_from_text(runs(v.get("publishedTimeText"))) or hours_from_text(aged[-1] if aged else None),
             "seconds": sum(int(p) * 60 ** i for i, p in enumerate(reversed(runs(v.get("lengthText")).split(":"))) if p.isdigit()) or None,
         })
+        if len(rows) == 1 and not (rows[0]["views"] and rows[0]["hours"]):
+            print("[youtube] no views or age on the first result:", {k: v.get(k) for k in ("viewCountText", "shortViewCountText", "publishedTimeText")}, spoken[:200], sorted(v))
     return rows
 
 
 def youtube():
     from scrapling.fetchers import Fetcher
-    c, rows = CFG["youtube"], []
-    for q in c["queries"]:
+    c = CFG["youtube"]
+
+    def one(q):
         # sp = uploaded this week, sorted by views
         url = "https://www.youtube.com/results?hl=en&gl=US&sp=CAMSBAgDEAE%253D&search_query=" + urllib.parse.quote(q)
         try:
@@ -100,11 +110,13 @@ def youtube():
                 raise RuntimeError(f"HTTP {r.status}")
             found = parse_youtube(r.body.decode("utf-8", "ignore"), q)[: c["per_query"]]
             print(f"[youtube] {q}: {len(found)}")
-            rows += found
+            return found
         except Exception as e:  # noqa: BLE001
             problems.append(f"youtube '{q}': {e!r}"[:200])
-        time.sleep(1.5)
-    return rows
+            return []
+
+    with ThreadPoolExecutor(3) as pool:
+        return [row for rows in pool.map(one, c["queries"]) for row in rows]
 
 
 # ---------- TikTok and Instagram, with Apify ----------
@@ -144,8 +156,10 @@ def tiktok():
 
 
 def instagram():
-    c, rows = CFG["instagram"], []
-    for q in c["queries"]:
+    c = CFG["instagram"]
+
+    def one(q):
+        rows = []
         try:
             items = run_actor("memo23~instagram-reels-search-scraper", {
                 "queries": [q], "maxResultsPerQuery": c["per_query"], "sortBy": "most_viewed", "englishOnly": True,
@@ -154,7 +168,7 @@ def instagram():
             print(f"[instagram] {q}: {len(items)}")
         except Exception as e:  # noqa: BLE001
             problems.append(f"instagram '{q}': {e!r}"[:200])
-            continue
+            return rows
         for i in items:
             rounded = bool(i.get("freePlanNote"))
             rows.append({"platform": "instagram", "query": q, "url": i.get("url"),
@@ -163,7 +177,10 @@ def instagram():
                          "author": i.get("username"), "views": i.get("playCount"), "likes": i.get("likeCount"),
                          "comments": i.get("commentCount"), "shares": i.get("shareCount"), "seconds": i.get("videoDuration"),
                          "hours": hours_since(i.get("takenAt")), "rounded": rounded})
-    return rows
+        return rows
+
+    with ThreadPoolExecutor(4) as pool:
+        return [row for rows in pool.map(one, c["queries"]) for row in rows]
 
 
 # ---------- scoring ----------
@@ -222,7 +239,12 @@ def report(rows, note):
 
 def main():
     rows, note = youtube(), ""
-    if not os.environ.get("APIFY_TOKEN"):
+    out = ROOT / "out" / f"{NOW:%Y-%m-%d}"
+    if "youtube only" in (ROOT / "poke").read_text() and (out / "videos.json").exists():
+        old = json.loads((out / "videos.json").read_text())
+        rows += [r for r in old["videos"] if r["platform"] != "youtube"]
+        note = "TikTok and Instagram kept from the earlier run today. " + old["note"]
+    elif not os.environ.get("APIFY_TOKEN"):
         note = "TikTok and Instagram were skipped: APIFY_TOKEN is not set."
     else:
         for collector in (tiktok, instagram):
@@ -239,7 +261,6 @@ def main():
         except Exception as e:  # noqa: BLE001
             problems.append(f"apify limits: {e!r}"[:200])
     rows = score(clean(rows))
-    out = ROOT / "out" / f"{NOW:%Y-%m-%d}"
     out.mkdir(parents=True, exist_ok=True)
     (out / "videos.json").write_text(json.dumps({"generated_utc": NOW.isoformat(timespec="seconds"), "note": note, "problems": problems, "videos": rows}, indent=1, ensure_ascii=False))
     (out / "signals.md").write_text(report(rows, note))
