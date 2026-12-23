@@ -1,0 +1,4146 @@
+{
+ "steam_top": [
+  {
+   "game": "Counter-Strike 2",
+   "rank": 1,
+   "current": 1182415,
+   "peak_today": 1182415
+  },
+  {
+   "game": "Dota 2",
+   "rank": 2,
+   "current": 774961,
+   "peak_today": 774961
+  },
+  {
+   "game": "PUBG: BATTLEGROUNDS",
+   "rank": 3,
+   "current": 810945,
+   "peak_today": 810945
+  },
+  {
+   "game": "Wallpaper Engine",
+   "rank": 4,
+   "current": 111997,
+   "peak_today": 111997
+  },
+  {
+   "game": "Path of Exile 2",
+   "rank": 5,
+   "current": 519730,
+   "peak_today": 519730
+  },
+  {
+   "game": "ROB RUN",
+   "rank": 6,
+   "current": 407123,
+   "peak_today": 407123
+  },
+  {
+   "game": "Deadlock",
+   "rank": 7,
+   "current": 189358,
+   "peak_today": 189358
+  },
+  {
+   "game": "Apex Legends™",
+   "rank": 8,
+   "current": 194982,
+   "peak_today": 194982
+  },
+  {
+   "game": "Slay the Spire 2",
+   "rank": 9,
+   "current": 116212,
+   "peak_today": 116212
+  },
+  {
+   "game": "War Thunder",
+   "rank": 10,
+   "current": 101448,
+   "peak_today": 101448
+  },
+  {
+   "game": "Tom Clancy's Rainbow Six Siege",
+   "rank": 11,
+   "current": 87120,
+   "peak_today": 87120
+  },
+  {
+   "game": "Marvel Rivals",
+   "rank": 12,
+   "current": 76471,
+   "peak_today": 76471
+  },
+  {
+   "game": "Call of Duty®",
+   "rank": 13,
+   "current": 77887,
+   "peak_today": 77887
+  },
+  {
+   "game": "Warframe",
+   "rank": 14,
+   "current": 87386,
+   "peak_today": 87386
+  },
+  {
+   "game": "Stardew Valley",
+   "rank": 15,
+   "current": 104914,
+   "peak_today": 104914
+  },
+  {
+   "game": "Geometry Dash",
+   "rank": 16,
+   "current": 56937,
+   "peak_today": 56937
+  },
+  {
+   "game": "Dead by Daylight",
+   "rank": 17,
+   "current": 48410,
+   "peak_today": 48410
+  },
+  {
+   "game": "Rust",
+   "rank": 18,
+   "current": 121058,
+   "peak_today": 121058
+  },
+  {
+   "game": "Grand Theft Auto V Enhanced",
+   "rank": 19,
+   "current": 89467,
+   "peak_today": 89467
+  },
+  {
+   "game": "Overwatch®",
+   "rank": 20,
+   "current": 48651,
+   "peak_today": 48651
+  },
+  {
+   "game": "Terraria",
+   "rank": 21,
+   "current": 45866,
+   "peak_today": 45866
+  },
+  {
+   "game": "Left 4 Dead 2",
+   "rank": 22,
+   "current": 51985,
+   "peak_today": 51985
+  },
+  {
+   "game": "HELLDIVERS™ 2",
+   "rank": 23,
+   "current": 43003,
+   "peak_today": 43003
+  },
+  {
+   "game": "Limbus Company",
+   "rank": 24,
+   "current": 43810,
+   "peak_today": 43810
+  },
+  {
+   "game": "Red Dead Redemption 2",
+   "rank": 25,
+   "current": 59663,
+   "peak_today": 59663
+  }
+ ],
+ "date": "2026-12-23",
+ "topics": [
+  {
+   "topic": "arizona state vs washington",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Live: Huskies vs. Arizona State in Independence Bowl updates: How to watch",
+     "url": "https://www.seattletimes.com/sports/washington-huskies-football/huskies-vs-arizona-state-in-independence-bowl-updates-how-to-watch/",
+     "source": "The Seattle Times"
+    },
+    {
+     "title": "Washington-Arizona State odds, college football predictions: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+     "url": "https://www.cbssports.com/prediction/news/washington-arizona-state-odds-college-football-predictions-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Arizona State-Washington Independence Bowl TV channel, predictions",
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/arizona-state-washington-independence-bowl-tv-channel-predictions",
+     "source": "Arizona Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 1.0,
+    "breadth": 0.0,
+    "niche_fit": 0.2,
+    "source_quality": 0.7
+   },
+   "score": 48.0,
+   "sources_checked": [
+    {
+     "url": "https://www.seattletimes.com/sports/washington-huskies-football/huskies-vs-arizona-state-in-independence-bowl-updates-how-to-watch/",
+     "domain": "seattletimes.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 492,
+     "age_days": 0,
+     "outbound_links": 45,
+     "quality": 0.66,
+     "title": "Live: Washington Huskies vs. Arizona State in Independence Bowl live updates | The Seattle Times"
+    },
+    {
+     "url": "https://www.cbssports.com/prediction/news/washington-arizona-state-odds-college-football-predictions-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+     "domain": "cbssports.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 873,
+     "age_days": 0,
+     "outbound_links": 79,
+     "quality": 0.7,
+     "title": "Washington-Arizona State odds, college football predictions: Use Kalshi promo code CBSSPORTS55 for $55 bonus - CBS Sports"
+    },
+    {
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/arizona-state-washington-independence-bowl-tv-channel-predictions",
+     "domain": "arizonasports.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 541,
+     "age_days": 0,
+     "outbound_links": 37,
+     "quality": 0.68,
+     "title": "Arizona State-Washington Independence Bowl TV channel, predictions - Arizona Sports"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.cbssports.com/prediction/news/washington-arizona-state-odds-college-football-predictions-use-kalshi-promo-code-cbssports55-for-55-bonus/",
+    "domain": "cbssports.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 873,
+    "age_days": 0,
+    "outbound_links": 79,
+    "quality": 0.7,
+    "title": "Washington-Arizona State odds, college football predictions: Use Kalshi promo code CBSSPORTS55 for $55 bonus - CBS Sports"
+   }
+  },
+  {
+   "topic": "sciencedaily",
+   "kind": "google_trend",
+   "geos": [
+    "AU",
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+     "source": "Science Daily"
+    },
+    {
+     "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice",
+     "url": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
+     "source": "SingularityHub"
+    },
+    {
+     "title": "Scientists Discover a Natural Way to Clear Alzheimer’s Plaques From the Brain",
+     "url": "https://greatergood.com/blogs/news/cw-cl-scientists-discover-a-natural-way-to-clear-alzheimers-plaques-from-the-brain",
+     "source": "GreaterGood"
+    },
+    {
+     "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+     "source": "Science Daily"
+    },
+    {
+     "title": "Scientists Discover a Natural Way to Clear Alzheimer’s Plaques From the Brain",
+     "url": "https://greatergood.com/blogs/news/cw-cl-scientists-discover-a-natural-way-to-clear-alzheimers-plaques-from-the-brain",
+     "source": "GreaterGood"
+    },
+    {
+     "title": "New nanoparticle technology gives hope to reverse Alzheimer’s disease",
+     "url": "https://www.thenews.com.pk/latest/1427782-new-nanoparticle-technology-gives-hope-to-reverse-alzheimers-disease",
+     "source": "The News International"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.17,
+    "niche_fit": 0.5,
+    "source_quality": 0.7
+   },
+   "score": 46.3,
+   "sources_checked": [
+    {
+     "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+     "domain": "sciencedaily.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1351,
+     "age_days": null,
+     "outbound_links": 16,
+     "quality": 0.7,
+     "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques | ScienceDaily"
+    },
+    {
+     "url": "https://singularityhub.com/2026/12/15/these-engineered-immune-cells-cleared-toxic-alzheimers-plaques-in-mice/",
+     "domain": "singularityhub.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1126,
+     "age_days": 7,
+     "outbound_links": 30,
+     "quality": 0.62,
+     "title": "These Engineered Immune Cells Cleared Toxic Alzheimer’s Plaques in Mice"
+    },
+    {
+     "url": "https://greatergood.com/blogs/news/cw-cl-scientists-discover-a-natural-way-to-clear-alzheimers-plaques-from-the-brain",
+     "domain": "greatergood.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 967,
+     "age_days": 0,
+     "outbound_links": 49,
+     "quality": 0.7,
+     "title": "Scientists Discover a Natural Way to Clear Alzheimer’s Plaques From the Brain | GreaterGood"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+    "domain": "sciencedaily.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1351,
+    "age_days": null,
+    "outbound_links": 16,
+    "quality": 0.7,
+    "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques | ScienceDaily"
+   }
+  },
+  {
+   "topic": "nba tonight",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 10000,
+   "news": [
+    {
+     "title": "Visualizing the Game: LeBron James' historic Christmas Day numbers",
+     "url": "https://www.nba.com/news/visualizing-the-game-lebron-christmas-stats",
+     "source": "NBA.com"
+    },
+    {
+     "title": "LeBron James on facing son Bronny on Christmas: 'I'll probably take my Christmas gift back'",
+     "url": "https://sports.yahoo.com/nba/article/lebron-james-on-facing-son-bronny-on-christmas-ill-probably-take-my-christmas-gift-back-183725799.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "After an offseason breakup, could LeBron and the Lakers meet in the NBA Finals?",
+     "url": "https://www.nbcnews.com/sports/nba/lebron-james-philadelphia-76ers-los-angeles-lakers-nba-rcna614809",
+     "source": "NBC News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 1.0,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.88
+   },
+   "score": 43.8,
+   "sources_checked": [
+    {
+     "url": "https://www.nba.com/news/visualizing-the-game-lebron-christmas-stats",
+     "domain": "nba.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1350,
+     "age_days": 0,
+     "outbound_links": 63,
+     "quality": 0.7,
+     "title": "Visualizing the Game: LeBron James' historic Christmas Day numbers | NBA.com"
+    },
+    {
+     "url": "https://sports.yahoo.com/nba/article/lebron-james-on-facing-son-bronny-on-christmas-ill-probably-take-my-christmas-gift-back-183725799.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 402,
+     "age_days": 0,
+     "outbound_links": 97,
+     "quality": 0.62,
+     "title": "LeBron James on facing son Bronny on Christmas: 'I'll probably take my Christmas gift back' - Yahoo Sports"
+    },
+    {
+     "url": "https://www.nbcnews.com/sports/nba/lebron-james-philadelphia-76ers-los-angeles-lakers-nba-rcna614809",
+     "domain": "nbcnews.com",
+     "tier": 2,
+     "ok": true,
+     "status": 200,
+     "words": 1412,
+     "age_days": 0,
+     "outbound_links": 73,
+     "quality": 0.88,
+     "title": "After an offseason breakup, could LeBron and the Lakers meet in the NBA Finals?"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.nbcnews.com/sports/nba/lebron-james-philadelphia-76ers-los-angeles-lakers-nba-rcna614809",
+    "domain": "nbcnews.com",
+    "tier": 2,
+    "ok": true,
+    "status": 200,
+    "words": 1412,
+    "age_days": 0,
+    "outbound_links": 73,
+    "quality": 0.88,
+    "title": "After an offseason breakup, could LeBron and the Lakers meet in the NBA Finals?"
+   }
+  },
+  {
+   "topic": "jumanji open world",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+     "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Movie Review: ‘Jumanji: Open World’ can’t level up",
+     "url": "https://www.courant.com/2026/12/22/film-review-jumanji-open-world/",
+     "source": "Hartford Courant"
+    },
+    {
+     "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+     "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+     "source": "Variety"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.92,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.95
+   },
+   "score": 41.9,
+   "sources_checked": [
+    {
+     "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+     "domain": "theguardian.com",
+     "tier": 1,
+     "ok": true,
+     "status": 200,
+     "words": 489,
+     "age_days": 0,
+     "outbound_links": 49,
+     "quality": 0.95,
+     "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle | Movies | The Guardian"
+    },
+    {
+     "url": "https://www.courant.com/2026/12/22/film-review-jumanji-open-world/",
+     "domain": "courant.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 578,
+     "age_days": 0,
+     "outbound_links": 55,
+     "quality": 0.69,
+     "title": "Movie Review: ‘Jumanji: Open World’ can’t level up"
+    },
+    {
+     "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+     "domain": "variety.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 631,
+     "age_days": 0,
+     "outbound_links": 41,
+     "quality": 0.7,
+     "title": "Jumanji Box Office: 'Open World' Takes on Avengers: Doomsday, Dune 3"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+    "domain": "theguardian.com",
+    "tier": 1,
+    "ok": true,
+    "status": 200,
+    "words": 489,
+    "age_days": 0,
+    "outbound_links": 49,
+    "quality": 0.95,
+    "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle | Movies | The Guardian"
+   }
+  },
+  {
+   "topic": "apple hack",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Hackers extorting Apple, threaten mass leaks if they aren't paid",
+     "url": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid",
+     "source": "AppleInsider"
+    },
+    {
+     "title": "SafePay Ransomware Gang claims Apple iCloud Servers Data Breach",
+     "url": "https://www.cybersecurity-insiders.com/safepay-ransomware-gang-claims-apple-icloud-servers-data-breach/",
+     "source": "Cybersecurity Insiders"
+    },
+    {
+     "title": "Hackers threaten to leak confidential Apple documents in January",
+     "url": "https://www.theapplepost.com/2026/12/22/75073/hackers-threaten-to-leak-confidential-apple-documents-in-january/",
+     "source": "The Apple Post"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.45,
+    "source_quality": 0.64
+   },
+   "score": 40.1,
+   "sources_checked": [
+    {
+     "url": "https://appleinsider.com/articles/26/12/22/hackers-extorting-apple-threaten-mass-leaks-if-they-arent-paid",
+     "domain": "appleinsider.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://www.cybersecurity-insiders.com/safepay-ransomware-gang-claims-apple-icloud-servers-data-breach/",
+     "domain": "cybersecurity-insiders.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 464,
+     "age_days": 0,
+     "outbound_links": 22,
+     "quality": 0.64,
+     "title": "SafePay Ransomware Gang claims Apple iCloud Servers Data Breach - Cybersecurity Insiders"
+    },
+    {
+     "url": "https://www.theapplepost.com/2026/12/22/75073/hackers-threaten-to-leak-confidential-apple-documents-in-january/",
+     "domain": "theapplepost.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 351,
+     "age_days": 0,
+     "outbound_links": 24,
+     "quality": 0.6,
+     "title": "Hackers threaten to leak Apple documents | The Apple Post"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.cybersecurity-insiders.com/safepay-ransomware-gang-claims-apple-icloud-servers-data-breach/",
+    "domain": "cybersecurity-insiders.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 464,
+    "age_days": 0,
+    "outbound_links": 22,
+    "quality": 0.64,
+    "title": "SafePay Ransomware Gang claims Apple iCloud Servers Data Breach - Cybersecurity Insiders"
+   }
+  },
+  {
+   "topic": "canadiens vs blue jackets",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 5000,
+   "news": [
+    {
+     "title": "NHL Status Report: Kreider to return for Canadiens",
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Canadiens' Chris Kreider returning vs. Blue Jackets",
+     "url": "https://www.sportsnet.ca/nhl/article/canadiens-chris-kreider-returning-vs-blue-jackets/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Habs F Kreider to return vs. Blue Jackets after missing 18 games",
+     "url": "https://www.tsn.ca/nhl/video/2026/12/22/habs-f-kreider-to-return-vs-blue-jackets-after-missing-18-games/",
+     "source": "TSN"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.92,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 39.4,
+   "sources_checked": [
+    {
+     "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026",
+     "domain": "nhl.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 732,
+     "age_days": 0,
+     "outbound_links": 31,
+     "quality": 0.7,
+     "title": "NHL Status Report: Kreider returns for Canadiens | NHL.com"
+    },
+    {
+     "url": "https://www.sportsnet.ca/nhl/article/canadiens-chris-kreider-returning-vs-blue-jackets/",
+     "domain": "sportsnet.ca",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 151,
+     "age_days": 0,
+     "outbound_links": 16,
+     "quality": 0.51,
+     "title": "Canadiens' Chris Kreider returning vs. Blue Jackets - Sportsnet.ca"
+    },
+    {
+     "url": "https://www.tsn.ca/nhl/video/2026/12/22/habs-f-kreider-to-return-vs-blue-jackets-after-missing-18-games/",
+     "domain": "tsn.ca",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 57,
+     "age_days": 0,
+     "outbound_links": 93,
+     "quality": 0.47,
+     "title": "Habs F Kreider to return vs. Blue Jackets after missing 18 games – TSN"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.nhl.com/news/nhl-status-report-news-and-notes-december-22-2026",
+    "domain": "nhl.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 732,
+    "age_days": 0,
+    "outbound_links": 31,
+    "quality": 0.7,
+    "title": "NHL Status Report: Kreider returns for Canadiens | NHL.com"
+   }
+  },
+  {
+   "topic": "cold front eastern australia weather",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "BOM watches possible Christmas Day cyclone in far north Qld",
+     "url": "https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Christmas Day forecast to bring Australia hot weather, showers and monsoonal conditions – depending where you live",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/19/christmas-day-weather-sydney-melbourne-adelaide-perth-darwin-hobart-canberra-brisbane",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Sydney possibly facing coldest Christmas Day in 14 years, wettest in at least 12",
+     "url": "https://www.weatherzone.com/au/news/sydney-possibly-facing-coldest-christmas-day-in-14-years-wettest-in-at-least-12/1891721",
+     "source": "Weather Zone"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.83,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.88
+   },
+   "score": 37.7,
+   "sources_checked": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-23/bureau-of-meteorology-forecasts-storms-and-tropical-low/107528688",
+     "domain": "abc.net.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 698,
+     "age_days": 0,
+     "outbound_links": 42,
+     "quality": 0.7,
+     "title": "Bureau of Meteorology forecasts storms and tropical low for Queensland before Christmas  - ABC News"
+    },
+    {
+     "url": "https://www.theguardian.com/australia-news/2026/dec/19/christmas-day-weather-sydney-melbourne-adelaide-perth-darwin-hobart-canberra-brisbane",
+     "domain": "theguardian.com",
+     "tier": 1,
+     "ok": true,
+     "status": 200,
+     "words": 417,
+     "age_days": 4,
+     "outbound_links": 51,
+     "quality": 0.88,
+     "title": "Christmas Day forecast to bring Australia hot weather, showers and monsoonal conditions – depending where you live | Australia weather | The"
+    },
+    {
+     "url": "https://www.weatherzone.com/au/news/sydney-possibly-facing-coldest-christmas-day-in-14-years-wettest-in-at-least-12/1891721",
+     "domain": "weatherzone.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 573,
+     "age_days": 0,
+     "outbound_links": 28,
+     "quality": 0.69,
+     "title": "Sydney possibly facing coldest Christmas Day in 14 years, wettest in at least 12"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/19/christmas-day-weather-sydney-melbourne-adelaide-perth-darwin-hobart-canberra-brisbane",
+    "domain": "theguardian.com",
+    "tier": 1,
+    "ok": true,
+    "status": 200,
+    "words": 417,
+    "age_days": 4,
+    "outbound_links": 51,
+    "quality": 0.88,
+    "title": "Christmas Day forecast to bring Australia hot weather, showers and monsoonal conditions – depending where you live | Australia weather | The"
+   }
+  },
+  {
+   "topic": "donald trump",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+     "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Trump’s Red Cross heist, briefly explained",
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
+     "source": "Vox"
+    },
+    {
+     "title": "Trump faces fight over secret deal to buy Red Cross HQ for a song",
+     "url": "https://www.afr.com/world/north-america/trump-faces-fight-over-secret-deal-to-buy-red-cross-hq-for-a-song-20261223-p61od5",
+     "source": "AFR"
+    }
+   ],
+   "support": [
+    "questions"
+   ],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.12,
+    "niche_fit": 0.2,
+    "source_quality": 0.83
+   },
+   "score": 37.6,
+   "sources_checked": [
+    {
+     "url": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+     "domain": "abc.net.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 847,
+     "age_days": 0,
+     "outbound_links": 41,
+     "quality": 0.7,
+     "title": "Trump library foundation to buy Red Cross HQ for White House expansion - ABC News"
+    },
+    {
+     "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
+     "domain": "vox.com",
+     "tier": 2,
+     "ok": true,
+     "status": 200,
+     "words": 502,
+     "age_days": 0,
+     "outbound_links": 40,
+     "quality": 0.83,
+     "title": "Trump tries to sell Red Cross headquarters to his presidential library foundation | Vox"
+    },
+    {
+     "url": "https://www.afr.com/world/north-america/trump-faces-fight-over-secret-deal-to-buy-red-cross-hq-for-a-song-20261223-p61od5",
+     "domain": "afr.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 98,
+     "age_days": 0,
+     "outbound_links": 38,
+     "quality": 0.49,
+     "title": "Surprise Red Cross headquarters sale to Donald Trump’s foundation enrages Democrats"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.vox.com/the-logoff-newsletter-trump/515379/trump-red-cross-headquarters-presidential-library-foundation",
+    "domain": "vox.com",
+    "tier": 2,
+    "ok": true,
+    "status": 200,
+    "words": 502,
+    "age_days": 0,
+    "outbound_links": 40,
+    "quality": 0.83,
+    "title": "Trump tries to sell Red Cross headquarters to his presidential library foundation | Vox"
+   }
+  },
+  {
+   "topic": "sydney sweeney",
+   "kind": "google_trend",
+   "geos": [
+    "AU",
+    "GB"
+   ],
+   "traffic": 700,
+   "news": [
+    {
+     "title": "Sydney Sweeney’s New R-Rated Thriller Adaptation’s Book Faithfulness Clarified By Director",
+     "url": "https://screenrant.com/sydney-sweeney-the-housemaids-secret-movie-book-faithfulness-paul-feig/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "‘The Housemaid’ Sequel Director Paul Feig Teases ‘Extra Surprises’ for Freida McFadden Fans (Exclusive)",
+     "url": "https://people.com/the-housemaid-sequel-director-paul-feig-movie-surprises-freida-mcfadden-fans-exclusive-12394115",
+     "source": "People.com"
+    },
+    {
+     "title": "The Housemaid’s Secret: Release Date, Cast and Plot",
+     "url": "https://adigitalboom.com/culture/the-housemaids-secret/",
+     "source": "Digital Boom"
+    },
+    {
+     "title": "Paul Feig hints at surprises in The Housemaid’s Secret",
+     "url": "https://www.adelaidenow.com.au/entertainment/celebrity-life/paul-feig-hints-at-surprises-in-the-housemaids-secret/video/5c37431837d379bb9b1ef9d4fcad4ac9",
+     "source": "Adelaide Now"
+    },
+    {
+     "title": "Sydney Sweeney’s New R-Rated Thriller Adaptation’s Book Faithfulness Clarified By Director",
+     "url": "https://screenrant.com/sydney-sweeney-the-housemaids-secret-movie-book-faithfulness-paul-feig/",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "Sydney Sweeney's Next Spicy R-Rated Thriller Officially Wraps Filming",
+     "url": "https://www.cbr.com/sydney-sweeney-the-housemaid-2-wraps-filming/",
+     "source": "Comic Book Resources"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.71,
+    "breadth": 0.17,
+    "niche_fit": 0.0,
+    "source_quality": 0.69
+   },
+   "score": 36.0,
+   "sources_checked": [
+    {
+     "url": "https://screenrant.com/sydney-sweeney-the-housemaids-secret-movie-book-faithfulness-paul-feig/",
+     "domain": "screenrant.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 649,
+     "age_days": 1,
+     "outbound_links": 59,
+     "quality": 0.69,
+     "title": "Sydney Sweeney’s New R-Rated Thriller Adaptation’s Book Faithfulness Clarified By Director"
+    },
+    {
+     "url": "https://people.com/the-housemaid-sequel-director-paul-feig-movie-surprises-freida-mcfadden-fans-exclusive-12394115",
+     "domain": "people.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://adigitalboom.com/culture/the-housemaids-secret/",
+     "domain": "adigitalboom.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    }
+   ],
+   "best_source": {
+    "url": "https://screenrant.com/sydney-sweeney-the-housemaids-secret-movie-book-faithfulness-paul-feig/",
+    "domain": "screenrant.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 649,
+    "age_days": 1,
+    "outbound_links": 59,
+    "quality": 0.69,
+    "title": "Sydney Sweeney’s New R-Rated Thriller Adaptation’s Book Faithfulness Clarified By Director"
+   }
+  },
+  {
+   "topic": "prince harry, duke of sussex",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Meghan Markle and Prince Harry Star in New Photos from London Family Outing",
+     "url": "https://people.com/meghan-markle-prince-harry-star-new-photos-family-outing-west-end-show-london-12406737",
+     "source": "People.com"
+    },
+    {
+     "title": "Prince Harry and Meghan Markle take Archie and Lilibet to theatre in London amid King Charles' Christmas lunch",
+     "url": "https://www.hellomagazine.com/royalty/941302/prince-harry-meghan-markle-lilibet-archie-theatre-london/",
+     "source": "HELLO!"
+    },
+    {
+     "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch",
+     "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+     "source": "Town & Country Magazine"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.83,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.64
+   },
+   "score": 35.3,
+   "sources_checked": [
+    {
+     "url": "https://people.com/meghan-markle-prince-harry-star-new-photos-family-outing-west-end-show-london-12406737",
+     "domain": "people.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://www.hellomagazine.com/royalty/941302/prince-harry-meghan-markle-lilibet-archie-theatre-london/",
+     "domain": "hellomagazine.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 621,
+     "age_days": 6,
+     "outbound_links": 31,
+     "quality": 0.64,
+     "title": "Prince Harry and Meghan Markle take Archie and Lilibet to theatre in London amid King Charles' Christmas lunch - exclusive"
+    },
+    {
+     "url": "https://www.townandcountrymag.com/society/tradition/a74603037/king-charles-annual-christmas-lunch-buckingham-palace-2026/",
+     "domain": "townandcountrymag.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 600,
+     "age_days": 6,
+     "outbound_links": 33,
+     "quality": 0.64,
+     "title": "See Photos of All of the Royals at King Charles’s 2026 Christmas Lunch"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.hellomagazine.com/royalty/941302/prince-harry-meghan-markle-lilibet-archie-theatre-london/",
+    "domain": "hellomagazine.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 621,
+    "age_days": 6,
+    "outbound_links": 31,
+    "quality": 0.64,
+    "title": "Prince Harry and Meghan Markle take Archie and Lilibet to theatre in London amid King Charles' Christmas lunch - exclusive"
+   }
+  },
+  {
+   "topic": "netflix movies",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Ben Affleck: I Was Told to 'Take All the AI' Out of 'Animals'",
+     "url": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
+     "source": "Variety"
+    },
+    {
+     "title": "Ben Affleck Says Netflix Made Him Put AI Back Into ‘Animals' Two Weeks Before Release",
+     "url": "https://www.worldofreel.com/blog/2026/12/21/os4jun5rzn5yjpp9t0l9f7calazwqj",
+     "source": "World of Reel"
+    },
+    {
+     "title": "Ben Affleck Addresses AI Backlash Over Netflix Action Thriller With 29% RT Score",
+     "url": "https://movieweb.com/ben-affleck-ai-backlash-animals/",
+     "source": "MovieWeb"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.23,
+    "source_quality": 0.69
+   },
+   "score": 33.8,
+   "sources_checked": [
+    {
+     "url": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
+     "domain": "variety.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 513,
+     "age_days": 1,
+     "outbound_links": 42,
+     "quality": 0.65,
+     "title": "Ben Affleck: I Was Told to 'Take All the AI' Out of 'Animals'"
+    },
+    {
+     "url": "https://www.worldofreel.com/blog/2026/12/21/os4jun5rzn5yjpp9t0l9f7calazwqj",
+     "domain": "worldofreel.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 871,
+     "age_days": 1,
+     "outbound_links": 33,
+     "quality": 0.69,
+     "title": "Ben Affleck Says Netflix Made Him Put AI Back Into ‘Animals' Two Weeks Before Release — World of Reel"
+    },
+    {
+     "url": "https://movieweb.com/ben-affleck-ai-backlash-animals/",
+     "domain": "movieweb.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 629,
+     "age_days": 1,
+     "outbound_links": 66,
+     "quality": 0.69,
+     "title": "Ben Affleck Addresses AI Backlash Over Netflix Action Thriller With 29% RT Score"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.worldofreel.com/blog/2026/12/21/os4jun5rzn5yjpp9t0l9f7calazwqj",
+    "domain": "worldofreel.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 871,
+    "age_days": 1,
+    "outbound_links": 33,
+    "quality": 0.69,
+    "title": "Ben Affleck Says Netflix Made Him Put AI Back Into ‘Animals' Two Weeks Before Release — World of Reel"
+   }
+  },
+  {
+   "topic": "flames vs stars",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Projected Lineup - Flames @ Stars",
+     "url": "https://www.nhl.com/flames/news/projected-lineup-flames-stars-22-12-26",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Flames Look to Finish Road Trip on a High Note Against Stars",
+     "url": "https://ca.sports.yahoo.com/news/flames-look-finish-road-trip-000146918.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Calgary Flames vs Dallas Stars Prediction, Picks & Odds | 22 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-dallas-stars-prediction-odds-2026-12-22/",
+     "source": "Sportsgambler"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.1,
+    "source_quality": 0.7
+   },
+   "score": 33.6,
+   "sources_checked": [
+    {
+     "url": "https://www.nhl.com/flames/news/projected-lineup-flames-stars-22-12-26",
+     "domain": "nhl.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 114,
+     "age_days": 0,
+     "outbound_links": 41,
+     "quality": 0.5,
+     "title": "Projected Lineup - Flames @ Stars | Calgary Flames"
+    },
+    {
+     "url": "https://ca.sports.yahoo.com/news/flames-look-finish-road-trip-000146918.html",
+     "domain": "ca.sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 197,
+     "age_days": 0,
+     "outbound_links": 89,
+     "quality": 0.53,
+     "title": "Flames Look to Finish Road Trip on a High Note Against Stars - Yahoo Sports"
+    },
+    {
+     "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-dallas-stars-prediction-odds-2026-12-22/",
+     "domain": "sportsgambler.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1229,
+     "age_days": 0,
+     "outbound_links": 18,
+     "quality": 0.7,
+     "title": "Calgary Flames vs Dallas Stars Prediction, Picks & Odds | 22 Dec 2026"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-dallas-stars-prediction-odds-2026-12-22/",
+    "domain": "sportsgambler.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1229,
+    "age_days": 0,
+    "outbound_links": 18,
+    "quality": 0.7,
+    "title": "Calgary Flames vs Dallas Stars Prediction, Picks & Odds | 22 Dec 2026"
+   }
+  },
+  {
+   "topic": "thunder vs pistons",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Pistons vs. Thunder Prediction, Odds and Best NBA Prop Bets for Tuesday, Dec. 22",
+     "url": "https://www.si.com/betting/pistons-vs-thunder-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-22-2026",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Isaiah Joe’s OKC Thunder Return Exposes Cost of Building a Contender",
+     "url": "https://sports.yahoo.com/nba/articles/isaiah-joe-okc-thunder-return-201630672.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "theScore Bet Promo Code BROAD: Get $1,000 Bonus for NBA Tuesday (Dec. 22)",
+     "url": "https://www.crossingbroad.com/news/sports-gambling/thescore-bet-promo-code-broad-get-1000-bonus-for-nba-tuesday-dec-22/",
+     "source": "Crossing Broad"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.1,
+    "source_quality": 0.7
+   },
+   "score": 33.6,
+   "sources_checked": [
+    {
+     "url": "https://www.si.com/betting/pistons-vs-thunder-prediction-odds-and-best-nba-prop-bets-for-tuesday-dec-22-2026",
+     "domain": "si.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 333,
+     "age_days": 0,
+     "outbound_links": 52,
+     "quality": 0.59,
+     "title": "Pistons vs. Thunder Prediction, Odds and Best NBA Prop Bets for Tuesday, Dec. 22"
+    },
+    {
+     "url": "https://sports.yahoo.com/nba/articles/isaiah-joe-okc-thunder-return-201630672.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 401,
+     "age_days": 0,
+     "outbound_links": 93,
+     "quality": 0.62,
+     "title": "Isaiah Joe’s OKC Thunder Return Exposes Cost of Building a Contender - Yahoo Sports"
+    },
+    {
+     "url": "https://www.crossingbroad.com/news/sports-gambling/thescore-bet-promo-code-broad-get-1000-bonus-for-nba-tuesday-dec-22/",
+     "domain": "crossingbroad.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 873,
+     "age_days": 0,
+     "outbound_links": 17,
+     "quality": 0.7,
+     "title": "theScore Bet Promo Code BROAD: Get $1,000 Bonus for NBA Tuesday (Dec. 22) - Crossing Broad"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.crossingbroad.com/news/sports-gambling/thescore-bet-promo-code-broad-get-1000-bonus-for-nba-tuesday-dec-22/",
+    "domain": "crossingbroad.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 873,
+    "age_days": 0,
+    "outbound_links": 17,
+    "quality": 0.7,
+    "title": "theScore Bet Promo Code BROAD: Get $1,000 Bonus for NBA Tuesday (Dec. 22) - Crossing Broad"
+   }
+  },
+  {
+   "topic": "centrelink early holiday payment dates",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "EXPLAINED: What changes roll out for Aussies on January 1",
+     "url": "https://thenightly.com.au/australia/why-january-1-centrelink-rises-wont-ease-the-rent-squeeze-for-students-carers-c-23316448",
+     "source": "The Nightly"
+    },
+    {
+     "title": "Holidays bring changes to Centrelink’s dates, office closures, and payment increases",
+     "url": "https://dungogshire.newsofthearea.com.au/holidays-bring-changes-to-centrelinks-dates-office-closures-and-payment-increases",
+     "source": "Dungog Shire News Of The Area"
+    },
+    {
+     "title": "The hidden $1,120 subsidy trap facing households ahead of new year changes",
+     "url": "https://www.thesenior.com.au/story/9407729/january-2027-changes-welfare-payments-aged-care-and-passports/",
+     "source": "The Senior"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.75,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.69
+   },
+   "score": 33.2,
+   "sources_checked": [
+    {
+     "url": "https://thenightly.com.au/australia/why-january-1-centrelink-rises-wont-ease-the-rent-squeeze-for-students-carers-c-23316448",
+     "domain": "thenightly.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 973,
+     "age_days": 1,
+     "outbound_links": 20,
+     "quality": 0.69,
+     "title": "All the changes coming on January 1, 2027: Centrelink, passports | The Nightly"
+    },
+    {
+     "url": "https://dungogshire.newsofthearea.com.au/holidays-bring-changes-to-centrelinks-dates-office-closures-and-payment-increases",
+     "domain": "dungogshire.newsofthearea.com.au",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://www.thesenior.com.au/story/9407729/january-2027-changes-welfare-payments-aged-care-and-passports/",
+     "domain": "thesenior.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 471,
+     "age_days": 0,
+     "outbound_links": 25,
+     "quality": 0.65,
+     "title": "January 2027 changes: welfare payments, aged care and passports | The Senior | Senior"
+    }
+   ],
+   "best_source": {
+    "url": "https://thenightly.com.au/australia/why-january-1-centrelink-rises-wont-ease-the-rent-squeeze-for-students-carers-c-23316448",
+    "domain": "thenightly.com.au",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 973,
+    "age_days": 1,
+    "outbound_links": 20,
+    "quality": 0.69,
+    "title": "All the changes coming on January 1, 2027: Centrelink, passports | The Nightly"
+   }
+  },
+  {
+   "topic": "wizards vs raptors",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Toronto Raptors vs Washington Wizards Prediction, Picks & Odds | NBA Tuesday",
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/toronto-raptors-vs-washington-wizards-prediction-odds-6020011/",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "6 Best NBA Bets and NBA Player Props Today for Tuesday December 22, 2026",
+     "url": "https://www.fanduel.com/research/6-best-nba-bets-and-nba-player-props-today-for-tuesday-december-22-2026",
+     "source": "FanDuel"
+    },
+    {
+     "title": "Peter’s Points: NBA Best Bets Today (Predictions, Prop Bets for Steph Curry, Pistons vs. Thunder, Raptors-Wizards)",
+     "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-steph-curry-pistons-vs-thunder-raptors-wizards",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.2,
+    "source_quality": 0.7
+   },
+   "score": 33.2,
+   "sources_checked": [
+    {
+     "url": "https://www.sportsgambler.com/betting-tips/basketball/toronto-raptors-vs-washington-wizards-prediction-odds-6020011/",
+     "domain": "sportsgambler.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1306,
+     "age_days": 0,
+     "outbound_links": 18,
+     "quality": 0.7,
+     "title": "Toronto Raptors vs Washington Wizards Prediction, Picks & Odds | NBA Tuesday"
+    },
+    {
+     "url": "https://www.fanduel.com/research/6-best-nba-bets-and-nba-player-props-today-for-tuesday-december-22-2026",
+     "domain": "fanduel.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 560,
+     "age_days": 0,
+     "outbound_links": 132,
+     "quality": 0.68,
+     "title": "6 Best NBA Bets and NBA Player Props Today for Tuesday December 22, 2026 | FanDuel Research"
+    },
+    {
+     "url": "https://www.si.com/betting/nba-best-bets-today-predictions-prop-bets-for-steph-curry-pistons-vs-thunder-raptors-wizards",
+     "domain": "si.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1020,
+     "age_days": 0,
+     "outbound_links": 50,
+     "quality": 0.7,
+     "title": "Peter’s Points: NBA Best Bets Today (Predictions, Prop Bets for Steph Curry, Pistons vs. Thunder, Raptors-Wizards)"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.sportsgambler.com/betting-tips/basketball/toronto-raptors-vs-washington-wizards-prediction-odds-6020011/",
+    "domain": "sportsgambler.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1306,
+    "age_days": 0,
+    "outbound_links": 18,
+    "quality": 0.7,
+    "title": "Toronto Raptors vs Washington Wizards Prediction, Picks & Odds | NBA Tuesday"
+   }
+  },
+  {
+   "topic": "qantas",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Qantas slammed for ‘Joyce-era’ tactics as pilot strike cancels 20 flights over Christmas",
+     "url": "https://www.theaustralian.com.au/business/aviation/qantas-puts-on-larger-aircraft-to-counter-christmas-flight-cancellations-as-pilots-strike/news-story/d0200faaa7b155e0c4a295a0b5a66073",
+     "source": "The Australian"
+    },
+    {
+     "title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
+     "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+    },
+    {
+     "title": "Dozens of Qantas flights cancelled as pilots’ work ban disrupts Christmas travel",
+     "url": "https://www.theage.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html",
+     "source": "The Age"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.75,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.68
+   },
+   "score": 33.1,
+   "sources_checked": [
+    {
+     "url": "https://www.theaustralian.com.au/subscribe/news/1/?sourceCode=TAWEB_WRE170_a&dest=https%3A%2F%2Fwww.theaustralian.com.au%2Fbusiness%2Faviation%2Fqantas-puts-on-larger-aircraft-to-counter-christmas-flight-cancellations-as-pilots-strike%2Fnews-story%2Fd0200faaa7b155e0c4a295a0b5a66073&memtype=anonymous&mode=premium&v21=GROUPA-Segment-1-NOSCORE&nk=2308a9485d499cb5022b27eae868418b-1797987860",
+     "domain": "theaustralian.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 262,
+     "age_days": null,
+     "outbound_links": 8,
+     "quality": 0.51,
+     "title": "Subscribe to The Australian | Newspaper home delivery, website, iPad, iPhone & Android apps"
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+     "domain": "abc.net.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 901,
+     "age_days": 2,
+     "outbound_links": 43,
+     "quality": 0.68,
+     "title": "More than 30 flights cancelled as QantasLink pilots continue strike - ABC News"
+    },
+    {
+     "url": "https://www.theage.com.au/business/consumer-affairs/dozens-of-qantas-flights-cancelled-as-dispute-with-pilots-disrupts-christmas-travel-20261221-p61nwi.html",
+     "domain": "theage.com.au",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 886,
+     "age_days": 2,
+     "outbound_links": 26,
+     "quality": 0.68,
+     "title": "Qantas flight cancellations: How industrial action is disrupting travel between Sydney, Melbourne and Brisbane this Christmas"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+    "domain": "abc.net.au",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 901,
+    "age_days": 2,
+    "outbound_links": 43,
+    "quality": 0.68,
+    "title": "More than 30 flights cancelled as QantasLink pilots continue strike - ABC News"
+   }
+  },
+  {
+   "topic": "pistons vs thunder",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Injury Report: Four Different All-Stars out for OKC Thunder-Pistons",
+     "url": "https://ca.sports.yahoo.com/news/injury-report-four-different-stars-194015864.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Pistons vs. Thunder NBA Odds, Picks and Prediction: Can SGA Carry OKC?",
+     "url": "https://news.sportsinteraction.com/nba/story/pistons-vs-thunder-odds-prediction-122226-219440",
+     "source": "Sports Interaction"
+    },
+    {
+     "title": "Dallas Mavericks vs Golden State Warriors Preview & Start Time — December 22, 2026 | SI",
+     "url": "https://www.si.com/nba/scoreboard/mavericks-vs-warriors-12-22-2026-1897",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.1,
+    "source_quality": 0.61
+   },
+   "score": 32.7,
+   "sources_checked": [
+    {
+     "url": "https://ca.sports.yahoo.com/news/injury-report-four-different-stars-194015864.html",
+     "domain": "ca.sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 392,
+     "age_days": 0,
+     "outbound_links": 91,
+     "quality": 0.61,
+     "title": "Injury Report: Four Different All-Stars out for OKC Thunder-Pistons - Yahoo Sports"
+    },
+    {
+     "url": "https://news.sportsinteraction.com/nba/story/pistons-vs-thunder-odds-prediction-122226-219440",
+     "domain": "news.sportsinteraction.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://www.si.com/nba/scoreboard/mavericks-vs-warriors-12-22-2026-1897",
+     "domain": "si.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 103,
+     "age_days": null,
+     "outbound_links": 34,
+     "quality": 0.49,
+     "title": "Dallas Mavericks vs Golden State Warriors Preview & Start Time — December 22, 2026 | SI"
+    }
+   ],
+   "best_source": {
+    "url": "https://ca.sports.yahoo.com/news/injury-report-four-different-stars-194015864.html",
+    "domain": "ca.sports.yahoo.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 392,
+    "age_days": 0,
+    "outbound_links": 91,
+    "quality": 0.61,
+    "title": "Injury Report: Four Different All-Stars out for OKC Thunder-Pistons - Yahoo Sports"
+   }
+  },
+  {
+   "topic": "trae young",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach?",
+     "url": "https://www.bulletsforever.com/washington-wizards-analysis-players/74935/trae-young-has-struggled-in-the-clutch-should-the-wizards-change-their-late-game-approach",
+     "source": "Bullets Forever"
+    },
+    {
+     "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach?",
+     "url": "https://sports.yahoo.com/nba/articles/trae-young-struggled-clutch-wizards-120000631.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Wizards still seeking consistency after mistake-ridden loss to Nets",
+     "url": "https://www.washingtonpost.com/sports/2026/12/20/wizards-still-seeking-consistency-after-mistake-ridden-loss-nets/",
+     "source": "The Washington Post"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 30.6,
+   "sources_checked": [
+    {
+     "url": "https://www.bulletsforever.com/washington-wizards-analysis-players/74935/trae-young-has-struggled-in-the-clutch-should-the-wizards-change-their-late-game-approach",
+     "domain": "bulletsforever.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 701,
+     "age_days": 0,
+     "outbound_links": 97,
+     "quality": 0.7,
+     "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach? | Bullets Forever"
+    },
+    {
+     "url": "https://sports.yahoo.com/nba/articles/trae-young-struggled-clutch-wizards-120000631.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 502,
+     "age_days": 0,
+     "outbound_links": 95,
+     "quality": 0.66,
+     "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach? - Yahoo Sports"
+    },
+    {
+     "url": "https://www.washingtonpost.com/sports/2026/12/20/wizards-still-seeking-consistency-after-mistake-ridden-loss-nets/",
+     "domain": "washingtonpost.com",
+     "tier": 2,
+     "ok": true,
+     "status": 200,
+     "words": 54,
+     "age_days": 1,
+     "outbound_links": 97,
+     "quality": 0.64,
+     "title": "Wizards still seeking consistency after mistake-ridden loss to Nets - The Washington Post"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.bulletsforever.com/washington-wizards-analysis-players/74935/trae-young-has-struggled-in-the-clutch-should-the-wizards-change-their-late-game-approach",
+    "domain": "bulletsforever.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 701,
+    "age_days": 0,
+    "outbound_links": 97,
+    "quality": 0.7,
+    "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach? | Bullets Forever"
+   }
+  },
+  {
+   "topic": "jets vs predators",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Jets at Predators projected lineups",
+     "url": "https://www.nhl.com/news/winnipeg-jets-nashville-predators-game-preview-december-22-2026",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Game 39: Winnipeg Jets vs Nashville Predators pre-game report",
+     "url": "https://illegalcurve.com/game-39-winnipeg-jets-vs-nashville-predators-pre-game-report/",
+     "source": "Illegal Curve Hockey"
+    },
+    {
+     "title": "Line Combinations: Jets at Predators",
+     "url": "https://ca.sports.yahoo.com/news/line-combinations-jets-predators-171049926.html",
+     "source": "Yahoo"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 30.6,
+   "sources_checked": [
+    {
+     "url": "https://www.nhl.com/news/winnipeg-jets-nashville-predators-game-preview-december-22-2026",
+     "domain": "nhl.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 261,
+     "age_days": 0,
+     "outbound_links": 30,
+     "quality": 0.56,
+     "title": "Jets at Predators projected lineups | NHL.com"
+    },
+    {
+     "url": "https://illegalcurve.com/game-39-winnipeg-jets-vs-nashville-predators-pre-game-report/",
+     "domain": "illegalcurve.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 615,
+     "age_days": 0,
+     "outbound_links": 24,
+     "quality": 0.7,
+     "title": "Game 39: Winnipeg Jets vs Nashville Predators pre-game report – Illegal Curve Hockey"
+    },
+    {
+     "url": "https://ca.sports.yahoo.com/news/line-combinations-jets-predators-171049926.html",
+     "domain": "ca.sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 263,
+     "age_days": 0,
+     "outbound_links": 95,
+     "quality": 0.56,
+     "title": "Line Combinations: Jets at Predators - Yahoo Sports"
+    }
+   ],
+   "best_source": {
+    "url": "https://illegalcurve.com/game-39-winnipeg-jets-vs-nashville-predators-pre-game-report/",
+    "domain": "illegalcurve.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 615,
+    "age_days": 0,
+    "outbound_links": 24,
+    "quality": 0.7,
+    "title": "Game 39: Winnipeg Jets vs Nashville Predators pre-game report – Illegal Curve Hockey"
+   }
+  },
+  {
+   "topic": "al pacino",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Killing Castro, Featuring Al Pacino, Debuts On Streaming",
+     "url": "https://www.cigaraficionado.com/article/killing-castro-featuring-al-pacino-debuts-today-on-streaming",
+     "source": "Cigar Aficionado"
+    },
+    {
+     "title": "Al Pacino's New 113-Minute CIA Thriller Gets Its Official First Verdict on Rotten Tomatoes",
+     "url": "https://movieweb.com/killing-castro-critic-reviews-rotten-tomatoes/",
+     "source": "MovieWeb"
+    },
+    {
+     "title": "Movie Review - Killing Castro (2026)",
+     "url": "https://www.wboc.com/features/the_m_report/movie-review---killing-castro-2026/article_94df7494-459f-40d9-8f6c-cd0144854bb9.html",
+     "source": "WBOC TV"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 30.6,
+   "sources_checked": [
+    {
+     "url": "https://www.cigaraficionado.com/article/killing-castro-featuring-al-pacino-debuts-today-on-streaming",
+     "domain": "cigaraficionado.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 309,
+     "age_days": 5,
+     "outbound_links": 38,
+     "quality": 0.53,
+     "title": "Killing Castro, Featuring Al Pacino, Debuts On Streaming | Cigar Aficionado"
+    },
+    {
+     "url": "https://movieweb.com/killing-castro-critic-reviews-rotten-tomatoes/",
+     "domain": "movieweb.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 467,
+     "age_days": 9,
+     "outbound_links": 68,
+     "quality": 0.55,
+     "title": "Al Pacino's New 113-Minute CIA Thriller Gets Its Official First Verdict on Rotten Tomatoes"
+    },
+    {
+     "url": "https://www.wboc.com/features/the_m_report/movie-review---killing-castro-2026/article_94df7494-459f-40d9-8f6c-cd0144854bb9.html",
+     "domain": "wboc.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 1272,
+     "age_days": null,
+     "outbound_links": 90,
+     "quality": 0.7,
+     "title": "Movie Review - Killing Castro (2026) | The M Report | wboc.com"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.wboc.com/features/the_m_report/movie-review---killing-castro-2026/article_94df7494-459f-40d9-8f6c-cd0144854bb9.html",
+    "domain": "wboc.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 1272,
+    "age_days": null,
+    "outbound_links": 90,
+    "quality": 0.7,
+    "title": "Movie Review - Killing Castro (2026) | The M Report | wboc.com"
+   }
+  },
+  {
+   "topic": "mariah carey net worth",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Nick Cannon Reveals His Staggering Monthly Expenses of Raising His 12 Kids",
+     "url": "https://www.eonline.com/news/1439022/nick-cannon-reveals-he-spends-s500-000-on-expenses-for-12-kids",
+     "source": "E! News"
+    },
+    {
+     "title": "Mariah Carey Leads Wealth Ranking of Nick Cannon's Co-Parents",
+     "url": "https://cwibc.co.id/en/mariah-carey-nick-cannon-wealth-ranking",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Nick Cannon’s entertainment portfolio helped build $50M net worth",
+     "url": "https://www.aol.co.uk/articles/nick-cannon-entertainment-portfolio-helped-181909000.html",
+     "source": "AOL.co.uk"
+    }
+   ],
+   "support": [
+    "wikipedia"
+   ],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.12,
+    "niche_fit": 0.0,
+    "source_quality": 0.7
+   },
+   "score": 30.3,
+   "sources_checked": [
+    {
+     "url": "https://www.eonline.com/news/1439022/nick-cannon-reveals-he-spends-s500-000-on-expenses-for-12-kids",
+     "domain": "eonline.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 939,
+     "age_days": 0,
+     "outbound_links": 28,
+     "quality": 0.7,
+     "title": "Nick Cannon Reveals He Spends $500,000 on Expenses for 12 Kids"
+    },
+    {
+     "url": "https://cwibc.co.id/en/mariah-carey-nick-cannon-wealth-ranking",
+     "domain": "cwibc.co.id",
+     "tier": 3,
+     "ok": false,
+     "status": 520
+    },
+    {
+     "url": "https://www.aol.co.uk/articles/nick-cannon-entertainment-portfolio-helped-181909000.html",
+     "domain": "aol.co.uk",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 435,
+     "age_days": 0,
+     "outbound_links": 86,
+     "quality": 0.63,
+     "title": "Nick Cannon’s entertainment portfolio helped build $50M net worth - AOL"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.eonline.com/news/1439022/nick-cannon-reveals-he-spends-s500-000-on-expenses-for-12-kids",
+    "domain": "eonline.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 939,
+    "age_days": 0,
+    "outbound_links": 28,
+    "quality": 0.7,
+    "title": "Nick Cannon Reveals He Spends $500,000 on Expenses for 12 Kids"
+   }
+  },
+  {
+   "topic": "matthew schaefer",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "BOS@NYI: Schaefer scores PPG against Jeremy Swayman",
+     "url": "https://www.nhl.com/video/bos-nyi-schaefer-scores-ppg-against-jeremy-swayman-6410064351112",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Schaefer makes history again with most five-game point streaks by teen defenceman",
+     "url": "https://www.sportsnet.ca/nhl/article/schaefer-makes-history-again-with-most-five-game-point-streaks-by-teen-defenceman/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Islanders’ Matthew Schaefer scores 2 goals on his first 2 shifts against the Bruins",
+     "url": "https://www.thestar.com/sports/hockey/islanders-matthew-schaefer-scores-2-goals-on-his-first-2-shifts-against-the-bruins/article_514abab4-be27-5adb-9e64-f1e53630a77a.html",
+     "source": "Toronto Star"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.62
+   },
+   "score": 29.8,
+   "sources_checked": [
+    {
+     "url": "https://www.nhl.com/video/bos-nyi-schaefer-scores-ppg-against-jeremy-swayman-6410064351112",
+     "domain": "nhl.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 305,
+     "age_days": null,
+     "outbound_links": 29,
+     "quality": 0.58,
+     "title": "Schaefer nets second of the period with PPG | NHL.com"
+    },
+    {
+     "url": "https://www.sportsnet.ca/nhl/article/schaefer-makes-history-again-with-most-five-game-point-streaks-by-teen-defenceman/",
+     "domain": "sportsnet.ca",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 205,
+     "age_days": 0,
+     "outbound_links": 16,
+     "quality": 0.54,
+     "title": "Schaefer makes history with most five-game point streaks by teen defenceman - Sportsnet.ca"
+    },
+    {
+     "url": "https://www.thestar.com/sports/hockey/islanders-matthew-schaefer-scores-2-goals-on-his-first-2-shifts-against-the-bruins/article_514abab4-be27-5adb-9e64-f1e53630a77a.html",
+     "domain": "thestar.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 398,
+     "age_days": null,
+     "outbound_links": 133,
+     "quality": 0.62,
+     "title": "Islanders' Matthew Schaefer scores 2 goals on his first 2 shifts against the Bruins"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.thestar.com/sports/hockey/islanders-matthew-schaefer-scores-2-goals-on-his-first-2-shifts-against-the-bruins/article_514abab4-be27-5adb-9e64-f1e53630a77a.html",
+    "domain": "thestar.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 398,
+    "age_days": null,
+    "outbound_links": 133,
+    "quality": 0.62,
+    "title": "Islanders' Matthew Schaefer scores 2 goals on his first 2 shifts against the Bruins"
+   }
+  },
+  {
+   "topic": "sergei bobrovsky",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Sergei Bobrovsky | Post Game vs. Washington Capitals | December 21, 2026",
+     "url": "https://www.nhl.com/mapleleafs/video/sergei-bobrovsky-post-game-6410008722112",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Maple Leafs' Dakota Joshua returns for matinee vs. Capitals, Bobrovsky to start",
+     "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-dakota-joshua-returns-for-matinee-vs-capitals-bobrovsky-to-start/",
+     "source": "Sportsnet.ca"
+    },
+    {
+     "title": "Former Blue Jackets Goalie, And Future Hall Of Famer Sergei Bobrovsky Ties Not So Great Maple Leafs Record",
+     "url": "https://ca.sports.yahoo.com/news/former-blue-jackets-goalie-future-143759079.html",
+     "source": "Yahoo"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.23,
+    "source_quality": 0.55
+   },
+   "score": 29.8,
+   "sources_checked": [
+    {
+     "url": "https://www.nhl.com/mapleleafs/video/sergei-bobrovsky-post-game-6410008722112",
+     "domain": "nhl.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 239,
+     "age_days": null,
+     "outbound_links": 40,
+     "quality": 0.55,
+     "title": "Sergei Bobrovsky | Post Game vs. Washington Capitals | December 21, 2026 | Toronto Maple Leafs"
+    },
+    {
+     "url": "https://www.sportsnet.ca/nhl/article/maple-leafs-dakota-joshua-returns-for-matinee-vs-capitals-bobrovsky-to-start/",
+     "domain": "sportsnet.ca",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 225,
+     "age_days": 1,
+     "outbound_links": 16,
+     "quality": 0.53,
+     "title": "Maple Leafs' Dakota Joshua returns for matinee vs. Capitals, Bobrovsky to start - Sportsnet.ca"
+    },
+    {
+     "url": "https://ca.sports.yahoo.com/news/former-blue-jackets-goalie-future-143759079.html",
+     "domain": "ca.sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 188,
+     "age_days": 0,
+     "outbound_links": 88,
+     "quality": 0.53,
+     "title": "Former Blue Jackets Goalie, And Future Hall Of Famer Sergei Bobrovsky Ties Not So Great Maple Leafs Record - Yahoo Sports"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.nhl.com/mapleleafs/video/sergei-bobrovsky-post-game-6410008722112",
+    "domain": "nhl.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 239,
+    "age_days": null,
+    "outbound_links": 40,
+    "quality": 0.55,
+    "title": "Sergei Bobrovsky | Post Game vs. Washington Capitals | December 21, 2026 | Toronto Maple Leafs"
+   }
+  },
+  {
+   "topic": "america vs monterrey femenil",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Final multinacional: futbolistas de 9 países buscarán proclamarse campeonas de la Liga Femenil",
+     "url": "https://www.si.com/mx/liga-mx/final-multinacional-futbolistas-9-paises-buscaran-proclamarse-campeonas-liga-femenil",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "América Femenil vs. Rayadas: ¿Cuándo y a qué hora es la Final de Vuelta del Apertura 2026?",
+     "url": "https://www.televisa.com/canal5/america-femenil-vs-rayadas-cuando-y-a-que-hora-es-la-final-de-vuelta-del-apertura-2026",
+     "source": "Televisa"
+    },
+    {
+     "title": "Ángel Villacampa considera sospechoso el arbitraje en la Final de Ida",
+     "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17656714/liga-femenil-rayadas-vs-america-final-villacampa-arbitraje-sospechoso",
+     "source": "ESPN Deportes"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.59
+   },
+   "score": 29.5,
+   "sources_checked": [
+    {
+     "url": "https://www.si.com/mx/liga-mx/final-multinacional-futbolistas-9-paises-buscaran-proclamarse-campeonas-liga-femenil",
+     "domain": "si.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 344,
+     "age_days": 0,
+     "outbound_links": 30,
+     "quality": 0.59,
+     "title": "Final multinacional: futbolistas de 9 países buscarán proclamarse campeonas de la Liga Femenil"
+    },
+    {
+     "url": "https://www.televisa.com/canal5/america-femenil-vs-rayadas-cuando-y-a-que-hora-es-la-final-de-vuelta-del-apertura-2026",
+     "domain": "televisa.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 208,
+     "age_days": 1,
+     "outbound_links": 88,
+     "quality": 0.53,
+     "title": "América Femenil vs. Rayadas: ¿Cuándo y a qué hora es la Final de Vuelta del Apertura 2026? |  Canal 5 Home | Canal5"
+    },
+    {
+     "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17656714/liga-femenil-rayadas-vs-america-final-villacampa-arbitraje-sospechoso",
+     "domain": "espndeportes.espn.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 406,
+     "age_days": 3,
+     "outbound_links": 41,
+     "quality": 0.59,
+     "title": "Villacampa considera sospechoso el arbitraje en la Final de Ida - ESPN"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.si.com/mx/liga-mx/final-multinacional-futbolistas-9-paises-buscaran-proclamarse-campeonas-liga-femenil",
+    "domain": "si.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 344,
+    "age_days": 0,
+    "outbound_links": 30,
+    "quality": 0.59,
+    "title": "Final multinacional: futbolistas de 9 países buscarán proclamarse campeonas de la Liga Femenil"
+   }
+  },
+  {
+   "topic": "legend bey",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Ohio State running back Legend Bey plans to enter NCAA transfer portal",
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-running-back-legend-003252763.html",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "After difficult freshman year, Ohio State RB Legend Bey to enter transfer portal",
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-football-running-back-legend-bey-to-enter-transfer-portal-293577309/",
+     "source": "247Sports"
+    },
+    {
+     "title": "Former Tennessee Football Signee Legend Bey Returns to Transfer Portal After Freshman Year at Ohio State",
+     "url": "https://www.rockytopinsider.com/2026/12/22/former-tennessee-football-signee-legend-bey-returns-to-transfer-portal-after-freshman-year-at-ohio-state/",
+     "source": "Rocky Top Insider"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.67,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.57
+   },
+   "score": 29.3,
+   "sources_checked": [
+    {
+     "url": "https://sports.yahoo.com/college-football/articles/ohio-state-running-back-legend-003252763.html",
+     "domain": "sports.yahoo.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 279,
+     "age_days": 0,
+     "outbound_links": 99,
+     "quality": 0.57,
+     "title": "Ohio State running back Legend Bey plans to enter NCAA transfer portal - Yahoo Sports"
+    },
+    {
+     "url": "https://247sports.com/college/ohio-state/article/ohio-state-buckeyes-football-running-back-legend-bey-to-enter-transfer-portal-293577309/",
+     "domain": "247sports.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 5,
+     "age_days": null,
+     "outbound_links": 0,
+     "quality": 0.35,
+     "title": "Client Challenge"
+    },
+    {
+     "url": "https://www.rockytopinsider.com/2026/12/22/former-tennessee-football-signee-legend-bey-returns-to-transfer-portal-after-freshman-year-at-ohio-state/",
+     "domain": "rockytopinsider.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 371,
+     "age_days": 0,
+     "outbound_links": 9,
+     "quality": 0.56,
+     "title": "Former Tennessee Football Signee Legend Bey Returns to Transfer Portal After Freshman Year at Ohio State | Rocky Top Insider"
+    }
+   ],
+   "best_source": {
+    "url": "https://sports.yahoo.com/college-football/articles/ohio-state-running-back-legend-003252763.html",
+    "domain": "sports.yahoo.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 279,
+    "age_days": 0,
+    "outbound_links": 99,
+    "quality": 0.57,
+    "title": "Ohio State running back Legend Bey plans to enter NCAA transfer portal - Yahoo Sports"
+   }
+  },
+  {
+   "topic": "made in america david muir tonight",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "The Maui Cookie Lady featured on ABC’s ‘World News Tonight with David Muir’ in ‘Made in America’ segment",
+     "url": "https://mauinow.com/2026/12/22/the-maui-cookie-lady-featured-on-abcs-world-news-tonight-with-david-muir-in-made-in-america-segment/",
+     "source": "Maui Now"
+    },
+    {
+     "title": "Maui Cookie Lady lands spot on David Muir's \"made in America\"",
+     "url": "https://www.kitv.com/video/news/maui-cookie-lady-lands-spot-on-david-muirs-made-in-america/video_75ce9274-8928-5e13-8c11-c66e8263618a.html",
+     "source": "KITV"
+    },
+    {
+     "title": "ABC spotlights The Maui Cookie Lady in ‘Made in America’ segment",
+     "url": "https://www.bakemag.com/articles/22372-abc-spotlights-the-maui-cookie-lady-in-made-in-america-segment",
+     "source": "Bake Magazine"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "home alone streaming",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says",
+     "url": "https://www.imdb.com/news/ni66164397/?ref_=ttnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "From 'Home Alone' to 'Die Hard': The Holiday Movies Fans Are Streaming on Disney+ and Hulu",
+     "url": "https://thewaltdisneycompany.com/news/holiday-movies-streaming/",
+     "source": "The Walt Disney Company"
+    },
+    {
+     "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $521 Million Retro-Futuristic Sci-Fi Epic)",
+     "url": "https://screenrant.com/best-disney-plus-movies-watch-weekend-december-19/",
+     "source": "ScreenRant"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "anthony davis",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Draymond Green, Kristaps Porzingis, Moses Moody floated in potential Anthony Davis trade",
+     "url": "https://ca.sports.yahoo.com/news/draymond-green-kristaps-porzingis-moses-124533968.html",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Chris Mannix’s NBA Notebook: Celtics Among Teams Interested in Anthony Davis Trade",
+     "url": "https://www.si.com/nba/chris-mannix-nba-notebook-celtics-among-teams-interested-anthony-davis-trade",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "New Anthony Davis Trade Rumors on Celtics, Hawks Links, Wizards' Desired Return Amid Increased Calls",
+     "url": "https://bleacherreport.com/articles/25547022-new-anthony-davis-trade-rumors-celtics-hawks-links-wizards-desired-return-amid-increased-calls",
+     "source": "Bleacher Report"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "larkin",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Larkin scores amid scramble in front",
+     "url": "https://www.nhl.com/video/topic/highlights/mtl-cbj-larkin-scores-goal-against-jet-greaves-6410065189112",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Todd: Red-hot Dylan Larkin shows why Canadiens parted ways with Michael Hage",
+     "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/todd-montreal-canadiens-habs-red-hot-dylan-larkin-michael-hage-nhl-hockey/",
+     "source": "Montreal Gazette"
+    },
+    {
+     "title": "Montreal Canadiens Benefitting From 3 Clear Dylan Larkin Strengths",
+     "url": "https://sports.yahoo.com/nhl/articles/montreal-canadiens-benefitting-3-clear-183822342.html",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "michael fassbender",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Michael Fassbender's 2026 Instant Cult Classic Sci-Fi Thriller Officially Debuts New Release",
+     "url": "https://movieweb.com/hope-michael-fassbender-blu-ray-new-release/",
+     "source": "MovieWeb"
+    },
+    {
+     "title": "This Week on Blu-ray: December 21-27",
+     "url": "https://www.blu-ray.com/news/?id=39481",
+     "source": "Blu-ray.com"
+    },
+    {
+     "title": "Michael Fassbender’s Very R-Rated Sci-Fi Movie Is Officially an Instant Hit on Netflix",
+     "url": "https://collider.com/michael-fassbender-hope-netflix-streaming-success-december-2026/",
+     "source": "Collider"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "bayleigh bentley-hape",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Former Rabbitohs outside back finds new home for 2027",
+     "url": "https://au.news.yahoo.com/former-rabbitohs-outside-back-finds-224414204.html",
+     "source": "Yahoo News Australia"
+    },
+    {
+     "title": "Bentley-Hape Joins Doncaster After Rabbitohs Departure",
+     "url": "https://www.suaralandak.co.id/en/bentley-hape-doncaster-signing-2027",
+     "source": "www.suaralandak.co.id"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "bam margera",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Bam Margera arrested in Florida",
+     "url": "https://ktla.com/entertainment/bam-margera-arrested-in-florida/",
+     "source": "KTLA"
+    },
+    {
+     "title": "‘Jackass’ Star Bam Margera Arrested in Florida",
+     "url": "https://people.com/jackass-star-bam-margera-arrested-in-florida-12407793",
+     "source": "People.com"
+    },
+    {
+     "title": "Bam Margera Arrested for DUI, Blew More Than Twice Legal Limit, Cops Say",
+     "url": "https://www.tmz.com/2026/12/22/bam-margera-arrested-for-allegedly-driving-under-the-influence/",
+     "source": "TMZ"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.58,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 23.2
+  },
+  {
+   "topic": "a.j. ouellette",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Saskatchewan Roughriders running back A.J. Ouellette joins Regina Riot coaching staff",
+     "url": "https://3downnation.com/2026/12/22/saskatchewan-roughriders-running-back-a-j-ouellette-joins-regina-riot-coaching-staff/",
+     "source": "3DownNation"
+    },
+    {
+     "title": "Regina Riot hire Saskatchewan Roughriders running back A.J. Ouellette as strength coach",
+     "url": "https://www.620ckrm.com/2026/12/22/regina-riot-hire-saskatchewan-roughriders-running-back-a-j-ouellette-as-strength-coach/",
+     "source": "620 CKRM"
+    },
+    {
+     "title": "A.J. Ouellette, a two-time Grey Cup champion, joins a women’s football team",
+     "url": "https://dose.ca/2026/12/22/a-j-ouellette-a-two-time-grey-cup-champion-joins-a-womens-football-team/",
+     "source": "Dose.ca"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.5
+  },
+  {
+   "topic": "channing tatum",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Simu Liu owes his Marvel career to this Channing Tatum dance flick",
+     "url": "https://www.cbc.ca/player/play/video/9.7467377",
+     "source": "CBC"
+    },
+    {
+     "title": "Simu Liu Admits He’s Jealous of Channing Tatum’s Avengers: Doomsday Gambit Coat",
+     "url": "https://www.mensjournal.com/entertainment/simu-liu-admits-hes-jealous-of-channing-tatums-avengers-doomsday-gambit-coat",
+     "source": "Men's Journal"
+    },
+    {
+     "title": "“Doomsday” Fans Ship Gambit and Shang-Chi, and the Stars Play Along",
+     "url": "https://www.imdb.com/news/ni66163935/?ref_=ttnw_art_perm",
+     "source": "IMDb"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.5
+  },
+  {
+   "topic": "emma stone",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Emma Stone Makes Rare Comments About Giving Birth & What Her Midwife Told Her During Labor",
+     "url": "https://www.justjared.com/2026/12/22/emma-stone-giving-birth-daughter-good-hang/",
+     "source": "Just Jared"
+    },
+    {
+     "title": "Emma Stone Recalls Advice a Midwife Gave Her During Labor as She Makes Rare Comments About Motherhood",
+     "url": "https://people.com/emma-stone-recalls-advice-she-received-during-labor-12406142",
+     "source": "People.com"
+    },
+    {
+     "title": "Emma Stone makes rare confession about giving birth to daughter: ‘Very weird moment’",
+     "url": "https://pagesix.com/2026/12/22/parents/emma-stone-makes-rare-confession-about-giving-birth-to-daughter/",
+     "source": "Page Six"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.5
+  },
+  {
+   "topic": "wetherspoons",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Biggest Wetherspoon in UK set to open at holiday park",
+     "url": "https://www.bbc.co.uk/news/articles/c6d773jjpg87o",
+     "source": "BBC"
+    },
+    {
+     "title": "Kent town to lose crown as having world’s biggest Spoons pub",
+     "url": "https://www.kentonline.co.uk/thanet/news/kent-town-to-lose-crown-as-having-world-s-biggest-spoons-pub-348740/",
+     "source": "Kent Online"
+    },
+    {
+     "title": "The world's largest Wetherspoons pub is opening just 90 minutes from London - boasting 114 beer taps and over 1000 seats",
+     "url": "https://secretldn.com/worlds-largest-wetherspoons-opening-near-london/",
+     "source": "Secret London"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.5
+  },
+  {
+   "topic": "sky ferreira",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Sky Ferreira Calls Out Charli XCX for Allegedly Using Her Demos for Wuthering Heights (Again)[Updated]",
+     "url": "https://consequence.net/2026/12/sky-ferreira-blasts-charli-xcx-wuthering-hieghts/",
+     "source": "Consequence of Sound"
+    },
+    {
+     "title": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
+     "url": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
+     "source": "Rolling Stone"
+    },
+    {
+     "title": "Sky Ferreira calls out Wuthering Heights soundtrack in Instagram posts",
+     "url": "https://www.pastemagazine.com/music/sky-ferreira/sky-ferreira-reprimands-wuthering-heights-in-instagram-posts",
+     "source": "Paste Magazine"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.5
+  },
+  {
+   "topic": "pele record vs ronaldo goals",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Guinness deals blow to Ronaldo's 1,000-goal ambitions, stands by Pele | Daily Sabah",
+     "url": "https://www.dailysabah.com/sports/football/guinness-deals-blow-to-ronaldos-1000-goal-ambitions-stands-by-pele",
+     "source": "Daily Sabah"
+    },
+    {
+     "title": "Guinness World Records Announce Bad News for Cristiano Ronaldo",
+     "url": "https://athlonsports.com/soccer/guinness-world-records-announce-bad-news-cristiano-ronaldo",
+     "source": "Athlon Sports"
+    },
+    {
+     "title": "Shortcut to 1,000? Cristiano Ronaldo jumps to 996 career goals in new count that adds six Portugal youth",
+     "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/shortcut-to-1000-cristiano-ronaldo-jumps-to-996-career-goals-in-new-count-that-adds-six-portugal-youth-strikes-and-strips-an-al-nassr-goal/articleshow/136930672.cms",
+     "source": "The Times of India"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.5,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.5
+  }
+ ],
+ "creator_momentum": [
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2600 - Matt McCusker",
+   "video_id": "PRnW9EGr7Rk",
+   "url": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
+   "published": "2026-12-22T18:00:19+00:00",
+   "views": 373335,
+   "hours": 7,
+   "views_per_hour": 52805,
+   "niche_fit": 0.0,
+   "pace_x": 11.1
+  },
+  {
+   "creator": "lexfridman",
+   "title": "100% of Claude Code is written by Claude | Anthropic Engineering Team and Lex Fridman",
+   "video_id": "8dHMivj4wmA",
+   "url": "https://www.youtube.com/watch?v=8dHMivj4wmA",
+   "published": "2026-12-21T13:00:12+00:00",
+   "views": 344642,
+   "hours": 36,
+   "views_per_hour": 9554,
+   "niche_fit": 0.9,
+   "pace_x": 10.9
+  },
+  {
+   "creator": "TheoVon",
+   "title": "Thomas Massie | This Past Weekend w/ Theo Von #702",
+   "video_id": "sRqkUKovHFA",
+   "url": "https://www.youtube.com/watch?v=sRqkUKovHFA",
+   "published": "2026-12-19T00:07:50+00:00",
+   "views": 1894061,
+   "hours": 97,
+   "views_per_hour": 19538,
+   "niche_fit": 0.0,
+   "pace_x": 57.3
+  },
+  {
+   "creator": "StarTalk",
+   "title": "(Super)natural Science, with Charles Liu",
+   "video_id": "Kl-ZMbY6Px4",
+   "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4",
+   "published": "2026-12-19T16:00:16+00:00",
+   "views": 773594,
+   "hours": 81,
+   "views_per_hour": 9542,
+   "niche_fit": 0.45,
+   "pace_x": 4.7
+  },
+  {
+   "creator": "StarTalk",
+   "title": "It’s Not a Matter Of If, But When...",
+   "video_id": "nFXdIX-gfaY",
+   "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY",
+   "published": "2026-12-10T23:55:40+00:00",
+   "views": 3569059,
+   "hours": 289,
+   "views_per_hour": 12343,
+   "niche_fit": 0.0,
+   "pace_x": 6.1
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2598 - Dave Smith",
+   "video_id": "0TmGbz-qYeo",
+   "url": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
+   "published": "2026-12-17T18:00:08+00:00",
+   "views": 1523344,
+   "hours": 127,
+   "views_per_hour": 11988,
+   "niche_fit": 0.0,
+   "pace_x": 2.5
+  },
+  {
+   "creator": "CBCNews",
+   "title": "Two major winter storms hit parts of Canada with heavy snow and damaging winds",
+   "video_id": "mTpX-Utcyas",
+   "url": "https://www.youtube.com/watch?v=mTpX-Utcyas",
+   "published": "2026-12-22T18:25:59+00:00",
+   "views": 77896,
+   "hours": 7,
+   "views_per_hour": 11727,
+   "niche_fit": 0.0,
+   "pace_x": 8.1
+  },
+  {
+   "creator": "IGN",
+   "title": "Fable Is Returning at the Best Possible Moment After GTA 6",
+   "video_id": "A72vxiqfx-o",
+   "url": "https://www.youtube.com/watch?v=A72vxiqfx-o",
+   "published": "2026-12-22T17:00:28+00:00",
+   "views": 91210,
+   "hours": 8,
+   "views_per_hour": 11306,
+   "niche_fit": 0.0,
+   "pace_x": 2.9
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2599 - Lucy Biggers",
+   "video_id": "BEKh_IK_lMA",
+   "url": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
+   "published": "2026-12-18T18:00:05+00:00",
+   "views": 1124393,
+   "hours": 103,
+   "views_per_hour": 10909,
+   "niche_fit": 0.0,
+   "pace_x": 2.3
+  },
+  {
+   "creator": "StarTalk",
+   "title": "Does Time Have More Than One Direction? With Jim Al-Khalili",
+   "video_id": "DJsxaeUPXfM",
+   "url": "https://www.youtube.com/watch?v=DJsxaeUPXfM",
+   "published": "2026-12-22T22:31:48+00:00",
+   "views": 27710,
+   "hours": 3,
+   "views_per_hour": 10887,
+   "niche_fit": 0.0,
+   "pace_x": 5.3
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2597 - Timothy Alberino",
+   "video_id": "N89O4mRcFa0",
+   "url": "https://www.youtube.com/watch?v=N89O4mRcFa0",
+   "published": "2026-12-16T18:00:26+00:00",
+   "views": 1607188,
+   "hours": 151,
+   "views_per_hour": 10639,
+   "niche_fit": 0.0,
+   "pace_x": 2.2
+  },
+  {
+   "creator": "lexfridman",
+   "title": "The hardest unsolved problems in human civilization | Anthropic Engineering Team and Lex Fridman",
+   "video_id": "Jd7iHs_TWjA",
+   "url": "https://www.youtube.com/watch?v=Jd7iHs_TWjA",
+   "published": "2026-12-22T01:00:11+00:00",
+   "views": 132594,
+   "hours": 24,
+   "views_per_hour": 5508,
+   "niche_fit": 0.45,
+   "pace_x": 6.3
+  },
+  {
+   "creator": "IGN",
+   "title": "Pragmata - Official Cup Noodles Pack Trailer",
+   "video_id": "gLswxlE4pnY",
+   "url": "https://www.youtube.com/watch?v=gLswxlE4pnY",
+   "published": "2026-12-22T16:30:15+00:00",
+   "views": 88416,
+   "hours": 9,
+   "views_per_hour": 10316,
+   "niche_fit": 0.0,
+   "pace_x": 2.7
+  },
+  {
+   "creator": "IGN",
+   "title": "Digimon: World's Best Picks - Official Commemorative Trailer",
+   "video_id": "KChKdPr0Puo",
+   "url": "https://www.youtube.com/watch?v=KChKdPr0Puo",
+   "published": "2026-12-22T20:02:27+00:00",
+   "views": 50520,
+   "hours": 5,
+   "views_per_hour": 10035,
+   "niche_fit": 0.0,
+   "pace_x": 2.6
+  },
+  {
+   "creator": "joerogan",
+   "title": "JRE MMA Show #190 with Arman Tsarukyan",
+   "video_id": "zBhEoGRhM0s",
+   "url": "https://www.youtube.com/watch?v=zBhEoGRhM0s",
+   "published": "2026-12-11T18:00:10+00:00",
+   "views": 2705952,
+   "hours": 271,
+   "views_per_hour": 9982,
+   "niche_fit": 0.0,
+   "pace_x": 2.1
+  },
+  {
+   "creator": "StarTalk",
+   "title": "The Universe Your Eyes Can’t See",
+   "video_id": "uRAVoamdcmY",
+   "url": "https://www.youtube.com/watch?v=uRAVoamdcmY",
+   "published": "2026-12-17T23:27:13+00:00",
+   "views": 531138,
+   "hours": 122,
+   "views_per_hour": 4367,
+   "niche_fit": 0.45,
+   "pace_x": 2.1
+  },
+  {
+   "creator": "TheDiaryOfACEO",
+   "title": "You Might Have ADHD: 6 Experts Explain Focus & The Distracted Brain",
+   "video_id": "Oa_IUempmRM",
+   "url": "https://www.youtube.com/watch?v=Oa_IUempmRM",
+   "published": "2026-12-19T18:00:06+00:00",
+   "views": 327153,
+   "hours": 79,
+   "views_per_hour": 4137,
+   "niche_fit": 0.45,
+   "pace_x": 6.7
+  },
+  {
+   "creator": "TheoVon",
+   "title": "Gary Owen | This Past Weekend w/ Theo Von #701",
+   "video_id": "vvuQqGprMRY",
+   "url": "https://www.youtube.com/watch?v=vvuQqGprMRY",
+   "published": "2026-12-15T13:00:00+00:00",
+   "views": 1338535,
+   "hours": 180,
+   "views_per_hour": 7433,
+   "niche_fit": 0.0,
+   "pace_x": 21.8
+  },
+  {
+   "creator": "joerogan",
+   "title": "Joe Rogan Experience #2596 - William Shatner",
+   "video_id": "pnnw0oOLBJU",
+   "url": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
+   "published": "2026-12-15T18:00:08+00:00",
+   "views": 1281795,
+   "hours": 175,
+   "views_per_hour": 7321,
+   "niche_fit": 0.0,
+   "pace_x": 1.5
+  },
+  {
+   "creator": "IGN",
+   "title": "The Legend of Zelda Movie Combines 40 Years of the Series' Best",
+   "video_id": "vWx0AqJcrNU",
+   "url": "https://www.youtube.com/watch?v=vWx0AqJcrNU",
+   "published": "2026-12-22T19:00:08+00:00",
+   "views": 40893,
+   "hours": 6,
+   "views_per_hour": 6733,
+   "niche_fit": 0.0,
+   "pace_x": 1.7
+  },
+  {
+   "creator": "TheDiaryOfACEO",
+   "title": "Your Phone Is Rewiring Your Brain: 6 Dopamine Experts Explain",
+   "video_id": "4GXI9Ss_A5o",
+   "url": "https://www.youtube.com/watch?v=4GXI9Ss_A5o",
+   "published": "2026-12-20T18:00:16+00:00",
+   "views": 118548,
+   "hours": 55,
+   "views_per_hour": 2153,
+   "niche_fit": 0.9,
+   "pace_x": 3.5
+  },
+  {
+   "creator": "hubermanlab",
+   "title": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
+   "video_id": "P6OZG0k3w_U",
+   "url": "https://www.youtube.com/watch?v=P6OZG0k3w_U",
+   "published": "2026-12-21T13:00:24+00:00",
+   "views": 113184,
+   "hours": 36,
+   "views_per_hour": 3138,
+   "niche_fit": 0.45,
+   "pace_x": 5.1
+  },
+  {
+   "creator": "StarTalk",
+   "title": "We’re 21cm Away From Understanding the Beginning of the Universe, with Jessica Dempsey",
+   "video_id": "mn-Cg9pud6c",
+   "url": "https://www.youtube.com/watch?v=mn-Cg9pud6c",
+   "published": "2026-12-15T20:04:53+00:00",
+   "views": 530957,
+   "hours": 173,
+   "views_per_hour": 3069,
+   "niche_fit": 0.45,
+   "pace_x": 1.5
+  },
+  {
+   "creator": "CBCNews",
+   "title": "Why OpenAI shut down test model after it staged wedding, created 'daughter' | Hanomansing Live",
+   "video_id": "EE89_n1hXWE",
+   "url": "https://www.youtube.com/watch?v=EE89_n1hXWE",
+   "published": "2026-12-22T01:56:40+00:00",
+   "views": 67066,
+   "hours": 23,
+   "views_per_hour": 2899,
+   "niche_fit": 0.45,
+   "pace_x": 2.0
+  },
+  {
+   "creator": "lexfridman",
+   "title": "How AI will change human civilization | Anthropic Engineering & Claude Code Team and Lex Fridman",
+   "video_id": "OjZOXyOKvu0",
+   "url": "https://www.youtube.com/watch?v=OjZOXyOKvu0",
+   "published": "2026-12-21T17:00:15+00:00",
+   "views": 58237,
+   "hours": 32,
+   "views_per_hour": 1816,
+   "niche_fit": 1.0,
+   "pace_x": 2.1
+  },
+  {
+   "creator": "IGN",
+   "title": "Digimon Crest Azul - Official Teaser Trailer (2027)",
+   "video_id": "XYjIAW89Vqw",
+   "url": "https://www.youtube.com/watch?v=XYjIAW89Vqw",
+   "published": "2026-12-22T19:38:34+00:00",
+   "views": 29248,
+   "hours": 5,
+   "views_per_hour": 5384,
+   "niche_fit": 0.0,
+   "pace_x": 1.4
+  },
+  {
+   "creator": "kurzgesagt",
+   "title": "The Real Story Behind the Beast of Gévaudan",
+   "video_id": "kPSozFQMEZ4",
+   "url": "https://www.youtube.com/watch?v=kPSozFQMEZ4",
+   "published": "2026-12-17T15:00:02+00:00",
+   "views": 697634,
+   "hours": 130,
+   "views_per_hour": 5363,
+   "niche_fit": 0.0,
+   "pace_x": 17.7
+  },
+  {
+   "creator": "TheoVon",
+   "title": "Father Mike Schmitz | This Past Weekend w/ Theo Von #700",
+   "video_id": "6Soz5BFPEvU",
+   "url": "https://www.youtube.com/watch?v=6Soz5BFPEvU",
+   "published": "2026-12-09T13:00:32+00:00",
+   "views": 1682876,
+   "hours": 324,
+   "views_per_hour": 5193,
+   "niche_fit": 0.0,
+   "pace_x": 15.2
+  },
+  {
+   "creator": "lexfridman",
+   "title": "Distant future of human civilization - 1000 years from now | Anthropic Engineering Team",
+   "video_id": "gcTMQLLCiTc",
+   "url": "https://www.youtube.com/watch?v=gcTMQLLCiTc",
+   "published": "2026-12-22T13:00:14+00:00",
+   "views": 21959,
+   "hours": 12,
+   "views_per_hour": 1819,
+   "niche_fit": 0.9,
+   "pace_x": 2.1
+  },
+  {
+   "creator": "IGN",
+   "title": "NARUTO CARD GAME - Official New Reveal Trailer",
+   "video_id": "nyH5upWp5-c",
+   "url": "https://www.youtube.com/watch?v=nyH5upWp5-c",
+   "published": "2026-12-22T18:49:50+00:00",
+   "views": 29902,
+   "hours": 6,
+   "views_per_hour": 4788,
+   "niche_fit": 0.0,
+   "pace_x": 1.2
+  }
+ ],
+ "questions": [
+  {
+   "question": "what is the future of nvidia stock",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "what is the future of cyber security in next 10 years",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "how will ai affect the stock market in the future",
+   "both_countries": false,
+   "best_rank": 2,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "will ai replace cyber security jobs",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "is ai going to take over radiology tech jobs",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 1.0
+  },
+  {
+   "question": "what is the future of ai",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of ai going to look like",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of data science in next 5 years",
+   "both_countries": true,
+   "best_rank": 6,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of nvidia",
+   "both_countries": false,
+   "best_rank": 4,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "is ai going to cure cancer",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "will ai replace teachers in the future",
+   "both_countries": false,
+   "best_rank": 7,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "is ai going to take over the world in the future",
+   "both_countries": false,
+   "best_rank": 7,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "what is the future of quantum computing",
+   "both_countries": false,
+   "best_rank": 7,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how will ai change the future",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how close are we to nuclear fusion",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.9
+  },
+  {
+   "question": "how will ai affect the stock market",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.8500000000000001
+  },
+  {
+   "question": "what is the future of the stock market",
+   "both_countries": false,
+   "best_rank": 6,
+   "niche_fit": 0.8500000000000001
+  },
+  {
+   "question": "will climate change be irreversible by 2030",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.8500000000000001
+  },
+  {
+   "question": "how will immigration change in the future",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change end the world",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "what is the future of bitcoin",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change be irreversible in 3 years",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change ever get better",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "is ai going to take over the world in 2030",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change kill us by 2100",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai impact the job market",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change cause human extinction",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai affect accounting jobs",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "should i be worried about nuclear war",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change kill us",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "is ai going to take over jobs",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change kill us by 2050",
+   "both_countries": true,
+   "best_rank": 5,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change get better",
+   "both_countries": true,
+   "best_rank": 7,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "is ai going to take our jobs",
+   "both_countries": false,
+   "best_rank": 3,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change be irreversible by 2050",
+   "both_countries": false,
+   "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai create more jobs",
+   "both_countries": false,
+   "best_rank": 5,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "what is the future of telus stock",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change cause an ice age",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will climate change end the world in 5 years",
+   "both_countries": false,
+   "best_rank": 8,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai affect engineering jobs",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "will ai replace accountants by 2030",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "is ai going to take over lawyer jobs",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "what will.happen to the housing market if there is a recession",
+   "both_countries": true,
+   "best_rank": 8,
+   "niche_fit": 0.6000000000000001
+  },
+  {
+   "question": "how will ai kill us",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace accountants",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to kill us",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over the world",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "why are young people getting colon cancer",
+   "both_countries": true,
+   "best_rank": 0,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how will ai change the world in the next 5 years",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace lawyers",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace lawyers in 10 years",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "why are young people getting cancer",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to a cure for cancer",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "should i be worried about ai taking over the world",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace real estate agents",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "should i be worried about ai",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "how close are we to agi",
+   "both_countries": true,
+   "best_rank": 3,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will ai replace software engineers",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to take over accounting",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "will humanoid robots be used in the future",
+   "both_countries": true,
+   "best_rank": 4,
+   "niche_fit": 0.45
+  }
+ ],
+ "wikipedia_top": [
+  {
+   "article": "Avengers: Doomsday",
+   "views": 879746
+  },
+  {
+   "article": "Frankie Valli",
+   "views": 633832
+  },
+  {
+   "article": "Lance Henriksen",
+   "views": 323468
+  },
+  {
+   "article": "Dune: Part Three",
+   "views": 299921
+  },
+  {
+   "article": "Deaths in 2026",
+   "views": 161807
+  },
+  {
+   "article": "Avengers: Secret Wars",
+   "views": 146937
+  },
+  {
+   "article": "Killing of JonBenét Ramsey",
+   "views": 132081
+  },
+  {
+   "article": "Nick Cannon",
+   "views": 109476
+  },
+  {
+   "article": ".xxx",
+   "views": 109080
+  },
+  {
+   "article": "The Four Seasons (band)",
+   "views": 97393
+  },
+  {
+   "article": "2027 PDC World Darts Championship",
+   "views": 97065
+  },
+  {
+   "article": "List of Marvel Cinematic Universe films",
+   "views": 85995
+  },
+  {
+   "article": "Bob Gaudio",
+   "views": 84558
+  },
+  {
+   "article": "Ray Gunn",
+   "views": 82501
+  },
+  {
+   "article": "Carlos Tevez",
+   "views": 80721
+  },
+  {
+   "article": "Carol Kirkwood",
+   "views": 80269
+  },
+  {
+   "article": "Ansel Adams",
+   "views": 80250
+  },
+  {
+   "article": "Dune (2021 film)",
+   "views": 78469
+  },
+  {
+   "article": "Mariah Carey",
+   "views": 78038
+  },
+  {
+   "article": "Timothée Chalamet",
+   "views": 76022
+  },
+  {
+   "article": "Florence Pugh",
+   "views": 69664
+  },
+  {
+   "article": "Winter solstice",
+   "views": 69518
+  },
+  {
+   "article": "Ramayana (2026 film)",
+   "views": 68028
+  },
+  {
+   "article": "Dune: Part Two",
+   "views": 67618
+  },
+  {
+   "article": "Ah Meng",
+   "views": 66764
+  }
+ ],
+ "tiktok_hashtags": [
+  {
+   "region": "CA",
+   "hashtag": "winterbreak",
+   "rank": 1,
+   "industry": "All Industries",
+   "views": 14054356,
+   "posts": 3177,
+   "stage": "peaking",
+   "text": "winterbreak",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "doomsday",
+   "rank": 2,
+   "industry": "All Industries",
+   "views": 99698245,
+   "posts": 13333,
+   "stage": "rising",
+   "text": "doomsday",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "avengersdoomsday",
+   "rank": 3,
+   "industry": "All Industries",
+   "views": 128570903,
+   "posts": 7509,
+   "stage": "rising",
+   "text": "avengersdoomsday",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "english",
+   "rank": 1,
+   "industry": "Education",
+   "views": 6015894,
+   "posts": 515,
+   "stage": "fading",
+   "text": "english",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "exam",
+   "rank": 2,
+   "industry": "Education",
+   "views": 8323770,
+   "posts": 1096,
+   "stage": "fading",
+   "text": "exam",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "teacher",
+   "rank": 3,
+   "industry": "Education",
+   "views": 17585530,
+   "posts": 966,
+   "stage": "peaking",
+   "text": "teacher",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "tesla",
+   "rank": 1,
+   "industry": "Vehicles & Transportation",
+   "views": 4254245,
+   "posts": 575,
+   "stage": "fading",
+   "text": "tesla",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "snowmobile",
+   "rank": 2,
+   "industry": "Vehicles & Transportation",
+   "views": 3841215,
+   "posts": 554,
+   "stage": "rising",
+   "text": "snowmobile",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "detailing",
+   "rank": 3,
+   "industry": "Vehicles & Transportation",
+   "views": 1984457,
+   "posts": 595,
+   "stage": "peaking",
+   "text": "detailing",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "babyface",
+   "rank": 1,
+   "industry": "Parenting & Kids",
+   "views": 1472834,
+   "posts": 534,
+   "stage": "steady",
+   "text": "babyface",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "momcozy",
+   "rank": 2,
+   "industry": "Parenting & Kids",
+   "views": 1843645,
+   "posts": 2787,
+   "stage": "fading",
+   "text": "momcozy",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "pregnant",
+   "rank": 3,
+   "industry": "Parenting & Kids",
+   "views": 18626706,
+   "posts": 3166,
+   "stage": "fading",
+   "text": "pregnant",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "stocks",
+   "rank": 1,
+   "industry": "Financial Services",
+   "views": 2147153,
+   "posts": 871,
+   "stage": "rising",
+   "text": "stocks",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "stockmarket",
+   "rank": 2,
+   "industry": "Financial Services",
+   "views": 1718132,
+   "posts": 1001,
+   "stage": "fading",
+   "text": "stockmarket",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "moneytok",
+   "rank": 3,
+   "industry": "Financial Services",
+   "views": 2193997,
+   "posts": 1279,
+   "stage": "fading",
+   "text": "moneytok",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "gifted",
+   "rank": 1,
+   "industry": "Beauty & Personal Care",
+   "views": 2131892,
+   "posts": 636,
+   "stage": "steady",
+   "text": "gifted",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "nails",
+   "rank": 2,
+   "industry": "Beauty & Personal Care",
+   "views": 20650783,
+   "posts": 4859,
+   "stage": "rising",
+   "text": "nails",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "christmasnails",
+   "rank": 3,
+   "industry": "Beauty & Personal Care",
+   "views": 8851726,
+   "posts": 2556,
+   "stage": "peaking",
+   "text": "christmasnails",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "technology",
+   "rank": 1,
+   "industry": "Technology",
+   "views": 4165708,
+   "posts": 1594,
+   "stage": "peaking",
+   "text": "technology",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "tech",
+   "rank": 2,
+   "industry": "Technology",
+   "views": 13935797,
+   "posts": 2301,
+   "stage": "peaking",
+   "text": "tech",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "techtok",
+   "rank": 3,
+   "industry": "Technology",
+   "views": 8907813,
+   "posts": 2389,
+   "stage": "rising",
+   "text": "techtok",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "winterwonderland",
+   "rank": 1,
+   "industry": "Travel",
+   "views": 1509828,
+   "posts": 643,
+   "stage": "rising",
+   "text": "winterwonderland",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "whistler",
+   "rank": 2,
+   "industry": "Travel",
+   "views": 1146914,
+   "posts": 541,
+   "stage": "fading",
+   "text": "whistler",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "newyorkcity",
+   "rank": 3,
+   "industry": "Travel",
+   "views": 5925141,
+   "posts": 553,
+   "stage": "fading",
+   "text": "newyorkcity",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "homehacks",
+   "rank": 1,
+   "industry": "Household Products",
+   "views": 1750647,
+   "posts": 607,
+   "stage": "peaking",
+   "text": "homehacks",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "clean",
+   "rank": 2,
+   "industry": "Household Products",
+   "views": 13035175,
+   "posts": 5697,
+   "stage": "rising",
+   "text": "clean",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "cleantok",
+   "rank": 3,
+   "industry": "Household Products",
+   "views": 10390018,
+   "posts": 961,
+   "stage": "fading",
+   "text": "cleantok",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "rescuedog",
+   "rank": 1,
+   "industry": "Pets",
+   "views": 2588654,
+   "posts": 504,
+   "stage": "fading",
+   "text": "rescuedog",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "funnycat",
+   "rank": 2,
+   "industry": "Pets",
+   "views": 3682880,
+   "posts": 542,
+   "stage": "steady",
+   "text": "funnycat",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "CA",
+   "hashtag": "cutedog",
+   "rank": 3,
+   "industry": "Pets",
+   "views": 2376787,
+   "posts": 553,
+   "stage": "steady",
+   "text": "cutedog",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "silverpalace",
+   "rank": 1,
+   "industry": "All Industries",
+   "views": 88473053,
+   "posts": 104725,
+   "stage": "fading",
+   "text": "silverpalace",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "zerotohero",
+   "rank": 1,
+   "industry": "Entertainment",
+   "views": 22629656,
+   "posts": 21202,
+   "stage": "peaking",
+   "text": "zerotohero",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "livemonetization",
+   "rank": 2,
+   "industry": "Entertainment",
+   "views": 30419262,
+   "posts": 32336,
+   "stage": "steady",
+   "text": "livemonetization",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "christmasprogram",
+   "rank": 1,
+   "industry": "Education",
+   "views": 9914297,
+   "posts": 971,
+   "stage": "fading",
+   "text": "christmasprogram",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "teacherappreciation",
+   "rank": 2,
+   "industry": "Education",
+   "views": 1784513,
+   "posts": 763,
+   "stage": "peaking",
+   "text": "teacherappreciation",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "collegeacceptance",
+   "rank": 3,
+   "industry": "Education",
+   "views": 12875129,
+   "posts": 673,
+   "stage": "fading",
+   "text": "collegeacceptance",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "kord",
+   "rank": 1,
+   "industry": "Vehicles & Transportation",
+   "views": 7537938,
+   "posts": 1185,
+   "stage": "peaking",
+   "text": "kord",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "astra",
+   "rank": 2,
+   "industry": "Vehicles & Transportation",
+   "views": 22245886,
+   "posts": 1141,
+   "stage": "peaking",
+   "text": "astra",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "didi",
+   "rank": 3,
+   "industry": "Vehicles & Transportation",
+   "views": 7197399,
+   "posts": 1028,
+   "stage": "rising",
+   "text": "didi",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "pregnancylife",
+   "rank": 1,
+   "industry": "Parenting & Kids",
+   "views": 11386476,
+   "posts": 4223,
+   "stage": "peaking",
+   "text": "pregnancylife",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "pregnancywoes",
+   "rank": 2,
+   "industry": "Parenting & Kids",
+   "views": 10811447,
+   "posts": 3631,
+   "stage": "peaking",
+   "text": "pregnancywoes",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "cavityproblems",
+   "rank": 3,
+   "industry": "Parenting & Kids",
+   "views": 6408797,
+   "posts": 2584,
+   "stage": "fading",
+   "text": "cavityproblems",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "metas2027",
+   "rank": 1,
+   "industry": "Financial Services",
+   "views": 796223,
+   "posts": 768,
+   "stage": "fading",
+   "text": "metas2027",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "planneraddict",
+   "rank": 2,
+   "industry": "Financial Services",
+   "views": 2820671,
+   "posts": 517,
+   "stage": "fading",
+   "text": "planneraddict",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "christmasbudget",
+   "rank": 3,
+   "industry": "Financial Services",
+   "views": 2429528,
+   "posts": 505,
+   "stage": "peaking",
+   "text": "christmasbudget",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "dentalscam",
+   "rank": 1,
+   "industry": "Beauty & Personal Care",
+   "views": 7729733,
+   "posts": 5704,
+   "stage": "steady",
+   "text": "dentalscam",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "teethwhiteninghacks",
+   "rank": 2,
+   "industry": "Beauty & Personal Care",
+   "views": 7608529,
+   "posts": 5542,
+   "stage": "steady",
+   "text": "teethwhiteninghacks",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "hygienisttips",
+   "rank": 3,
+   "industry": "Beauty & Personal Care",
+   "views": 7604373,
+   "posts": 5402,
+   "stage": "steady",
+   "text": "hygienisttips",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "temufinds",
+   "rank": 1,
+   "industry": "Technology",
+   "views": 48759128,
+   "posts": 6545,
+   "stage": "fading",
+   "text": "temufinds",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "recorder",
+   "rank": 2,
+   "industry": "Technology",
+   "views": 2764664,
+   "posts": 796,
+   "stage": "rising",
+   "text": "recorder",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "nokia",
+   "rank": 3,
+   "industry": "Technology",
+   "views": 10781191,
+   "posts": 751,
+   "stage": "rising",
+   "text": "nokia",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "wintercomfort",
+   "rank": 1,
+   "industry": "Household Appliances",
+   "views": 827441,
+   "posts": 590,
+   "stage": "fading",
+   "text": "wintercomfort",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "kitchentool",
+   "rank": 2,
+   "industry": "Household Appliances",
+   "views": 590273,
+   "posts": 580,
+   "stage": "peaking",
+   "text": "kitchentool",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "castironcooking",
+   "rank": 3,
+   "industry": "Household Appliances",
+   "views": 2901581,
+   "posts": 582,
+   "stage": "rising",
+   "text": "castironcooking",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "silverpalacegame",
+   "rank": 1,
+   "industry": "Travel",
+   "views": 13065072,
+   "posts": 3110,
+   "stage": "peaking",
+   "text": "silverpalacegame",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "pyramid",
+   "rank": 2,
+   "industry": "Travel",
+   "views": 19588145,
+   "posts": 1494,
+   "stage": "rising",
+   "text": "pyramid",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "firstsnowfall",
+   "rank": 3,
+   "industry": "Travel",
+   "views": 1884522,
+   "posts": 1503,
+   "stage": "fading",
+   "text": "firstsnowfall",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "washing",
+   "rank": 1,
+   "industry": "Household Products",
+   "views": 5158466,
+   "posts": 1169,
+   "stage": "peaking",
+   "text": "washing",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "walmartclearance",
+   "rank": 3,
+   "industry": "Household Products",
+   "views": 2886089,
+   "posts": 620,
+   "stage": "peaking",
+   "text": "walmartclearance",
+   "fetched_utc": "2026-12-22T20:51:14"
+  },
+  {
+   "region": "US",
+   "hashtag": "farmgirl",
+   "rank": 1,
+   "industry": "Pets",
+   "views": 1867418,
+   "posts": 1403,
+   "stage": "rising",
+   "text": "farmgirl",
+   "fetched_utc": "2026-12-22T20:51:14"
+  }
+ ],
+ "errors": [
+  {
+   "collector": "creator_uploads",
+   "error": "@profgalloway: RuntimeError('HTTP 404')"
+  },
+  {
+   "collector": "creator_uploads",
+   "error": "@gameranx: RuntimeError('HTTP 404')"
+  },
+  {
+   "collector": "crisis_news",
+   "error": "RuntimeError('failed https://news.google.com/rss/search?q=AI%20taking%20jobs%20when%3A7d&hl=en-US&gl=US&ceid=US:en')"
+  }
+ ]
+}
