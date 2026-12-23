@@ -5,7 +5,8 @@ Two vertical videos, the prompts people get for commenting PROMPT, and the repli
 | Path | What it is |
 | --- | --- |
 | `films/v1` | "What made this ad?" HyperFrames, Remotion, Impeccable and 21st.dev, 49.5 s |
-| `films/v2` | "Are they really agents?" agency-agents, Superpowers and your own workflow, 54 s |
+| `films/v2` | "Are they really agents?" agency-agents, Superpowers and your own workflow, first cut, 54 s (not posted) |
+| `films/v3` | The same film, shorter: faster opening, no small text, 50.4 s. This is the one that was posted |
 | `films/ad` | The one-shape coffee ad shown in v1 |
 | `films/impeccable-test` | The page Impeccable found 23 problems on, and the rebuild where it found none |
 | `POSTS.md` | Captions, titles and pinned comments |
