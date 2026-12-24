@@ -1,0 +1,33 @@
+name: clip-picks
+# Each morning: refresh the campaign list, then pick the campaigns and topics that suit our viewer (clip-picks/README.md).
+# It only reads public pages. It does not join, post or submit anything.
+on:
+  schedule:
+    - cron: "17 14 * * *" # 9:17 AM Toronto in winter, before the first clip slot
+  push:
+    branches: [main, claude/project-thread-klmku9]
+    paths: ["clip-picks/config.json", "clip-picks/pick.py", ".github/workflows/clip-picks.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: clip-picks, cancel-in-progress: false }
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip, cache-dependency-path: video-ideas/requirements.txt }
+      - run: pip install -q -r video-ideas/requirements.txt
+      - run: python scraper/scrape.py
+      - run: python scraper/build.py
+      - run: python clip-picks/pick.py
+      - name: Commit results
+        run: |
+          git config user.name "clip-picks-bot"
+          git config user.email "clip-picks-bot@users.noreply.github.com"
+          git add data clip-picks/out
+          git diff --cached --quiet || git commit -qm "clip picks: $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
+          exit 1

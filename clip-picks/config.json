@@ -1,0 +1,22 @@
+{
+  "viewer": "Millennial in a 9-to-5, tired, little free time, feels the system is rigged against them",
+  "min_rate": 1.0,
+  "min_budget_left": 500,
+  "check_live": 40,
+  "keep_campaigns": 12,
+  "max_video_age_hours": 96,
+  "min_video_views": 20000,
+  "keep_videos": 15,
+  "fit": [
+    {"why": "work, bosses, pay, burnout", "points": 30, "words": ["work", "job", "jobs", "boss", "office", "career", "burnout", "layoff", "layoffs", "laid off", "salary", "wage", "corporate", "employee", "employees", "quit", "9-5", "9 to 5"]},
+    {"why": "institutions wronging ordinary people", "points": 30, "words": ["scandal", "lawsuit", "legal", "justice", "fraud", "scam", "cover-up", "exposed", "crime", "documentary", "investigation", "politics", "investigates"]},
+    {"why": "money, rent, cost of living", "points": 25, "words": ["rent", "housing", "debt", "money", "economy", "cost of living", "recession", "inflation", "retirement", "wealth"]},
+    {"why": "AI and the future of their job", "points": 20, "words": ["ai", "robot", "robots", "automation", "openai", "future"]},
+    {"why": "dating apps, loneliness", "points": 20, "words": ["dating", "lonely", "loneliness", "relationship", "relationships", "marriage"]},
+    {"why": "games they grew up with, or big game footage", "points": 25, "words": ["nostalgia", "remake", "remaster", "spyro", "sega", "persona", "zelda", "pokemon", "call of duty", "playstation", "nintendo", "xbox", "rpg", "gaming", "pc gaming"]},
+    {"why": "talk footage we can cut and comment on", "points": 15, "words": ["podcast", "podcasts", "interview", "interview podcast", "debate", "episode"]},
+    {"why": "danger, space, science", "points": 15, "words": ["asteroid", "nasa", "space", "science", "extinct", "disaster"]}
+  ],
+  "skip_words": ["ugc", "sound campaign", "song", "music", "memecoin", "memecoins", "gambling", "casino", "betting", "sportsbook", "crypto", "trading", "forex", "weight loss", "supplement", "supplements", "onlyfans", "faceless", "app install", "slideshow", "roblox", "cannabis", "vape", "peptide", "peptides", "gmgn", "naza", "mo gawdat", "ferza", "relay.fast", "tucker carlson", "imam", "faith"],
+  "youtube_queries": ["quit my 9 to 5", "burnout work", "layoffs 2026", "corporate scandal", "company knew cover up", "cost of living crisis", "ai replacing jobs", "dating apps problem", "retirement never", "game remake trailer"]
+}
