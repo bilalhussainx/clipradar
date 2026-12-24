@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24 02:59 UTC",
+ "made": "2026-12-24 19:58 UTC",
  "campaigns": [
   {
    "id": "6e73e99d-fa63-41b1-814c-b0f7c64fd0f8",
@@ -57,23 +57,22 @@
    "views_to_get_paid": 2000
   },
   {
-   "id": "c62ae0ca-97b7-4038-9c20-d0016add93cc",
-   "title": "AI Game Making Clipping | Nilo",
-   "brand": "ClipScales",
-   "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
-   "rate_per_1k": 1.5,
-   "budget_left": 1392.98,
-   "max_payout": 300.0,
-   "creators": 85,
+   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+   "brand": "ClipHaus",
+   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "rate_per_1k": 1,
+   "budget_left": 10000.0,
+   "max_payout": 150.0,
+   "creators": 0,
    "hours_to_empty": null,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 52.0,
+   "score": 53.8,
    "why": [
-    "AI and the future of their job",
     "games they grew up with, or big game footage"
    ],
    "risks": [
@@ -82,7 +81,7 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 1.5,
-   "views_to_get_paid": 1000
+   "views_to_get_paid": 1500
   },
   {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
@@ -90,7 +89,7 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "rate_per_1k": 2,
-   "budget_left": 20278.82,
+   "budget_left": 20283.58,
    "max_payout": 700.0,
    "creators": 68,
    "hours_to_empty": null,
@@ -117,16 +116,16 @@
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
    "rate_per_1k": 1.35,
-   "budget_left": 6719.32,
+   "budget_left": 6680.82,
    "max_payout": 400.0,
    "creators": 5,
-   "hours_to_empty": null,
+   "hours_to_empty": 2992.4,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 49.8,
+   "score": 49.7,
    "why": [
     "institutions wronging ordinary people"
    ],
@@ -144,15 +143,15 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
    "rate_per_1k": 2,
-   "budget_left": 7575.62,
+   "budget_left": 7272.98,
    "max_payout": 600.0,
    "creators": 79,
-   "hours_to_empty": null,
+   "hours_to_empty": 384.0,
    "platforms": [
     "instagram",
     "tiktok"
    ],
-   "score": 48.1,
+   "score": 47.8,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -170,10 +169,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "rate_per_1k": 2.4,
-   "budget_left": 15275.61,
+   "budget_left": 37275.57,
    "max_payout": 800.0,
    "creators": 320,
-   "hours_to_empty": null,
+   "hours_to_empty": 3836.2,
    "platforms": [
     "instagram",
     "tiktok",
@@ -249,16 +248,16 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/0d274804-efd2-4def-a177-ea631cc2ab61",
    "rate_per_1k": 5.0,
-   "budget_left": 4045.07,
+   "budget_left": 3574.25,
    "max_payout": 600.0,
    "creators": null,
-   "hours_to_empty": null,
+   "hours_to_empty": 60.5,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 42.0,
+   "score": 41.6,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -269,33 +268,6 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 5.0,
-   "views_to_get_paid": 1000
-  },
-  {
-   "id": "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
-   "title": "[FRANCE] Clip les actions humanitaires",
-   "brand": "GoGoClipper",
-   "url": "https://contentrewards.com/c/campaigns/5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
-   "rate_per_1k": 2.5,
-   "budget_left": 2563.56,
-   "max_payout": 300.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 41.9,
-   "why": [
-    "institutions wronging ordinary people"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 2.5,
    "views_to_get_paid": 1000
   },
   {
@@ -322,6 +294,33 @@
    "checked_live": true,
    "min_payout": 2.0,
    "views_to_get_paid": 1000
+  },
+  {
+   "id": "bb4701cb-8d93-4387-854a-8579008a9971",
+   "title": "Clips de deudas en español – Saldar Deudas",
+   "brand": "Finlab LLC",
+   "url": "https://contentrewards.com/c/campaigns/bb4701cb-8d93-4387-854a-8579008a9971",
+   "rate_per_1k": 4.0,
+   "budget_left": 893.51,
+   "max_payout": 150.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 40.9,
+   "why": [
+    "money, rent, cost of living"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 10.0,
+   "views_to_get_paid": 2500
   }
  ],
  "videos": [
@@ -329,10 +328,10 @@
    "url": "https://www.youtube.com/watch?v=nij2SeF120M",
    "text": "The Legend of Zelda – Official Trailer",
    "author": "Nintendo of America",
-   "views": 14267570,
-   "hours": 24,
+   "views": 15310303,
+   "hours": 48,
    "query": "game remake trailer",
-   "views_per_hour": 594482,
+   "views_per_hour": 318965,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -341,10 +340,10 @@
    "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
    "text": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
    "author": "Sony Pictures Entertainment",
-   "views": 12526481,
-   "hours": 24,
+   "views": 14243500,
+   "hours": 48,
    "query": "game remake trailer",
-   "views_per_hour": 521937,
+   "views_per_hour": 296740,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -353,22 +352,10 @@
    "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk",
    "text": "A Lenda de Zelda | Trailer Oficial | Dublado",
    "author": "Sony Pictures Brasil",
-   "views": 4708964,
-   "hours": 24,
+   "views": 6326428,
+   "hours": 48,
    "query": "game remake trailer",
-   "views_per_hour": 196207,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
-   "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
-   "author": "ingresso.com",
-   "views": 1334897,
-   "hours": 24,
-   "query": "game remake trailer",
-   "views_per_hour": 55621,
+   "views_per_hour": 131801,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -377,10 +364,22 @@
    "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
    "text": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
    "author": "Nintendo of America",
-   "views": 1022619,
+   "views": 1339638,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 42609,
+   "views_per_hour": 55818,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
+   "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
+   "author": "ingresso.com",
+   "views": 1559773,
+   "hours": 48,
+   "query": "game remake trailer",
+   "views_per_hour": 32495,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -389,10 +388,22 @@
    "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
    "text": "THE LEGEND OF ZELDA Trailer (2027)",
    "author": "KinoCheck",
-   "views": 679834,
-   "hours": 24,
+   "views": 810477,
+   "hours": 48,
    "query": "game remake trailer",
-   "views_per_hour": 28326,
+   "views_per_hour": 16885,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=D149uXOoNq4",
+   "text": "The Legend of Zelda - Official Trailer - Only In Cinemas April 30",
+   "author": "Sony Pictures Releasing UK",
+   "views": 639705,
+   "hours": 48,
+   "query": "game remake trailer",
+   "views_per_hour": 13327,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -401,96 +412,59 @@
    "url": "https://www.youtube.com/watch?v=TxbQAmR8mLg",
    "text": "Suits, Booze, Burnout: Why Japan Works Itself to Death",
    "author": "Desy",
-   "views": 363905,
-   "hours": 24,
+   "views": 454144,
+   "hours": 48,
    "query": "burnout work",
-   "views_per_hour": 15163,
+   "views_per_hour": 9461,
    "why": [
     "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=XJSybBL_Sd4",
+   "text": "GPT-6.3 Astra | AI மொரட்டு சம்பவம் 🔥 எல்லாருடைய வேலையும் காலி? 🤯 | OpenAI | Decode by Venkat",
+   "author": "Decode By Venkat",
+   "views": 102533,
+   "hours": 24,
+   "query": "ai replacing jobs",
+   "views_per_hour": 4272,
+   "why": [
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=THHOfSzExeg",
+   "text": "THE COST OF LIVING CRISIS HAS HIT AKP MEMBERS TOO! CONFESSION MADE FROM THE PARLIAMENT FLOOR",
+   "author": "Cüneyt Özdemir",
+   "views": 232892,
+   "hours": 72,
+   "query": "cost of living crisis",
+   "views_per_hour": 3235,
+   "why": [
+    "money, rent, cost of living"
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=TqbSCSLceCA",
    "text": "Companies Are Replacing Job Interviews With AI... And It's Backfiring",
    "author": "A Homestead Journey",
-   "views": 129536,
-   "hours": 24,
+   "views": 139431,
+   "hours": 48,
    "query": "ai replacing jobs",
-   "views_per_hour": 5397,
+   "views_per_hour": 2905,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=QXR59Pq7pqA",
-   "text": "What Did the Head of Government Say About the Cost of Living? The Full Truth 🚨😱",
-   "author": "Jamal Alpha - 2",
-   "views": 84856,
-   "hours": 24,
-   "query": "cost of living crisis",
-   "views_per_hour": 3536,
-   "why": [
-    "money, rent, cost of living"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=KYyi_mAVsJg",
-   "text": "Nvidia CEO Huang apologizes to employees in companywide memo",
-   "author": "NBC News",
-   "views": 75249,
-   "hours": 24,
-   "query": "corporate scandal",
-   "views_per_hour": 3135,
-   "why": [
-    "work, bosses, pay, burnout"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=M5xByMtoxjo",
-   "text": "Andy Burnham Has Officialy LOST HIS MIND As NEW Interview Goes VIRAL!",
-   "author": "British Stand",
-   "views": 207145,
-   "hours": 72,
-   "query": "cost of living crisis",
-   "views_per_hour": 2877,
-   "why": [
-    "talk footage we can cut and comment on"
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=Xis2OZ1JauY",
    "text": "Oracle To Layoff 41,000 Employees In U.S.| Indians in the U.S.",
    "author": "TimesXP",
-   "views": 35617,
-   "hours": 13,
+   "views": 63631,
+   "hours": 24,
    "query": "layoffs 2026",
-   "views_per_hour": 2740,
-   "why": [
-    "work, bosses, pay, burnout"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=q2PJ8SieJVY",
-   "text": "\"These 5 Jobs Will Be Replaced By AI First!\" - Microsoft Founder WARNS",
-   "author": "Neuraline",
-   "views": 176750,
-   "hours": 72,
-   "query": "ai replacing jobs",
-   "views_per_hour": 2455,
-   "why": [
-    "work, bosses, pay, burnout",
-    "AI and the future of their job"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=7i80JrEm6VM",
-   "text": "LAYOFFS at TELEVISA and AZTECA Because of AMAZON!",
-   "author": "FÚTBOL SIN MIEDO",
-   "views": 94710,
-   "hours": 48,
-   "query": "layoffs 2026",
-   "views_per_hour": 1973,
+   "views_per_hour": 2651,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -499,12 +473,37 @@
    "url": "https://www.youtube.com/watch?v=1FB-x4U9Hrg",
    "text": "Brazil is the second country with the most burnout cases",
    "author": "Jornalismo TV Cultura",
-   "views": 166958,
+   "views": 213017,
    "hours": 96,
    "query": "burnout work",
-   "views_per_hour": 1739,
+   "views_per_hour": 2219,
    "why": [
     "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M5xByMtoxjo",
+   "text": "Andy Burnham Has Officialy LOST HIS MIND As NEW Interview Goes VIRAL!",
+   "author": "British Stand",
+   "views": 207533,
+   "hours": 96,
+   "query": "cost of living crisis",
+   "views_per_hour": 2162,
+   "why": [
+    "talk footage we can cut and comment on"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=q2PJ8SieJVY",
+   "text": "\"These 5 Jobs Will Be Replaced By AI First!\" - Microsoft Founder WARNS",
+   "author": "Neuraline",
+   "views": 192257,
+   "hours": 96,
+   "query": "ai replacing jobs",
+   "views_per_hour": 2003,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
    ]
   }
  ],
