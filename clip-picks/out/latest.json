@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24 02:49 UTC",
+ "made": "2026-12-24 02:50 UTC",
  "campaigns": [
   {
    "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
@@ -59,7 +59,7 @@
    "brand": "ClipScales",
    "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
    "rate_per_1k": 1.5,
-   "budget_left": 1397.15,
+   "budget_left": 1395.73,
    "max_payout": 300.0,
    "creators": 85,
    "hours_to_empty": null,
@@ -108,7 +108,7 @@
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
    "rate_per_1k": 1.35,
-   "budget_left": 6719.37,
+   "budget_left": 6719.33,
    "max_payout": 400.0,
    "creators": 5,
    "hours_to_empty": null,
@@ -132,7 +132,7 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
    "rate_per_1k": 2,
-   "budget_left": 7587.53,
+   "budget_left": 7587.25,
    "max_payout": 600.0,
    "creators": 79,
    "hours_to_empty": null,
@@ -309,10 +309,10 @@
    "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
    "text": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
    "author": "Sony Pictures Entertainment",
-   "views": 12499368,
+   "views": 12513546,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 520807,
+   "views_per_hour": 521398,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -321,7 +321,7 @@
    "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk",
    "text": "A Lenda de Zelda | Trailer Oficial | Dublado",
    "author": "Sony Pictures Brasil",
-   "views": 4679758,
+   "views": 4679760,
    "hours": 24,
    "query": "game remake trailer",
    "views_per_hour": 194990,
@@ -345,10 +345,10 @@
    "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
    "text": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
    "author": "Nintendo of America",
-   "views": 1018641,
+   "views": 1020585,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 42443,
+   "views_per_hour": 42524,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -357,10 +357,10 @@
    "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
    "text": "THE LEGEND OF ZELDA Trailer (2027)",
    "author": "KinoCheck",
-   "views": 679146,
+   "views": 679519,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 28298,
+   "views_per_hour": 28313,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -369,10 +369,10 @@
    "url": "https://www.youtube.com/watch?v=TxbQAmR8mLg",
    "text": "Suits, Booze, Burnout: Why Japan Works Itself to Death",
    "author": "Desy",
-   "views": 363536,
+   "views": 363762,
    "hours": 24,
    "query": "burnout work",
-   "views_per_hour": 15147,
+   "views_per_hour": 15157,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -406,10 +406,10 @@
    "url": "https://www.youtube.com/watch?v=KYyi_mAVsJg",
    "text": "Nvidia CEO Huang apologizes to employees in companywide memo",
    "author": "NBC News",
-   "views": 75155,
+   "views": 75204,
    "hours": 24,
    "query": "corporate scandal",
-   "views_per_hour": 3131,
+   "views_per_hour": 3134,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -452,6 +452,18 @@
    ]
   },
   {
+   "url": "https://www.youtube.com/watch?v=xoWYfxGVnLI",
+   "text": "France deploys 70,000 police as thousands protest over cost of living",
+   "author": "Sky News",
+   "views": 191239,
+   "hours": 96,
+   "query": "cost of living crisis",
+   "views_per_hour": 1992,
+   "why": [
+    "money, rent, cost of living"
+   ]
+  },
+  {
    "url": "https://www.youtube.com/watch?v=7i80JrEm6VM",
    "text": "LAYOFFS at TELEVISA and AZTECA Because of AMAZON!",
    "author": "FÚTBOL SIN MIEDO",
@@ -459,18 +471,6 @@
    "hours": 48,
    "query": "layoffs 2026",
    "views_per_hour": 1972,
-   "why": [
-    "work, bosses, pay, burnout"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=1FB-x4U9Hrg",
-   "text": "Brazil is the second country with the most burnout cases",
-   "author": "Jornalismo TV Cultura",
-   "views": 166653,
-   "hours": 96,
-   "query": "burnout work",
-   "views_per_hour": 1736,
    "why": [
     "work, bosses, pay, burnout"
    ]
