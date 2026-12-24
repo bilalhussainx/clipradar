@@ -1,4 +1,4 @@
-# Clip picks, 2026-12-24 02:57 UTC
+# Clip picks, 2026-12-24 02:59 UTC
 
 Viewer: Millennial in a 9-to-5, tired, little free time, feels the system is rigged against them.
 
@@ -25,8 +25,8 @@ Read each campaign's own rules before cutting; this list only sees the public pa
 |---|---|---|---|---|
 | 594,482 | 14,267,570 | 24 | [The Legend of Zelda – Official Trailer](https://www.youtube.com/watch?v=nij2SeF120M) by Nintendo of America | games they grew up with, or big game footage |
 | 521,937 | 12,526,481 | 24 | [THE LEGEND OF ZELDA - Official Movie Trailer / In Theatres April 30, 2027 (4K)](https://www.youtube.com/watch?v=yW3DHx51x-o) by Sony Pictures Entertainment | games they grew up with, or big game footage |
-| 195,641 | 4,695,375 | 24 | [A Lenda de Zelda / Trailer Oficial / Dublado](https://www.youtube.com/watch?v=gKKxeAz9Wmk) by Sony Pictures Brasil | games they grew up with, or big game footage |
-| 55,525 | 1,332,598 | 24 | [The Legend of Zelda / Live-Action / Official Dubbed Trailer](https://www.youtube.com/watch?v=wuH7V2JKdOk) by ingresso.com | games they grew up with, or big game footage |
+| 196,207 | 4,708,964 | 24 | [A Lenda de Zelda / Trailer Oficial / Dublado](https://www.youtube.com/watch?v=gKKxeAz9Wmk) by Sony Pictures Brasil | games they grew up with, or big game footage |
+| 55,621 | 1,334,897 | 24 | [The Legend of Zelda / Live-Action / Official Dubbed Trailer](https://www.youtube.com/watch?v=wuH7V2JKdOk) by ingresso.com | games they grew up with, or big game footage |
 | 42,609 | 1,022,619 | 24 | [STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2](https://www.youtube.com/watch?v=DQkzaW_jhP0) by Nintendo of America | games they grew up with, or big game footage |
 | 28,326 | 679,834 | 24 | [THE LEGEND OF ZELDA Trailer (2027)](https://www.youtube.com/watch?v=Qc8Pp4KJUpY) by KinoCheck | games they grew up with, or big game footage |
 | 15,163 | 363,905 | 24 | [Suits, Booze, Burnout: Why Japan Works Itself to Death](https://www.youtube.com/watch?v=TxbQAmR8mLg) by Desy | work, bosses, pay, burnout |
@@ -36,5 +36,5 @@ Read each campaign's own rules before cutting; this list only sees the public pa
 | 2,877 | 207,145 | 72 | [Andy Burnham Has Officialy LOST HIS MIND As NEW Interview Goes VIRAL!](https://www.youtube.com/watch?v=M5xByMtoxjo) by British Stand | talk footage we can cut and comment on |
 | 2,740 | 35,617 | 13 | [Oracle To Layoff 41,000 Employees In U.S./ Indians in the U.S.](https://www.youtube.com/watch?v=Xis2OZ1JauY) by TimesXP | work, bosses, pay, burnout |
 | 2,455 | 176,750 | 72 | ["These 5 Jobs Will Be Replaced By AI First!" - Microsoft Founder WARNS](https://www.youtube.com/watch?v=q2PJ8SieJVY) by Neuraline | work, bosses, pay, burnout; AI and the future of their job |
-| 1,992 | 191,239 | 96 | [France protests: Over 600 arrested as thousands take to the streets over cost of living](https://www.youtube.com/watch?v=xoWYfxGVnLI) by Sky News | money, rent, cost of living |
-| 1,973 | 94,688 | 48 | [LAYOFFS at TELEVISA and AZTECA Because of AMAZON!](https://www.youtube.com/watch?v=7i80JrEm6VM) by FÚTBOL SIN MIEDO | work, bosses, pay, burnout |
+| 1,973 | 94,710 | 48 | [LAYOFFS at TELEVISA and AZTECA Because of AMAZON!](https://www.youtube.com/watch?v=7i80JrEm6VM) by FÚTBOL SIN MIEDO | work, bosses, pay, burnout |
+| 1,739 | 166,958 | 96 | [Brazil is the second country with the most burnout cases](https://www.youtube.com/watch?v=1FB-x4U9Hrg) by Jornalismo TV Cultura | work, bosses, pay, burnout |

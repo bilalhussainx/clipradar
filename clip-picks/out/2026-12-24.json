@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24 02:57 UTC",
+ "made": "2026-12-24 02:59 UTC",
  "campaigns": [
   {
    "id": "6e73e99d-fa63-41b1-814c-b0f7c64fd0f8",
@@ -62,7 +62,7 @@
    "brand": "ClipScales",
    "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
    "rate_per_1k": 1.5,
-   "budget_left": 1393.01,
+   "budget_left": 1392.98,
    "max_payout": 300.0,
    "creators": 85,
    "hours_to_empty": null,
@@ -117,7 +117,7 @@
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
    "rate_per_1k": 1.35,
-   "budget_left": 6719.33,
+   "budget_left": 6719.32,
    "max_payout": 400.0,
    "creators": 5,
    "hours_to_empty": null,
@@ -144,7 +144,7 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
    "rate_per_1k": 2,
-   "budget_left": 7576.25,
+   "budget_left": 7575.62,
    "max_payout": 600.0,
    "creators": 79,
    "hours_to_empty": null,
@@ -353,10 +353,10 @@
    "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk",
    "text": "A Lenda de Zelda | Trailer Oficial | Dublado",
    "author": "Sony Pictures Brasil",
-   "views": 4695375,
+   "views": 4708964,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 195641,
+   "views_per_hour": 196207,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -365,10 +365,10 @@
    "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
    "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
    "author": "ingresso.com",
-   "views": 1332598,
+   "views": 1334897,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 55525,
+   "views_per_hour": 55621,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -484,25 +484,25 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=xoWYfxGVnLI",
-   "text": "France protests: Over 600 arrested as thousands take to the streets over cost of living",
-   "author": "Sky News",
-   "views": 191239,
-   "hours": 96,
-   "query": "cost of living crisis",
-   "views_per_hour": 1992,
-   "why": [
-    "money, rent, cost of living"
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=7i80JrEm6VM",
    "text": "LAYOFFS at TELEVISA and AZTECA Because of AMAZON!",
    "author": "FÚTBOL SIN MIEDO",
-   "views": 94688,
+   "views": 94710,
    "hours": 48,
    "query": "layoffs 2026",
    "views_per_hour": 1973,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1FB-x4U9Hrg",
+   "text": "Brazil is the second country with the most burnout cases",
+   "author": "Jornalismo TV Cultura",
+   "views": 166958,
+   "hours": 96,
+   "query": "burnout work",
+   "views_per_hour": 1739,
    "why": [
     "work, bosses, pay, burnout"
    ]
