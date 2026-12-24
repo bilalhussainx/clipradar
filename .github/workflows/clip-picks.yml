@@ -6,7 +6,7 @@ on:
     - cron: "17 14 * * *" # 9:17 AM Toronto in winter, before the first clip slot
   push:
     branches: [main, claude/project-thread-klmku9]
-    paths: ["clip-picks/config.json", "clip-picks/pick.py", ".github/workflows/clip-picks.yml"]
+    paths: ["clip-picks/config.json", "clip-picks/known.json", "clip-picks/pick.py", ".github/workflows/clip-picks.yml"]
   workflow_dispatch:
 permissions:
   contents: write

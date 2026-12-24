@@ -18,6 +18,7 @@ HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path[:0] = [str(ROOT / "scraper"), str(ROOT / "video-ideas")]
 CFG = json.loads((HERE / "config.json").read_text(encoding="utf-8"))
+KNOWN = json.loads((HERE / "known.json").read_text(encoding="utf-8"))  # campaigns whose rules we have read, by id
 OURS = {"tiktok", "instagram", "youtube"}
 
 
@@ -40,6 +41,9 @@ def campaign_text(c):
 
 def judge(c, now):
     """The campaign with a score and reasons, or None when it is not for us."""
+    known = KNOWN.get(c["id"])
+    if known and not known["fits"]:
+        return None
     text = campaign_text(c).lower()
     rate, left = c.get("rate_per_1k") or 0, c.get("budget_left") or 0
     if rate < CFG["min_rate"] or left < CFG["min_budget_left"]:
@@ -48,6 +52,8 @@ def judge(c, now):
         return None
     platforms = OURS & {str(p).lower() for p in c.get("platforms") or []}
     points, why = fit(text)
+    if known:
+        points, why = points + 45, [known["why"], *why]
     if not platforms or not points:
         return None
     try:
@@ -56,7 +62,7 @@ def judge(c, now):
         age = None
     fresh = 15 if age is not None and age <= 72 else 8 if age is not None and age <= 240 else 0
     score = points + min(rate, 4) / 4 * 15 + min(left, 10000) / 10000 * 10 + fresh
-    risks = []
+    risks = [] if known else ["rules not read yet: check the audience country rule after joining"]
     if c.get("geo_priced"):
         score -= 10
         risks.append("pay depends on the viewer's country")
@@ -68,7 +74,7 @@ def judge(c, now):
         score -= 8
         risks.append("needs an application")
     keep = ("id", "title", "brand", "url", "rate_per_1k", "budget_left", "max_payout", "creators", "hours_to_empty")
-    return {**{k: c.get(k) for k in keep}, "platforms": sorted(platforms), "score": round(score, 1), "why": why, "risks": risks, "checked_live": False}
+    return {**{k: c.get(k) for k in keep}, "platforms": sorted(platforms), "score": round(score, 1), "why": why, "risks": risks, "rules_read": bool(known), "checked_live": False}
 
 
 def live_facts(page):

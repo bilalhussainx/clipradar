@@ -9,5 +9,6 @@ The viewer is a millennial in a 9-to-5 with little free time. Edit `config.json`
 
 - Read `out/latest.json` (for scripts) or `out/latest.md` (for people).
 - The score is a hand-set ranking by topic, pay, budget and age. It does not predict views.
+- `known.json` holds campaigns whose rules we have read. One marked `"fits": false` is never picked again; one marked `true` is moved up. Add a line whenever a brief is read: many campaigns only show their audience country rule after joining.
 - It never joins, posts or submits. Campaign briefs are hidden until joined, so read the rules before cutting.
 - Try it without network: `python clip-picks/pick.py --offline`.
