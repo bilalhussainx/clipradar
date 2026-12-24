@@ -159,7 +159,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 112000,
+   "traffic": 114000,
    "news": [
     {
      "title": "Grid operators, UMass researchers eye ways to cope with data centers’ power demands - Daily Hampshire Gazette",
@@ -186,28 +186,28 @@
      "source_url": "https://globaloilshock.com"
     },
     {
-     "title": "New Data Center Load Saving All Customers' Rates? CenterPoint Energy Sees $5B Possible in South Texas - POWER Magazine",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
-     "source": "POWER Magazine",
-     "source_url": "https://www.powermag.com"
+     "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid - The Motley Fool",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3VsRUFnR3ZSUEZKLWEyQXJnbjhNZkstREl0eDlvdTBtTW41UGhuTW9hMFpQNEhPYXl1bXJzMmE4clJvQVNiRUhKOU1PemJKSmlFbzNJZm5HWk0xQWZqendxTE1iWFotb1RzaGdTanNLRVgzS01JamNqZ2E2Q2xFclRMNUN2Mkw5cUwzSm5MWVRodzhVOG5GSHVXYy13MXhYdkczX2h6VXdSVXY4aGZCUQ?oc=5",
+     "source": "The Motley Fool",
+     "source_url": "https://www.fool.com"
     },
     {
-     "title": "Wire We Still Waiting | BAAJA and the Data Center Power Race - Enverus",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2pDZ3ZKQlVEVEhOOExRY0g5V0xxVkQ2cTFIRzFEbnJpT29YQ0YyUzJCT01YdUs1WHBGMUZXSV9uQ0xaUHZ3cHR6dVpqQ05xaDg2R0FQeksxREFHZ2JMX3dpZENuRHlHTTlNVXlkaUlXTTR1ZFppTmJQTWpyRVozb3JpOWJuMFktcTFIeTBfOTAxdw?oc=5",
-     "source": "Enverus",
-     "source_url": "https://www.enverus.com"
-    },
-    {
-     "title": "Diraq CEO: AI outran the grid. Quantum computing doesn’t have to - Fortune",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHhLcTVHZEFNb0ptY1RiNnJCYWdtclpyaG5RNk9NN0g1VlRId0pwYVBEbk8zMG8xUlFVa192SDhWNkxETGVpTk94YjBtckdzQlhJeHptd1kzLW50YzVubmRUalJyTHlSdDN3T2tjSDJnSWlwLWhQd3F0NjRTVlJ2WVNfSjRaMF8yZmQtRU1XMVNRNDQ?oc=5",
-     "source": "Fortune",
-     "source_url": "https://fortune.com"
+     "title": "PJM President: Latest Auction Shows Electricity Prices Are Not High Enough To Attract New Generation; Asks If PJM Should Continue To Connect Data Centers It Can’t Reliably Serve? - PA Environment Digest Blog",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNanFHdEtRQ21yLVVUa3hpYTlYUlkwcGcxdndIejJGRHZtdjJxU1VRcWpMdV9UZzBZdUJIbldYaEFlOU40TG1FRUZhMkJWdHYzcEJPbmRNZFpaYTVTUEFSTHFjY0hsYXFmLWNJYlpBbEh1bEtrM0kzb0lYZzBTeDE5NlBPTGlmR1JkeFNiY2hMRQ?oc=5",
+     "source": "PA Environment Digest Blog",
+     "source_url": "http://paenvironmentdaily.blogspot.com"
     },
     {
      "title": "AI data centers to drive new global storage demand in 2035 - pv magazine USA",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ3dvU1ZJclhpWjloX2dLbFdITE10T1Q0cG0tODRkWXUzRUhhT3VlUDFxTHlCM2FLSDRaZ3gweVN5ZVFEUGZ1QVNvLWhxT2RQVEY5c2EyWW51Q1Z5UVo3TVM5LXQtbnN6NUJiLTRwNUFHamY0cHFyRGxPM2VuVmh6X3AtTkZ4LS1vcEN6Um1EUzFkVTBvWjVpZnI4SERvOHM?oc=5",
      "source": "pv magazine USA",
      "source_url": "https://pv-magazine-usa.com"
+    },
+    {
+     "title": "New Data Center Load Saving All Customers' Rates? CenterPoint Energy Sees $5B Possible in South Texas - POWER Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
+     "source": "POWER Magazine",
+     "source_url": "https://www.powermag.com"
     }
    ],
    "support": [
@@ -258,30 +258,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
-     "domain": "powermag.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOR3VsRUFnR3ZSUEZKLWEyQXJnbjhNZkstREl0eDlvdTBtTW41UGhuTW9hMFpQNEhPYXl1bXJzMmE4clJvQVNiRUhKOU1PemJKSmlFbzNJZm5HWk0xQWZqendxTE1iWFotb1RzaGdTanNLRVgzS01JamNqZ2E2Q2xFclRMNUN2Mkw5cUwzSm5MWVRodzhVOG5GSHVXYy13MXhYdkczX2h6VXdSVXY4aGZCUQ?oc=5",
+     "domain": "fool.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
-     "title": "New Data Center Load Saving All Customers' Rates? CenterPoint Energy Sees $5B Possible in South Texas - POWER Magazine",
+     "title": "3 Stocks to Buy Before 2027 That Can Power AI Data Centers Without Waiting on the Grid - The Motley Fool",
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2pDZ3ZKQlVEVEhOOExRY0g5V0xxVkQ2cTFIRzFEbnJpT29YQ0YyUzJCT01YdUs1WHBGMUZXSV9uQ0xaUHZ3cHR6dVpqQ05xaDg2R0FQeksxREFHZ2JMX3dpZENuRHlHTTlNVXlkaUlXTTR1ZFppTmJQTWpyRVozb3JpOWJuMFktcTFIeTBfOTAxdw?oc=5",
-     "domain": "enverus.com",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNanFHdEtRQ21yLVVUa3hpYTlYUlkwcGcxdndIejJGRHZtdjJxU1VRcWpMdV9UZzBZdUJIbldYaEFlOU40TG1FRUZhMkJWdHYzcEJPbmRNZFpaYTVTUEFSTHFjY0hsYXFmLWNJYlpBbEh1bEtrM0kzb0lYZzBTeDE5NlBPTGlmR1JkeFNiY2hMRQ?oc=5",
+     "domain": "paenvironmentdaily.blogspot.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
-     "title": "Wire We Still Waiting | BAAJA and the Data Center Power Race - Enverus",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUHhLcTVHZEFNb0ptY1RiNnJCYWdtclpyaG5RNk9NN0g1VlRId0pwYVBEbk8zMG8xUlFVa192SDhWNkxETGVpTk94YjBtckdzQlhJeHptd1kzLW50YzVubmRUalJyTHlSdDN3T2tjSDJnSWlwLWhQd3F0NjRTVlJ2WVNfSjRaMF8yZmQtRU1XMVNRNDQ?oc=5",
-     "domain": "fortune.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Diraq CEO: AI outran the grid. Quantum computing doesn’t have to - Fortune",
+     "title": "PJM President: Latest Auction Shows Electricity Prices Are Not High Enough To Attract New Generation; Asks If PJM Should Continue To Connect",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -291,6 +282,15 @@
      "ok": true,
      "quality": 0.53,
      "title": "AI data centers to drive new global storage demand in 2035 - pv magazine USA",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWHJsWWg1SUx3X0Ftbm43UllQb2JGRjl1NjFSdHQ4dGxYMGRfR1EtVldWSFdyTmVpR29kSGFtQmh1Z0Z5aFNScGl2NW4wRmg2aUREaUUzcVd0RTRqY3p5eHh3MndXanJCcVJDR09JM1BBU0x1ZVNvUW5hTkhQb2JoLTduWlFVdzY3VDN5Q2lWR1BUUkZjdUhIbTZpUEZuRXIzcEpDREJkNVFRdENOU2NEQVVqc0NxMlRaajU3UExyZ2taZw?oc=5",
+     "domain": "powermag.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "New Data Center Load Saving All Customers' Rates? CenterPoint Energy Sees $5B Possible in South Texas - POWER Magazine",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -317,12 +317,6 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOWItVEVaRWFhYUVNQU50ZkNETExvSUJ2ZUI1dFA4V0xGRDlNaWptaHlxNnBCUHhuTFlnMThSTF9YV1F0RTl2M1Bpdkh0WVRmZDB0X1BycXdEaklQd3BsX28wdndkQ1BiSVVqT0VPY1Azb3hCOEI5MUwyUVNFUUpKNDJRbUsxVmVnNUF0bmo3TjFBLWI5RjJfVGxDOS1zeURqVDRTVm9rNTI?oc=5",
      "source": "U.S. Right to Know",
      "source_url": "https://usrtk.org"
-    },
-    {
-     "title": "I Inspected My Kitchen for Microplastics. Here Are the 4 Biggest Offenders in My Cabinets - CNET",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjJzQW5faWdRRk5JUW9fVVptaHRVODNwVjZReV9paDd4eFlycm5rTDJpQk5BWWhxRl9ZQnFGNndXX2JFSUZ0QnpPU0dLaDVfUF9EaS16bUI0aUhmQ2xJWW9IdXNuVnFMLWJTZl9Za3RadFZ0Nk5WcVhBX1RyRV9uOGZQUE4xcFo3MHRz?oc=5",
-     "source": "CNET",
-     "source_url": "https://www.cnet.com"
     },
     {
      "title": "Microplastics found in 100% of samples of Susquehanna River - Spectrum News",
@@ -359,6 +353,12 @@
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcVc3R1REbTNYNDI3SmNveFBTczZOcDIwZ3diQ1ktSERYQk84czRWSEJwMFVSRldtWkt1QjRSdFRydmRyeU9tRFJ6UmplMHdjSEFzc3Fxbm16Rk4tODNaZWJuYUxCMlZKZ2VXOWtJSDBGZEFBYVpDLWRUTEFzUnk3Q3Q1c3A1ZXpEZkRUY09oYldhOTh3YWgzd1J6MmJncl9mZjVTc2FiWEtubVY1b1JZck8zZnhGem1vdFFN?oc=5",
      "source": "Newsroom | UCLA",
      "source_url": "https://newsroom.ucla.edu"
+    },
+    {
+     "title": "Federal Researchers Are Investigating How Microplastics Affect Human Organs - Blavity News",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVpVS0xFZ2VKTGFKZ2kzZWQ5MUFHd1NrT3M1SElOSXRVWmVKSG1FQWJnQnJqdWxFZ3l0ak1nQXdKOHMtSEYtTkFfamE4Y210WjF5aGdyWVBZaFNKazM1V3VOREN1MHFxN0JSMDljdjhsZmo0VUVTc1lDSmhWek8zbFpob3RBRTZSNFpJWG53?oc=5",
+     "source": "Blavity News",
+     "source_url": "https://blavity.com"
     }
    ],
    "support": [],
@@ -377,15 +377,6 @@
      "ok": true,
      "quality": 0.53,
      "title": "Chemicals in plastics pose clearer dangers to the human body than microplastic particles - U.S. Right to Know",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWjJzQW5faWdRRk5JUW9fVVptaHRVODNwVjZReV9paDd4eFlycm5rTDJpQk5BWWhxRl9ZQnFGNndXX2JFSUZ0QnpPU0dLaDVfUF9EaS16bUI0aUhmQ2xJWW9IdXNuVnFMLWJTZl9Za3RadFZ0Nk5WcVhBX1RyRV9uOGZQUE4xcFo3MHRz?oc=5",
-     "domain": "cnet.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "I Inspected My Kitchen for Microplastics. Here Are the 4 Biggest Offenders in My Cabinets - CNET",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -441,6 +432,15 @@
      "quality": 0.53,
      "title": "How airborne microplastics could alter clouds and the climate — and more UCLA media - Newsroom | UCLA",
      "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTVpVS0xFZ2VKTGFKZ2kzZWQ5MUFHd1NrT3M1SElOSXRVWmVKSG1FQWJnQnJqdWxFZ3l0ak1nQXdKOHMtSEYtTkFfamE4Y210WjF5aGdyWVBZaFNKazM1V3VOREN1MHFxN0JSMDljdjhsZmo0VUVTc1lDSmhWek8zbFpob3RBRTZSNFpJWG53?oc=5",
+     "domain": "blavity.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Federal Researchers Are Investigating How Microplastics Affect Human Organs - Blavity News",
+     "note": "graded by publisher, Google News link"
     }
    ],
    "best_source": {
@@ -459,7 +459,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 198000,
+   "traffic": 194000,
    "news": [
     {
      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - Reuters",
@@ -474,28 +474,22 @@
      "source_url": "https://www.theguardian.com"
     },
     {
-     "title": "Entry-level workers are already feeling AI in the job market - NBC News",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
-     "source": "NBC News",
-     "source_url": "https://www.nbcnews.com"
-    },
-    {
      "title": "How AI's jobs toll is unfolding - Axios",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV0ZhOGxvaTk4cTVjd1hONUNkSklmY0hYR2xLd2JXU2tnNUl4X0J1SlBpM01fMjhqcVFFeUV5bmxRRWhsRzRUZ0JFNmNORmoxRklaQkZXcDR1Y0pwTFY0WVZzbzVqNGdLYXlOVjk2TkJfRURfdkE?oc=5",
      "source": "Axios",
      "source_url": "https://www.axios.com"
     },
     {
+     "title": "Entry-level workers are already feeling AI in the job market - NBC News",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
+     "source": "NBC News",
+     "source_url": "https://www.nbcnews.com"
+    },
+    {
      "title": "AI Isn’t Taking Your Job. It’s Keeping You From Getting One. - Entrepreneur",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX1dfNy10S3BZQ1JQbTdoa1RHZEpBTjRVQlJqMHQ5WURrSDZydmNPbHRveFFfX2tGVGV1R1hJRlotV3VQWUtZanBCMnJLX0d1ZGMxMFlQS3RjM2RXR0lLUWV5dkl3c29CNzNjQ19qcUNqTmxhbU5VSUFRYXhQU1N5TzVGc2lrcEgzZ2ZwTjUzb2JLZmpfUjFmYi1iLU8yMkNm?oc=5",
      "source": "Entrepreneur",
      "source_url": "https://www.entrepreneur.com"
-    },
-    {
-     "title": "AI Can Really, Really Take Your Job, And Cripple The Economy - Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTNremJJSF9UTGZfM1NiRTFKbENZbno2aXJWb1UzU3AxakxEakIyZ2JNQWRxVkhoT3k4eS1TT2Z2TFJmVVc2bEV0allvU2xkbnNBYU9VQnlJZ05qVHNQQ2hPMlNFNXdSdmlnbm43NGd1NGgtR00wejcwTmRHNGxMRUxHOFI3d0pfeUp4bFF6T0VDU1hQRm1R?oc=5",
-     "source": "Yahoo Finance",
-     "source_url": "https://finance.yahoo.com"
     },
     {
      "title": "AI Is Killing Jobs, Just Not in the Way We Expected | Careers & Leadership for Dec. 23 - WSJ",
@@ -508,6 +502,12 @@
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51M2VVMHBOTjlQUklPcm9KNk40cFBLcC1SQktNb3AtT2xkMTJlOHpSb1ZVak9GZW9uRW91WGJqWU1VWnpQb1J0RUJYRXJzVm1rWEUtcTJtZW8yYTRFZ1V3c0owZkdhR2ZfOFdBd0tsbw?oc=5",
      "source": "globaloilshock.com",
      "source_url": "https://globaloilshock.com"
+    },
+    {
+     "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - The Business Standard",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVy1MdHZITDRVbDI3UGo2YWVRZl9MT3ZzZ1hSdjlwRE1aZ200MTMxT1ptSkdwOFVKMTFfdjFUT21vMXE5WXkxUFpTWGk3b2VsWlZIUkZCRFZ5cWtTZlYtNDJuSE9HNUNPVWstT3M1Ukl3a0NnaFM1OGZBXzdGR2RCSnBIWFhjMUZRNVJEOXFyUkp2TS1YRTVycGhsS0d3UGZWaUp0TExwZ3FQa1piVE9kOVhBTnJlUkU?oc=5",
+     "source": "The Business Standard",
+     "source_url": "https://www.tbsnews.net"
     }
    ],
    "support": [],
@@ -517,7 +517,7 @@
     "niche_fit": 0.65,
     "source_quality": 0.83
    },
-   "score": 62.8,
+   "score": 62.7,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
@@ -538,15 +538,6 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
-     "domain": "nbcnews.com",
-     "tier": 2,
-     "ok": true,
-     "quality": 0.71,
-     "title": "Entry-level workers are already feeling AI in the job market - NBC News",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tV0ZhOGxvaTk4cTVjd1hONUNkSklmY0hYR2xLd2JXU2tnNUl4X0J1SlBpM01fMjhqcVFFeUV5bmxRRWhsRzRUZ0JFNmNORmoxRklaQkZXcDR1Y0pwTFY0WVZzbzVqNGdLYXlOVjk2TkJfRURfdkE?oc=5",
      "domain": "axios.com",
      "tier": 2,
@@ -556,21 +547,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQk1iZ0lpUm1kTC1tYk1WMkJPU1MtUk1oSTJzbGJOU3Nvc2V0dk9Zajhkbm5EaGNMZE1PeWxJUzlYY2swYUt3ZGFfamo4ZDJMMWZWXzVFODdpV3VHaDdrQ1FFOEhBYkxtckVXWXJIdVUweGNvRHZoaS0xakZnYkNPV0Ezb3hyZw?oc=5",
+     "domain": "nbcnews.com",
+     "tier": 2,
+     "ok": true,
+     "quality": 0.71,
+     "title": "Entry-level workers are already feeling AI in the job market - NBC News",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX1dfNy10S3BZQ1JQbTdoa1RHZEpBTjRVQlJqMHQ5WURrSDZydmNPbHRveFFfX2tGVGV1R1hJRlotV3VQWUtZanBCMnJLX0d1ZGMxMFlQS3RjM2RXR0lLUWV5dkl3c29CNzNjQ19qcUNqTmxhbU5VSUFRYXhQU1N5TzVGc2lrcEgzZ2ZwTjUzb2JLZmpfUjFmYi1iLU8yMkNm?oc=5",
      "domain": "entrepreneur.com",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "AI Isn’t Taking Your Job. It’s Keeping You From Getting One. - Entrepreneur",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTNremJJSF9UTGZfM1NiRTFKbENZbno2aXJWb1UzU3AxakxEakIyZ2JNQWRxVkhoT3k4eS1TT2Z2TFJmVVc2bEV0allvU2xkbnNBYU9VQnlJZ05qVHNQQ2hPMlNFNXdSdmlnbm43NGd1NGgtR00wejcwTmRHNGxMRUxHOFI3d0pfeUp4bFF6T0VDU1hQRm1R?oc=5",
-     "domain": "finance.yahoo.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "AI Can Really, Really Take Your Job, And Cripple The Economy - Yahoo Finance",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -590,6 +581,15 @@
      "quality": 0.53,
      "title": "Will AI take my job? BLS projections, studies on young workers, layoffs and how to check your own job - globaloilshock.com",
      "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVy1MdHZITDRVbDI3UGo2YWVRZl9MT3ZzZ1hSdjlwRE1aZ200MTMxT1ptSkdwOFVKMTFfdjFUT21vMXE5WXkxUFpTWGk3b2VsWlZIUkZCRFZ5cWtTZlYtNDJuSE9HNUNPVWstT3M1Ukl3a0NnaFM1OGZBXzdGR2RCSnBIWFhjMUZRNVJEOXFyUkp2TS1YRTVycGhsS0d3UGZWaUp0TExwZ3FQa1piVE9kOVhBTnJlUkU?oc=5",
+     "domain": "tbsnews.net",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right - The Business Standard",
+     "note": "graded by publisher, Google News link"
     }
    ],
    "best_source": {
@@ -608,7 +608,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 60000,
+   "traffic": 62000,
    "news": [
     {
      "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet - WSJ",
@@ -668,7 +668,7 @@
     "niche_fit": 0.65,
     "source_quality": 0.83
    },
-   "score": 62.5,
+   "score": 62.6,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFWQWpidzhlRl9YR041M0NYQ1FJdmFhRmpEc1ZuOEFjcXM2TGxwbFNuLWhSNXF5bUFLMXI3V1JHeVc1M3NxSUJhLXVEb0NzbzRWeFZlWmJtVllNSHJUZzV1alVIVVhxYTlKX2lmZnpqblZzTGZaYUotbFlmbXkzRURVdlpuT0sySFhHaklhVDE?oc=5",
@@ -759,7 +759,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 54000,
+   "traffic": 60000,
    "news": [
     {
      "title": "Research: Social Media Bans Don’t Protect Young People’s Mental Health - FlaglerLive",
@@ -780,16 +780,16 @@
      "source_url": "https://www.desmoinesregister.com"
     },
     {
-     "title": "How states can strengthen social media regulations in 2027 - Route Fifty",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXI1SkQ1RVRMLVBBQUlUdzc3cGI3eEpoUHo0aXdTaDkyN0liQzFtcXlNdW5FTThKOEFhU2U5RV9oSnc4dkE5anZlRFozWDJVTFNnX3FGMDdsb0xiTzFfNUI2a2RqNHdtRGxfOGYzcGtXeGtOck1ybTBwNUpaVUIzSE8ydmt4WmhmTkNXVVgyOHQ3VTR0bS1RU1dXX2UtTjNIR0RraXBQeWJFcElhanZF?oc=5",
-     "source": "Route Fifty",
-     "source_url": "https://www.route-fifty.com"
-    },
-    {
      "title": "Teen mental health is rebounding in 10 countries despite high social media use - Dealroom",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXRDNk9WTkEzVXhydXN0MlROWjJBUGpyMWd4U1l2RmthZjFiYjBjcXlNVm9mOTFBWDlUT2lUeC14bjJqWU8xR3hzUG1xa2huNlk1clIyRGRmaHB3YjA2YTFPeGNnQmhWc2FUbUZ4Qk1wVEkzTGIwRmExbllPMWNQemEzWnFQWHBTTEJqaUF1Y3dsZnBEbmhEOXJrc3Jqa1JZVWFWNWFqQzBmUFRsZUVpM0t3?oc=5",
      "source": "Dealroom",
      "source_url": "https://app.dealroom.co"
+    },
+    {
+     "title": "How states can strengthen social media regulations in 2027 - Route Fifty",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXI1SkQ1RVRMLVBBQUlUdzc3cGI3eEpoUHo0aXdTaDkyN0liQzFtcXlNdW5FTThKOEFhU2U5RV9oSnc4dkE5anZlRFozWDJVTFNnX3FGMDdsb0xiTzFfNUI2a2RqNHdtRGxfOGYzcGtXeGtOck1ybTBwNUpaVUIzSE8ydmt4WmhmTkNXVVgyOHQ3VTR0bS1RU1dXX2UtTjNIR0RraXBQeWJFcElhanZF?oc=5",
+     "source": "Route Fifty",
+     "source_url": "https://www.route-fifty.com"
     },
     {
      "title": "Young people’s mental health is improving — why? - Financial Times",
@@ -814,12 +814,12 @@
     "youtube"
    ],
    "scores": {
-    "attention": 0.89,
+    "attention": 0.9,
     "breadth": 0.12,
     "niche_fit": 0.65,
     "source_quality": 0.83
    },
-   "score": 62.2,
+   "score": 62.5,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55QnJocWlQYUNGdUZRNE03czRXQkI2cDNNc2lFbnZtdW9TdHk5aXVtLTZ1WlB1X0lnOXVpLUd6NW1ISXQ2VWZUbHlhMng?oc=5",
@@ -849,21 +849,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXI1SkQ1RVRMLVBBQUlUdzc3cGI3eEpoUHo0aXdTaDkyN0liQzFtcXlNdW5FTThKOEFhU2U5RV9oSnc4dkE5anZlRFozWDJVTFNnX3FGMDdsb0xiTzFfNUI2a2RqNHdtRGxfOGYzcGtXeGtOck1ybTBwNUpaVUIzSE8ydmt4WmhmTkNXVVgyOHQ3VTR0bS1RU1dXX2UtTjNIR0RraXBQeWJFcElhanZF?oc=5",
-     "domain": "route-fifty.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "How states can strengthen social media regulations in 2027 - Route Fifty",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeXRDNk9WTkEzVXhydXN0MlROWjJBUGpyMWd4U1l2RmthZjFiYjBjcXlNVm9mOTFBWDlUT2lUeC14bjJqWU8xR3hzUG1xa2huNlk1clIyRGRmaHB3YjA2YTFPeGNnQmhWc2FUbUZ4Qk1wVEkzTGIwRmExbllPMWNQemEzWnFQWHBTTEJqaUF1Y3dsZnBEbmhEOXJrc3Jqa1JZVWFWNWFqQzBmUFRsZUVpM0t3?oc=5",
      "domain": "app.dealroom.co",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "Teen mental health is rebounding in 10 countries despite high social media use - Dealroom",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeXI1SkQ1RVRMLVBBQUlUdzc3cGI3eEpoUHo0aXdTaDkyN0liQzFtcXlNdW5FTThKOEFhU2U5RV9oSnc4dkE5anZlRFozWDJVTFNnX3FGMDdsb0xiTzFfNUI2a2RqNHdtRGxfOGYzcGtXeGtOck1ybTBwNUpaVUIzSE8ydmt4WmhmTkNXVVgyOHQ3VTR0bS1RU1dXX2UtTjNIR0RraXBQeWJFcElhanZF?oc=5",
+     "domain": "route-fifty.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "How states can strengthen social media regulations in 2027 - Route Fifty",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1210,7 +1210,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 112000,
+   "traffic": 114000,
    "news": [
     {
      "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate - ABC News - Breaking News, Latest News and Videos",
@@ -1268,7 +1268,7 @@
     "niche_fit": 0.5,
     "source_quality": 0.83
    },
-   "score": 56.6,
+   "score": 56.7,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5",
@@ -1359,7 +1359,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 166000,
+   "traffic": 162000,
    "news": [
     {
      "title": "Five extreme weather events in 2026 where climate change played a central role - Mongabay",
@@ -1417,7 +1417,7 @@
     "niche_fit": 0.45,
     "source_quality": 0.53
    },
-   "score": 53.3,
+   "score": 53.2,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPclB6UFBQZmZoU1RDOG5ySUQ1UWo5c2pTSHhaT3N6NDdTeDZWbTNyTVpfS2gtMHpmNEFoU0V3TkJfeGRhMjFHT2x1NmZTS3FTNjMwQWRicDVzYkxZTVI2d3RBdkNBZlNIazhnNkxmR3dqdTI0cjFXWlVzOGpIcmp1QWJ2SmdaRFhzYXBTbldQS0FzSTNaTG56QjhKVGIyOFJSeW92V1BVcXVrUERnaHJQOFhfeHcySG9CNjdR?oc=5",
@@ -1508,7 +1508,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 92000,
+   "traffic": 96000,
    "news": [
     {
      "title": "Older workers gain ground in industry, construction, and education - Valor International",
@@ -1566,7 +1566,7 @@
     "niche_fit": 0.5,
     "source_quality": 0.53
    },
-   "score": 53.1,
+   "score": 53.2,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRXVPbXVITEFuM2Z0V0dRampDRDc2UWdQRnFXRl9UODFCcGtoYWZnMHFvTi0tSjZZVTJUaXg2YzRtYkRiSkc3OUtRSm5UWFl1UFltSVI5OGNrWGVSOEpjSkl0OGlON3RnMFJWVHl4dHlCeUFkTEJfdEZ4VWNVS2Z3dzNFUE5zWjVLSXZXcjFCbFZGcVpDLWMyODJuSFR6YjJlZnRtMkVucGR5bWVKa3d5RmpJTF8xdFJtT3pNSGZrelJ4VzYzR29RVmhhc1DSAdsBQVVfeXFMTmJuMzdnZkk2UzVwOTZ2Mm1yZjBWZWxKeS1iNkJTQXNkb3E1MUU5d3ZMOWhKY1RMc3JyeEhfc0ZzbFpBeG0xakg2R3RialdZRkRPM0RwckFOOTV4YjFFUlJ1Y3UwN3dxU0hVdTcxZUNHcW1FdFdHbkJzSk9VX0pzdnJPaGExUUhueHdZWHlaU1B6cFZmN3VpMk96YXg1SVBqaUFMeDVPdnk0VHhtUW9ha2Y3OENJV0xDYjRxaHdmQzdhX3FGZ0lmTDVoOW92QVpOZmZ4N0Jmd21pZFRV?oc=5",
@@ -1806,7 +1806,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 72000,
+   "traffic": 70000,
    "news": [
     {
      "title": "CBA Launches Student Loan Confidence to Help Students and Families Make Informed Decisions About Higher Education - consumerbankers.com",
@@ -1815,16 +1815,16 @@
      "source_url": "https://consumerbankers.com"
     },
     {
-     "title": "Education Department Announces Major Revamp Of Student Loan Rules - Forbes",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmFJSHJWT0RJR0haX0VBQ1VwazRfdWh0X0E1Q1hwbFlISkNkQi1KRE40TE12LTFObHRJQ0pfQ1VfVGt3bXBlWERUUlpieFczZGQwSV9HMEtPbFNmMDZ2VUJ4WmxwTFRUSmdpd3pCNlkzc3d2RGI5SldjcmVWLUJGcDB0Q0daWkd5XzhLU0JtMV9Ed0ZQVk5pMEZlSXRGUGV4M2oxUGs5RUlFWEJObHJjNnh1S0x2Tk1q?oc=5",
-     "source": "Forbes",
-     "source_url": "https://www.forbes.com"
-    },
-    {
      "title": "MVSS Team member earns baccalaureate degree! - Florida Atlantic University",
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14ZzZkQllQd0tqUnNGU1M3aGRHaUs2bXlobkdLWGdFeVVzNWFkTTBLYVA4Uy1QeTFlSGZ2RmJoQWlhLWF4aGJsWXh1QmpYb2xmclk5U0hNNmFxRHlSSUE3S093N01NNV9TWWlHUmFYb3dzZGhMOXBwaA?oc=5",
      "source": "Florida Atlantic University",
      "source_url": "https://www.fau.edu"
+    },
+    {
+     "title": "Education Department Announces Major Revamp Of Student Loan Rules - Forbes",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmFJSHJWT0RJR0haX0VBQ1VwazRfdWh0X0E1Q1hwbFlISkNkQi1KRE40TE12LTFObHRJQ0pfQ1VfVGt3bXBlWERUUlpieFczZGQwSV9HMEtPbFNmMDZ2VUJ4WmxwTFRUSmdpd3pCNlkzc3d2RGI5SldjcmVWLUJGcDB0Q0daWkd5XzhLU0JtMV9Ed0ZQVk5pMEZlSXRGUGV4M2oxUGs5RUlFWEJObHJjNnh1S0x2Tk1q?oc=5",
+     "source": "Forbes",
+     "source_url": "https://www.forbes.com"
     },
     {
      "title": "The degree debate is asking the wrong question - Chief Learning Officer",
@@ -1859,12 +1859,12 @@
    ],
    "support": [],
    "scores": {
-    "attention": 0.92,
+    "attention": 0.91,
     "breadth": 0.0,
     "niche_fit": 0.4,
     "source_quality": 0.71
    },
-   "score": 51.2,
+   "score": 51.1,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNMXlzcVZ5REh3Y0xiNk9uMmYtUGQydWlkNHNLWGRjNnZESHVIaklCSk1adTg2OHJHbUVWVjNTdkNnRFpLTnhJbExlUThDRGZDNVNwUlA3anlwcWJfSjQySUU2NVJnd0ZZdV9hVHlkNU9SNkFVRU1VaHBDVU8xWG5xc2pYTzh6bzN1OXRNTGZlRDNGUGI4dVkzLUNUcXpIVG1lajMyZlJaeTZfX2d4bWFYLXpBb3VEdlI2eXNPYUlENzNqQ0VxSTNPZkFEMmI5bnpac0luNXpTdktibGxHMUtKaGpvVjBFWGEyclNMRw?oc=5",
@@ -1876,21 +1876,21 @@
      "note": "graded by publisher, Google News link"
     },
     {
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmFJSHJWT0RJR0haX0VBQ1VwazRfdWh0X0E1Q1hwbFlISkNkQi1KRE40TE12LTFObHRJQ0pfQ1VfVGt3bXBlWERUUlpieFczZGQwSV9HMEtPbFNmMDZ2VUJ4WmxwTFRUSmdpd3pCNlkzc3d2RGI5SldjcmVWLUJGcDB0Q0daWkd5XzhLU0JtMV9Ed0ZQVk5pMEZlSXRGUGV4M2oxUGs5RUlFWEJObHJjNnh1S0x2Tk1q?oc=5",
-     "domain": "forbes.com",
-     "tier": 2,
-     "ok": true,
-     "quality": 0.71,
-     "title": "Education Department Announces Major Revamp Of Student Loan Rules - Forbes",
-     "note": "graded by publisher, Google News link"
-    },
-    {
      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14ZzZkQllQd0tqUnNGU1M3aGRHaUs2bXlobkdLWGdFeVVzNWFkTTBLYVA4Uy1QeTFlSGZ2RmJoQWlhLWF4aGJsWXh1QmpYb2xmclk5U0hNNmFxRHlSSUE3S093N01NNV9TWWlHUmFYb3dzZGhMOXBwaA?oc=5",
      "domain": "fau.edu",
      "tier": 3,
      "ok": true,
      "quality": 0.53,
      "title": "MVSS Team member earns baccalaureate degree! - Florida Atlantic University",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmFJSHJWT0RJR0haX0VBQ1VwazRfdWh0X0E1Q1hwbFlISkNkQi1KRE40TE12LTFObHRJQ0pfQ1VfVGt3bXBlWERUUlpieFczZGQwSV9HMEtPbFNmMDZ2VUJ4WmxwTFRUSmdpd3pCNlkzc3d2RGI5SldjcmVWLUJGcDB0Q0daWkd5XzhLU0JtMV9Ed0ZQVk5pMEZlSXRGUGV4M2oxUGs5RUlFWEJObHJjNnh1S0x2Tk1q?oc=5",
+     "domain": "forbes.com",
+     "tier": 2,
+     "ok": true,
+     "quality": 0.71,
+     "title": "Education Department Announces Major Revamp Of Student Loan Rules - Forbes",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -1955,7 +1955,7 @@
    "geos": [
     "news"
    ],
-   "traffic": 114000,
+   "traffic": 120000,
    "news": [
     {
      "title": "Protests and tight budgets hit French businesses during festive season - Euronews.com",
@@ -1988,6 +1988,12 @@
      "source_url": "https://www.ft.com"
     },
     {
+     "title": "Cost of Living: We're Here to Help - The Mirror",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWm82UjNQUFdNZmhxeXBWVFpwZ3NqbTItUFQ4TzV3c0Myamx4djJGbWsyLWwyR29MbjlEWXBuRDBUR2dJLUhwMndkNmZseFJCVVcxX3gxQU9nVmJrVElPMFp2TkZKLV91WDlsZjNyY1l3TklhS1E?oc=5",
+     "source": "The Mirror",
+     "source_url": "https://www.mirror.co.uk"
+    },
+    {
      "title": "UK living standards stagnated in third quarter of year – ONS - The Guardian",
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFRHbFFaM21aRUhGamdsNWVXcURvVE9idzl3NXR6NkhpN3BfbE41SWZvRFVfUl9MaU5VQjNkODR0VFdvempLYmZoRTJ3RWpNUFBRLUlUbDdBSWthQXpTTzI5WXFhbWM5RWlTYm0yLVZDMGxsbHk2NzJSY0tSaXJCNjVJb3YySkY5ZWJISFBTQ1puQ2tDZ2VaeTNjZ1pqWkV2T2Z4aVltbFgtQQ?oc=5",
      "source": "The Guardian",
@@ -1998,24 +2004,18 @@
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZk9KV0M5RmwxeDlIMkp3Uzl1T0VzdTNIbC00dlpHU3VFQURGSmdMbFhuVy1hWk9qN20yZ3k5eHhNQjNPcEQwcnMzVnlpTTdwTE1JTHI1ai11NEJVbk5qYnEtUDkzQkxyOUdMTVo2TndEazZZUm1ST2VXY21hOFlINERPNGUxNS0xNElZRGNJWWxzNnB5TTFiMnZzUnJPa1ZyU20tYTRFS3BfRThpVDE5a29DaXRJQ2VnZWc?oc=5",
      "source": "WION",
      "source_url": "https://www.wionews.com"
-    },
-    {
-     "title": "Why Anger Boiled Over in Europe This Year - Foreign Policy",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUxqdnIxY1BpYzh0Rm1rR1F5VmdDY2JCcUNGTVlodVhjR3Y0WGwxVk1PVlRSNUlxZEczSXZJVGVRNWVaMGtPUmJ6X2V1RXBNX3lLRHVpbi1WUGJqS1NYLVdzdXl5MThjQTgwc3l4VVBNNENrMnQ3WG9kRThMd3FJcWQwbkJkOHFRcTd4TTgybjdoamJwTGZ0QnRxd0JWVWI1cHRqQVc1dw?oc=5",
-     "source": "Foreign Policy",
-     "source_url": "https://foreignpolicy.com"
     }
    ],
    "support": [
     "questions"
    ],
    "scores": {
-    "attention": 0.95,
+    "attention": 0.96,
     "breadth": 0.12,
     "niche_fit": 0.2,
     "source_quality": 0.83
    },
-   "score": 50.8,
+   "score": 51.0,
    "sources_checked": [
     {
      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ19KS3lscS01ZkYyeDl0NnhPTkd6bHVEanN6Vno5dWlaaURwTnJTYTVMcHBqdTM2RWpZcUNDZHZZZm1nS2RaV3FfQWNQTncyVFRLV0hKcTFEajdPNTlvdmtIdFFhSlBRam10cGFzeHlZbkNIXzB2WlNlbno5T1doN3FkZldTZTUtZkpMV3p4d1hveU9qY0FlX3V1N0FrR1ZTdEhQd1NOWmJySmhkNkJKZlFDTktmT09NZ01TaEhzTk53WkRR?oc=5",
@@ -2063,6 +2063,15 @@
      "note": "graded by publisher, Google News link"
     },
     {
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sWm82UjNQUFdNZmhxeXBWVFpwZ3NqbTItUFQ4TzV3c0Myamx4djJGbWsyLWwyR29MbjlEWXBuRDBUR2dJLUhwMndkNmZseFJCVVcxX3gxQU9nVmJrVElPMFp2TkZKLV91WDlsZjNyY1l3TklhS1E?oc=5",
+     "domain": "mirror.co.uk",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Cost of Living: We're Here to Help - The Mirror",
+     "note": "graded by publisher, Google News link"
+    },
+    {
      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFRHbFFaM21aRUhGamdsNWVXcURvVE9idzl3NXR6NkhpN3BfbE41SWZvRFVfUl9MaU5VQjNkODR0VFdvempLYmZoRTJ3RWpNUFBRLUlUbDdBSWthQXpTTzI5WXFhbWM5RWlTYm0yLVZDMGxsbHk2NzJSY0tSaXJCNjVJb3YySkY5ZWJISFBTQ1puQ2tDZ2VaeTNjZ1pqWkV2T2Z4aVltbFgtQQ?oc=5",
      "domain": "theguardian.com",
      "tier": 1,
@@ -2078,15 +2087,6 @@
      "ok": true,
      "quality": 0.53,
      "title": "NEET row, ICE crackdown, cost-of-living crisis: The protests that shook 2026 - WION",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdUxqdnIxY1BpYzh0Rm1rR1F5VmdDY2JCcUNGTVlodVhjR3Y0WGwxVk1PVlRSNUlxZEczSXZJVGVRNWVaMGtPUmJ6X2V1RXBNX3lLRHVpbi1WUGJqS1NYLVdzdXl5MThjQTgwc3l4VVBNNENrMnQ3WG9kRThMd3FJcWQwbkJkOHFRcTd4TTgybjdoamJwTGZ0QnRxd0JWVWI1cHRqQVc1dw?oc=5",
-     "domain": "foreignpolicy.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Why Anger Boiled Over in Europe This Year - Foreign Policy",
      "note": "graded by publisher, Google News link"
     }
    ],
@@ -2113,12 +2113,6 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeG9DcldkR24tRlptalFjMG1HNUpQLVA2VDAzUHl0T3dQTlJGSFJJSGRJYnJlV3VsbUdwa285c3VGb0V4U3VvQlJnamxhaUFPMU1Vdi1kc3MtQmZqaXlEejhmZ0M1Q3NvUnlwS0Z5NGtmd3ZGSEtWblVySVctQ0NZUW4wYkgwRG5LMDEwbW1tdWhGVmJnSDJ6Z290dk1ZbGhfZzhpQ3JPTW1ya3ZmVWpmdWdsbDBEUQ?oc=5",
      "source": "Canada.ca",
      "source_url": "https://www.canada.ca"
-    },
-    {
-     "title": "Canada: New Immigration Pilots for Rural and Francophone Minority Communities Forthcoming - Fragomen",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2Fwc3NLaWtmZ1BZTzNnUkVhOHRFV0dVdEpOQ05XM1o2SDhfS3d1WFdXN2hFTDBvbWlJYVNzaGhKLXdZN1R3ZTBDb0IxdzU1QkRRWlZmWGxBQkRtX3ZKemRXUjFSVF8xRWtlOTcxZEpKTkQ4VGs5RElFRjBUcTljZUJBY3pxY3J6blY5d1ROMlZmQ3UyVFVyTDdqRjFiRWxHalVkSW9Hb1JtV3lVWlBCTWRlNG00SzZhcmozUUM0M0hNOHhFR29OVDdmVHc3Zw?oc=5",
-     "source": "Fragomen",
-     "source_url": "https://www.fragomen.com"
     },
     {
      "title": "A&M Canadian Immigration Law Corporation Expands \"Digits Speak\" With Launch of Free Canadian Immigration Case Law Library - Yahoo Finance",
@@ -2151,6 +2145,12 @@
      "source_url": "https://www.cicnews.com"
     },
     {
+     "title": "Minimum Salary Changes Announced - Fragomen",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
+     "source": "Fragomen",
+     "source_url": "https://www.fragomen.com"
+    },
+    {
      "title": "Feds insist new Canada-India immigration pact fast-tracks applications. Opposition MPs want the details - CBC",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5QRGtJdmJYSzdaUXQwZXFlVjI1b3F3RWFGT180R216R0NCUDc3dnhvWjdOUjd4bUJfTjdVZ2hhV3NxdTVyWDVlYVVqaUZET3NwOVdMOUZQWnI3UTlUdk4yZ0xER2o?oc=5",
      "source": "CBC",
@@ -2175,15 +2175,6 @@
      "ok": true,
      "quality": 0.53,
      "title": "Statement on International Migrants Day - Canada.ca",
-     "note": "graded by publisher, Google News link"
-    },
-    {
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQa2Fwc3NLaWtmZ1BZTzNnUkVhOHRFV0dVdEpOQ05XM1o2SDhfS3d1WFdXN2hFTDBvbWlJYVNzaGhKLXdZN1R3ZTBDb0IxdzU1QkRRWlZmWGxBQkRtX3ZKemRXUjFSVF8xRWtlOTcxZEpKTkQ4VGs5RElFRjBUcTljZUJBY3pxY3J6blY5d1ROMlZmQ3UyVFVyTDdqRjFiRWxHalVkSW9Hb1JtV3lVWlBCTWRlNG00SzZhcmozUUM0M0hNOHhFR29OVDdmVHc3Zw?oc=5",
-     "domain": "fragomen.com",
-     "tier": 3,
-     "ok": true,
-     "quality": 0.53,
-     "title": "Canada: New Immigration Pilots for Rural and Francophone Minority Communities Forthcoming - Fragomen",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -2229,6 +2220,15 @@
      "ok": true,
      "quality": 0.53,
      "title": "Canada extends pause on group sponsorship of refugees through 2027 - CIC News",
+     "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80UnB1R0JGS05lRXlqSTlJVEIzZnhwc3AxWTlwaU8yVERVM0UzV2s0WTRlVnVTLXVUazVfdHB1Yi1UWS1TZloyTWVFSFJxaTl4bXQ0S3RwX3VpMXBEU0xydlpYOUN3YW5wbHV4dHE5NkExZm9IN1ZrZTJfdw?oc=5",
+     "domain": "fragomen.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Minimum Salary Changes Announced - Fragomen",
      "note": "graded by publisher, Google News link"
     },
     {
@@ -2406,14 +2406,8 @@
    "geos": [
     "news"
    ],
-   "traffic": 116000,
+   "traffic": 120000,
    "news": [
-    {
-     "title": "US population grows at lowest rate since records began, as more people leave than enter - BBC",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yNEczS0MzaFpSUEpJZ19SLXMybWdGcXRobXJndzI5RHlYVnJ5MGJuX3JSWTZGb1hxYjJJWWd2Z2NqRm1GZ25JNHR4X19CUzVxWEhSbE9LZnhLT0E?oc=5",
-     "source": "BBC",
-     "source_url": "https://www.bbc.com"
-    },
     {
      "title": "The U.S. population grew at the slowest rate ever recorded amid Trump's immigration crackdown - PBS",
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUnZUMHMzLTJYQmJ3MndKWTVDQnlVbUltVGxXTDliT2xpMXBBdlZFR0ktR28xbEFIQlJpdVVoRHZOd2JDbmNyeHZzdldFaE1qMmtIdGxTUnlFRXlnNlRkZmZ2b2FYdUlfMTJGZDlYNDJxek5Ld3g2X2NIc3p6cUViRjJjNnhWRDhkMjlPdzgyR0xMeWpQVFJUSEhJblpWZDlwZkc3dHNkYXZ3OU1xMlBkeHQ1TDJTUnMxZG1nTFRLaG1YYllwc3pXWA?oc=5",
@@ -2455,6 +2449,12 @@
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOUpISldJaHpxcUpKbVV4V0RyQS1BNGNxN2FRUEI2OWtyeWhVY0VzSXQ2Tnk1RE0yUnBtU28zQWNwWFhPV1pyMUhlTEt4VVRNYUFHa2lHRTFEWDNsQ3NCLTRCWDUxT2ZEeC1iOV9mbkRUQjZPVmkyRndrUkVaZG5yWFVRQVdMYWVRVzE3QzhYUUV0OEVmOURtUzE1N2hCVXRub1liazFjb210eWs4?oc=5",
      "source": "Anadolu Ajansı",
      "source_url": "https://www.aa.com.tr"
+    },
+    {
+     "title": "Why women are waiting to have kids - Spectrum News",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3JOZ3pXc1M5cjVlcUV4Ti1sMV9Eek45ZTF5MHlZUF9EancyM3lRbWRjNnpLV0lwXzBzV09sQzFGYlY5RmRMYUNhOGN0Zklpa3l6NjdTTmxQWUhSZjhpSktUVEp0eGZkcGh0TnBUWnY4dFk5YmtFdWtnS2RKR05VcjJOc2hsYW9VLTU2bg?oc=5",
+     "source": "Spectrum News",
+     "source_url": "https://spectrumnews1.com"
     }
    ],
    "support": [],
@@ -2464,17 +2464,8 @@
     "niche_fit": 0.2,
     "source_quality": 0.83
    },
-   "score": 47.7,
+   "score": 47.8,
    "sources_checked": [
-    {
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yNEczS0MzaFpSUEpJZ19SLXMybWdGcXRobXJndzI5RHlYVnJ5MGJuX3JSWTZGb1hxYjJJWWd2Z2NqRm1GZ25JNHR4X19CUzVxWEhSbE9LZnhLT0E?oc=5",
-     "domain": "bbc.com",
-     "tier": 1,
-     "ok": true,
-     "quality": 0.83,
-     "title": "US population grows at lowest rate since records began, as more people leave than enter - BBC",
-     "note": "graded by publisher, Google News link"
-    },
     {
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUnZUMHMzLTJYQmJ3MndKWTVDQnlVbUltVGxXTDliT2xpMXBBdlZFR0ktR28xbEFIQlJpdVVoRHZOd2JDbmNyeHZzdldFaE1qMmtIdGxTUnlFRXlnNlRkZmZ2b2FYdUlfMTJGZDlYNDJxek5Ld3g2X2NIc3p6cUViRjJjNnhWRDhkMjlPdzgyR0xMeWpQVFJUSEhJblpWZDlwZkc3dHNkYXZ3OU1xMlBkeHQ1TDJTUnMxZG1nTFRLaG1YYllwc3pXWA?oc=5",
      "domain": "pbs.org",
@@ -2537,15 +2528,24 @@
      "quality": 0.53,
      "title": "Italy's fertility rate hits record low of 1.14 children per woman: Data - Anadolu Ajansı",
      "note": "graded by publisher, Google News link"
+    },
+    {
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS3JOZ3pXc1M5cjVlcUV4Ti1sMV9Eek45ZTF5MHlZUF9EancyM3lRbWRjNnpLV0lwXzBzV09sQzFGYlY5RmRMYUNhOGN0Zklpa3l6NjdTTmxQWUhSZjhpSktUVEp0eGZkcGh0TnBUWnY4dFk5YmtFdWtnS2RKR05VcjJOc2hsYW9VLTU2bg?oc=5",
+     "domain": "spectrumnews1.com",
+     "tier": 3,
+     "ok": true,
+     "quality": 0.53,
+     "title": "Why women are waiting to have kids - Spectrum News",
+     "note": "graded by publisher, Google News link"
     }
    ],
    "best_source": {
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yNEczS0MzaFpSUEpJZ19SLXMybWdGcXRobXJndzI5RHlYVnJ5MGJuX3JSWTZGb1hxYjJJWWd2Z2NqRm1GZ25JNHR4X19CUzVxWEhSbE9LZnhLT0E?oc=5",
-    "domain": "bbc.com",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZE44Mi1yaks3UHV2WmM2bFVnc1NwQ2RpNVVSN3RBeGp2RktVOHZTRVQwMUl6Q0JrOFlfQmtVSmNFQmM3SDljS01BMHhQeFJrcDFEU0NvLVJiUkowY3d4bDV5bktGNlZrRzMzbndoa0hnaVEtenRYQ09xX3pqSXUzM2dLenptbXViZkk4bG4zelVROExVNUxaV2wyV2g2b2o5LW1mbF9fOEhpaEJxZWg3S1lPV0VTaGpnX1RZdHhWT0JCcWdIdThLZGw3R2loc1hndTFlcg?oc=5",
+    "domain": "theguardian.com",
     "tier": 1,
     "ok": true,
     "quality": 0.83,
-    "title": "US population grows at lowest rate since records began, as more people leave than enter - BBC",
+    "title": "Make it easier for women to have babies, says Bridget Phillipson - The Guardian",
     "note": "graded by publisher, Google News link"
    }
   },
@@ -2704,7 +2704,7 @@
    "geos": [
     "AU"
    ],
-   "traffic": 200,
+   "traffic": 1000,
    "news": [
     {
      "title": "Trump will sign sweeping export controls bill despite reservations",
@@ -2712,24 +2712,24 @@
      "source": "NBC News"
     },
     {
-     "title": "Trump says he won’t veto legislation restricting AI chip exports",
-     "url": "https://www.ms.now/news/trump-ai-chip-export-bill-veto",
-     "source": "MS NOW"
+     "title": "Trump Says He Plans to Sign Chip Control Legislation",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "source": "The New York Times"
     },
     {
-     "title": "Trump says he’ll sign bill restricting export of advanced chips",
-     "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
-     "source": "CNN"
+     "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+     "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+     "source": "Yahoo Finance"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.43,
+    "attention": 0.57,
     "breadth": 0.0,
     "niche_fit": 0.5,
     "source_quality": 0.88
    },
-   "score": 39.0,
+   "score": 43.6,
    "sources_checked": [
     {
      "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
@@ -2744,28 +2744,23 @@
      "title": "Trump will sign sweeping export controls bill despite reservations"
     },
     {
-     "url": "https://www.ms.now/news/trump-ai-chip-export-bill-veto",
-     "domain": "ms.now",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "domain": "nytimes.com",
+     "tier": 1,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+     "domain": "finance.yahoo.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 646,
+     "words": 326,
      "age_days": 0,
-     "outbound_links": 40,
-     "quality": 0.7,
-     "title": "Trump says he won’t veto legislation restricting AI chip exports"
-    },
-    {
-     "url": "https://www.cnn.com/2026/12/24/politics/trump-chip-bill",
-     "domain": "cnn.com",
-     "tier": 2,
-     "ok": true,
-     "status": 200,
-     "words": 657,
-     "age_days": 0,
-     "outbound_links": 49,
-     "quality": 0.88,
-     "title": "Trump says he’ll sign bill restricting export of advanced chips | CNN Politics"
+     "outbound_links": 309,
+     "quality": 0.59,
+     "title": "Trump says he'll sign sweeping AI chips export bill: Report"
     }
    ],
    "best_source": {
@@ -2782,169 +2777,167 @@
    }
   },
   {
-   "topic": "snow in thredbo",
+   "topic": "gta vi",
    "kind": "google_trend",
    "geos": [
-    "AU"
+    "CA"
    ],
-   "traffic": 2000,
+   "traffic": 200,
    "news": [
     {
-     "title": "Dreams of a white Christmas as snow blankets parts of NSW",
-     "url": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
+     "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
+     "url": "https://www.techpowerup.com/356092/take-twos-latest-dmca-notice-knocks-gta-6-pc-port-vodka-off-github",
+     "source": "TechPowerUp"
     },
     {
-     "title": "Australian mainland set for first white Christmas in 20 years",
-     "url": "https://www.bbc.com/news/articles/cq399ndx0wwzo",
-     "source": "BBC"
+     "title": "VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice",
+     "url": "https://www.invenglobal.com/articles/30359/vodkas-unofficial-gta-vi-pc-port-disappears-from-github-after-take-two-dmca-notice",
+     "source": "Inven Global"
     },
     {
-     "title": "Australia gets a rare white Christmas as snow hits Thredbo during summer season",
-     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy186xfp00270ho703b5jel0",
-     "source": "9Now"
+     "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+     "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+     "source": "CNBC"
     }
    ],
-   "support": [],
+   "support": [
+    "questions",
+    "youtube"
+   ],
    "scores": {
-    "attention": 0.62,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.9
+    "attention": 0.43,
+    "breadth": 0.25,
+    "niche_fit": 0.23,
+    "source_quality": 0.82
    },
-   "score": 30.8,
+   "score": 36.4,
    "sources_checked": [
     {
-     "url": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266",
-     "domain": "abc.net.au",
+     "url": "https://www.techpowerup.com/356092/take-twos-latest-dmca-notice-knocks-gta-6-pc-port-vodka-off-github",
+     "domain": "techpowerup.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 664,
-     "age_days": 0,
-     "outbound_links": 41,
-     "quality": 0.7,
-     "title": "NSW Snowy Mountains dreaming of a white Christmas after summer snowfall - ABC News"
-    },
-    {
-     "url": "https://www.bbc.com/news/articles/cq399ndx0wwzo",
-     "domain": "bbc.com",
-     "tier": 1,
-     "ok": true,
-     "status": 200,
-     "words": 355,
-     "age_days": 0,
-     "outbound_links": 15,
-     "quality": 0.9,
-     "title": "Australian mainland set for first white Christmas in 20 years"
-    },
-    {
-     "url": "https://www.9now.com.au/9news-latest-news/season-2026/clip-cmy186xfp00270ho703b5jel0",
-     "domain": "9now.com.au",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 0,
+     "words": 28,
      "age_days": null,
      "outbound_links": 0,
-     "quality": 0.35,
-     "title": "Watch 9News Latest Stories - Season 2026 - Australia gets a rare white Christmas as snow hits Thredbo during summer season | 9Now"
+     "quality": 0.36,
+     "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub | TechPowerUp"
+    },
+    {
+     "url": "https://www.invenglobal.com/articles/30359/vodkas-unofficial-gta-vi-pc-port-disappears-from-github-after-take-two-dmca-notice",
+     "domain": "invenglobal.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 515,
+     "age_days": 1,
+     "outbound_links": 17,
+     "quality": 0.65,
+     "title": "VODKA's unofficial GTA VI PC port disappears from GitHub after Take-Two DMCA notice - Inven Global"
+    },
+    {
+     "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+     "domain": "cnbc.com",
+     "tier": 2,
+     "ok": true,
+     "status": 200,
+     "words": 995,
+     "age_days": 5,
+     "outbound_links": 48,
+     "quality": 0.82,
+     "title": "Bootleg console-only GTA VI is now running on PC, thanks in part to AI"
     }
    ],
    "best_source": {
-    "url": "https://www.bbc.com/news/articles/cq399ndx0wwzo",
-    "domain": "bbc.com",
-    "tier": 1,
+    "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+    "domain": "cnbc.com",
+    "tier": 2,
     "ok": true,
     "status": 200,
-    "words": 355,
-    "age_days": 0,
-    "outbound_links": 15,
-    "quality": 0.9,
-    "title": "Australian mainland set for first white Christmas in 20 years"
+    "words": 995,
+    "age_days": 5,
+    "outbound_links": 48,
+    "quality": 0.82,
+    "title": "Bootleg console-only GTA VI is now running on PC, thanks in part to AI"
    }
   },
   {
-   "topic": "bill murray",
+   "topic": "netflix r-rated thriller views",
    "kind": "google_trend",
    "geos": [
     "US"
    ],
-   "traffic": 2000,
+   "traffic": 5000,
    "news": [
     {
-     "title": "38 Years Later, Bill Murray's Best Scrooged Line Is Still The Greatest Christmas Eve Quote",
-     "url": "https://www.slashfilm.com/2354801/bill-murray-best-scrooged-line-greatest-christmas-eve-quote/",
-     "source": "SlashFilm"
+     "title": "Netflix's (Very) R-Rated 8-Part Thriller Adds Another 2.2 Million Views After 6 Weeks in the Top 10",
+     "url": "https://movieweb.com/the-body-stream-netflix-tudum-december-2026/",
+     "source": "MovieWeb"
     },
     {
-     "title": "A Christmas Carol’s Best Line Is the Greatest Quote in Book History",
-     "url": "https://www.cbr.com/christmas-carol-best-quote-book-history/",
-     "source": "Comic Book Resources"
+     "title": "Netflix’s 8-Part Yellowjackets Rival Officially Crosses 1 Billion Minutes Views",
+     "url": "https://www.imdb.com/news/ni66162442/?ref_=nmnw_art_perm",
+     "source": "IMDb"
     },
     {
-     "title": "Bill Murray's 101-Minute Fantasy Classic Is No. 1 on Free Streaming 3 Days Before Christmas",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/bill-murrays-101-minute-fantasy-020011256.html",
-     "source": "Yahoo"
+     "title": "How The Body Cast Really Feels About Public Call to Cancel Show",
+     "url": "https://www.eonline.com/news/1439001/the-bodys-quinn-shephard-kristina-bogic-cast-defend-show-amid-backlash",
+     "source": "E! News"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.62,
+    "attention": 0.7,
     "breadth": 0.0,
     "niche_fit": 0.0,
-    "source_quality": 0.7
+    "source_quality": 0.68
    },
-   "score": 28.8,
+   "score": 31.2,
    "sources_checked": [
     {
-     "url": "https://www.slashfilm.com/2354801/bill-murray-best-scrooged-line-greatest-christmas-eve-quote/",
-     "domain": "slashfilm.com",
+     "url": "https://movieweb.com/the-body-stream-netflix-tudum-december-2026/",
+     "domain": "movieweb.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 822,
+     "words": 516,
      "age_days": 0,
-     "outbound_links": 18,
-     "quality": 0.7,
-     "title": "38 Years Later, Bill Murray's Best Scrooged Line Is Still The Greatest Christmas Eve Quote"
+     "outbound_links": 67,
+     "quality": 0.67,
+     "title": "Netflix's (Very) R-Rated 8-Part Thriller Adds Another 2.2 Million Views After 6 Weeks in the Top 10"
     },
     {
-     "url": "https://www.cbr.com/christmas-carol-best-quote-book-history/",
-     "domain": "cbr.com",
+     "url": "https://www.imdb.com/news/ni66162442/?ref_=nmnw_art_perm",
+     "domain": "imdb.com",
      "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 1334,
-     "age_days": 0,
-     "outbound_links": 57,
-     "quality": 0.7,
-     "title": "A Christmas Carol’s Best Line Is the Greatest Quote in Book History"
+     "ok": false,
+     "status": 202
     },
     {
-     "url": "https://www.yahoo.com/entertainment/movies/articles/bill-murrays-101-minute-fantasy-020011256.html",
-     "domain": "yahoo.com",
+     "url": "https://www.eonline.com/news/1439001/the-bodys-quinn-shephard-kristina-bogic-cast-defend-show-amid-backlash",
+     "domain": "eonline.com",
      "tier": 3,
      "ok": true,
      "status": 200,
-     "words": 442,
-     "age_days": 1,
-     "outbound_links": 99,
-     "quality": 0.62,
-     "title": "Bill Murray's 101-Minute Fantasy Classic Is No. 1 on Free Streaming 3 Days Before Christmas"
+     "words": 1590,
+     "age_days": 2,
+     "outbound_links": 21,
+     "quality": 0.68,
+     "title": "The Body's Quinn Shephard, Kristina Bogic, Cast Defend Show Amid Backlash"
     }
    ],
    "best_source": {
-    "url": "https://www.slashfilm.com/2354801/bill-murray-best-scrooged-line-greatest-christmas-eve-quote/",
-    "domain": "slashfilm.com",
+    "url": "https://www.eonline.com/news/1439001/the-bodys-quinn-shephard-kristina-bogic-cast-defend-show-amid-backlash",
+    "domain": "eonline.com",
     "tier": 3,
     "ok": true,
     "status": 200,
-    "words": 822,
-    "age_days": 0,
-    "outbound_links": 18,
-    "quality": 0.7,
-    "title": "38 Years Later, Bill Murray's Best Scrooged Line Is Still The Greatest Christmas Eve Quote"
+    "words": 1590,
+    "age_days": 2,
+    "outbound_links": 21,
+    "quality": 0.68,
+    "title": "The Body's Quinn Shephard, Kristina Bogic, Cast Defend Show Amid Backlash"
    }
   },
   {
@@ -3031,303 +3024,7 @@
    }
   },
   {
-   "topic": "taser",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show",
-     "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
-     "source": "CBS News"
-    },
-    {
-     "title": "A cop tased a 70-year-old. Now a small town faces the national spotlight",
-     "url": "https://www.usatoday.com/story/news/crime/2026/12/22/howe-police-national-spotlight/93234162007/",
-     "source": "USA Today"
-    },
-    {
-     "title": "Cop Who Tased 70-Year-Old Woman Was Not Certified",
-     "url": "https://www.newser.com/story/402222/cop-who-tased-70-year-old-woman-wasnt-certified.html",
-     "source": "Newser"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.57,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.88
-   },
-   "score": 28.6,
-   "sources_checked": [
-    {
-     "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
-     "domain": "cbsnews.com",
-     "tier": 2,
-     "ok": true,
-     "status": 200,
-     "words": 682,
-     "age_days": 0,
-     "outbound_links": 47,
-     "quality": 0.88,
-     "title": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show - CBS News"
-    },
-    {
-     "url": "https://www.usatoday.com/story/news/crime/2026/12/22/howe-police-national-spotlight/93234162007/",
-     "domain": "usatoday.com",
-     "tier": 3,
-     "ok": false,
-     "status": 402
-    },
-    {
-     "url": "https://www.newser.com/story/402222/cop-who-tased-70-year-old-woman-wasnt-certified.html",
-     "domain": "newser.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 356,
-     "age_days": 0,
-     "outbound_links": 19,
-     "quality": 0.6,
-     "title": "Cop Who Tased 70-Year-Old Woman Was Not Certified"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
-    "domain": "cbsnews.com",
-    "tier": 2,
-    "ok": true,
-    "status": 200,
-    "words": 682,
-    "age_days": 0,
-    "outbound_links": 47,
-    "quality": 0.88,
-    "title": "Oklahoma officer who used Taser on 70-year-old woman wasn't fully certified, records show - CBS News"
-   }
-  },
-  {
-   "topic": "scarlett johansson netflix sci-fi movie",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "‘Ray Gunn’ Hits Netflix Top Movies List in First Week",
-     "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/",
-     "source": "Animation Magazine"
-    },
-    {
-     "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Scores 10 Million Hours Viewed in 1 Week",
-     "url": "https://movieweb.com/ray-gunn-scarlett-johansson-netflix-tudum-stream-december-2026/",
-     "source": "MovieWeb"
-    },
-    {
-     "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters",
-     "url": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/",
-     "source": "SlashFilm"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.57,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.7
-   },
-   "score": 26.8,
-   "sources_checked": [
-    {
-     "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/",
-     "domain": "animationmagazine.net",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 344,
-     "age_days": 0,
-     "outbound_links": 43,
-     "quality": 0.59,
-     "title": "'Ray Gunn' Hits Netflix Top Movies List in First Week - Animation Magazine"
-    },
-    {
-     "url": "https://movieweb.com/ray-gunn-scarlett-johansson-netflix-tudum-stream-december-2026/",
-     "domain": "movieweb.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 408,
-     "age_days": 0,
-     "outbound_links": 64,
-     "quality": 0.62,
-     "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Scores 10 Million Hours Viewed in 1 Week"
-    },
-    {
-     "url": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/",
-     "domain": "slashfilm.com",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 800,
-     "age_days": 0,
-     "outbound_links": 19,
-     "quality": 0.7,
-     "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters"
-    }
-   ],
-   "best_source": {
-    "url": "https://www.slashfilm.com/2345878/ray-gunn-wildwood-one-rule-animation/",
-    "domain": "slashfilm.com",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 800,
-    "age_days": 0,
-    "outbound_links": 19,
-    "quality": 0.7,
-    "title": "Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters"
-   }
-  },
-  {
-   "topic": "ford suv toxic fumes recall",
-   "kind": "google_trend",
-   "geos": [
-    "US"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
-     "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
-     "source": "WSJ"
-    },
-    {
-     "title": "Ford issues new warning to owners of recalled SUVs as lawsuits mount",
-     "url": "https://www.freep.com/story/money/cars/ford/2026/12/24/ford-advises-fresh-air-medical-attention-to-drivers-amid-suv-recall/93373398007/",
-     "source": "Detroit Free Press"
-    },
-    {
-     "title": "College Couple Died Feet from Dorm Due to Hidden Defect in Vehicle That Manufacturer Allegedly Knew About: Lawsuit",
-     "url": "https://people.com/college-couple-died-feet-from-dorm-due-to-hidden-defect-in-vehicle-that-manufacturer-allegedly-knew-about-12406853",
-     "source": "People.com"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.57,
-    "breadth": 0.0,
-    "niche_fit": 0.1,
-    "source_quality": 0.3
-   },
-   "score": 25.8,
-   "sources_checked": [
-    {
-     "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
-     "domain": "wsj.com",
-     "tier": 1,
-     "ok": false,
-     "status": 401
-    },
-    {
-     "url": "https://www.freep.com/story/money/cars/ford/2026/12/24/ford-advises-fresh-air-medical-attention-to-drivers-amid-suv-recall/93373398007/",
-     "domain": "freep.com",
-     "tier": 3,
-     "ok": false,
-     "status": 402
-    },
-    {
-     "url": "https://people.com/college-couple-died-feet-from-dorm-due-to-hidden-defect-in-vehicle-that-manufacturer-allegedly-knew-about-12406853",
-     "domain": "people.com",
-     "tier": 3,
-     "ok": false,
-     "status": 403
-    }
-   ],
-   "best_source": null
-  },
-  {
-   "topic": "électricité",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 1000,
-   "news": [
-    {
-     "title": "Forts vents: plus de 40 000 foyers sans électricité, majoritairement en Montérégie",
-     "url": "https://www.journaldemontreal.com/2026/12/24/forts-vents-plus-de-40-000-foyers-sans-electricite",
-     "source": "Le Journal de Montréal"
-    },
-    {
-     "title": "Une portion du boulevard Patrick fermée en raison d’une chute de fils électriques",
-     "url": "https://www.journalexpress.ca/faits-divers/une-portion-du-boulevard-patrick-fermee-en-raison-dune-chute-de-fils-electriques/",
-     "source": "L'Express de Drummondville"
-    },
-    {
-     "title": "Pannes de courant à Drummondville : plus de 2 400 adresses privées d’électricité à quelques heures de Noël en raison des forts vents – Vingt55",
-     "url": "https://vingt55.ca/pannes-de-courant-a-drummondville-plus-de-2-400-adresses-privees-delectricite-a-quelques-heures-de-noel-en-raison-des-forts-vents/",
-     "source": "Vingt55"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.57,
-    "breadth": 0.0,
-    "niche_fit": 0.0,
-    "source_quality": 0.54
-   },
-   "score": 25.2,
-   "sources_checked": [
-    {
-     "url": "https://www.journaldemontreal.com/2026/12/24/forts-vents-plus-de-40-000-foyers-sans-electricite",
-     "domain": "journaldemontreal.com",
-     "tier": 3,
-     "ok": false,
-     "status": 403
-    },
-    {
-     "url": "https://www.journalexpress.ca/faits-divers/une-portion-du-boulevard-patrick-fermee-en-raison-dune-chute-de-fils-electriques/",
-     "domain": "journalexpress.ca",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 209,
-     "age_days": 0,
-     "outbound_links": 16,
-     "quality": 0.54,
-     "title": "Une portion du boulevard Patrick fermée en raison d’une chute de fils électriques - L'Express"
-    },
-    {
-     "url": "https://vingt55.ca/pannes-de-courant-a-drummondville-plus-de-2-400-adresses-privees-delectricite-a-quelques-heures-de-noel-en-raison-des-forts-vents/",
-     "domain": "vingt55.ca",
-     "tier": 3,
-     "ok": true,
-     "status": 200,
-     "words": 0,
-     "age_days": null,
-     "outbound_links": 0,
-     "quality": 0.35,
-     "title": "One moment, please..."
-    }
-   ],
-   "best_source": {
-    "url": "https://www.journalexpress.ca/faits-divers/une-portion-du-boulevard-patrick-fermee-en-raison-dune-chute-de-fils-electriques/",
-    "domain": "journalexpress.ca",
-    "tier": 3,
-    "ok": true,
-    "status": 200,
-    "words": 209,
-    "age_days": 0,
-    "outbound_links": 16,
-    "quality": 0.54,
-    "title": "Une portion du boulevard Patrick fermée en raison d’une chute de fils électriques - L'Express"
-   }
-  },
-  {
-   "topic": "national grid power outage",
+   "topic": "hegseth pentagon immigration enforcement support",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3335,30 +3032,330 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Heavy rain soaks the Northeast as strong winds threaten to topple trees and knock out power",
-     "url": "https://www.cnn.com/2026/12/22/weather/live-news/snow-storm-holiday-travel-climate",
-     "source": "CNN"
+     "title": "Hegseth approves Pentagon assistance to ICE for deportation flights",
+     "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+     "source": "The Hill"
     },
     {
-     "title": "RIEMA urges residents to watch for flooding, use caution on roads",
-     "url": "https://turnto10.com/news/local/rhode-island-emergency-management-agency-urges-residents-to-watch-for-flooding-use-caution-on-roads-holiday-prepare-flood-december-24-2026",
-     "source": "WJAR"
+     "title": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+     "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+     "source": "AP News"
     },
     {
-     "title": "Downed trees shut down roads across Mass. during Christmas Eve storm",
-     "url": "https://www.wcvb.com/article/downed-trees-shut-down-roads-across-mass-during-christmas-eve-storm/74791296",
-     "source": "WCVB"
+     "title": "Hegseth authorizes more military flights for ICE deportations",
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+     "source": "Military Times"
     }
    ],
-   "support": [
-    "questions"
-   ],
+   "support": [],
    "scores": {
     "attention": 0.43,
-    "breadth": 0.12,
+    "breadth": 0.0,
+    "niche_fit": 0.2,
+    "source_quality": 0.7
+   },
+   "score": 28.2,
+   "sources_checked": [
+    {
+     "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
+     "domain": "thehill.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+     "domain": "apnews.com",
+     "tier": 1,
+     "ok": false,
+     "status": 403
+    },
+    {
+     "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+     "domain": "militarytimes.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 904,
+     "age_days": 0,
+     "outbound_links": 52,
+     "quality": 0.7,
+     "title": "Hegseth authorizes more military flights for ICE deportations"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+    "domain": "militarytimes.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 904,
+    "age_days": 0,
+    "outbound_links": 52,
+    "quality": 0.7,
+    "title": "Hegseth authorizes more military flights for ICE deportations"
+   }
+  },
+  {
+   "topic": "tulane football",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Dagan Bruno bursts for 33-yard TD as Tulane ties Wyoming",
+     "url": "https://www.espn.com/video/clip/_/id/50874739/dagan-bruno-bursts-33-yard-td-tulane-ties-wyoming",
+     "source": "ESPN"
+    },
+    {
+     "title": "Wyoming vs Tulane Prediction, Odds, Time: 2026 New Mexico Bowl Picks",
+     "url": "https://www.actionnetwork.com/ncaaf/wyoming-cowboys-vs-tulane-green-wave-prediction-pick-odds-new-mexico-bowl-thursday-december-24",
+     "source": "Action Network"
+    },
+    {
+     "title": "Christmas Eve Bowl Games: NCAA Football Expert Picks & Predictions (12/24)",
+     "url": "https://www.bettingnews.com/articles/ncaaf/ncaa-football-expert-picks-predictions-2026-12-24/",
+     "source": "Betting News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.2,
+    "source_quality": 0.7
+   },
+   "score": 28.2,
+   "sources_checked": [
+    {
+     "url": "https://www.espn.com/video/clip/_/id/50874739/dagan-bruno-bursts-33-yard-td-tulane-ties-wyoming",
+     "domain": "espn.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.actionnetwork.com/ncaaf/wyoming-cowboys-vs-tulane-green-wave-prediction-pick-odds-new-mexico-bowl-thursday-december-24",
+     "domain": "actionnetwork.com",
+     "tier": 3,
+     "ok": false,
+     "status": 202
+    },
+    {
+     "url": "https://www.bettingnews.com/articles/ncaaf/ncaa-football-expert-picks-predictions-2026-12-24/",
+     "domain": "bettingnews.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 953,
+     "age_days": 0,
+     "outbound_links": 37,
+     "quality": 0.7,
+     "title": "NCAA Football Expert Picks and Predictions (12/24) | Betting News"
+    }
+   ],
+   "best_source": {
+    "url": "https://www.bettingnews.com/articles/ncaaf/ncaa-football-expert-picks-predictions-2026-12-24/",
+    "domain": "bettingnews.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 953,
+    "age_days": 0,
+    "outbound_links": 37,
+    "quality": 0.7,
+    "title": "NCAA Football Expert Picks and Predictions (12/24) | Betting News"
+   }
+  },
+  {
+   "topic": "delta plane off runway",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 2000,
+   "news": [
+    {
+     "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
+     "url": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
+     "source": "Fox News"
+    },
+    {
+     "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays",
+     "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
+     "source": "5 EYEWITNESS NEWS"
+    },
+    {
+     "title": "Delta plane veers off taxiway while preparing to depart MSP Airport",
+     "url": "https://bringmethenews.com/minnesota-lifestyle/delta-plane-veers-off-taxiway-while-preparing-to-depart-msp-airport",
+     "source": "Bring Me The News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.62,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.6
+   },
+   "score": 27.8,
+   "sources_checked": [
+    {
+     "url": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
+     "domain": "foxnews.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 258,
+     "age_days": 0,
+     "outbound_links": 127,
+     "quality": 0.56,
+     "title": "Delta plane slides off runway in snowy Minneapolis-St Paul | Fox News"
+    },
+    {
+     "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
+     "domain": "kstp.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 362,
+     "age_days": 0,
+     "outbound_links": 39,
+     "quality": 0.6,
+     "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes ground delay - KSTP.com 5 Eyewitness News"
+    },
+    {
+     "url": "https://bringmethenews.com/minnesota-lifestyle/delta-plane-veers-off-taxiway-while-preparing-to-depart-msp-airport",
+     "domain": "bringmethenews.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    }
+   ],
+   "best_source": {
+    "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
+    "domain": "kstp.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 362,
+    "age_days": 0,
+    "outbound_links": 39,
+    "quality": 0.6,
+    "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes ground delay - KSTP.com 5 Eyewitness News"
+   }
+  },
+  {
+   "topic": "calima lanzarote airport",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "Christmas Eve travel chaos as flights diverted from Lanzarote due to calima and strong winds",
+     "url": "https://canarianweekly.com/posts/christmas-eve-lanzarote-flight-diversions-calima-strong-winds",
+     "source": "Canarian Weekly"
+    },
+    {
+     "title": "Calima in the Canary Islands: pre-alert from Thursday for all islands",
+     "url": "https://www.teneriffa-news.com/en/news-en/canary-islands-news/canary-islands-on-advance-alert-for-heavy-dust-haze-from-thursday_1509868.html",
+     "source": "Teneriffa News"
+    },
+    {
+     "title": "Christmas Eve with Haze and Strong Winds in the Canaries: Impact on Tenerife This Thursday",
+     "url": "https://tenerifeweekly.com/2026/12/24/christmas-eve-with-haze-and-strong-winds-in-the-canaries-impact-on-tenerife-this-thursday/",
+     "source": "Tenerife Weekly News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
+    "niche_fit": 0.0,
+    "source_quality": 0.53
+   },
+   "score": 25.1,
+   "sources_checked": [
+    {
+     "url": "https://canarianweekly.com/posts/christmas-eve-lanzarote-flight-diversions-calima-strong-winds",
+     "domain": "canarianweekly.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 5,
+     "age_days": null,
+     "outbound_links": 24,
+     "quality": 0.45,
+     "title": "Canarian Weekly - Christmas Eve travel chaos as flights diverted from Lanzarote due to calima and strong winds"
+    },
+    {
+     "url": "https://www.teneriffa-news.com/en/news-en/canary-islands-news/canary-islands-on-advance-alert-for-heavy-dust-haze-from-thursday_1509868.html",
+     "domain": "teneriffa-news.com",
+     "tier": 3,
+     "ok": true,
+     "status": 200,
+     "words": 255,
+     "age_days": 1,
+     "outbound_links": 13,
+     "quality": 0.53,
+     "title": "Calima in the Canary Islands: pre-alert from Thursday for all islands"
+    },
+    {
+     "url": "https://tenerifeweekly.com/2026/12/24/christmas-eve-with-haze-and-strong-winds-in-the-canaries-impact-on-tenerife-this-thursday/",
+     "domain": "tenerifeweekly.com",
+     "tier": 3,
+     "ok": false,
+     "status": 403
+    }
+   ],
+   "best_source": {
+    "url": "https://www.teneriffa-news.com/en/news-en/canary-islands-news/canary-islands-on-advance-alert-for-heavy-dust-haze-from-thursday_1509868.html",
+    "domain": "teneriffa-news.com",
+    "tier": 3,
+    "ok": true,
+    "status": 200,
+    "words": 255,
+    "age_days": 1,
+    "outbound_links": 13,
+    "quality": 0.53,
+    "title": "Calima in the Canary Islands: pre-alert from Thursday for all islands"
+   }
+  },
+  {
+   "topic": "set for life results",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 1000,
+   "news": [
+    {
+     "title": "National Lottery Set For Life results: Winning numbers for draw on Monday 21 December",
+     "url": "https://www.independent.co.uk/bulletin/news/set-for-life-results-tonight-monday-21-december-b3106670.html",
+     "source": "The Independent"
+    },
+    {
+     "title": "Christmas comes early for Essex player 'set for life' after National Lottery win",
+     "url": "https://www.gazette-news.co.uk/news/26846074.essex-national-lottery-winner-get-10-000-month-year/",
+     "source": "Colchester Gazette"
+    },
+    {
+     "title": "Winning Set for Life numbers for Christmas Eve Thursday which could win you £10,000 a month",
+     "url": "https://www.chroniclelive.co.uk/news/uk-news/winning-set-life-numbers-christmas-35104246",
+     "source": "Chronicle Live"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.57,
+    "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 21.3
+   "score": 22.8
   },
   {
    "topic": "matt corral",
@@ -3393,27 +3390,27 @@
    "score": 21.2
   },
   {
-   "topic": "ceramica cleopatra vs al ahly",
+   "topic": "bbc christmas eve",
    "kind": "google_trend",
    "geos": [
-    "CA"
+    "GB"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Al Ahly’s Expected Lineup Against Ceramica Cleopatra in the Egyptian Premier League",
-     "url": "https://www.voiceofemirates.com/en/sport/2026/12/24/al-ahlys-expected-lineup-against-ceramica-cleopatra-in-the-egyptian-premier-league/",
-     "source": "صوت الإمارات"
+     "title": "Smithfield Market holds Christmas Eve meat auction",
+     "url": "https://www.bbc.co.uk/news/articles/c3x22lpx1v9do",
+     "source": "BBC"
     },
     {
-     "title": "Al Ahly can cut Pyramids’ lead to five points without Emam Ashour",
-     "url": "https://sportnewsafrica.com/en/news/al-ahly-can-cut-pyramids-lead-to-five-points-without-emam-ashour/",
-     "source": "Sport News Africa"
+     "title": "Licensable video: London market holds meat auction in a tradition dating back to the 12th century",
+     "url": "https://www.reutersconnect.com/item/london-market-holds-meat-auction-in-a-tradition-dating-back-to-the-12th-century/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzUyNzE4MDAx",
+     "source": "Reuters Connect"
     },
     {
-     "title": "Ceramica Cleopatra vs Al Ahly SC prediction and betting tips 24 December 2026",
-     "url": "https://dailysports.net/predictions/can-al-ahly-close-the-gap-on-pyramids-ceramica-cleopatra-vs-al-ahly-prediction-december-24-2026/",
-     "source": "Dailysports"
+     "title": "APTOPIX Britain Christmas",
+     "url": "https://www.hjnews.com/news/national/aptopix-britain-christmas/image_845ccf3c-45e4-5dfe-9191-b9027eee00c6.html",
+     "source": "The Herald Journal"
     }
    ],
    "support": [],
@@ -3425,7 +3422,71 @@
    "score": 21.2
   },
   {
-   "topic": "alistair overeem",
+   "topic": "dazn",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "Billionaire eyes sale of sports streamer DAZN",
+     "url": "https://www.telegraph.co.uk/business/2026/12/23/billionaire-eyes-sale-of-sports-streamer-dazn/",
+     "source": "The Telegraph"
+    },
+    {
+     "title": "DAZN, amid big financial losses, explores possibility of sale",
+     "url": "https://www.boxingscene.com/articles/dazn-amid-big-financial-losses-explores-possibility-of-sale",
+     "source": "BoxingScene"
+    },
+    {
+     "title": "DAZN ‘exploring sale’ five weeks before first Super League game",
+     "url": "https://www.loverugbyleague.com/post/dazn-exploring-sale-five-weeks-before-first-super-league-game",
+     "source": "Love Rugby League"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.1
+   },
+   "score": 21.2
+  },
+  {
+   "topic": "s-400 systems ownership transfer turkiye",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 200,
+   "news": [
+    {
+     "title": "EXCLUSIVE: Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+     "url": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/",
+     "source": "Reuters"
+    },
+    {
+     "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+     "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Turkey Set to Transfer Russian S-400 Missile Systems to Indonesia, Sources Say",
+     "url": "https://www.usnews.com/news/world/articles/2026-12-24/turkey-set-to-transfer-russian-s-400-missile-systems-to-indonesia-sources-say",
+     "source": "U.S. News & World Report"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.1
+   },
+   "score": 21.2
+  },
+  {
+   "topic": "caitlin clark",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3433,19 +3494,83 @@
    "traffic": 500,
    "news": [
     {
-     "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
-     "url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
-     "source": "ESPN"
+     "title": "Caitlin Clark Dealt Unfortunate News Ahead of Career Decision",
+     "url": "https://athlonsports.com/wnba/indiana-fever/caitlin-clark-extension-max-supermax-2027-mvp-rule-indiana-fever",
+     "source": "Athlon Sports"
     },
     {
-     "title": "Alistair Overeem: Fight vs. Rico Verhoeven is the 'main target' for 2027",
-     "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/23/alistair-overeem-rico-verhoeven-main-target-2027/93367167007/",
-     "source": "MMA Junkie"
+     "title": "Potential trade scenarios for Indiana Fever to bolster frontcourt depth",
+     "url": "https://www.indystar.com/story/sports/basketball/wnba/fever/2026/12/22/wnba-trade-rumors-indiana-fever-monique-billings-frontcourt-depth-lexie-hull-cameron-brink/92351457007/",
+     "source": "IndyStar"
     },
     {
-     "title": "Alistair Overeem's new challenge after 27 years in MMA and kickboxing",
-     "url": "https://www.bbc.com/sport/boxing/articles/c30rkq4qnxp7o",
-     "source": "BBC"
+     "title": "Fever's Recruitment Strategy Is Far More Important Than Their Next Coaching Hire",
+     "url": "https://www.si.com/wnba/fever/fever-s-recruitment-strategy-far-more-important-next-coaching-hire",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "dijon lee jr",
+   "kind": "google_trend",
+   "geos": [
+    "US"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Alabama's Dijon Lee Jr. Enters Transfer Portal, Projecting Landing Spots for Starting CB",
+     "url": "https://bleacherreport.com/articles/25548762-alabamas-dijon-lee-jr-enters-transfer-portal-projecting-landing-spots-starting-cb",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Alabama CB Dijon Lee plans to enter transfer portal",
+     "url": "https://www.al.com/alabamafootball/2026/12/alabama-cb-dijon-lee-plans-to-enter-transfer-portal.html",
+     "source": "AL.com"
+    },
+    {
+     "title": "BREAKING: Alabama starting cornerback to enter transfer portal, per report",
+     "url": "https://tdalabamamag.com/2026/12/24/breaking-alabama-starting-cornerback-to-enter-transfer-portal-per-report/",
+     "source": "Touchdown Alabama"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "william, prince of wales",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Kate Middleton’s New Family Christmas Photos Include a Sweet Moment With Princess Charlotte",
+     "url": "https://www.elle.com/culture/celebrities/a74752427/kate-middleton-prince-william-2026-family-christmas-photos/",
+     "source": "ELLE"
+    },
+    {
+     "title": "Princess Charlotte, 11, Shows Off Elegant Manicure in Family Christmas Card",
+     "url": "https://www.instyle.com/princess-charlotte-pink-manicure-christmas-card-12406773",
+     "source": "InStyle"
+    },
+    {
+     "title": "The Prince and Princess of Wales share six new family portraits for a different kind of Christmas card",
+     "url": "https://www.harpersbazaar.com/uk/culture/entertainment/a74757274/prince-william-kate-middleton-2026-holiday-card-six-new-family-photos/",
+     "source": "Harper's BAZAAR"
     }
    ],
    "support": [],
@@ -3470,14 +3595,68 @@
      "source": "The Hacker News"
     },
     {
-     "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-     "source": "BleepingComputer"
-    },
-    {
      "title": "Apply mitigations now for this unpatched Windows SMB bug",
      "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
      "source": "The Register"
+    },
+    {
+     "title": "Microsoft warns of a bug that could expose files you've shared",
+     "url": "https://www.howtogeek.com/microsoft-warns-of-a-bug-that-could-expose-files-youve-shared/",
+     "source": "How-To Geek"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "keira knightley",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Waitrose Brings Keira Knightley Back to Richmond for Christmas Sequel",
+     "url": "https://cwibc.co.id/en/waitrose-richmond-christmas-advert",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Where Is ‘Love Actually’ Streaming? How to Watch the Holiday Favorite This Christmas",
+     "url": "https://parade.com/movies/where-to-watch-love-actually",
+     "source": "Parade Magazine"
+    },
+    {
+     "title": "Festive advert brings Keira Knightley and film crews back to Twickenham",
+     "url": "https://twickenham.nub.news/news/local-news/festive-advert-brings-keira-knightley-and-film-crews-back-to-twickenham-319258",
+     "source": "Twickenham Nub News"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.51,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 20.8
+  },
+  {
+   "topic": "claudia schiffer",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 500,
+   "news": [
+    {
+     "title": "Zur Galerie Harald Glööckler: Er macht das Stadion des FC Bayern München zum Laufsteg",
+     "url": "https://www.gala.de/beauty-fashion/fashion/harald-gloeoeckler--er-macht-das-stadion-des-fc-bayern-muenchen-zum-laufsteg_24441850-23711732.html",
+     "source": "GALA.de"
     }
    ],
    "support": [],
@@ -3497,19 +3676,19 @@
    "traffic": 500,
    "news": [
     {
-     "title": "‘화이트 크리스마스’가 폭설로…성탄절 최강한파 온다",
-     "url": "https://news.kbs.co.kr/news/view.do?ncd=8747843",
-     "source": "KBS 뉴스"
+     "title": "[내일날씨] 전국 곳곳 화이트 크리스마스…전라·제주 20㎝ 이상",
+     "url": "https://www.yna.co.kr/view/AKR20261224008000004",
+     "source": "연합뉴스"
     },
     {
-     "title": "[날씨] 성탄 이브 '잿빛 하늘'...크리스마스엔 한파에 눈까지",
-     "url": "https://www.ytn.co.kr/_ln/0108_202612241002300229",
+     "title": "성탄절 올겨울 최강 한파…충남·호남 곳곳 폭설",
+     "url": "https://www.yonhapnewstv.co.kr/news/MYH20261224205030d1H",
+     "source": "연합뉴스TV"
+    },
+    {
+     "title": "[날씨] '성탄 이브' 맞은 명동대성당...성탄절 강추위·서해안 폭설",
+     "url": "https://www.ytn.co.kr/_cs/_ln_0108_202612241427227500_005.html",
      "source": "YTN"
-    },
-    {
-     "title": "남부지방 화이트 크리스마스‥찬바람에 기온 '뚝'",
-     "url": "https://imnews.imbc.com/replay/2026/nw2500/article/10003099_36989.html",
-     "source": "MBC 뉴스"
     }
    ],
    "support": [],
@@ -3553,73 +3732,7 @@
    "score": 20.8
   },
   {
-   "topic": "australia vs new zealand adelaide",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 500,
-   "news": [
-    {
-     "title": "How to watch and follow Australia and New Zealand in the Boxing Day Test",
-     "url": "https://www.abc.net.au/news/2026-12-25/australia-new-zealand-boxing-day-test-melbourne-how-to-watch/107527480",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation"
-    },
-    {
-     "title": "Australia v New Zealand, third Test: match preview",
-     "url": "https://www.cricket.com.au/news/4627469/australia-v-new-zealand-third-test-match-preview-guide-ayntkg-melbourne-boxing-day-mcg-broadcast-details-how-to-watch-team-news-session-start-times-2026",
-     "source": "cricket.com.au"
-    },
-    {
-     "title": "'Trying to replicate 2024' - MCG curator hopes for five-day thriller after two-day disaster",
-     "url": "https://www.cricinfo.com/story/trying-to-replicate-2024-mcg-curator-hopes-for-five-day-thriller-after-two-day-disaster-1567979",
-     "source": "Cricinfo"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.51,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 20.8
-  },
-  {
-   "topic": "all creatures great and small christmas special 2026",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "One of the Best British Shows of the Decade Returns in Less Than a Month",
-     "url": "https://collider.com/all-creatures-great-and-small-season-7-prime-video-january-17-2027/",
-     "source": "Collider"
-    },
-    {
-     "title": "How to watch the 2026 All Creatures Great and Small Christmas Special — Stream from anywhere for free",
-     "url": "https://www.techradar.com/entertainment/tv-shows/how-to-watch-the-2026-all-creatures-great-and-small-christmas-special-stream-from-anywhere-for-free",
-     "source": "TechRadar"
-    },
-    {
-     "title": "'All Creatures Great & Small' S7: Change & Heart (& Early Access)",
-     "url": "https://www.familytheater.org/blog/all-creatures-great-and-small-s7-masterpiece",
-     "source": "Family Theater Productions"
-    }
-   ],
-   "support": [
-    "questions"
-   ],
-   "scores": {
-    "attention": 0.38,
-    "breadth": 0.12,
-    "niche_fit": 0.0
-   },
-   "score": 19.4
-  },
-  {
-   "topic": "albuquerque weather",
+   "topic": "modern warfare 4 sales",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3627,19 +3740,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Albuquerque activates emergency winter weather plan",
-     "url": "https://www.koat.com/article/albuquerque-activates-emergency-winter-weather-plan/74776824",
-     "source": "KOAT"
+     "title": "Activision Says Modern Warfare 4 Delivered 'Meaningful' Year-Over-Year Growth for Call of Duty, So... Is the Franchise Actually Failing?",
+     "url": "https://www.ign.com/articles/activision-says-modern-warfare-4-delivered-meaningful-year-over-year-growth-for-call-of-duty-so-is-the-franchise-actually-failing",
+     "source": "IGN"
     },
     {
-     "title": "City of Albuquerque shares cold weather game plan",
-     "url": "https://www.krqe.com/news/albuquerque-metro/city-of-albuquerque-shares-cold-weather-game-plan/",
-     "source": "KRQE"
+     "title": "Is Call of Duty finally losing its dominance? Ocarina of Time reportedly sold better.",
+     "url": "https://www.windowscentral.com/gaming/call-of-duty/the-legend-of-zelda-ocarina-of-time-remake-has-outsold-call-of-duty-modern-warfare-4-this-year-despite-being-on-just-one-console",
+     "source": "Windows Central"
     },
     {
-     "title": "Albuquerque opens emergency shelter beds Tuesday night amid cold weather",
-     "url": "https://www.kob.com/new-mexico/albuquerque-opens-emergency-shelter-beds-tuesday-night-amid-cold-weather/",
-     "source": "KOB 4"
+     "title": "Activision Shares Statement As Call Of Duty Struggles Against Tough Competition",
+     "url": "https://www.nintendolife.com/news/2026/12/activision-shares-statement-as-call-of-duty-struggles-against-tough-competition",
+     "source": "Nintendo Life"
     }
    ],
    "support": [],
@@ -3651,7 +3764,7 @@
    "score": 18.2
   },
   {
-   "topic": "beyond the gates",
+   "topic": "nick saban",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3659,19 +3772,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Why Beyond the Gates Is Repeating an Episode on Christmas Eve and When It Returns",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/why-beyond-gates-repeating-episode-142016870.html",
-     "source": "Yahoo"
+     "title": "‘Nick Saban Would Be a Horrible Hire’ — Super Bowl Champion Pushes Back on Robert Griffin III’s Suggestion for Cowboys To Get Ex-Alabama HC",
+     "url": "https://sports.yahoo.com/nfl/articles/nick-saban-horrible-hire-super-194308208.html",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "Beyond the Gates’ December 24 & 25 Schedule Reveals if New Episodes Are Coming",
-     "url": "https://www.comingsoon.net/guides/news/2251206-beyond-the-gates-new-episodes-december-24-25-christmas",
-     "source": "ComingSoon.net"
+     "title": "Nick Saban Touted as Next Head Coach of Historic Football Franchise",
+     "url": "https://www.si.com/fannation/college/cfb-hq/news/nick-saban-touted-next-head-coach-historic-football-franchise",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "Beyond the Gates Preview: As Nicole Fights for Her Life, Andre Fears He’s Lost Dani to Bill",
-     "url": "https://soaps.sheknows.com/beyond-the-gates/news/856291/preview-andre-fears-he-lost-dani-to-bill/",
-     "source": "Soaps.com"
+     "title": "Robert Griffin tells Cowboys who they should hire as next head coach",
+     "url": "https://www.yardbarker.com/nfl/articles/robert_griffin_tells_cowboys_who_they_should_hire_as_next_head_coach/s1_17664_44755582",
+     "source": "Yardbarker"
     }
    ],
    "support": [],
@@ -3683,7 +3796,7 @@
    "score": 18.2
   },
   {
-   "topic": "weather atlanta",
+   "topic": "stop and shop hours christmas eve",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3691,19 +3804,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Christmas Eve snow chance in Atlanta: Flurries spotted in Cobb, Cherokee",
-     "url": "https://www.fox5atlanta.com/news/christmas-eve-snow-chance-atlanta-flakes-possible-wont-stick",
-     "source": "FOX 5 Atlanta"
+     "title": "What time do RI grocery stores close today on Christmas Eve?",
+     "url": "https://www.providencejournal.com/story/grocery/shopping/2026/12/24/christmas-eve-hours-target-walmart-stopandshop-shaws-daves-traderjoes/93294012007/",
+     "source": "The Providence Journal"
     },
     {
-     "title": "Christmas Eve forecast: Temperatures falling fast; chance for rain, snow flurries mix",
-     "url": "https://www.wsbtv.com/news/local/christmas-eve-forecast-temperatures-falling-fast-chance-rain-snow-flurries-mix/GG24LIIKEZAVJDANMH3VFIY3QU/",
-     "source": "WSB-TV"
+     "title": "Is Trader Joe’s open on Christmas Eve? Store confirms holiday hours",
+     "url": "https://www.the-independent.com/bulletin/news/trader-joes-christmas-eve-hours-open-b3108008.html",
+     "source": "The Independent"
     },
     {
-     "title": "Atlanta’s Christmas forecast calls for highs in the 40s",
-     "url": "https://www.cbsnews.com/atlanta/video/atlantas-christmas-forecast-calls-for-highs-in-the-40s/",
-     "source": "CBS News"
+     "title": "What time does Trader Joe's close on Christmas Eve 2026? 5 p.m., plus Aldi and Whole Foods hours",
+     "url": "https://www.nacionale.com/en/articles/what-time-does-trader-joes-close-christmas-eve-2026-aldi-whole-foods-hours",
+     "source": "Nacionale"
     }
    ],
    "support": [],
@@ -3715,7 +3828,7 @@
    "score": 18.2
   },
   {
-   "topic": "dazn",
+   "topic": "brent moss",
    "kind": "google_trend",
    "geos": [
     "US"
@@ -3723,19 +3836,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "Sports streamer DAZN explores sale, other options, sources say",
-     "url": "https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/",
-     "source": "Reuters"
+     "title": "Tulsa's Brent Moss released after ICE detention for overstaying visa",
+     "url": "https://www.espn.com/mens-college-basketball/story/_/id/50874737/tulsa-brent-moss-released-ice-arrest-visa-issue",
+     "source": "ESPN"
     },
     {
-     "title": "Exclusive | Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue",
-     "url": "https://www.wsj.com/business/earnings/sports-streamer-dazn-expects-6-3-billion-in-2026-revenue-b1ffc59e",
-     "source": "WSJ"
+     "title": "TU basketball player Brent Moss detained by ICE while traveling home for Christmas",
+     "url": "https://www.newson6.com/tulsa-oklahoma-news/university-of-tulsa-basketball-brent-moss-immigration-detained",
+     "source": "News On 6"
     },
     {
-     "title": "DAZN, amid big financial losses, explores possibility of sale",
-     "url": "https://www.boxingscene.com/articles/dazn-amid-big-financial-losses-explores-possibility-of-sale",
-     "source": "BoxingScene"
+     "title": "TU basketball player Moss detained by ICE agents at Tulsa airport",
+     "url": "https://tulsaworld.com/sports/college/tu/article_d6733f8f-ab07-43ad-b8d5-ba5d244ce33a.html",
+     "source": "Tulsa World"
     }
    ],
    "support": [],
@@ -3747,91 +3860,27 @@
    "score": 18.2
   },
   {
-   "topic": "william, prince of wales",
+   "topic": "packers injury report",
    "kind": "google_trend",
    "geos": [
-    "CA"
+    "US"
    ],
    "traffic": 200,
    "news": [
     {
-     "title": "Kate Middleton’s New Family Christmas Photos Include a Sweet Moment With Princess Charlotte",
-     "url": "https://www.elle.com/culture/celebrities/a74752427/kate-middleton-prince-william-2026-family-christmas-photos/",
-     "source": "ELLE"
+     "title": "Packers rule out three, list one questionable vs. Bears | Week 16 Injury Report",
+     "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report",
+     "source": "Green Bay Packers – packers.com"
     },
     {
-     "title": "Princess Charlotte, 11, Shows Off Elegant Manicure in Family Christmas Card",
-     "url": "https://www.instyle.com/princess-charlotte-pink-manicure-christmas-card-12406773",
-     "source": "InStyle"
+     "title": "Packers' Brandon Cisse: Sidelined for Christmas Day",
+     "url": "https://www.cbssports.com/fantasy/football/news/packers-brandon-cisse-sidelined-for-christmas-day/",
+     "source": "CBS Sports"
     },
     {
-     "title": "Prince William, Catherine share Christmas message in festive family photos",
-     "url": "https://www.cbc.ca/news/entertainment/will-and-kate-christmas-message-2026-dogs-9.7470004",
-     "source": "CBC"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "adhure hum adhure tum",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Adhure Hum Adhure Tum Ending Explained: Do Raghav and Rhea Get Back Together?",
-     "url": "https://www.imdb.com/news/ni66166286/",
-     "source": "IMDb"
-    },
-    {
-     "title": "Imran Khan's Charm After 10 Years On Screen Is Not Enough To Like 'Adhure Hum Adhure Tum'",
-     "url": "https://www.ndtvprofit.com/entertainment/imran-khans-charm-after-10-years-on-screen-is-not-enough-to-like-adhure-hum-adhure-tum-12507763",
-     "source": "NDTV Profit"
-    },
-    {
-     "title": "Imran Khan Talks Hitting His Mark Again and His New Romantic Comedy Adhure Hum Adhure Tum",
-     "url": "https://bollyspice.com/imran-khan-talks-hitting-his-mark-again-and-his-new-romantic-comedy-adhure-hum-adhure-tum/",
-     "source": "BollySpice"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "tnt",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "NFL Saturday games once again beat CFP in viewership",
-     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-saturday-games-once-again-beat-cfp-in-viewership",
+     "title": "Packers list DT Warren Brinson as questionable to come off injured reserve for Friday's game",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-list-dt-warren-brinson-as-questionable-to-come-off-injured-reserve-for-fridays-game",
      "source": "NBC Sports"
-    },
-    {
-     "title": "CFP first-round TV ratings rose slightly, thanks largely to Iowa-Tennessee thriller - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7884758/2026/12/22/cfp-first-round-tv-ratings-iowa-tennessee/",
-     "source": "The New York Times"
-    },
-    {
-     "title": "CFP First Round Scores 10 Million Average Viewers across ESPN and TNT Sports",
-     "url": "https://collegefootballplayoff.com/news/2026/12/22/r1-viewership",
-     "source": "College Football Playoff"
     }
    ],
    "support": [],
@@ -3843,7 +3892,7 @@
    "score": 18.2
   },
   {
-   "topic": "beşiktaş vs eskişehirspor",
+   "topic": "alistair overeem",
    "kind": "google_trend",
    "geos": [
     "CA"
@@ -3851,275 +3900,19 @@
    "traffic": 200,
    "news": [
     {
-     "title": "﻿Beşiktaş'ta Doğan Alemdar ve Ümit Akdağ, ikinci kez ilk 11'de",
-     "url": "https://www.star.com.tr/spor/besiktasta-dogan-alemdar-ve-umit-akdag-ikinci-kez-ilk-11de-haber-2062232/",
-     "source": "STAR - Haberler"
+     "title": "Alistair Overeem to face fellow kickboxer Errol Zimmerman on Jake Paul undercard",
+     "url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
+     "source": "ESPN"
     },
     {
-     "title": "Eskişehirspor taraftarından İstanbul’da tribün şovu",
-     "url": "https://www.haber26.com.tr/spor/eskisehirspor-taraftarindan-istanbul-da-tribun-sovu",
-     "source": "Haber 26"
+     "title": "Alistair Overeem: Fight vs. Rico Verhoeven is the 'main target' for 2027",
+     "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/23/alistair-overeem-rico-verhoeven-main-target-2027/93367167007/",
+     "source": "MMA Junkie"
     },
     {
-     "title": "İstanbul'da Beşiktaş, Eskişehirspor'u 2-0 Önde Tamamladı",
-     "url": "https://www.mersinhaber.com/haber-istanbulda-besiktas-eskisehirsporu-2-0-onde-tamamladi/880564",
-     "source": "Mersin Haber"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "cate blanchett",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Cate Blanchett and Michael Fassbender's \"exceptional\" spy thriller is coming to Netflix",
-     "url": "https://www.digitalspy.com/movies/a74772074/cate-blanchett-michael-fassbender-spy-thriller-netflix/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "Cate Blanchett is seen with her husband for the first time in two years as fans ask, ‘Is that her dad?’",
-     "url": "https://uk.style.yahoo.com/cate-blanchett-seen-her-husband-090000236.html",
-     "source": "Yahoo Life UK"
-    },
-    {
-     "title": "Cate Blanchett and Andrew Upton put an end to years of rumors about a crisis in their relationship: here's the story of their love",
-     "url": "https://www.mundoamerica.com/celebrity/2026/12/17/6b23c5a4fdddff314f8b4580.html",
-     "source": "El Mundo America"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "zooey deschanel",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Video: ELF Clip Has Will Ferrell, Zooey Deschanel Sing Duet",
-     "url": "https://www.broadwayworld.com/bwwtv/article/Video-ELF-Clip-Has-Will-Ferrell-Zooey-Deschanel-Sing-Duet-20261223",
-     "source": "BroadwayWorld"
-    },
-    {
-     "title": "Inside Jonathan Scott and Zooey Deschanel's Festive L.A. Home",
-     "url": "https://www.realtor.com/news/celebrity-real-estate/jonathan-scott-zooey-deschanel-christmas-decor-tour/",
-     "source": "Realtor.com"
-    },
-    {
-     "title": "Jonathan Scott and Zooey Deschanel Roasted for Over-the-Top Cat-Themed Christmas Tree",
-     "url": "https://parade.com/celebrities/jonathan-scott-and-zooey-deschanel-roasted-for-over-the-top-cat-themed-christmas-tree",
-     "source": "Parade Magazine"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "janine eastenders",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "EastEnders reveals first look at two Christmas week returns in Walford",
-     "url": "https://www.digitalspy.com/soaps/eastenders/a74757850/eastenders-first-look-christmas-returns-janine-libby/",
-     "source": "Digital Spy"
-    },
-    {
-     "title": "Mick’s fate ‘confirmed’ in EastEnders as Janine finally reveals the truth",
-     "url": "https://metro.co.uk/2026/12/24/micks-fate-confirmed-eastenders-janine-finally-reveals-truth-29861754/",
-     "source": "Metro.co.uk"
-    },
-    {
-     "title": "EastEnders airs Janine showdown with Sharon and Phil as Zoe discovery made",
-     "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-janine-carter-showdown-sharon-phil-zoe-slater-discovery-christmas-eve-bbc-iplayer-newsupdate/",
-     "source": "Radio Times"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "is emmerdale on tonight",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Exact time Eastenders, Coronation Street and Emmerdale will air over Christmas",
-     "url": "https://www.thesun.co.uk/tv/41498064/soap-christmas-schedule-shakeup/",
-     "source": "The Sun"
-    },
-    {
-     "title": "Are Coronation Street and Emmerdale on TV tonight after ITV schedule change",
-     "url": "https://www.liverpoolecho.co.uk/news/tv/coronation-street-emmerdale-tv-tonight-35095094",
-     "source": "Liverpool Echo"
-    },
-    {
-     "title": "Coronation Street and Emmerdale fans issue same complaint as Christmas episodes confirmed",
-     "url": "https://www.manchestereveningnews.co.uk/news/tv/coronation-street-emmerdale-fans-issue-35088467",
-     "source": "Manchester Evening News"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "gary oldman",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Gary Oldman Chooses Uncredited Role in Hannibal",
-     "url": "https://cwibc.co.id/en/gary-oldman-hannibal-uncredited-role",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Gary Oldman Changed His Mind About ‘Hannibal’ Billing",
-     "url": "https://creepycatalog.com/gary-oldman-changed-his-mind-about-hannibal-billing/",
-     "source": "Creepy Catalog"
-    },
-    {
-     "title": "‘Full marks from me!’ It’s your top TV of 2026",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/full-marks-from-me-its-your-top-tv-of-2026",
-     "source": "The Guardian"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "will ferrell",
-   "kind": "google_trend",
-   "geos": [
-    "GB"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
-     "url": "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/",
-     "source": "Deadline"
-    },
-    {
-     "title": "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)",
-     "url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053",
-     "source": "Entertainment Weekly"
-    },
-    {
-     "title": "Will Ferrell’s Prime Video Reunion With R-Rated Netflix Show Star Unveiled",
-     "url": "https://www.imdb.com/news/ni66165739/?ref_=nm_nwr_1",
-     "source": "IMDb"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "nine news",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Harkness: Melbourne father dies after being hit by rubbish truck",
-     "url": "https://www.nine.com.au/australia-news/vic/melbourne-father-dies-after-being-hit-by-rubbish-truck-20261224-p61oq8.html",
-     "source": "Nine.com.au"
-    },
-    {
-     "title": "Man dies after being hit by garbage truck in Melbourne’s west",
-     "url": "https://www.heraldsun.com.au/truecrimeaustralia/police-courts-victoria/pedestrian-dies-after-being-struck-by-garbage-truck-in-melbournes-west/news-story/d752b3c2d61b8df8c27a3a63b8e7583e",
-     "source": "Herald Sun"
-    },
-    {
-     "title": "Father-of-five dies after being hit by rubbish truck in Melbourne",
-     "url": "https://www.nine.com.au/australia-news/videos/father-of-five-dies-after-being-hit-by-rubbish-truck-in-melbourne/cmy1b04ek001l0gpj18z1dy6k",
-     "source": "Nine.com.au"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.43,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 18.2
-  },
-  {
-   "topic": "smh",
-   "kind": "google_trend",
-   "geos": [
-    "AU"
-   ],
-   "traffic": 200,
-   "news": [
-    {
-     "title": "Why Lindt cancelled its Christmas party for first time in its 181-year history",
-     "url": "https://www.smh.com.au/business/companies/why-lindt-cancelled-its-christmas-party-for-first-time-in-its-181-year-history-20261225-p61o6b.html",
-     "source": "SMH.com.au"
-    },
-    {
-     "title": "Why Lindt cancelled its Christmas party for first time in its 181-year history",
-     "url": "https://www.watoday.com.au/business/companies/why-lindt-cancelled-its-christmas-party-for-first-time-in-its-181-year-history-20261225-p61o6b.html",
-     "source": "WAtoday"
-    },
-    {
-     "title": "Lindt is struggling with sales problems: Chocolate is being sold off at bargain prices in Germany",
-     "url": "https://www.bluewin.ch/en/news/switzerland/lindt-chocolate-is-being-sold-off-at-bargain-prices-has-the-company-driven-its-customers-away-li.3727579",
-     "source": "blue News"
+     "title": "Alistair Overeem's new challenge after 27 years in MMA and kickboxing",
+     "url": "https://www.bbc.com/sport/boxing/articles/c30rkq4qnxp7o",
+     "source": "BBC"
     }
    ],
    "support": [],
@@ -4136,7 +3929,7 @@
    "geos": [
     "CA"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
      "title": "Impôts : votre compte sera débité lundi 28 décembre si vous êtes dans l'un de ces deux cas, vérifiez votre solde",
@@ -4156,139 +3949,107 @@
    ],
    "support": [],
    "scores": {
-    "attention": 0.38,
+    "attention": 0.43,
     "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 16.2
+   "score": 18.2
   },
   {
-   "topic": "chris jericho",
-   "kind": "google_trend",
-   "geos": [
-    "CA"
-   ],
-   "traffic": 100,
-   "news": [
-    {
-     "title": "AEW star Chris Jericho says Clint Eastwood 'personally' asked for him to audition for 'American Sniper'",
-     "url": "https://www.foxnews.com/outkick-sports/aew-star-chris-jericho-clint-eastwood-personally-asked-audition-american-sniper",
-     "source": "Fox News"
-    },
-    {
-     "title": "Chris Jericho Says Clint Eastwood Personally Called Him To Audition For ‘American Sniper’",
-     "url": "https://www.fightful.com/wrestling/chris-jericho-says-clint-eastwood-personally-called-him-to-audition-for-american-sniper/",
-     "source": "Fightful"
-    },
-    {
-     "title": "Chris Jericho reveals he auditioned for ‘American Sniper’ & how he met Clint Eastwood",
-     "url": "https://www.newsbreak.com/f4wonline-360490534/5088335115283-chris-jericho-reveals-he-auditioned-for-american-sniper-how-he-met-clint-eastwood",
-     "source": "NewsBreak: Local News & Alerts"
-    }
-   ],
-   "support": [],
-   "scores": {
-    "attention": 0.38,
-    "breadth": 0.0,
-    "niche_fit": 0.0
-   },
-   "score": 16.2
-  },
-  {
-   "topic": "star city",
+   "topic": "nocturne season 2",
    "kind": "google_trend",
    "geos": [
     "GB"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Quiet TV Show Cancellations By Streamers In 2026: 'XO, Kitty' & More",
-     "url": "https://deadline.com/lists/streaming-series-quiet-cancelations-trend-explained-2026/",
-     "source": "Deadline"
+     "title": "Nocturne’s fascination with its villain shoots the season finale in the foot",
+     "url": "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed",
+     "source": "A.V. Club"
     },
     {
-     "title": "Star City, Sugar Among 4 TV Shows Canceled At Apple TV (Report)",
-     "url": "https://www.tvline.com/2356337/star-city-sugar-canceled-apple-tv-brothers-dark-matter/",
-     "source": "TVLine"
+     "title": "Stephen Graham breaks down ‘Nocturne’ finale, shares if he’d return for Season 2",
+     "url": "https://decider.com/2026/12/23/nocturne-finale-recap-stephen-graham-nocturne-season-2/",
+     "source": "Decider"
     },
     {
-     "title": "'For All Mankind' spin-off among shows cancelled by Apple TV",
-     "url": "https://appleinsider.com/articles/26/12/24/for-all-mankind-spin-off-among-shows-cancelled-by-apple-tv",
-     "source": "AppleInsider"
+     "title": "The Baffling and Unhinged 'Nocturne' Season 1 Ending Explained",
+     "url": "https://www.pajiba.com/tv_reviews/the-baffling-and-unhinged-nocturne-season-1-ending-explained.php",
+     "source": "Pajiba"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.38,
+    "attention": 0.43,
     "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 16.2
+   "score": 18.2
   },
   {
-   "topic": "harry potter cast",
+   "topic": "errol zimmerman",
    "kind": "google_trend",
    "geos": [
     "GB"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "See Daniel Radcliffe, Emma Watson and More Harry Potter Stars Then & Now",
-     "url": "https://www.eonline.com/news/1438916/harry-potter-stars-then-now-daniel-radcliffe-emma-watson-more",
-     "source": "E! News"
+     "title": "Alistair Overeem's new challenge after 27 years in MMA and kickboxing",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/c30rkq4qnxp7o",
+     "source": "BBC"
     },
     {
-     "title": "The Full Cast of HBO’s ‘Harry Potter’ Compared to the Actors from the Movies",
-     "url": "https://www.today.com/popculture/tv/harry-potter-hbo-series-cast-compared-to-movies-rcna616128",
-     "source": "TODAY.com"
+     "title": "Alistair Overeem: Fight vs. Rico Verhoeven is the 'main target' for 2027",
+     "url": "https://mmajunkie.usatoday.com/story/sports/boxing/2026/12/23/alistair-overeem-rico-verhoeven-main-target-2027/93367167007/",
+     "source": "MMA Junkie"
     },
     {
-     "title": "See the Original ‘Harry Potter’ Cast Side by Side With the New Actors From the HBO Series",
-     "url": "https://www.instyle.com/harry-potter-cast-films-vs-show-12407286",
-     "source": "InStyle"
+     "title": "MMA icon Alistair Overeem, 46, reveals failed shock talks to box Jake Paul",
+     "url": "https://www.thesun.co.uk/sport/41480495/jake-paul-next-fight-alistair-overeem-boxing-news/",
+     "source": "The Sun"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.38,
+    "attention": 0.43,
     "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 16.2
+   "score": 18.2
   },
   {
-   "topic": "apple emergency iphone security update",
+   "topic": "liquidation",
    "kind": "google_trend",
    "geos": [
-    "GB"
+    "AU"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
-     "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-     "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
-     "source": "Reuters"
+     "title": "More caravan companies collapse as Aussie RV graveyard grows in 2026",
+     "url": "https://au.finance.yahoo.com/news/more-caravan-companies-collapse-as-aussie-rv-graveyard-grows-in-2026-215019170.html",
+     "source": "Yahoo Finance Australia"
     },
     {
-     "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
-     "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-     "source": "MacRumors"
+     "title": "Caravan manufacturers count the cost as liquidations mount",
+     "url": "https://www.news24.com.au/business/finance/caravan-manufacturers-count-the-cost-as-industry-continues-to-struggle-with-wonder-roo-the-latest-to-enter-liquidation/news-story/bb3a4ec8f25b66905795bcdb64d59bf4",
+     "source": "News24"
     },
     {
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "source": "The Hacker News"
+     "title": "Qld dealership shuts as national caravan maker hits administration",
+     "url": "https://www.couriermail.com.au/business/insolvencies/on-the-move-caravans-and-caravan-hq-group-plunges-into-administration/news-story/dc9c8eea9cdbc07e2d19a0c7a9d644ee",
+     "source": "The Courier Mail"
     }
    ],
    "support": [],
    "scores": {
-    "attention": 0.38,
+    "attention": 0.43,
     "breadth": 0.0,
     "niche_fit": 0.0
    },
-   "score": 16.2
+   "score": 18.2
   },
   {
    "topic": "newcastle weather",
@@ -4296,7 +4057,7 @@
    "geos": [
     "AU"
    ],
-   "traffic": 100,
+   "traffic": 200,
    "news": [
     {
      "title": "Weather report for Newcastle",
@@ -4316,6 +4077,38 @@
    ],
    "support": [],
    "scores": {
+    "attention": 0.43,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 18.2
+  },
+  {
+   "topic": "the debut",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "How The Debut’s Jesse Eisenberg went inside the actors’ studio with Julianne Moore and Paul Giamatti",
+     "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-the-debut-qa-jesse-eisenberg-julianne-moore-paul-giamatti/",
+     "source": "The Globe and Mail"
+    },
+    {
+     "title": "‘The Debut’ review: It’s Julianne Moore’s show in Jesse Eisenberg’s dramedy",
+     "url": "https://www.seattletimes.com/entertainment/movies/the-debut-review-its-julianne-moores-show-in-jesse-eisenbergs-dramedy/",
+     "source": "The Seattle Times"
+    },
+    {
+     "title": "Jesse Eisenberg On His Career And 'The Debut' -- The Actor's Side",
+     "url": "https://deadline.com/video/jesse-eisenberg-career-interview-the-debut/",
+     "source": "Deadline"
+    }
+   ],
+   "support": [],
+   "scores": {
     "attention": 0.38,
     "breadth": 0.0,
     "niche_fit": 0.0
@@ -4323,7 +4116,135 @@
    "score": 16.2
   },
   {
-   "topic": "trabzonspor vs sebat gençlikspor",
+   "topic": "christmas songs",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "From hippos to 'Star Wars', we have the 10 weirdest Christmas songs of all time",
+     "url": "https://fox23.com/news/entertainment/from-hippos-to-star-wars-we-have-the-10-weirdest-christmas-songs-of-all-time",
+     "source": "KOKI FOX 23"
+    },
+    {
+     "title": "68 Years Ago Today, The Chipmunks Scored a No. 1 Christmas Hit; It Took Mariah Carey 61 Years to Match Their Feat",
+     "url": "https://parade.com/entertainment/68-years-ago-today-the-chipmunks-scored-a-no-1-christmas-hit-it-took-mariah-carey-61-years-to-match-their-feat",
+     "source": "Parade Magazine"
+    },
+    {
+     "title": "Top Comments: One Weird Holiday Music Fact Edition",
+     "url": "https://www.dailykos.com/stories/2026/12/22/800145727/community/top-comments-edition/",
+     "source": "Daily Kos"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "xo kitty season 4",
+   "kind": "google_trend",
+   "geos": [
+    "CA"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Netflix Officially Cancels XO, Kitty After 3 Seasons — Which Other Series Isn't Returning?",
+     "url": "https://www.tvline.com/2356344/xo-kitty-canceled-netflix-man-on-fire-not-returning/",
+     "source": "TVLine"
+    },
+    {
+     "title": "‘XO, Kitty’ Canceled at Netflix After Three Seasons; Won’t Return for Season 4 or Movie",
+     "url": "https://www.whats-on-netflix.com/news/xo-kitty-canceled-at-netflix-after-three-seasons-wont-return-for-season-4-or-movie/",
+     "source": "What's on Netflix"
+    },
+    {
+     "title": "Winnie the Pooh turns 101, say CoveredGeekly and PopBase",
+     "url": "https://digg.com/entertainment/olgcy3gd",
+     "source": "Digg"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "adhure hum adhure tum",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Adhure Hum Adhure Tum Movie Review: Agreed, Love Isn’t Simple, but I’m Sure It’s Not This Pointless Either! Ft. Imran Khan, Bhumi Pednekar & Gurfateh Pirzada",
+     "url": "https://www.imdb.com/news/ni66166395/?ref_=nmnw_art_perm",
+     "source": "IMDb"
+    },
+    {
+     "title": "Adhure Hum Adhure Tum Review: Corny Romance",
+     "url": "https://www.rediff.com/movies/review/adhure-hum-adhure-tum-review-corny-romance/20261224.htm",
+     "source": "Rediff.com"
+    },
+    {
+     "title": "Imran Khan makes a comeback in Adhure Hum Adhure Tum with Bhumi & Gurfateh | Netflix",
+     "url": "https://www.bollywoodhungama.com/videos/celeb-interviews/imran-khan-makes-a-comeback-in-adhure-hum-adhure-tum-with-bhumi-gurfateh-netflix/",
+     "source": "Bollywood Hungama"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "david mitchell",
+   "kind": "google_trend",
+   "geos": [
+    "GB"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Ludwig Christmas special 2026 full cast list starring David Mitchell",
+     "url": "https://www.walesfarmer.co.uk/news/26844677.ludwig-christmas-special-2026-full-cast-list-bbc-show/",
+     "source": "Wales Farmer"
+    },
+    {
+     "title": "Ludwig and Amandaland are this year’s cosiest Christmas comedies",
+     "url": "https://observer.co.uk/culture/tv/article/ludwig-and-amandaland-are-this-years-cosiest-christmas-comedies",
+     "source": "The Observer"
+    },
+    {
+     "title": "Ludwig Christmas Special, Jane McDonald and Doctor Foster: TV highlights",
+     "url": "https://www.yorkshirepost.co.uk/arts-and-culture/film-and-tv/ludwig-christmas-special-jane-mcdonald-live-in-leeds-and-doctor-foster-tv-highlights-9510050",
+     "source": "Yorkshire Post"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "former test opener psl signing",
    "kind": "google_trend",
    "geos": [
     "AU"
@@ -4331,19 +4252,83 @@
    "traffic": 100,
    "news": [
     {
-     "title": "Trabzonspor, Türkiye Kupası'nda Sebatspor'u yenerek turladı",
-     "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-turkiye-kupasinda-sebatsporu-yenerek-turladi-43424966",
-     "source": "Hürriyet"
+     "title": "Warner joins Rawalpindiz in one-year deal worth USD 400,000",
+     "url": "https://www.cricinfo.com/story/psl-2027-david-warner-joins-rawalpindiz-in-one-year-deal-worth-usd-400-000-1568216",
+     "source": "Cricinfo"
     },
     {
-     "title": "Trabzonspor'da Onana izinli, bu sezon ilk defa forma giyecek!",
-     "url": "https://www.61saat.com/trabzonsporda-onana-izinli-bu-sezon-ilk-defa-forma-giyecek",
-     "source": "61SAAT"
+     "title": "Warner joins Rawalpindiz as third direct overseas signing; Kings retain Hasan Ali",
+     "url": "https://www.dawn.com/news/2053483",
+     "source": "Dawn"
     },
     {
-     "title": "Son Dakika Spor Haberi | Trabzonspor, Kupa’da son 16’ya yükseldi",
-     "url": "https://www.cnnturk.com/spor/futbol/trabzonspor-kupada-son-16ya-yukseldi-3512080",
-     "source": "CNN Türk"
+     "title": "Aussie legend joins PSL revolution... to re-unite with former Test teammate",
+     "url": "https://www.foxsports.com.au/en-AU/news/cricket/david-warner-to-return-to-pakistan-super-league-psl-with-rival-pindiz/jog47k1o5mey1055zsjbe4tro",
+     "source": "Fox Sports"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "christmas greetings",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Sviatlana Tsikhanouskaya brought 250 Belarusians and international partners together for her Christmas reception in Vilnius",
+     "url": "https://tsikhanouskaya.org/en/news/sviatlana-tsikhanouskaya-brought-250-belarusians-and-international-partners-together-for-her-christmas-reception-in-vilnius.html",
+     "source": "Святлана Ціханоўская"
+    },
+    {
+     "title": "Tsikhanouskaya's Christmas message: Kindness and belonging",
+     "url": "https://en.belsat.eu/97217078/tsikhanouskayas-christmas-message-kindness-and-belonging",
+     "source": "Belsat"
+    },
+    {
+     "title": "Sviatlana Tsikhanouskaya holds Christmas reception in Vilnius LOTS OF PHOTOS",
+     "url": "https://nashaniva.com/en/412287",
+     "source": "Наша Ніва"
+    }
+   ],
+   "support": [],
+   "scores": {
+    "attention": 0.38,
+    "breadth": 0.0,
+    "niche_fit": 0.0
+   },
+   "score": 16.2
+  },
+  {
+   "topic": "connections hint",
+   "kind": "google_trend",
+   "geos": [
+    "AU"
+   ],
+   "traffic": 100,
+   "news": [
+    {
+     "title": "Today’s NYT Connections Hints and Answers for Thursday, Dec. 24, #1292",
+     "url": "https://www.cnet.com/tech/gaming/todays-nyt-connections-hints-answers-december-24-puzzle-1292/",
+     "source": "CNET"
+    },
+    {
+     "title": "NYT Connections hints today: Meanings for each word for Dec. 24, 2026",
+     "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-24-2026",
+     "source": "Mashable"
+    },
+    {
+     "title": "Protect Your Connections Streak With Today's Hints & Answers - December 25, 2026",
+     "url": "https://www.thegamer.com/nyt-connections-answers-hints-december-25-2026/",
+     "source": "TheGamer"
     }
    ],
    "support": [],
@@ -4358,15 +4343,27 @@
  "creator_momentum": [
   {
    "creator": "joerogan",
+   "title": "Joe Rogan Experience #2601 - Brian Redban",
+   "video_id": "gocI1srVc04",
+   "url": "https://www.youtube.com/watch?v=gocI1srVc04",
+   "published": "2026-12-24T18:00:29+00:00",
+   "views": 91516,
+   "hours": 3,
+   "views_per_hour": 30125,
+   "niche_fit": 0.0,
+   "pace_x": 5.0
+  },
+  {
+   "creator": "joerogan",
    "title": "Joe Rogan Experience #2600 - Matt McCusker",
    "video_id": "PRnW9EGr7Rk",
    "url": "https://www.youtube.com/watch?v=PRnW9EGr7Rk",
    "published": "2026-12-22T18:00:19+00:00",
-   "views": 1297029,
-   "hours": 50,
-   "views_per_hour": 25842,
+   "views": 1304193,
+   "hours": 51,
+   "views_per_hour": 25552,
    "niche_fit": 0.0,
-   "pace_x": 4.3
+   "pace_x": 4.2
   },
   {
    "creator": "veritasium",
@@ -4374,23 +4371,11 @@
    "video_id": "9C9BfaGgDDM",
    "url": "https://www.youtube.com/watch?v=9C9BfaGgDDM",
    "published": "2026-12-23T19:14:04+00:00",
-   "views": 602879,
-   "hours": 25,
-   "views_per_hour": 24152,
+   "views": 630732,
+   "hours": 26,
+   "views_per_hour": 24436,
    "niche_fit": 0.0,
-   "pace_x": 37.6
-  },
-  {
-   "creator": "joerogan",
-   "title": "Joe Rogan Experience #2601 - Brian Redban",
-   "video_id": "gocI1srVc04",
-   "url": "https://www.youtube.com/watch?v=gocI1srVc04",
-   "published": "2026-12-24T18:00:29+00:00",
-   "views": 49824,
-   "hours": 2,
-   "views_per_hour": 22767,
-   "niche_fit": 0.0,
-   "pace_x": 3.8
+   "pace_x": 38.1
   },
   {
    "creator": "joerogan",
@@ -4398,11 +4383,23 @@
    "video_id": "3L9i7vaTkdM",
    "url": "https://www.youtube.com/watch?v=3L9i7vaTkdM",
    "published": "2026-12-23T18:00:07+00:00",
-   "views": 475668,
-   "hours": 26,
-   "views_per_hour": 18159,
+   "views": 482440,
+   "hours": 27,
+   "views_per_hour": 17839,
    "niche_fit": 0.0,
    "pace_x": 3.0
+  },
+  {
+   "creator": "IGN",
+   "title": "ILL - Official Holiday 2026 Trailer",
+   "video_id": "-62GYyz8Jvk",
+   "url": "https://www.youtube.com/watch?v=-62GYyz8Jvk",
+   "published": "2026-12-24T19:50:36+00:00",
+   "views": 20811,
+   "hours": 1,
+   "views_per_hour": 17305,
+   "niche_fit": 0.0,
+   "pace_x": 8.4
   },
   {
    "creator": "TheoVon",
@@ -4410,11 +4407,11 @@
    "video_id": "2xc06nU2NH0",
    "url": "https://www.youtube.com/watch?v=2xc06nU2NH0",
    "published": "2026-12-23T18:41:08+00:00",
-   "views": 435133,
+   "views": 442349,
    "hours": 26,
-   "views_per_hour": 17057,
+   "views_per_hour": 16781,
    "niche_fit": 0.0,
-   "pace_x": 39.0
+   "pace_x": 38.5
   },
   {
    "creator": "TheoVon",
@@ -4422,23 +4419,11 @@
    "video_id": "sRqkUKovHFA",
    "url": "https://www.youtube.com/watch?v=sRqkUKovHFA",
    "published": "2026-12-19T00:07:50+00:00",
-   "views": 2093130,
-   "hours": 140,
-   "views_per_hour": 14944,
+   "views": 2095423,
+   "hours": 141,
+   "views_per_hour": 14870,
    "niche_fit": 0.0,
-   "pace_x": 34.2
-  },
-  {
-   "creator": "lexfridman",
-   "title": "Anthropic vs OpenAI vs Google: Who will win? - Anthropic team on competitors | Lex Fridman",
-   "video_id": "i69vOaulJDc",
-   "url": "https://www.youtube.com/watch?v=i69vOaulJDc",
-   "published": "2026-12-23T21:00:12+00:00",
-   "views": 106411,
-   "hours": 23,
-   "views_per_hour": 4588,
-   "niche_fit": 0.9,
-   "pace_x": 4.2
+   "pace_x": 34.1
   },
   {
    "creator": "StarTalk",
@@ -4446,11 +4431,23 @@
    "video_id": "Kl-ZMbY6Px4",
    "url": "https://www.youtube.com/watch?v=Kl-ZMbY6Px4",
    "published": "2026-12-19T16:00:16+00:00",
-   "views": 833189,
-   "hours": 124,
-   "views_per_hour": 6709,
+   "views": 834154,
+   "hours": 125,
+   "views_per_hour": 6671,
    "niche_fit": 0.45,
    "pace_x": 3.6
+  },
+  {
+   "creator": "lexfridman",
+   "title": "Claude Opus vs Astra vs Neon - Anthropic team on competitors | Lex Fridman",
+   "video_id": "i69vOaulJDc",
+   "url": "https://www.youtube.com/watch?v=i69vOaulJDc",
+   "published": "2026-12-23T21:00:12+00:00",
+   "views": 107932,
+   "hours": 24,
+   "views_per_hour": 4489,
+   "niche_fit": 0.9,
+   "pace_x": 4.2
   },
   {
    "creator": "StarTalk",
@@ -4458,9 +4455,9 @@
    "video_id": "nFXdIX-gfaY",
    "url": "https://www.youtube.com/watch?v=nFXdIX-gfaY",
    "published": "2026-12-10T23:55:40+00:00",
-   "views": 3716234,
-   "hours": 332,
-   "views_per_hour": 11184,
+   "views": 3719372,
+   "hours": 333,
+   "views_per_hour": 11165,
    "niche_fit": 0.0,
    "pace_x": 6.1
   },
@@ -4470,11 +4467,11 @@
    "video_id": "DJsxaeUPXfM",
    "url": "https://www.youtube.com/watch?v=DJsxaeUPXfM",
    "published": "2026-12-22T22:31:48+00:00",
-   "views": 435456,
-   "hours": 46,
-   "views_per_hour": 9536,
+   "views": 439207,
+   "hours": 47,
+   "views_per_hour": 9442,
    "niche_fit": 0.0,
-   "pace_x": 5.2
+   "pace_x": 5.1
   },
   {
    "creator": "joerogan",
@@ -4482,9 +4479,9 @@
    "video_id": "0TmGbz-qYeo",
    "url": "https://www.youtube.com/watch?v=0TmGbz-qYeo",
    "published": "2026-12-17T18:00:08+00:00",
-   "views": 1599941,
-   "hours": 170,
-   "views_per_hour": 9401,
+   "views": 1600970,
+   "hours": 171,
+   "views_per_hour": 9360,
    "niche_fit": 0.0,
    "pace_x": 1.6
   },
@@ -4494,23 +4491,11 @@
    "video_id": "zBhEoGRhM0s",
    "url": "https://www.youtube.com/watch?v=zBhEoGRhM0s",
    "published": "2026-12-11T18:00:10+00:00",
-   "views": 2755393,
-   "hours": 314,
-   "views_per_hour": 8770,
+   "views": 2756144,
+   "hours": 315,
+   "views_per_hour": 8748,
    "niche_fit": 0.0,
    "pace_x": 1.4
-  },
-  {
-   "creator": "IGN",
-   "title": "Martian Isolation - Official 9 Minutes of Gameplay",
-   "video_id": "ZZ1U3SZfwdg",
-   "url": "https://www.youtube.com/watch?v=ZZ1U3SZfwdg",
-   "published": "2026-12-24T15:00:18+00:00",
-   "views": 44445,
-   "hours": 5,
-   "views_per_hour": 8561,
-   "niche_fit": 0.0,
-   "pace_x": 4.1
   },
   {
    "creator": "joerogan",
@@ -4518,9 +4503,9 @@
    "video_id": "N89O4mRcFa0",
    "url": "https://www.youtube.com/watch?v=N89O4mRcFa0",
    "published": "2026-12-16T18:00:26+00:00",
-   "views": 1661220,
-   "hours": 194,
-   "views_per_hour": 8555,
+   "views": 1661910,
+   "hours": 195,
+   "views_per_hour": 8521,
    "niche_fit": 0.0,
    "pace_x": 1.4
   },
@@ -4530,23 +4515,23 @@
    "video_id": "BEKh_IK_lMA",
    "url": "https://www.youtube.com/watch?v=BEKh_IK_lMA",
    "published": "2026-12-18T18:00:05+00:00",
-   "views": 1223656,
-   "hours": 146,
-   "views_per_hour": 8370,
+   "views": 1225176,
+   "hours": 147,
+   "views_per_hour": 8332,
    "niche_fit": 0.0,
    "pace_x": 1.4
   },
   {
-   "creator": "lexfridman",
-   "title": "The future of AI swarms: The engineering of multi-agent systems | Anthropic Engineering Team",
-   "video_id": "hsEXSfCd5_w",
-   "url": "https://www.youtube.com/watch?v=hsEXSfCd5_w",
-   "published": "2026-12-23T05:00:12+00:00",
-   "views": 97811,
-   "hours": 39,
-   "views_per_hour": 2496,
-   "niche_fit": 1.0,
-   "pace_x": 2.3
+   "creator": "IGN",
+   "title": "Martian Isolation - Official 9 Minutes of Gameplay",
+   "video_id": "ZZ1U3SZfwdg",
+   "url": "https://www.youtube.com/watch?v=ZZ1U3SZfwdg",
+   "published": "2026-12-24T15:00:18+00:00",
+   "views": 50227,
+   "hours": 6,
+   "views_per_hour": 8314,
+   "niche_fit": 0.0,
+   "pace_x": 4.0
   },
   {
    "creator": "IGN",
@@ -4554,23 +4539,11 @@
    "video_id": "JNZ48fWu26Q",
    "url": "https://www.youtube.com/watch?v=JNZ48fWu26Q",
    "published": "2026-12-24T17:00:04+00:00",
-   "views": 22939,
-   "hours": 3,
-   "views_per_hour": 7179,
+   "views": 32998,
+   "hours": 4,
+   "views_per_hour": 8158,
    "niche_fit": 0.0,
-   "pace_x": 3.4
-  },
-  {
-   "creator": "TheDiaryOfACEO",
-   "title": "You Might Have ADHD: 6 Experts Explain Focus & The Distracted Brain",
-   "video_id": "Oa_IUempmRM",
-   "url": "https://www.youtube.com/watch?v=Oa_IUempmRM",
-   "published": "2026-12-19T18:00:06+00:00",
-   "views": 456569,
-   "hours": 122,
-   "views_per_hour": 3736,
-   "niche_fit": 0.45,
-   "pace_x": 5.7
+   "pace_x": 4.0
   },
   {
    "creator": "lexfridman",
@@ -4578,11 +4551,35 @@
    "video_id": "ZrDGSZnxB0U",
    "url": "https://www.youtube.com/watch?v=ZrDGSZnxB0U",
    "published": "2026-12-24T17:00:13+00:00",
-   "views": 7748,
-   "hours": 3,
-   "views_per_hour": 2427,
+   "views": 11725,
+   "hours": 4,
+   "views_per_hour": 2901,
    "niche_fit": 0.9,
-   "pace_x": 2.2
+   "pace_x": 2.7
+  },
+  {
+   "creator": "lexfridman",
+   "title": "AI agent topologies: The science & engineering of AI agent swarms | Anthropic Engineering Team",
+   "video_id": "hsEXSfCd5_w",
+   "url": "https://www.youtube.com/watch?v=hsEXSfCd5_w",
+   "published": "2026-12-23T05:00:12+00:00",
+   "views": 98539,
+   "hours": 40,
+   "views_per_hour": 2461,
+   "niche_fit": 1.0,
+   "pace_x": 2.3
+  },
+  {
+   "creator": "TheDiaryOfACEO",
+   "title": "You Might Have ADHD: 6 Experts Explain Focus & The Distracted Brain",
+   "video_id": "Oa_IUempmRM",
+   "url": "https://www.youtube.com/watch?v=Oa_IUempmRM",
+   "published": "2026-12-19T18:00:06+00:00",
+   "views": 458378,
+   "hours": 123,
+   "views_per_hour": 3725,
+   "niche_fit": 0.45,
+   "pace_x": 5.7
   },
   {
    "creator": "CBCNews",
@@ -4590,9 +4587,9 @@
    "video_id": "g6IPC4r9Ac0",
    "url": "https://www.youtube.com/watch?v=g6IPC4r9Ac0",
    "published": "2026-12-23T17:51:56+00:00",
-   "views": 124512,
-   "hours": 26,
-   "views_per_hour": 4729,
+   "views": 125722,
+   "hours": 27,
+   "views_per_hour": 4625,
    "niche_fit": 0.2,
    "pace_x": 3.5
   },
@@ -4602,9 +4599,9 @@
    "video_id": "uRAVoamdcmY",
    "url": "https://www.youtube.com/watch?v=uRAVoamdcmY",
    "published": "2026-12-17T23:27:13+00:00",
-   "views": 559638,
-   "hours": 165,
-   "views_per_hour": 3397,
+   "views": 560151,
+   "hours": 166,
+   "views_per_hour": 3383,
    "niche_fit": 0.45,
    "pace_x": 1.8
   },
@@ -4614,9 +4611,9 @@
    "video_id": "Jd7iHs_TWjA",
    "url": "https://www.youtube.com/watch?v=Jd7iHs_TWjA",
    "published": "2026-12-22T01:00:11+00:00",
-   "views": 225494,
-   "hours": 67,
-   "views_per_hour": 3356,
+   "views": 226558,
+   "hours": 68,
+   "views_per_hour": 3330,
    "niche_fit": 0.45,
    "pace_x": 3.1
   },
@@ -4626,9 +4623,9 @@
    "video_id": "vvuQqGprMRY",
    "url": "https://www.youtube.com/watch?v=vvuQqGprMRY",
    "published": "2026-12-15T13:00:00+00:00",
-   "views": 1392800,
-   "hours": 223,
-   "views_per_hour": 6240,
+   "views": 1393489,
+   "hours": 224,
+   "views_per_hour": 6220,
    "niche_fit": 0.0,
    "pace_x": 14.3
   },
@@ -4638,35 +4635,11 @@
    "video_id": "pnnw0oOLBJU",
    "url": "https://www.youtube.com/watch?v=pnnw0oOLBJU",
    "published": "2026-12-15T18:00:08+00:00",
-   "views": 1321396,
-   "hours": 218,
-   "views_per_hour": 6056,
+   "views": 1322001,
+   "hours": 219,
+   "views_per_hour": 6035,
    "niche_fit": 0.0,
    "pace_x": 1.0
-  },
-  {
-   "creator": "bigthink",
-   "title": "Einstein couldn’t get an academic job, but changed physics anyway | Zena Hitz",
-   "video_id": "63ZJzEnAnxE",
-   "url": "https://www.youtube.com/watch?v=63ZJzEnAnxE",
-   "published": "2026-12-24T14:00:22+00:00",
-   "views": 18584,
-   "hours": 6,
-   "views_per_hour": 3002,
-   "niche_fit": 0.45,
-   "pace_x": 5.4
-  },
-  {
-   "creator": "lexfridman",
-   "title": "How Claude Code works | Anthropic Engineering Team and Lex Fridman",
-   "video_id": "r4QuwMhPzg4",
-   "url": "https://www.youtube.com/watch?v=r4QuwMhPzg4",
-   "published": "2026-12-23T13:00:12+00:00",
-   "views": 63026,
-   "hours": 31,
-   "views_per_hour": 2021,
-   "niche_fit": 0.9,
-   "pace_x": 1.9
   },
   {
    "creator": "CBCNews",
@@ -4674,22 +4647,46 @@
    "video_id": "hxjzDraPGak",
    "url": "https://www.youtube.com/watch?v=hxjzDraPGak",
    "published": "2026-12-24T14:44:12+00:00",
-   "views": 30387,
-   "hours": 5,
-   "views_per_hour": 5566,
+   "views": 37917,
+   "hours": 6,
+   "views_per_hour": 6010,
    "niche_fit": 0.0,
-   "pace_x": 4.2
+   "pace_x": 4.6
+  },
+  {
+   "creator": "bigthink",
+   "title": "Einstein couldn’t get an academic job, but changed physics anyway | Zena Hitz",
+   "video_id": "63ZJzEnAnxE",
+   "url": "https://www.youtube.com/watch?v=63ZJzEnAnxE",
+   "published": "2026-12-24T14:00:22+00:00",
+   "views": 21756,
+   "hours": 7,
+   "views_per_hour": 3090,
+   "niche_fit": 0.45,
+   "pace_x": 5.6
   },
   {
    "creator": "lexfridman",
-   "title": "Can AI be conscious? | Anthropic Engineering & Claude Code Team and Lex Fridman",
+   "title": "How Claude Code works | Anthropic Engineering Team and Lex Fridman",
+   "video_id": "r4QuwMhPzg4",
+   "url": "https://www.youtube.com/watch?v=r4QuwMhPzg4",
+   "published": "2026-12-23T13:00:12+00:00",
+   "views": 64794,
+   "hours": 32,
+   "views_per_hour": 2022,
+   "niche_fit": 0.9,
+   "pace_x": 1.9
+  },
+  {
+   "creator": "lexfridman",
+   "title": "Is Claude conscious? | Anthropic Engineering & Claude Code Team and Lex Fridman",
    "video_id": "HoMTjGnYY_s",
    "url": "https://www.youtube.com/watch?v=HoMTjGnYY_s",
    "published": "2026-12-24T05:00:13+00:00",
-   "views": 27692,
-   "hours": 15,
-   "views_per_hour": 1823,
-   "niche_fit": 1.0,
+   "views": 28509,
+   "hours": 16,
+   "views_per_hour": 1777,
+   "niche_fit": 0.9,
    "pace_x": 1.7
   },
   {
@@ -4698,23 +4695,11 @@
    "video_id": "mn-Cg9pud6c",
    "url": "https://www.youtube.com/watch?v=mn-Cg9pud6c",
    "published": "2026-12-15T20:04:53+00:00",
-   "views": 541013,
-   "hours": 216,
-   "views_per_hour": 2503,
+   "views": 541265,
+   "hours": 217,
+   "views_per_hour": 2495,
    "niche_fit": 0.45,
    "pace_x": 1.4
-  },
-  {
-   "creator": "lexfridman",
-   "title": "How to program with Claude Code | Anthropic Engineering Team and Lex Fridman",
-   "video_id": "vNAoyxIgBmg",
-   "url": "https://www.youtube.com/watch?v=vNAoyxIgBmg",
-   "published": "2026-12-21T22:14:54+00:00",
-   "views": 116650,
-   "hours": 70,
-   "views_per_hour": 1668,
-   "niche_fit": 0.9,
-   "pace_x": 1.5
   }
  ],
  "questions": [
@@ -4739,13 +4724,13 @@
   {
    "question": "how will ai affect the stock market in the future",
    "both_countries": false,
-   "best_rank": 2,
+   "best_rank": 3,
    "niche_fit": 1.0
   },
   {
    "question": "is ai going to take over radiology tech jobs",
    "both_countries": false,
-   "best_rank": 7,
+   "best_rank": 8,
    "niche_fit": 1.0
   },
   {
@@ -4767,15 +4752,15 @@
    "niche_fit": 0.9
   },
   {
-   "question": "is ai going to take over the world in the future",
+   "question": "is ai going to cure cancer",
    "both_countries": false,
    "best_rank": 5,
    "niche_fit": 0.9
   },
   {
-   "question": "is ai going to cure cancer",
+   "question": "is ai going to take over the world in the future",
    "both_countries": false,
-   "best_rank": 5,
+   "best_rank": 6,
    "niche_fit": 0.9
   },
   {
@@ -4785,13 +4770,13 @@
    "niche_fit": 0.9
   },
   {
-   "question": "how will ai data centers make money",
+   "question": "how will ai change the future",
    "both_countries": false,
-   "best_rank": 8,
+   "best_rank": 9,
    "niche_fit": 0.9
   },
   {
-   "question": "how will ai change the future",
+   "question": "how will ai data centers make money",
    "both_countries": false,
    "best_rank": 9,
    "niche_fit": 0.9
@@ -4811,7 +4796,7 @@
   {
    "question": "what is the future of the stock market",
    "both_countries": false,
-   "best_rank": 5,
+   "best_rank": 6,
    "niche_fit": 0.8500000000000001
   },
   {
@@ -4833,6 +4818,12 @@
    "niche_fit": 0.65
   },
   {
+   "question": "is ai going to take over the world in 2030",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.65
+  },
+  {
    "question": "will climate change be irreversible in 3 years",
    "both_countries": true,
    "best_rank": 1,
@@ -4842,12 +4833,6 @@
    "question": "will climate change ever get better",
    "both_countries": true,
    "best_rank": 1,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "is ai going to take over jobs",
-   "both_countries": true,
-   "best_rank": 2,
    "niche_fit": 0.65
   },
   {
@@ -4863,7 +4848,7 @@
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai impact the job market",
+   "question": "is ai going to take over jobs",
    "both_countries": true,
    "best_rank": 3,
    "niche_fit": 0.65
@@ -4875,7 +4860,7 @@
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai affect accounting jobs",
+   "question": "how will ai impact the job market",
    "both_countries": true,
    "best_rank": 4,
    "niche_fit": 0.65
@@ -4884,6 +4869,12 @@
    "question": "will climate change kill us",
    "both_countries": true,
    "best_rank": 4,
+   "niche_fit": 0.65
+  },
+  {
+   "question": "how will ai affect accounting jobs",
+   "both_countries": true,
+   "best_rank": 5,
    "niche_fit": 0.65
   },
   {
@@ -4905,39 +4896,27 @@
    "niche_fit": 0.65
   },
   {
-   "question": "is ai going to take over the world in 2030",
-   "both_countries": false,
-   "best_rank": 1,
-   "niche_fit": 0.65
-  },
-  {
    "question": "will climate change be irreversible by 2050",
    "both_countries": false,
    "best_rank": 3,
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai create more jobs",
+   "question": "how will ai affect engineering jobs",
    "both_countries": false,
-   "best_rank": 5,
+   "best_rank": 6,
    "niche_fit": 0.65
   },
   {
-   "question": "how will ai affect engineering jobs",
+   "question": "how will ai create more jobs",
    "both_countries": false,
-   "best_rank": 7,
+   "best_rank": 6,
    "niche_fit": 0.65
   },
   {
    "question": "what is the future of telus stock",
    "both_countries": false,
    "best_rank": 7,
-   "niche_fit": 0.65
-  },
-  {
-   "question": "is ai going to replace jobs",
-   "both_countries": false,
-   "best_rank": 8,
    "niche_fit": 0.65
   },
   {
@@ -4953,16 +4932,16 @@
    "niche_fit": 0.65
   },
   {
+   "question": "is ai going to replace jobs",
+   "both_countries": false,
+   "best_rank": 9,
+   "niche_fit": 0.65
+  },
+  {
    "question": "what will.happen to the housing market if there is a recession",
    "both_countries": true,
    "best_rank": 8,
    "niche_fit": 0.6000000000000001
-  },
-  {
-   "question": "how will ai kill us",
-   "both_countries": true,
-   "best_rank": 0,
-   "niche_fit": 0.45
   },
   {
    "question": "how will ai change the world in the next 5 years",
@@ -4972,12 +4951,6 @@
   },
   {
    "question": "will ai replace accountants",
-   "both_countries": true,
-   "best_rank": 0,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "is ai going to kill us",
    "both_countries": true,
    "best_rank": 0,
    "niche_fit": 0.45
@@ -5001,6 +4974,12 @@
    "niche_fit": 0.45
   },
   {
+   "question": "how will ai kill us",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
    "question": "will ai replace lawyers",
    "both_countries": true,
    "best_rank": 1,
@@ -5008,6 +4987,12 @@
   },
   {
    "question": "will ai replace lawyers in 10 years",
+   "both_countries": true,
+   "best_rank": 1,
+   "niche_fit": 0.45
+  },
+  {
+   "question": "is ai going to kill us",
    "both_countries": true,
    "best_rank": 1,
    "niche_fit": 0.45
@@ -5031,6 +5016,12 @@
    "niche_fit": 0.45
   },
   {
+   "question": "how will ai change the world",
+   "both_countries": true,
+   "best_rank": 2,
+   "niche_fit": 0.45
+  },
+  {
    "question": "will ai replace real estate agents",
    "both_countries": true,
    "best_rank": 2,
@@ -5044,12 +5035,6 @@
   },
   {
    "question": "is ai going to take over accounting",
-   "both_countries": true,
-   "best_rank": 3,
-   "niche_fit": 0.45
-  },
-  {
-   "question": "how close are we to fusion power",
    "both_countries": true,
    "best_rank": 3,
    "niche_fit": 0.45
@@ -5073,7 +5058,7 @@
    "niche_fit": 0.45
   },
   {
-   "question": "will ai replace teachers",
+   "question": "will ai replace doctors",
    "both_countries": true,
    "best_rank": 5,
    "niche_fit": 0.45
