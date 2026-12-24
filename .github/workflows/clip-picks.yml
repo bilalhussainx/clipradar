@@ -20,14 +20,17 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip, cache-dependency-path: video-ideas/requirements.txt }
       - run: pip install -q -r video-ideas/requirements.txt
+      # Read every campaign page, since this job leaves data/ to the radar job and only commits its own picks.
       - run: python scraper/scrape.py
+        env: { CLIPRADAR_MD_MAX: "1000" }
       - run: python scraper/build.py
       - run: python clip-picks/pick.py
       - name: Commit results
         run: |
           git config user.name "clip-picks-bot"
           git config user.email "clip-picks-bot@users.noreply.github.com"
-          git add data clip-picks/out
+          git add clip-picks/out
+          git checkout -q -- data
           git diff --cached --quiet || git commit -qm "clip picks: $(date -u +%FT%TZ)"
           for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
           exit 1
