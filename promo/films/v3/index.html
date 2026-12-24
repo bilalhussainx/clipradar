@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>283 agents, 17 toolboxes</title>
+<style>@font-face{font-family:Archivo;src:url(Archivo.ttf);font-weight:100 900;font-stretch:62% 125%}@font-face{font-family:BigShoulders;src:url(BigShouldersDisplay.ttf);font-weight:100 900}body{margin:0;background:#dfe9e6}canvas{display:block}</style>
+<script src="gsap.min.js"></script><script src="lib.js"></script><script src="agents.js"></script><script src="caps.js"></script><script src="film.js"></script></head>
+<body><div id="root" data-composition-id="root" data-start="0" data-duration="50.4" data-width="1080" data-height="1920"><canvas id="c" width="1080" height="1920"></canvas></div>
+<script>
+const clock = { t: 0 }, tl = gsap.timeline({ paused: true });
+let ready = false;
+tl.to(clock, { t: DUR, duration: DUR, ease: "none", onUpdate: () => ready && render(clock.t) });
+window.__timelines = { root: tl };
+const img = (n) => new Promise((ok, no) => { const i = new Image(); i.onload = () => { IMG[n] = i; ok(); }; i.onerror = no; i.src = n + ".png"; });
+Promise.all([document.fonts.load("800 90px Archivo"), document.fonts.load("900 90px BigShoulders"), img("editor")]).then(() => { ready = true; render(clock.t); window.READY = true; });
+</script></body></html>
