@@ -1,5 +1,5 @@
 {
- "made": "2026-12-24 02:44 UTC",
+ "made": "2026-12-24 02:49 UTC",
  "campaigns": [
   {
    "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
@@ -59,7 +59,7 @@
    "brand": "ClipScales",
    "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
    "rate_per_1k": 1.5,
-   "budget_left": 1397.34,
+   "budget_left": 1397.15,
    "max_payout": 300.0,
    "creators": 85,
    "hours_to_empty": null,
@@ -84,7 +84,7 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "rate_per_1k": 2,
-   "budget_left": 20278.94,
+   "budget_left": 20278.84,
    "max_payout": 700.0,
    "creators": 68,
    "hours_to_empty": null,
@@ -132,7 +132,7 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
    "rate_per_1k": 2,
-   "budget_left": 7589.82,
+   "budget_left": 7587.53,
    "max_payout": 600.0,
    "creators": 79,
    "hours_to_empty": null,
@@ -150,34 +150,12 @@
    "views_to_get_paid": 1000
   },
   {
-   "id": "ae483c22-9670-4662-be0e-c47539eb9343",
-   "title": "Rust Skins Marketplace",
-   "brand": "Myntrum",
-   "url": "https://contentrewards.com/c/campaigns/ae483c22-9670-4662-be0e-c47539eb9343",
-   "rate_per_1k": 1.0,
-   "budget_left": 1000.0,
-   "max_payout": 300.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "tiktok"
-   ],
-   "score": 44.8,
-   "why": [
-    "games they grew up with, or big game footage"
-   ],
-   "risks": [],
-   "checked_live": true,
-   "min_payout": 1.0,
-   "views_to_get_paid": 1000
-  },
-  {
    "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "rate_per_1k": 2.4,
-   "budget_left": 15276.01,
+   "budget_left": 15275.95,
    "max_payout": 800.0,
    "creators": 320,
    "hours_to_empty": null,
@@ -256,7 +234,7 @@
     "tiktok",
     "youtube"
    ],
-   "score": 42.6,
+   "score": 42.0,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -268,13 +246,13 @@
    "views_to_get_paid": 1000
   },
   {
-   "id": "e619b12e-6f38-4dde-a335-b4682c923855",
-   "title": "Revana AI Vid Generation Clipping | $3 CPM",
-   "brand": "Copy Clips Community",
-   "url": "https://contentrewards.com/c/campaigns/e619b12e-6f38-4dde-a335-b4682c923855",
-   "rate_per_1k": 3.0,
-   "budget_left": 2718.04,
-   "max_payout": 150.0,
+   "id": "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
+   "title": "[FRANCE] Clip les actions humanitaires",
+   "brand": "GoGoClipper",
+   "url": "https://contentrewards.com/c/campaigns/5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
+   "rate_per_1k": 2.5,
+   "budget_left": 2563.56,
+   "max_payout": 300.0,
    "creators": null,
    "hours_to_empty": null,
    "platforms": [
@@ -282,14 +260,36 @@
     "tiktok",
     "youtube"
    ],
-   "score": 42.0,
+   "score": 41.9,
    "why": [
-    "AI and the future of their job"
+    "institutions wronging ordinary people"
    ],
    "risks": [],
    "checked_live": true,
-   "min_payout": 2.25,
-   "views_to_get_paid": 750
+   "min_payout": 2.5,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "9398f9c2-ee15-448a-82e6-4f1923e43cd4",
+   "title": "Scramble: Daily Word Puzzle",
+   "brand": "Scramble",
+   "url": "https://contentrewards.com/c/campaigns/9398f9c2-ee15-448a-82e6-4f1923e43cd4",
+   "rate_per_1k": 2.0,
+   "budget_left": 1000.0,
+   "max_payout": 500.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "score": 41.5,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 1000
   }
  ],
  "videos": [
@@ -297,10 +297,10 @@
    "url": "https://www.youtube.com/watch?v=nij2SeF120M",
    "text": "The Legend of Zelda – Official Trailer",
    "author": "Nintendo of America",
-   "views": 14249657,
+   "views": 14254887,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 593736,
+   "views_per_hour": 593954,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -321,10 +321,10 @@
    "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk",
    "text": "A Lenda de Zelda | Trailer Oficial | Dublado",
    "author": "Sony Pictures Brasil",
-   "views": 4660137,
+   "views": 4679758,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 194172,
+   "views_per_hour": 194990,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -333,10 +333,10 @@
    "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
    "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
    "author": "ingresso.com",
-   "views": 1329510,
+   "views": 1330882,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 55396,
+   "views_per_hour": 55453,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -345,10 +345,10 @@
    "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
    "text": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
    "author": "Nintendo of America",
-   "views": 1016467,
+   "views": 1018641,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 42353,
+   "views_per_hour": 42443,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -357,10 +357,10 @@
    "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
    "text": "THE LEGEND OF ZELDA Trailer (2027)",
    "author": "KinoCheck",
-   "views": 678901,
+   "views": 679146,
    "hours": 24,
    "query": "game remake trailer",
-   "views_per_hour": 28288,
+   "views_per_hour": 28298,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -369,10 +369,10 @@
    "url": "https://www.youtube.com/watch?v=TxbQAmR8mLg",
    "text": "Suits, Booze, Burnout: Why Japan Works Itself to Death",
    "author": "Desy",
-   "views": 363236,
+   "views": 363536,
    "hours": 24,
    "query": "burnout work",
-   "views_per_hour": 15135,
+   "views_per_hour": 15147,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -381,10 +381,10 @@
    "url": "https://www.youtube.com/watch?v=TqbSCSLceCA",
    "text": "Companies Are Replacing Job Interviews With AI... And It's Backfiring",
    "author": "A Homestead Journey",
-   "views": 129326,
+   "views": 129385,
    "hours": 24,
    "query": "ai replacing jobs",
-   "views_per_hour": 5389,
+   "views_per_hour": 5391,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
@@ -394,10 +394,10 @@
    "url": "https://www.youtube.com/watch?v=QXR59Pq7pqA",
    "text": "What Did the Head of Government Say About the Cost of Living? The Full Truth 🚨😱",
    "author": "Jamal Alpha - 2",
-   "views": 84766,
+   "views": 84790,
    "hours": 24,
    "query": "cost of living crisis",
-   "views_per_hour": 3532,
+   "views_per_hour": 3533,
    "why": [
     "money, rent, cost of living"
    ]
@@ -430,10 +430,10 @@
    "url": "https://www.youtube.com/watch?v=Xis2OZ1JauY",
    "text": "Oracle To Layoff 41,000 Employees In U.S.| Indians in the U.S.",
    "author": "TimesXP",
-   "views": 35277,
+   "views": 35362,
    "hours": 13,
    "query": "layoffs 2026",
-   "views_per_hour": 2714,
+   "views_per_hour": 2720,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -442,10 +442,10 @@
    "url": "https://www.youtube.com/watch?v=q2PJ8SieJVY",
    "text": "\"These 5 Jobs Will Be Replaced By AI First!\" - Microsoft Founder WARNS",
    "author": "Neuraline",
-   "views": 176487,
+   "views": 176579,
    "hours": 72,
    "query": "ai replacing jobs",
-   "views_per_hour": 2451,
+   "views_per_hour": 2452,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
@@ -455,7 +455,7 @@
    "url": "https://www.youtube.com/watch?v=7i80JrEm6VM",
    "text": "LAYOFFS at TELEVISA and AZTECA Because of AMAZON!",
    "author": "FÚTBOL SIN MIEDO",
-   "views": 94632,
+   "views": 94651,
    "hours": 48,
    "query": "layoffs 2026",
    "views_per_hour": 1972,
@@ -467,10 +467,10 @@
    "url": "https://www.youtube.com/watch?v=1FB-x4U9Hrg",
    "text": "Brazil is the second country with the most burnout cases",
    "author": "Jornalismo TV Cultura",
-   "views": 166383,
+   "views": 166653,
    "hours": 96,
    "query": "burnout work",
-   "views_per_hour": 1733,
+   "views_per_hour": 1736,
    "why": [
     "work, bosses, pay, burnout"
    ]
