@@ -1,0 +1,480 @@
+{
+ "made": "2026-12-24 02:49 UTC",
+ "campaigns": [
+  {
+   "id": "edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+   "title": "Bringing Extinct Animals Back to Life",
+   "brand": "ClipHaus",
+   "url": "https://contentrewards.com/c/campaigns/edf90ec0-6bcc-41ba-b97a-3d61fd421467",
+   "rate_per_1k": 1,
+   "budget_left": 20000.0,
+   "max_payout": 200.0,
+   "creators": 0,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 58.8,
+   "why": [
+    "talk footage we can cut and comment on",
+    "danger, space, science"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 2000
+  },
+  {
+   "id": "14efd80a-e59a-42c7-a23f-e67f2a766ca6",
+   "title": "Office Chaos Clipping",
+   "brand": "ClipUp Official",
+   "url": "https://contentrewards.com/c/campaigns/14efd80a-e59a-42c7-a23f-e67f2a766ca6",
+   "rate_per_1k": 2.0,
+   "budget_left": 2000.0,
+   "max_payout": 400.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 54.5,
+   "why": [
+    "work, bosses, pay, burnout",
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "pay depends on the viewer's country"
+   ],
+   "checked_live": true,
+   "min_payout": 4.0,
+   "views_to_get_paid": 2000
+  },
+  {
+   "id": "c62ae0ca-97b7-4038-9c20-d0016add93cc",
+   "title": "AI Game Making Clipping | Nilo",
+   "brand": "ClipScales",
+   "url": "https://contentrewards.com/c/campaigns/c62ae0ca-97b7-4038-9c20-d0016add93cc",
+   "rate_per_1k": 1.5,
+   "budget_left": 1397.15,
+   "max_payout": 300.0,
+   "creators": 85,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 52.0,
+   "why": [
+    "AI and the future of their job",
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 1.5,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
+   "brand": "Clipping Culture",
+   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
+   "rate_per_1k": 2,
+   "budget_left": 20278.84,
+   "max_payout": 700.0,
+   "creators": 68,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 50.5,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "0920f245-8601-407a-8531-c1ecd26233de",
+   "title": "Howard Lutnick Clipping",
+   "brand": "ClipUp Official",
+   "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
+   "rate_per_1k": 1.35,
+   "budget_left": 6719.37,
+   "max_payout": 400.0,
+   "creators": 5,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 49.8,
+   "why": [
+    "institutions wronging ordinary people"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.7,
+   "views_to_get_paid": 2000
+  },
+  {
+   "id": "a3402d4f-c615-4805-b5b4-b00fa3572d99",
+   "title": "Call of Duty - MW4 DMZ Action Extraction Clipping",
+   "brand": "Clipping Culture",
+   "url": "https://contentrewards.com/c/campaigns/a3402d4f-c615-4805-b5b4-b00fa3572d99",
+   "rate_per_1k": 2,
+   "budget_left": 7587.53,
+   "max_payout": 600.0,
+   "creators": 79,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "score": 48.1,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "rate_per_1k": 2.4,
+   "budget_left": 15275.95,
+   "max_payout": 800.0,
+   "creators": 320,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 44.0,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.4,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "f8a2c413-1420-4504-a398-95c651ba10be",
+   "title": "TwinClips AI: Clone Yourself With AI",
+   "brand": "TwinClips AI",
+   "url": "https://contentrewards.com/c/campaigns/f8a2c413-1420-4504-a398-95c651ba10be",
+   "rate_per_1k": 2.0,
+   "budget_left": 1000.0,
+   "max_payout": 150.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 43.5,
+   "why": [
+    "AI and the future of their job"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 3.0,
+   "views_to_get_paid": 1500
+  },
+  {
+   "id": "02537d10-f69b-425b-ba72-95508d3f2253",
+   "title": "Create Hype around my Documentary",
+   "brand": "Lady Whistledowntherail",
+   "url": "https://contentrewards.com/c/campaigns/02537d10-f69b-425b-ba72-95508d3f2253",
+   "rate_per_1k": 1.0,
+   "budget_left": 1000.0,
+   "max_payout": 10.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "score": 42.8,
+   "why": [
+    "institutions wronging ordinary people"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 2000
+  },
+  {
+   "id": "0d274804-efd2-4def-a177-ea631cc2ab61",
+   "title": "SEGA - Catalog Steam Winter Sale Clipping",
+   "brand": "Clipping Culture",
+   "url": "https://contentrewards.com/c/campaigns/0d274804-efd2-4def-a177-ea631cc2ab61",
+   "rate_per_1k": 5.0,
+   "budget_left": 4045.12,
+   "max_payout": 600.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 42.0,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "pay depends on the viewer's country"
+   ],
+   "checked_live": true,
+   "min_payout": 5.0,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
+   "title": "[FRANCE] Clip les actions humanitaires",
+   "brand": "GoGoClipper",
+   "url": "https://contentrewards.com/c/campaigns/5776f8a8-d3f0-4dc8-81cd-161b5eaf218d",
+   "rate_per_1k": 2.5,
+   "budget_left": 2563.56,
+   "max_payout": 300.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 41.9,
+   "why": [
+    "institutions wronging ordinary people"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.5,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "9398f9c2-ee15-448a-82e6-4f1923e43cd4",
+   "title": "Scramble: Daily Word Puzzle",
+   "brand": "Scramble",
+   "url": "https://contentrewards.com/c/campaigns/9398f9c2-ee15-448a-82e6-4f1923e43cd4",
+   "rate_per_1k": 2.0,
+   "budget_left": 1000.0,
+   "max_payout": 500.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "score": 41.5,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [],
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 1000
+  }
+ ],
+ "videos": [
+  {
+   "url": "https://www.youtube.com/watch?v=nij2SeF120M",
+   "text": "The Legend of Zelda – Official Trailer",
+   "author": "Nintendo of America",
+   "views": 14254887,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 593954,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
+   "text": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
+   "author": "Sony Pictures Entertainment",
+   "views": 12499368,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 520807,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk",
+   "text": "A Lenda de Zelda | Trailer Oficial | Dublado",
+   "author": "Sony Pictures Brasil",
+   "views": 4679758,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 194990,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
+   "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
+   "author": "ingresso.com",
+   "views": 1330882,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 55453,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
+   "text": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
+   "author": "Nintendo of America",
+   "views": 1018641,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 42443,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
+   "text": "THE LEGEND OF ZELDA Trailer (2027)",
+   "author": "KinoCheck",
+   "views": 679146,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 28298,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TxbQAmR8mLg",
+   "text": "Suits, Booze, Burnout: Why Japan Works Itself to Death",
+   "author": "Desy",
+   "views": 363536,
+   "hours": 24,
+   "query": "burnout work",
+   "views_per_hour": 15147,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TqbSCSLceCA",
+   "text": "Companies Are Replacing Job Interviews With AI... And It's Backfiring",
+   "author": "A Homestead Journey",
+   "views": 129385,
+   "hours": 24,
+   "query": "ai replacing jobs",
+   "views_per_hour": 5391,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=QXR59Pq7pqA",
+   "text": "What Did the Head of Government Say About the Cost of Living? The Full Truth 🚨😱",
+   "author": "Jamal Alpha - 2",
+   "views": 84790,
+   "hours": 24,
+   "query": "cost of living crisis",
+   "views_per_hour": 3533,
+   "why": [
+    "money, rent, cost of living"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=KYyi_mAVsJg",
+   "text": "Nvidia CEO Huang apologizes to employees in companywide memo",
+   "author": "NBC News",
+   "views": 75155,
+   "hours": 24,
+   "query": "corporate scandal",
+   "views_per_hour": 3131,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=M5xByMtoxjo",
+   "text": "Andy Burnham Has Officialy LOST HIS MIND As NEW Interview Goes VIRAL!",
+   "author": "British Stand",
+   "views": 207145,
+   "hours": 72,
+   "query": "cost of living crisis",
+   "views_per_hour": 2877,
+   "why": [
+    "talk footage we can cut and comment on"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Xis2OZ1JauY",
+   "text": "Oracle To Layoff 41,000 Employees In U.S.| Indians in the U.S.",
+   "author": "TimesXP",
+   "views": 35362,
+   "hours": 13,
+   "query": "layoffs 2026",
+   "views_per_hour": 2720,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=q2PJ8SieJVY",
+   "text": "\"These 5 Jobs Will Be Replaced By AI First!\" - Microsoft Founder WARNS",
+   "author": "Neuraline",
+   "views": 176579,
+   "hours": 72,
+   "query": "ai replacing jobs",
+   "views_per_hour": 2452,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7i80JrEm6VM",
+   "text": "LAYOFFS at TELEVISA and AZTECA Because of AMAZON!",
+   "author": "FÚTBOL SIN MIEDO",
+   "views": 94651,
+   "hours": 48,
+   "query": "layoffs 2026",
+   "views_per_hour": 1972,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1FB-x4U9Hrg",
+   "text": "Brazil is the second country with the most burnout cases",
+   "author": "Jornalismo TV Cultura",
+   "views": 166653,
+   "hours": 96,
+   "query": "burnout work",
+   "views_per_hour": 1736,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  }
+ ],
+ "problems": []
+}
