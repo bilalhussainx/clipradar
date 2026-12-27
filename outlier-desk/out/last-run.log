@@ -1,54 +1,49 @@
 [blood-sugar-coach] youtube: 192 videos
+[blood-sugar-coach] tiktok: 40 videos
+[blood-sugar-coach] instagram: 247 videos
+[transcripts] 8 of 8
 {
  "desk": "blood-sugar-coach",
- "judged": 247,
- "outliers": 44,
+ "judged": 459,
+ "outliers": 86,
  "backtest": {
-  "learned_from": 161,
-  "tested_on": 69,
-  "correlation": 0.137,
-  "chance_of_luck": 0.141,
-  "picked_third_median_x": 1.06,
-  "others_median_x": 0.89,
+  "learned_from": 174,
+  "tested_on": 75,
+  "correlation": 0.116,
+  "chance_of_luck": 0.171,
+  "picked_third_median_x": 1.0,
+  "others_median_x": 0.93,
   "says": "a hint only: could still be luck"
  },
  "problems": [
-  "tiktok drericbergdc left out: only 1 settled videos",
-  "tiktok drmarkhyman left out: only 6 settled videos",
-  "tiktok drmindypelz left out: only 2 settled videos",
-  "youtube @DrMindyPelz: RuntimeError('no readable Shorts on the tab ')",
   "youtube @BenAzadi: RuntimeError('HTTP 404')",
-  "youtube drberg left out: normal is 114 views",
-  "youtube drjasonfung left out: normal is 49 views",
-  "youtube glucoserevolution left out: normal is 58 views",
-  "youtube kendberrymd left out: normal is 22 views"
+  "youtube @DrMindyPelz: RuntimeError('no readable Shorts on the tab ')",
+  "tiktok reversingdiabetesrvltn: This profile/hashtag does not exist.",
+  "tiktok masteringdiabetes left out: normal is 659 views"
  ],
- "note": "Apify use this month: $1.69 of the free $5."
+ "note": "Apify use this month: $1.94 of the free $5."
 }
 [english-for-spanish] youtube: 129 videos
+[english-for-spanish] tiktok: 60 videos
+[english-for-spanish] instagram: 228 videos
+[transcripts] 3 of 8
 {
  "desk": "english-for-spanish",
- "judged": 77,
- "outliers": 10,
+ "judged": 353,
+ "outliers": 75,
  "backtest": {
-  "learned_from": 52,
-  "tested_on": 23,
-  "correlation": 0.2,
-  "chance_of_luck": 0.187,
-  "picked_third_median_x": 0.97,
-  "others_median_x": 0.85,
-  "says": "a hint only: could still be luck"
+  "learned_from": 153,
+  "tested_on": 66,
+  "correlation": 0.105,
+  "chance_of_luck": 0.208,
+  "picked_third_median_x": 0.9,
+  "others_median_x": 0.98,
+  "says": "no better than chance"
  },
  "problems": [
-  "tiktok: No user found for paconaviza.",
-  "tiktok annasarellymakeup left out: only 1 settled videos",
-  "tiktok inglesparaperezosos left out: only 2 settled videos",
   "youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')",
   "youtube @pacho8a: RuntimeError('no readable Shorts on the tab ')",
-  "youtube amigosingleses left out: normal is 22 views",
-  "youtube inglesparaperezosos left out: only 0 settled videos",
-  "youtube kaleanders left out: normal is 32 views",
-  "youtube superholly left out: normal is 249 views"
+  "youtube inglesparaperezosos left out: only 0 settled videos"
  ],
- "note": "Apify use this month: $1.69 of the free $5."
+ "note": "Apify use this month: $2.25 of the free $5."
 }
