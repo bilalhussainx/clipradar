@@ -17,6 +17,6 @@
     {"why": "talk footage we can cut and comment on", "points": 15, "words": ["podcast", "podcasts", "interview", "interview podcast", "debate", "episode"]},
     {"why": "danger, space, science", "points": 15, "words": ["asteroid", "nasa", "space", "science", "extinct", "disaster"]}
   ],
-  "skip_words": ["ugc", "sound campaign", "song", "music", "memecoin", "memecoins", "gambling", "casino", "betting", "sportsbook", "crypto", "trading", "forex", "weight loss", "supplement", "supplements", "onlyfans", "faceless", "app install", "slideshow", "roblox", "cannabis", "vape", "peptide", "peptides", "gmgn", "naza", "mo gawdat", "ferza", "relay.fast", "tucker carlson", "imam", "faith"],
+  "skip_words": ["ugc", "sound campaign", "song", "music", "memecoin", "memecoins", "gambling", "casino", "betting", "sportsbook", "crypto", "trading", "forex", "weight loss", "supplement", "supplements", "onlyfans", "faceless", "app install", "slideshow", "roblox", "cannabis", "vape", "peptide", "peptides", "gmgn", "naza", "mo gawdat", "ferza", "relay.fast", "tucker carlson", "imam", "faith", "us views", "español"],
   "youtube_queries": ["quit my 9 to 5", "burnout work", "layoffs 2026", "corporate scandal", "company knew cover up", "cost of living crisis", "ai replacing jobs", "dating apps problem", "retirement never", "game remake trailer"]
 }
