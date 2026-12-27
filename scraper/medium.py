@@ -62,6 +62,14 @@ def body_html(md, src):
     return "\n".join(out)
 
 
+def seen_sentence(src):
+    """"We watched all of it." only when the post says end to end; otherwise say exactly what was read."""
+    seen = src.get("seen", "watched end to end")
+    if "end to end" in seen:
+        return f"We {E(seen.split()[0])} all of it."
+    return f"We {E(seen.replace(',', ''))}."
+
+
 def main(path):
     raw = open(path, encoding="utf-8").read()
     _, fm, md = raw.split("---", 2)
@@ -73,10 +81,10 @@ def main(path):
     parts = [f'<h3>{E(meta.get("title", ""), quote=False)}</h3>',
              f'<p><em>{E(meta.get("dek", ""), quote=False)}</em></p>']
     if src.get("url"):
-        parts.append(f'<p>Source: <a href="{E(src["url"])}">{E(src.get("title", ""))}</a>, {E(src.get("channel", ""))}, {E(src.get("length", ""))}. We {E(src.get("seen", "watched").split()[0])} all of it.</p>')
+        parts.append(f'<p>Source: <a href="{E(src["url"])}">{E(src.get("title", ""))}</a>, {E(src.get("channel", ""))}, {E(src.get("length", ""))}. {seen_sentence(src)}</p>')
     for c in meta.get("clips", []):
         links = ", ".join(f'<a href="{E(u)}">{E(k)}</a>' for k, u in c.get("links", {}).items())
-        parts.append(f'<p><strong>The clip:</strong> {E(c.get("title", ""))}. Watch it on {links}.</p>')
+        parts.append(f'<p><strong>The clip:</strong> {E(c.get("title", "").rstrip("."))}. Watch it on {links}.</p>')
     parts.append(body_html(md, src))
     sub = cfg.get("newsletter", {}).get("url", "")
     tail = f'<p><em>Originally published at <a href="{page}">{E(cfg.get("name", ""))}</a>.'
