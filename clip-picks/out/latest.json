@@ -1,5 +1,5 @@
 {
- "made": "2026-12-27 04:47 UTC",
+ "made": "2026-12-27 04:48 UTC",
  "campaigns": [
   {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
@@ -7,10 +7,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "rate_per_1k": 2,
-   "budget_left": 16758.65,
+   "budget_left": 16758.64,
    "max_payout": 700.0,
    "creators": 170,
-   "hours_to_empty": 5268.6,
+   "hours_to_empty": 5279.9,
    "platforms": [
     "instagram",
     "tiktok",
@@ -38,7 +38,7 @@
    "budget_left": 9940.94,
    "max_payout": 150.0,
    "creators": 16,
-   "hours_to_empty": 36756.5,
+   "hours_to_empty": 36875.9,
    "platforms": [
     "instagram",
     "tiktok",
@@ -63,10 +63,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "rate_per_1k": 2.4,
-   "budget_left": 36761.56,
+   "budget_left": 36760.96,
    "max_payout": 800.0,
    "creators": 344,
-   "hours_to_empty": 12973.2,
+   "hours_to_empty": 13015.3,
    "platforms": [
     "instagram",
     "tiktok",
@@ -118,10 +118,10 @@
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
    "rate_per_1k": 1.35,
-   "budget_left": 5085.71,
+   "budget_left": 5085.53,
    "max_payout": 400.0,
    "creators": 35,
-   "hours_to_empty": 86.7,
+   "hours_to_empty": 86.9,
    "platforms": [
     "instagram",
     "tiktok",
@@ -232,7 +232,7 @@
    "budget_left": 574.11,
    "max_payout": 50.0,
    "creators": null,
-   "hours_to_empty": 4985.3,
+   "hours_to_empty": 5001.5,
    "platforms": [
     "instagram",
     "tiktok",
@@ -260,7 +260,7 @@
    "budget_left": 10988.76,
    "max_payout": 600.0,
    "creators": null,
-   "hours_to_empty": 1957.7,
+   "hours_to_empty": 1964.0,
    "platforms": [
     "instagram",
     "tiktok",
@@ -400,10 +400,10 @@
    "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
    "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
    "author": "ingresso.com",
-   "views": 2073490,
+   "views": 2073827,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 21599,
+   "views_per_hour": 21602,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -436,10 +436,10 @@
    "url": "https://www.youtube.com/watch?v=Agu85WQi5wg",
    "text": "14,000 Indians Leave America! | H-1B Visa Crisis & AI Layoffs Ankit Avasthi Sir।",
    "author": "Ankit Avasthi Insights",
-   "views": 293903,
+   "views": 294238,
    "hours": 24,
    "query": "ai replacing jobs",
-   "views_per_hour": 12246,
+   "views_per_hour": 12260,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
@@ -458,15 +458,15 @@
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=TxbQAmR8mLg",
-   "text": "Suits, Booze, Burnout: Why Japan Works Itself to Death",
-   "author": "Desy",
-   "views": 654602,
+   "url": "https://www.youtube.com/watch?v=o_Eg1iH7yoE",
+   "text": "30 NEW Games That Will BLOW UP the GAMING INDUSTRY in 2027–2028!",
+   "author": "GameRax",
+   "views": 865259,
    "hours": 96,
-   "query": "burnout work",
-   "views_per_hour": 6819,
+   "query": "game remake trailer",
+   "views_per_hour": 9013,
    "why": [
-    "work, bosses, pay, burnout"
+    "games they grew up with, or big game footage"
    ]
   },
   {
@@ -518,5 +518,7 @@
    ]
   }
  ],
- "problems": []
+ "problems": [
+  "youtube 'burnout work': RuntimeError('no ytInitialData on the page')"
+ ]
 }
