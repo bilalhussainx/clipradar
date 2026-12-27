@@ -32,5 +32,5 @@ jobs:
           git add clip-picks/out
           git checkout -q -- data
           git diff --cached --quiet || git commit -qm "clip picks: $(date -u +%FT%TZ)"
-          for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull --rebase -q -X theirs origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done
           exit 1
