@@ -1,0 +1,60 @@
+[blood-sugar-coach] youtube: 0 videos
+[blood-sugar-coach] tiktok: 10 videos
+[blood-sugar-coach] instagram: 247 videos
+[transcripts] 8 of 8
+{
+ "desk": "blood-sugar-coach",
+ "judged": 247,
+ "outliers": 44,
+ "backtest": {
+  "learned_from": 161,
+  "tested_on": 69,
+  "correlation": 0.14,
+  "chance_of_luck": 0.123,
+  "picked_third_median_x": 1.06,
+  "others_median_x": 0.89,
+  "says": "a hint only: could still be luck"
+ },
+ "problems": [
+  "youtube @Drberg: RuntimeError('no Shorts found on the tab')",
+  "youtube @GlucoseRevolution: RuntimeError('no Shorts found on the tab')",
+  "youtube @DrMindyPelz: RuntimeError('no Shorts found on the tab')",
+  "youtube @BenAzadi: RuntimeError('HTTP 404')",
+  "youtube @KenDBerryMD: RuntimeError('no Shorts found on the tab')",
+  "youtube @drjasonfung: RuntimeError('no Shorts found on the tab')",
+  "tiktok drericbergdc left out: only 1 settled videos",
+  "tiktok drmarkhyman left out: only 6 settled videos",
+  "tiktok drmindypelz left out: only 2 settled videos"
+ ],
+ "note": "Apify use this month: $1.28 of the free $5."
+}
+[english-for-spanish] youtube: 0 videos
+[english-for-spanish] tiktok: 9 videos
+[english-for-spanish] instagram: 89 videos
+[transcripts] 8 of 8
+{
+ "desk": "english-for-spanish",
+ "judged": 77,
+ "outliers": 10,
+ "backtest": {
+  "learned_from": 52,
+  "tested_on": 23,
+  "correlation": 0.04,
+  "chance_of_luck": 0.419,
+  "picked_third_median_x": 0.97,
+  "others_median_x": 0.89,
+  "says": "no better than chance"
+ },
+ "problems": [
+  "youtube @AmigosIngleses: RuntimeError('no Shorts found on the tab')",
+  "youtube @KaleAnders: RuntimeError('no Shorts found on the tab')",
+  "youtube @Superholly: RuntimeError('no Shorts found on the tab')",
+  "youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')",
+  "youtube @pacho8a: RuntimeError('no Shorts found on the tab')",
+  "youtube @InglesparaPerezosos: RuntimeError('no Shorts found on the tab')",
+  "tiktok: No user found for paconaviza.",
+  "tiktok annasarellymakeup left out: only 1 settled videos",
+  "tiktok inglesparaperezosos left out: only 2 settled videos"
+ ],
+ "note": "Apify use this month: $1.43 of the free $5."
+}
