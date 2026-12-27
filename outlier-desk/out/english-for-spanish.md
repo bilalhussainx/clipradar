@@ -1,6 +1,6 @@
 # English for Spanish speakers
 
-Checked 2026-12-27T04:51:08+00:00. Apify use this month: $1.68 of the free $5.
+Checked 2026-12-27T04:52:24+00:00. Apify use this month: $1.69 of the free $5.
 
 | Times normal | Views | Normal | Age days | Video |
 |---|---|---|---|---|
@@ -25,9 +25,9 @@ Test on newer videos: {"learned_from": 52, "tested_on": 23, "correlation": 0.2, 
 - tiktok: No user found for paconaviza.
 - tiktok annasarellymakeup left out: only 1 settled videos
 - tiktok inglesparaperezosos left out: only 2 settled videos
-- youtube @AmigosIngleses: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 60), ('thumbnailViewModel', 60), ('richItemRenderer', 30), ('shortsLockupViewModel', 30), ('reelPlayerOverlayRenderer', 30), ('sheetViewModel', 30), ('listViewModel', 30), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('hotkeyDialogSectionRenderer', 4), ('chipViewModel', 3)]")
-- youtube @KaleAnders: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 8), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
-- youtube @Superholly: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('buttonViewModel', 4), ('hotkeyDialogSectionRenderer', 4)]")
 - youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')
-- youtube @pacho8a: RuntimeError("no Shorts found on the tab; the page holds [('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 10), ('buttonViewModel', 8), ('hotkeyDialogSectionRenderer', 4), ('listItemViewModel', 3), ('toggleButtonViewModel', 2), ('defaultButtonViewModel', 2), ('toggledButtonViewModel', 2), ('contentMetadataViewModel', 2), ('twoColumnBrowseResultsRenderer', 1), ('tabRenderer', 1), ('richGridRenderer', 1)]")
-- youtube @InglesparaPerezosos: RuntimeError("no Shorts found on the tab; the page holds [('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 10), ('tabRenderer', 6), ('listItemViewModel', 6), ('thumbnailViewModel', 6), ('hotkeyDialogSectionRenderer', 4), ('richItemRenderer', 3), ('shortsLockupViewModel', 3), ('reelPlayerOverlayRenderer', 3), ('sheetViewModel', 3), ('listViewModel', 3), ('buttonViewModel', 3)]")
+- youtube @pacho8a: RuntimeError('no readable Shorts on the tab ')
+- youtube amigosingleses left out: normal is 22 views
+- youtube inglesparaperezosos left out: only 0 settled videos
+- youtube kaleanders left out: normal is 32 views
+- youtube superholly left out: normal is 249 views

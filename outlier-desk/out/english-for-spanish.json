@@ -4,18 +4,18 @@
  "who": "Spanish-speaking adults who understand some English and freeze when they have to speak it.",
  "language": "Spanish, with the English phrases being taught",
  "claims": "none",
- "generated_utc": "2026-12-27T04:51:08+00:00",
- "note": "Apify use this month: $1.68 of the free $5.",
+ "generated_utc": "2026-12-27T04:52:24+00:00",
+ "note": "Apify use this month: $1.69 of the free $5.",
  "problems": [
   "tiktok: No user found for paconaviza.",
   "tiktok annasarellymakeup left out: only 1 settled videos",
   "tiktok inglesparaperezosos left out: only 2 settled videos",
-  "youtube @AmigosIngleses: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 60), ('thumbnailViewModel', 60), ('richItemRenderer', 30), ('shortsLockupViewModel', 30), ('reelPlayerOverlayRenderer', 30), ('sheetViewModel', 30), ('listViewModel', 30), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('hotkeyDialogSectionRenderer', 4), ('chipViewModel', 3)]\")",
-  "youtube @KaleAnders: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 8), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]\")",
-  "youtube @Superholly: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('buttonViewModel', 4), ('hotkeyDialogSectionRenderer', 4)]\")",
   "youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')",
-  "youtube @pacho8a: RuntimeError(\"no Shorts found on the tab; the page holds [('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 10), ('buttonViewModel', 8), ('hotkeyDialogSectionRenderer', 4), ('listItemViewModel', 3), ('toggleButtonViewModel', 2), ('defaultButtonViewModel', 2), ('toggledButtonViewModel', 2), ('contentMetadataViewModel', 2), ('twoColumnBrowseResultsRenderer', 1), ('tabRenderer', 1), ('richGridRenderer', 1)]\")",
-  "youtube @InglesparaPerezosos: RuntimeError(\"no Shorts found on the tab; the page holds [('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 10), ('tabRenderer', 6), ('listItemViewModel', 6), ('thumbnailViewModel', 6), ('hotkeyDialogSectionRenderer', 4), ('richItemRenderer', 3), ('shortsLockupViewModel', 3), ('reelPlayerOverlayRenderer', 3), ('sheetViewModel', 3), ('listViewModel', 3), ('buttonViewModel', 3)]\")"
+  "youtube @pacho8a: RuntimeError('no readable Shorts on the tab ')",
+  "youtube amigosingleses left out: normal is 22 views",
+  "youtube inglesparaperezosos left out: only 0 settled videos",
+  "youtube kaleanders left out: normal is 32 views",
+  "youtube superholly left out: normal is 249 views"
  ],
  "accounts": [
   {
@@ -41,6 +41,38 @@
    "normal": 12349,
    "used": true,
    "why": ""
+  },
+  {
+   "platform": "youtube",
+   "account": "amigosingleses",
+   "videos": 30,
+   "normal": 22,
+   "used": false,
+   "why": "normal is 22 views"
+  },
+  {
+   "platform": "youtube",
+   "account": "inglesparaperezosos",
+   "videos": 3,
+   "normal": 0,
+   "used": false,
+   "why": "only 0 settled videos"
+  },
+  {
+   "platform": "youtube",
+   "account": "kaleanders",
+   "videos": 48,
+   "normal": 32,
+   "used": false,
+   "why": "normal is 32 views"
+  },
+  {
+   "platform": "youtube",
+   "account": "superholly",
+   "videos": 48,
+   "normal": 249,
+   "used": false,
+   "why": "normal is 249 views"
   }
  ],
  "videos": [
@@ -271,11 +303,11 @@
    "seconds": 44.678013,
    "likes": 1064,
    "comments": 67,
+   "opening": "What's the last thing you say before you leave someone's home? Many English learners say, thank you for the food or just bye. But native English speakers often say, thanks for having me. It means thank you for inviting me and welcoming me into your home. It th",
+   "transcript": "What's the last thing you say before you leave someone's home? Many English learners say, thank you for the food or just bye. But native English speakers often say, thanks for having me. It means thank you for inviting me and welcoming me into your home. It thanks the person for the whole experience, not just one part. Here's how it sounds. Well, I'd better get going. Thanks so much for having me. Of course, come back anytime. You see, you can also use this after an event or even an interview to let the person know you appreciated the entire experience. So the next time you're leaving someone's home, don't just say goodbye. Say, thanks for having me.",
    "base": 11847,
    "x": 2.1,
    "running": false,
-   "opening": "What's the last thing you say before you leave someone's home? Many English learners say, thank you for the food or just bye. But native English speakers often say, thanks for having me. It means thank you for inviting me and welcoming me into your home. It th",
-   "transcript": "What's the last thing you say before you leave someone's home? Many English learners say, thank you for the food or just bye. But native English speakers often say, thanks for having me. It means thank you for inviting me and welcoming me into your home. It thanks the person for the whole experience, not just one part. Here's how it sounds. Well, I'd better get going. Thanks so much for having me. Of course, come back anytime. You see, you can also use this after an event or even an interview to let the person know you appreciated the entire experience. So the next time you're leaving someone's home, don't just say goodbye. Say, thanks for having me.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",

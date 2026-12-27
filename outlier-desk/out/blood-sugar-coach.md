@@ -1,6 +1,6 @@
 # Blood sugar coach
 
-Checked 2026-12-27T04:51:08+00:00. Apify use this month: $1.56 of the free $5.
+Checked 2026-12-27T04:52:24+00:00. Apify use this month: $1.69 of the free $5.
 
 | Times normal | Views | Normal | Age days | Video |
 |---|---|---|---|---|
@@ -56,9 +56,9 @@ Test on newer videos: {"learned_from": 161, "tested_on": 69, "correlation": 0.13
 - tiktok drericbergdc left out: only 1 settled videos
 - tiktok drmarkhyman left out: only 6 settled videos
 - tiktok drmindypelz left out: only 2 settled videos
-- youtube @Drberg: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 7), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
-- youtube @GlucoseRevolution: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
-- youtube @DrMindyPelz: RuntimeError("no Shorts found on the tab; the page holds [('buttonViewModel', 414), ('listItemViewModel', 271), ('toggleButtonViewModel', 164), ('defaultButtonViewModel', 164), ('toggledButtonViewModel', 164), ('avatarViewModel', 121), ('listViewModel', 94), ('unifiedSharePanelRenderer', 94), ('contentMetadataViewModel', 83), ('lockupViewModel', 82), ('thumbnailViewModel', 82), ('thumbnailBottomOverlayViewModel', 82)]")
-- youtube @KenDBerryMD: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 7), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
-- youtube @drjasonfung: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('buttonViewModel', 5), ('hotkeyDialogSectionRenderer', 4)]")
+- youtube @DrMindyPelz: RuntimeError('no readable Shorts on the tab ')
 - youtube @BenAzadi: RuntimeError('HTTP 404')
+- youtube drberg left out: normal is 114 views
+- youtube drjasonfung left out: normal is 49 views
+- youtube glucoserevolution left out: normal is 58 views
+- youtube kendberrymd left out: normal is 22 views
