@@ -118,134 +118,134 @@
  "lessons": {
   "instagram": {
    "first line has a number=no": {
-    "effect": 0.149,
-    "times": 1.11,
+    "effect": -0.049,
+    "times": 0.97,
     "videos": 193,
     "accounts": 9,
     "verdict": "no clear effect"
    },
    "first line is a question=no": {
-    "effect": 0.135,
-    "times": 1.1,
+    "effect": -0.063,
+    "times": 0.96,
     "videos": 177,
     "accounts": 9,
     "verdict": "no clear effect"
    },
    "first line=under 6 words": {
-    "effect": 0.488,
-    "times": 1.4,
+    "effect": 0.339,
+    "times": 1.26,
     "videos": 16,
     "accounts": 8,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "speaks to you=yes": {
-    "effect": 0.274,
-    "times": 1.21,
+    "effect": 0.081,
+    "times": 1.06,
     "videos": 101,
     "accounts": 8,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "warns or forbids=no": {
-    "effect": 0.201,
-    "times": 1.15,
+    "effect": 0.002,
+    "times": 1.0,
     "videos": 225,
     "accounts": 9,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "teaches how=no": {
-    "effect": 0.172,
-    "times": 1.13,
+    "effect": -0.026,
+    "times": 0.98,
     "videos": 221,
     "accounts": 9,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "asks for a comment=no": {
-    "effect": 0.233,
-    "times": 1.18,
+    "effect": 0.035,
+    "times": 1.02,
     "videos": 183,
     "accounts": 9,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "length=45 to 90 s": {
-    "effect": 0.325,
-    "times": 1.25,
+    "effect": 0.129,
+    "times": 1.09,
     "videos": 129,
     "accounts": 9,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "first line is a question=yes": {
-    "effect": 0.379,
-    "times": 1.3,
+    "effect": 0.195,
+    "times": 1.15,
     "videos": 53,
     "accounts": 8,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "first line=6 to 14 words": {
-    "effect": 0.268,
-    "times": 1.2,
+    "effect": 0.073,
+    "times": 1.05,
     "videos": 131,
     "accounts": 9,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "first line has a number=yes": {
-    "effect": 0.401,
-    "times": 1.32,
+    "effect": 0.225,
+    "times": 1.17,
     "videos": 37,
     "accounts": 8,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "speaks to you=no": {
-    "effect": 0.131,
-    "times": 1.1,
+    "effect": -0.064,
+    "times": 0.96,
     "videos": 129,
     "accounts": 9,
     "verdict": "no clear effect"
    },
    "length=over 90 s": {
-    "effect": 0.024,
-    "times": 1.02,
+    "effect": -0.156,
+    "times": 0.9,
     "videos": 46,
     "accounts": 5,
     "verdict": "no clear effect"
    },
    "teaches how=yes": {
-    "effect": 0.524,
-    "times": 1.44,
+    "effect": 0.401,
+    "times": 1.32,
     "videos": 9,
     "accounts": 3,
-    "verdict": "do more"
-   },
-   "first line=15 words or more": {
-    "effect": -0.006,
-    "times": 1.0,
-    "videos": 83,
-    "accounts": 9,
     "verdict": "no clear effect"
    },
+   "first line=15 words or more": {
+    "effect": -0.196,
+    "times": 0.87,
+    "videos": 83,
+    "accounts": 9,
+    "verdict": "do less"
+   },
    "asks for a comment=yes": {
-    "effect": 0.055,
-    "times": 1.04,
+    "effect": -0.126,
+    "times": 0.92,
     "videos": 47,
     "accounts": 6,
     "verdict": "no clear effect"
    },
    "length=20 to 45 s": {
-    "effect": 0.001,
-    "times": 1.0,
+    "effect": -0.181,
+    "times": 0.88,
     "videos": 49,
     "accounts": 7,
     "verdict": "no clear effect"
    },
    "length=under 20 s": {
-    "effect": 0.155,
-    "times": 1.11,
+    "effect": 0.053,
+    "times": 1.04,
     "videos": 6,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "warns or forbids=yes": {
-    "effect": 0.06,
-    "times": 1.04,
+    "effect": -0.033,
+    "times": 0.98,
     "videos": 5,
     "accounts": 2,
     "verdict": "no clear effect"
@@ -255,23 +255,16 @@
  "backtest": {
   "learned_from": 161,
   "tested_on": 69,
-  "correlation": 0.14,
-  "chance_of_luck": 0.123,
+  "correlation": 0.137,
+  "chance_of_luck": 0.141,
   "picked_third_median_x": 1.06,
   "others_median_x": 0.89,
   "says": "a hint only: could still be luck"
  },
  "mix": {
-  "proven_slots": 7,
-  "trial_slots": 3,
-  "proven": [
-   "instagram: teaches how=yes",
-   "instagram: first line=under 6 words",
-   "instagram: first line has a number=yes",
-   "instagram: first line is a question=yes",
-   "instagram: length=45 to 90 s",
-   "instagram: speaks to you=yes"
-  ],
+  "proven_slots": 0,
+  "trial_slots": 10,
+  "proven": [],
   "trial": []
  },
  "videos": [
@@ -294,7 +287,7 @@
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
-    "first line": "15 words or more",
+    "first line": "under 6 words",
     "speaks to you": "yes",
     "warns or forbids": "no",
     "teaches how": "no",
@@ -320,8 +313,8 @@
    "transcript": "Stand in front of a mirror and I want you to lift your arm up. There should always be an indent in your armpit. If there is no indent, if it's more flat, there is going to be fluid sitting there. Now, why is that an issue? Our armpit is one of our main drainage choke points for our upper body. All of the fluid from your belly button to your collarbones, breastbone or sternum to your spine is all going to drain into that armpit. And why that's an issue is because that's waste fluid. It's like the sewage system of your body. And so the longer it sits there, the more toxins, the more inflammation are just going to sit there and build up. Just because you're a larger individual doesn't mean you should not have a pit. It says armpit for a reason. And I cannot tell you the hundreds, probably thousands now of women mainly who will comment and be like, oh my god I'm getting a pit back for the first time in x number of decades",
    "choices": {
     "first line has a number": "no",
-    "first line is a question": "no",
-    "first line": "15 words or more",
+    "first line is a question": "yes",
+    "first line": "6 to 14 words",
     "speaks to you": "yes",
     "warns or forbids": "no",
     "teaches how": "no",
@@ -346,10 +339,10 @@
    "opening": "I think that movement's part of it, but age, people feel like, is it too late for me? And prime human says, no, it's never too late. And over 50, there are also a lot of opportunities, especially for women who are facing premenopause and menopause. Absolutely.",
    "transcript": "I think that movement's part of it, but age, people feel like, is it too late for me? And prime human says, no, it's never too late. And over 50, there are also a lot of opportunities, especially for women who are facing premenopause and menopause. Absolutely. Our cells don't check our driver's license. It's not age that slows us down. I hear that all the time. The reason why I have extra belly fat or I have joint pain or brain fog is because I've turned 50 or 60. That's not the reason why. You could enter your second prime of life if you're watching this in your 50s, 60s and beyond. I've seen it time after time. You change the signal, your body will respond. The body has everything it needs to heal. It's our job to identify the interference, remove it, and then the body heals itself. So your best years are not behind you. They're ahead of you, and you change it by just changing one signal at a time. Wow.",
    "choices": {
-    "first line has a number": "no",
+    "first line has a number": "yes",
     "first line is a question": "yes",
-    "first line": "15 words or more",
-    "speaks to you": "no",
+    "first line": "6 to 14 words",
+    "speaks to you": "yes",
     "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",
@@ -374,10 +367,10 @@
    "transcript": "Never start at your toes, never start at your fingers, if your goal is lymphatic drain. I see them starting at the very tips of the fingers or the very tips of the toes and just trying to push all the fluid up and then bring it down to the heart. Well, if you think about it, our heart is here, but my collarbone is here. It all has to come up to my collarbone to drain. It's not the heart. It eventually gets to the heart, but it has to drain out our collarbones first before it returns to the blood and goes to the heart. What you need to do is you need to start closest to the end point, which is your collarbone, and work your way down. You would start at your shoulder, and you would bring it to your collarbone. And then we would just continue to move down towards our fingers, but always pulling the fluid up. So start closest to the end point, and then with gentle, small strokes, you will get so much better results.",
    "choices": {
     "first line has a number": "no",
-    "first line is a question": "no",
-    "first line": "15 words or more",
+    "first line is a question": "yes",
+    "first line": "6 to 14 words",
     "speaks to you": "yes",
-    "warns or forbids": "yes",
+    "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",
     "length": "45 to 90 s"
@@ -402,7 +395,7 @@
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
-    "first line": "6 to 14 words",
+    "first line": "under 6 words",
     "speaks to you": "yes",
     "warns or forbids": "no",
     "teaches how": "no",
@@ -430,7 +423,7 @@
     "first line has a number": "no",
     "first line is a question": "no",
     "first line": "6 to 14 words",
-    "speaks to you": "no",
+    "speaks to you": "yes",
     "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",
@@ -454,7 +447,7 @@
    "opening": "Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss. It doesn't restrict calories in any way, right? What it does is it reduces hunger. How? Well, it pushes that thermostat down, right? So the",
    "transcript": "Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss. It doesn't restrict calories in any way, right? What it does is it reduces hunger. How? Well, it pushes that thermostat down, right? So therefore, that turns hunger right off. You don't want to eat and you lose weight. But it didn't restrict calories, right? It changed the hormone balance. And that's the important lesson of Ozempic is that the way we think about our weight has to change. It has to think about, you have to think about that thermostat. Why is it going up? So if you understand why it's going up, then you can say, hey, if insulin is a problem, how am I going to lower the insulin? If cortisol is the problem, how am I going to lower cortisol, right? Do I need to get better sleep? Do I need to meditate? Do I need to be more mindful? Is it gratitude? All of these things are going to affect the cortisol system, but not necessarily insulin. The sympathetic nervous system is another hormonal system that changes the body fat thermostat Again you can look at a drug like nicotine People who smoke actually weigh less They lose their appetite But why did they lose their appetite? It was because it stimulated the sympathetic nervous system, which pushed the thermostat down, which made you lose your hunger. And then that's what made you lose weight, right? This is so fascinating. It's one of those things, of course, like we're just living life and it's hiding in plain sight. And so what we are often trying to do now when we have pushed ourselves into a place where that thermostat is set in a way that we have accumulated a lot of body fat and we're trying to just target a diet or target an exercise program and not understanding that our biology is essen",
    "choices": {
-    "first line has a number": "yes",
+    "first line has a number": "no",
     "first line is a question": "no",
     "first line": "6 to 14 words",
     "speaks to you": "no",
@@ -481,10 +474,10 @@
    "opening": "This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's really delicious, but because it has around 17 grams of fiber, which is more than half of the recommended daily amount for most adults. Fir",
    "transcript": "This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's really delicious, but because it has around 17 grams of fiber, which is more than half of the recommended daily amount for most adults. First, you're going to mix together tahini, olive oil, lemon juice, Dijon mustard, salt and pepper. Then add your chickpeas and mash. Chickpeas are such an easy way to add both fiber and plant-based protein to a meal. I'm going to add some veggies like celery and red onion for a little more crunching flavor. For bread, I'm going to use Day's Killer Bread Good Seat Bread, which is certified USDA organic. As a dietician, I love this bread not only because of the texture, but because it provides 5 grams of protein, 3 grams of fiber, and 14 grams of whole grains per slice. In this sandwich, I'm going to add crispy green leaf lettuce, alfalfa sprouts, avocado, my chickpea salad, and sliced tomatoes. Since I'm going on a picnic, I'm packing this sandwich along with the Dave's Killer Bread Shredding Cheddar Snack Bites as a snack, which is also certified USDA organic and baked with organic nuts, seeds, and whole grains. It's an easy picnic lunch that's satisfying, packed with flavor and texture, and gives you plenty of fiber without making things complicated.",
    "choices": {
-    "first line has a number": "no",
+    "first line has a number": "yes",
     "first line is a question": "no",
-    "first line": "15 words or more",
-    "speaks to you": "yes",
+    "first line": "6 to 14 words",
+    "speaks to you": "no",
     "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",

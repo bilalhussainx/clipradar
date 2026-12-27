@@ -17,14 +17,8 @@ Checked 2026-12-27T04:45:47+00:00. Apify use this month: $1.43 of the free $5.
 
 ## What the niche's own numbers say
 
-Test on newer videos: {"learned_from": 52, "tested_on": 23, "correlation": 0.04, "chance_of_luck": 0.419, "picked_third_median_x": 0.97, "others_median_x": 0.89, "says": "no better than chance"}
+Test on newer videos: {"learned_from": 52, "tested_on": 23, "correlation": 0.2, "chance_of_luck": 0.187, "picked_third_median_x": 0.97, "others_median_x": 0.85, "says": "a hint only: could still be luck"}
 
-- instagram: do more: first line is a question=yes (1.19x, 25 videos, 3 accounts)
-- instagram: do more: first line has a number=no (1.17x, 71 videos, 3 accounts)
-- instagram: do more: teaches how=no (1.15x, 71 videos, 3 accounts)
-- instagram: do more: warns or forbids=no (1.14x, 69 videos, 3 accounts)
-- instagram: do more: asks for a comment=no (1.14x, 73 videos, 3 accounts)
-- instagram: do more: warns or forbids=yes (1.11x, 6 videos, 2 accounts)
 
 ## Left out or failed
 

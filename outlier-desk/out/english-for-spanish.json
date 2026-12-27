@@ -62,134 +62,134 @@
  "lessons": {
   "instagram": {
    "first line has a number=no": {
-    "effect": 0.228,
-    "times": 1.17,
+    "effect": 0.027,
+    "times": 1.02,
     "videos": 71,
     "accounts": 3,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "first line is a question=no": {
-    "effect": 0.151,
-    "times": 1.11,
+    "effect": -0.043,
+    "times": 0.97,
     "videos": 50,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "first line=6 to 14 words": {
-    "effect": 0.257,
-    "times": 1.19,
+    "effect": 0.076,
+    "times": 1.05,
     "videos": 30,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "speaks to you=no": {
-    "effect": 0.196,
-    "times": 1.15,
+    "effect": 0.005,
+    "times": 1.0,
     "videos": 44,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "warns or forbids=no": {
-    "effect": 0.193,
-    "times": 1.14,
+    "effect": -0.007,
+    "times": 0.99,
     "videos": 69,
     "accounts": 3,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "teaches how=no": {
-    "effect": 0.203,
-    "times": 1.15,
+    "effect": 0.002,
+    "times": 1.0,
     "videos": 71,
     "accounts": 3,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "asks for a comment=no": {
-    "effect": 0.188,
-    "times": 1.14,
+    "effect": -0.013,
+    "times": 0.99,
     "videos": 73,
     "accounts": 3,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "length=over 90 s": {
-    "effect": 0.313,
-    "times": 1.24,
+    "effect": 0.169,
+    "times": 1.12,
     "videos": 12,
     "accounts": 1,
     "verdict": "too early"
    },
    "speaks to you=yes": {
-    "effect": 0.177,
-    "times": 1.13,
+    "effect": -0.006,
+    "times": 1.0,
     "videos": 31,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "first line=under 6 words": {
-    "effect": 0.142,
-    "times": 1.1,
+    "effect": -0.026,
+    "times": 0.98,
     "videos": 20,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "length=45 to 90 s": {
-    "effect": 0.117,
-    "times": 1.08,
+    "effect": -0.075,
+    "times": 0.95,
     "videos": 45,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "first line is a question=yes": {
-    "effect": 0.253,
-    "times": 1.19,
+    "effect": 0.077,
+    "times": 1.06,
     "videos": 25,
     "accounts": 3,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "length=20 to 45 s": {
-    "effect": 0.216,
-    "times": 1.16,
+    "effect": 0.06,
+    "times": 1.04,
     "videos": 15,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "first line=15 words or more": {
-    "effect": 0.109,
-    "times": 1.08,
+    "effect": -0.067,
+    "times": 0.95,
     "videos": 25,
     "accounts": 3,
     "verdict": "no clear effect"
    },
    "teaches how=yes": {
-    "effect": 0.071,
-    "times": 1.05,
+    "effect": -0.016,
+    "times": 0.99,
     "videos": 4,
     "accounts": 3,
     "verdict": "too early"
    },
    "asks for a comment=yes": {
-    "effect": 0.184,
-    "times": 1.14,
+    "effect": 0.13,
+    "times": 1.09,
     "videos": 2,
     "accounts": 1,
     "verdict": "too early"
    },
    "warns or forbids=yes": {
-    "effect": 0.156,
-    "times": 1.11,
+    "effect": 0.047,
+    "times": 1.03,
     "videos": 6,
     "accounts": 2,
-    "verdict": "do more"
+    "verdict": "no clear effect"
    },
    "length=under 20 s": {
-    "effect": 0.019,
-    "times": 1.01,
+    "effect": -0.054,
+    "times": 0.96,
     "videos": 3,
     "accounts": 1,
     "verdict": "too early"
    },
    "first line has a number=yes": {
-    "effect": -0.122,
-    "times": 0.92,
+    "effect": -0.209,
+    "times": 0.86,
     "videos": 4,
     "accounts": 2,
     "verdict": "too early"
@@ -199,23 +199,16 @@
  "backtest": {
   "learned_from": 52,
   "tested_on": 23,
-  "correlation": 0.04,
-  "chance_of_luck": 0.419,
+  "correlation": 0.2,
+  "chance_of_luck": 0.187,
   "picked_third_median_x": 0.97,
-  "others_median_x": 0.89,
-  "says": "no better than chance"
+  "others_median_x": 0.85,
+  "says": "a hint only: could still be luck"
  },
  "mix": {
-  "proven_slots": 7,
-  "trial_slots": 3,
-  "proven": [
-   "instagram: first line is a question=yes",
-   "instagram: first line has a number=no",
-   "instagram: teaches how=no",
-   "instagram: warns or forbids=no",
-   "instagram: asks for a comment=no",
-   "instagram: warns or forbids=yes"
-  ],
+  "proven_slots": 0,
+  "trial_slots": 10,
+  "proven": [],
   "trial": [
    "instagram: asks for a comment=yes",
    "instagram: length=under 20 s",
@@ -243,8 +236,8 @@
    "transcript": "What's bits and bobs? Bits and bobs is great. It's the same as odds and sods. When you don't want to tell someone exactly what you're doing or it's not important, you don't want to say, I'm doing laundry, I'm going to the shop, I'm going to buy some things. No, bits and bobs, errands. You go to the shop, what are you going to buy? I see, I see. You're not going to say, oh, I'm buying milk, cheese, pasta. You're not going to give them a shopping list. Bits and bobs. Or? Odds and swords? Okay. What's a poppycock? What is that? Poppycock! Okay, say something that is obviously not true. I'm blonde. Pfft! Poppycock! Ahhhh! So it's like an aww, BS. Probably the king says it because he's a bit of a nerd. Poppycock? Yeah, it's like bullshit for the very posh. That sounds very nice though, poppycock. Oh, that's such a poppycock. Oh, okay, so we don't say such a poppycock. Oh, really? That's poppycock. Or just poppycock. What's a fuffing? Faff is a verb and it's one of my favourite verbs. To faff means to waste time. For example, come on, let's stop faffing about. Fuffing about? Why are you faffing about? Let's say something that's difficult to use. Like, oh, it's such a faff. Faff. You can't do that, can you, if you're Japanese? Fafu, that's how you do it Fafu desu Fafu desu Fafu wa hanzai desu",
    "choices": {
     "first line has a number": "no",
-    "first line is a question": "yes",
-    "first line": "under 6 words",
+    "first line is a question": "no",
+    "first line": "6 to 14 words",
     "speaks to you": "no",
     "warns or forbids": "no",
     "teaches how": "no",
@@ -324,9 +317,9 @@
    "transcript": "I'm going to the shop. Do we need anything? Well, I actually have a list here. So we need tomatoes. You mean tomatoes? And also some vitamins. Vitamins. We also need some herbs. Herbs. Herbs. Herbs. We definitely need some water. Water, surely. You mean water. Say it right. right water water water water water okay anything else and we have to pick up some aluminum What do you mean the aluminium for? Herbs. Enough. Water. Can I block you from my life? Is that... Is that alright?",
    "choices": {
     "first line has a number": "no",
-    "first line is a question": "no",
-    "first line": "under 6 words",
-    "speaks to you": "no",
+    "first line is a question": "yes",
+    "first line": "6 to 14 words",
+    "speaks to you": "yes",
     "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",
@@ -353,7 +346,7 @@
     "first line has a number": "no",
     "first line is a question": "yes",
     "first line": "under 6 words",
-    "speaks to you": "yes",
+    "speaks to you": "no",
     "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",
@@ -405,10 +398,10 @@
    "transcript": "You come to England one day and you're like, I don't understand anyone. What language are you speaking? What accent is this? This is what we would call an estuary accent. Total T's, yep, quite common everywhere. I've thought about this a lot. Including in words in which the T is separated by two vowel sounds. When I started out, I was sort of a writer-director. Traditionally, you probably wouldn't do that if you wanted to sound smart. But that's how people see accents in England. so better hotter he would pronounce as better hotter this is as good as it'll ever be it's not like i'll get better do you know i mean words in which the l sound finish the word or come before a consonant sound that l becomes an l sound so for example i'm ill would sound like i'm ill if i could make people ill through thought because that l sound finishes the word ill ill to ill i will becomes i will and so on an rp accent might not do this so for example the word film might have a very audible l sound however in this accent the l is changed to a w so film becomes film particularly with a film and if i do a film film i know so little that i don't know what question to ask one thing that is super interesting is that remember be not and have not can be changed to ain't i ain't late you're late well with this accent ain't is taken one step further it's contracted to in i'm not late might sound in this accent like i ain't late you're late or a sentence like I haven't got any I ain't got any I've got £50,000 saved you ain't",
    "choices": {
     "first line has a number": "no",
-    "first line is a question": "no",
+    "first line is a question": "yes",
     "first line": "6 to 14 words",
-    "speaks to you": "yes",
-    "warns or forbids": "yes",
+    "speaks to you": "no",
+    "warns or forbids": "no",
     "teaches how": "no",
     "asks for a comment": "no",
     "length": "over 90 s"
@@ -431,12 +424,12 @@
    "opening": "¿Qué cinco cosas haría yo si quisiera prepararme para los exámenes de Cambridge B2 o C1 por mi cuenta? Soy Marta y llevo 10 años preparando alumnos para Cambridge de distintos niveles. Lo primero que haría sería comprar un libro que tuviera ejercicios como los",
    "transcript": "¿Qué cinco cosas haría yo si quisiera prepararme para los exámenes de Cambridge B2 o C1 por mi cuenta? Soy Marta y llevo 10 años preparando alumnos para Cambridge de distintos niveles. Lo primero que haría sería comprar un libro que tuviera ejercicios como los del examen, siempre con respuestas para poder autocorregirme. Es importante que conozcas los tiempos del examen y que practiques respetándolos. Segundo, tendría una libreta de estudio organizada en diferentes secciones para ir registrando todo lo que voy aprendiendo con mi libro de práctica. Y por supuesto la utilizaría para hacer ahí mis writings. Vería todas las series posibles en inglés. Por aquí te dejo mis favoritas. Y me pondría como objetivo escuchar al menos un audiolibro completo. Por último, buscaría intercambios de idioma en mi ciudad para poner en práctica y en la vida real todo lo que voy aprendiendo. Comenta plan y te mando un PDF con todo esto más desarrollado.",
    "choices": {
-    "first line has a number": "yes",
-    "first line is a question": "yes",
+    "first line has a number": "no",
+    "first line is a question": "no",
     "first line": "15 words or more",
-    "speaks to you": "no",
+    "speaks to you": "yes",
     "warns or forbids": "no",
-    "teaches how": "no",
+    "teaches how": "yes",
     "asks for a comment": "yes",
     "length": "45 to 90 s"
    }

@@ -24,7 +24,7 @@ jobs:
         env: { APIFY_TOKEN: "${{ secrets.APIFY_TOKEN }}" }
         run: |
           mkdir -p outlier-desk/out
-          python outlier-desk/desk.py $(cat outlier-desk/poke | grep -v '^#' || true) 2>&1 | grep -v 'INFO: Fetched' | tee outlier-desk/out/last-run.log
+          python outlier-desk/desk.py $(grep -v '^#' outlier-desk/poke || true) 2>&1 | grep -v 'INFO: Fetched' | tee outlier-desk/out/last-run.log
       - name: Commit results
         if: always()
         run: |

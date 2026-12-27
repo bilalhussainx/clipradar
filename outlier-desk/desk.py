@@ -2,6 +2,7 @@
 
     python outlier-desk/desk.py              every desk in desks/
     python outlier-desk/desk.py <id>         one desk
+    python outlier-desk/desk.py --only=youtube     collect one platform, keep the others from the last run
     python outlier-desk/desk.py --relearn    learn again from the saved videos, collecting nothing
 
 A video with 400,000 views is ordinary for one account and a breakout for another, so every video is
@@ -27,6 +28,7 @@ import learn  # noqa: E402
 
 NOW = base.NOW
 PER_ACCOUNT = 30          # newest videos read per account
+TIKTOK_PER_ACCOUNT = 20   # TikTok rows cost ten times more than Instagram ones
 MIN_FOR_NORMAL = 8        # an account needs this many settled videos before "normal" means anything
 SETTLED_HOURS = 72        # younger videos are still collecting views: shown, but not used as normal
 MAX_AGE_DAYS = 365
@@ -59,18 +61,20 @@ def instagram(names):
 
 
 def tiktok(names):
-    items = base.run_actor("apidojo~tiktok-profile-scraper", {
-        "usernames": names, "maxPostsPerProfile": PER_ACCOUNT, "excludePinnedPosts": True, "maxItems": PER_ACCOUNT * len(names)}, 0.15)
+    items = base.run_actor("clockworks~tiktok-profile-scraper", {
+        "profiles": names, "resultsPerPage": TIKTOK_PER_ACCOUNT, "profileScrapeSections": ["videos"], "excludePinnedPosts": True}, 0.30)
     rows = []
     for i in items:
-        if i.get("noResults") or i.get("error"):
-            problems.append(f"tiktok: {i.get('message')}")
+        who, vid = i.get("authorMeta") or {}, i.get("videoMeta") or {}
+        if not i.get("webVideoUrl") or not who.get("name"):
+            problems.append(f"tiktok {i.get('input') or ''}: {i.get('error') or i.get('note') or 'no video in the row'}"[:160])
             continue
-        ch, vid = i.get("channel") or {}, i.get("video") or {}
-        rows.append(row("tiktok", str(ch.get("username") or "").lower(), i.get("postPage"), i.get("title"), i.get("views"), i.get("uploadedAtFormatted"),
-                        seconds=vid.get("duration"), likes=i.get("likes"), comments=i.get("comments"), shares=i.get("shares"),
-                        saves=i.get("bookmarks"), followers=ch.get("followers"),
-                        subtitles=(i.get("subtitleInformation") or {}).get("url") if isinstance(i.get("subtitleInformation"), dict) else None))
+        if i.get("isPinned") or i.get("isSlideshow"):
+            continue
+        subs = [x.get("downloadLink") or x.get("tiktokLink") for x in vid.get("subtitleLinks") or []]
+        rows.append(row("tiktok", who["name"].lower(), i["webVideoUrl"], i.get("text"), i.get("playCount"), i.get("createTimeISO"),
+                        seconds=vid.get("duration"), likes=i.get("diggCount"), comments=i.get("commentCount"), shares=i.get("shareCount"),
+                        saves=i.get("collectCount"), followers=who.get("fans"), subtitles=next((x for x in subs if x), None)))
     return rows
 
 
@@ -84,7 +88,7 @@ def youtube(names):
                 raise RuntimeError(f"HTTP {r.status}")
             return parse_shorts(r.body.decode("utf-8", "ignore"), name)
         except Exception as e:  # noqa: BLE001
-            problems.append(f"youtube {name}: {e!r}"[:160])
+            problems.append(f"youtube {name}: {e!r}"[:700])
             return []
 
     with ThreadPoolExecutor(3) as pool:
@@ -105,7 +109,10 @@ def parse_shorts(html, name):
             rows.append(row("youtube", name.lstrip("@").lower(), f"https://www.youtube.com/shorts/{vid}",
                             (meta.get("primaryText") or {}).get("content"), views, None, place=len(rows)))
     if not rows:
-        raise RuntimeError("no Shorts found on the tab")
+        kinds = {}
+        for k in re.findall(r'"(\w+(?:Renderer|ViewModel))":', html):
+            kinds[k] = kinds.get(k, 0) + 1
+        raise RuntimeError(f"no Shorts found on the tab; the page holds {sorted(kinds.items(), key=lambda x: -x[1])[:12]}")
     return rows[:48]
 
 
@@ -143,7 +150,7 @@ def compare(rows, floor):
 def add_words(videos):
     """The opening words of the top outliers: TikTok's own captions for free, Instagram from a paid transcript with a cap."""
     from scrapling.fetchers import Fetcher
-    top = [v for v in videos if v["x"] >= OUTLIER]
+    top = [v for v in videos if v["x"] >= OUTLIER and not v.get("transcript")]
     for v in [v for v in top if v["platform"] == "tiktok" and v.get("subtitles")][:15]:
         try:
             r = Fetcher.get(v["subtitles"], timeout=20)
@@ -170,12 +177,17 @@ def add_words(videos):
 
 
 # ---------- one desk ----------
-def run(path):
+def run(path, only=None):
     cfg, rows, note = yaml.safe_load(path.read_text()), [], ""
     problems.clear()
+    saved = ROOT / "out" / f"{path.stem}.json"
+    if only and saved.exists():
+        old = json.loads(saved.read_text())
+        rows += [{k: x for k, x in v.items() if k not in ("base", "x", "running", "choices")} for v in old["videos"] if v["platform"] != only]
+        problems.extend(p for p in old["problems"] if not p.startswith(only))
     for name, collector in (("youtube", youtube), ("tiktok", tiktok), ("instagram", instagram)):
         names = (cfg["accounts"] or {}).get(name) or []
-        if not names:
+        if not names or (only and name != only):
             continue
         try:
             if name != "youtube":
@@ -234,9 +246,10 @@ if __name__ == "__main__":
         for saved in sorted((ROOT / "out").glob("*.json")):
             save(json.loads(saved.read_text()))
         sys.exit()
-    wanted = sys.argv[1:]
+    single = next((a.split("=")[1] for a in sys.argv[1:] if a.startswith("--only=")), None)
+    wanted = [a for a in sys.argv[1:] if not a.startswith("--")]
     desks = [p for p in sorted((ROOT / "desks").glob("*.yaml")) if not wanted or p.stem in wanted]
     if not desks:
         sys.exit("no such desk")
-    if not sum([run(p) for p in desks]):
+    if not sum([run(p, single) for p in desks]):
         sys.exit("nothing collected")

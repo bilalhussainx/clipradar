@@ -7,5 +7,5 @@ claims: health
 min_typical_views: 3000     # an account whose normal video gets less than this is an impostor or asleep: skipped
 accounts:
   instagram: [glucosegoddess, drmarkhyman, drericberg, drmindypelz, thebenazadi, drjasonfung, benbikmanphd, kendberry.md, drwilliamli, nutritionbykylie]
-  tiktok: [drericbergdc, drmarkhyman, drmindypelz, glucosegoddess, drkenberry, nutritionbykylie, doctormike, dr.jasonfung]
+  tiktok: [reversingdiabetesrvltn, type2diabetes.nutrition, masteringdiabetes]
   youtube: ["@Drberg", "@GlucoseRevolution", "@DrMindyPelz", "@KenDBerryMD", "@drjasonfung", "@BenAzadi"]
