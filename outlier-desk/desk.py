@@ -2,6 +2,7 @@
 
     python outlier-desk/desk.py              every desk in desks/
     python outlier-desk/desk.py <id>         one desk
+    python outlier-desk/desk.py --relearn    learn again from the saved videos, collecting nothing
 
 A video with 400,000 views is ordinary for one account and a breakout for another, so every video is
 compared only with the median of the same account's other recent videos. YouTube is read with Scrapling;
@@ -190,25 +191,29 @@ def run(path):
     videos, accounts = compare(rows, cfg.get("min_typical_views", 0))
     if os.environ.get("APIFY_TOKEN"):
         add_words(videos)
-    for v in videos:
-        v.pop("subtitles", None)
-        v["choices"] = learn.tags(v)
-    # the first words of a transcript exist only for winners, so lessons use the caption or title that every video has
-    plain = [{k: x for k, x in v.items() if k != "opening"} for v in videos if not v["running"]]
-    lessons = learn.learn(plain)
-    if os.environ.get("APIFY_TOKEN"):
         try:
             note = f"Apify use this month: ${base.spent():.2f} of the free $5."
         except Exception as e:  # noqa: BLE001
             problems.append(repr(e)[:120])
-    out = {"desk": path.stem, "name": cfg["name"], "who": cfg["who"], "language": cfg["language"], "claims": cfg.get("claims", "none"),
-           "generated_utc": NOW.isoformat(timespec="seconds"), "note": note, "problems": list(problems), "accounts": accounts,
-           "lessons": lessons, "backtest": learn.backtest(plain), "mix": learn.next_mix(lessons), "videos": videos}
+    for v in videos:
+        v.pop("subtitles", None)
+    return save({"desk": path.stem, "name": cfg["name"], "who": cfg["who"], "language": cfg["language"], "claims": cfg.get("claims", "none"),
+                 "generated_utc": NOW.isoformat(timespec="seconds"), "note": note, "problems": list(problems), "accounts": accounts, "videos": videos})
+
+
+def save(out):
+    """Learns from the videos and writes the desk. The spoken words exist only for winners, so lessons use the caption or title every video has."""
+    plain = [{k: x for k, x in v.items() if k != "opening"} for v in out["videos"] if not v["running"]]
+    for v in out["videos"]:
+        v["choices"] = learn.tags({k: x for k, x in v.items() if k != "opening"})
+    lessons = learn.learn(plain)
+    out.update(lessons=lessons, backtest=learn.backtest(plain), mix=learn.next_mix(lessons))
     (ROOT / "out").mkdir(exist_ok=True)
-    (ROOT / "out" / f"{path.stem}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    (ROOT / "out" / f"{path.stem}.md").write_text(report(out))
-    print(json.dumps({"desk": path.stem, "judged": len(videos), "outliers": sum(v["x"] >= OUTLIER for v in videos), "backtest": out["backtest"], "problems": out["problems"], "note": note}, ensure_ascii=False, indent=1))
-    return len(videos)
+    (ROOT / "out" / f"{out['desk']}.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
+    (ROOT / "out" / f"{out['desk']}.md").write_text(report(out))
+    print(json.dumps({"desk": out["desk"], "judged": len(out["videos"]), "outliers": sum(v["x"] >= OUTLIER for v in out["videos"]),
+                      "backtest": out["backtest"], "problems": out["problems"], "note": out["note"]}, ensure_ascii=False, indent=1))
+    return len(out["videos"])
 
 
 def report(d):
@@ -225,6 +230,10 @@ def report(d):
 
 
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--relearn"]:
+        for saved in sorted((ROOT / "out").glob("*.json")):
+            save(json.loads(saved.read_text()))
+        sys.exit()
     wanted = sys.argv[1:]
     desks = [p for p in sorted((ROOT / "desks").glob("*.yaml")) if not wanted or p.stem in wanted]
     if not desks:

@@ -55,3 +55,14 @@ def test_few_videos_stay_too_early():
     vs = [{"platform": "tiktok", "account": "a", "base": 100, "views": 100, "text": "x"} for _ in range(20)]
     vs += [{"platform": "tiktok", "account": "a", "base": 100, "views": 6400, "text": "7 things"} for _ in range(3)]
     assert learn.learn(vs)["tiktok"]["first line has a number=yes"]["verdict"] == "too early"
+
+
+def test_a_platform_having_a_good_month_is_not_a_lesson():
+    """Newer videos do well on one platform and badly on the other for no reason we recorded: nothing to learn."""
+    rnd, vs = random.Random(3), []
+    for i in range(200):
+        p, late = ("tiktok", "youtube")[i % 2], i >= 140
+        lift = (2 if p == "youtube" else -2) if late else (0.5 if p == "youtube" else -0.5)
+        vs.append({"platform": p, "account": f"a{i % 7}", "posted": f"2026-01-01T{i:05d}", "base": 1000, "views": 1000 * 2 ** (lift + rnd.gauss(0, 1)),
+                   "text": rnd.choice(["Why?", "This happens.", "7 things you miss", "Stop doing this"]), "seconds": rnd.choice([10, 30, 60])})
+    assert learn.backtest(vs)["chance_of_luck"] > 0.05

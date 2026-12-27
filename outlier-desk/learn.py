@@ -15,6 +15,7 @@ import sys
 PULL = 6            # a choice needs about this many videos before half of its measured effect is believed
 MIN_VIDEOS = 5      # fewer than this is "too early", whatever the numbers say
 MIN_ACCOUNTS = 2    # one creator's habit is not a rule for the niche
+SURE = 2.3          # standard errors from normal; strict because about 25 choices are looked at together
 
 
 # ---------- what a video chose ----------
@@ -49,19 +50,22 @@ def learn(videos):
         same = [(v, result(v)) for v in videos if v["platform"] == p and result(v) is not None]
         if not same:
             continue
-        middle = st.median(r for _, r in same)
-        for v, r in same:
+        cut = [max(-4, min(4, r)) for _, r in same]      # one huge hit must not outweigh ten ordinary videos
+        middle = st.mean(cut)
+        for (v, _), r in zip(same, cut):
             for k, val in tags(v).items():
-                groups.setdefault((p, f"{k}={val}"), []).append((max(-4, min(4, r - middle)), v.get("account")))
+                groups.setdefault((p, f"{k}={val}"), []).append((r - middle, v.get("account")))
     out = {}
     for (p, name), rows in groups.items():
         rs = [r for r, _ in rows]
         n, accounts = len(rs), len({a for _, a in rows})
         effect = sum(rs) / (n + PULL)
         spread = st.pstdev(rs) if n > 1 else 0
-        sure = n > 1 and abs(sum(rs) / n) > 1.64 * max(spread, 0.3) / math.sqrt(n)
+        sure = n > 1 and abs(sum(rs) / n) > SURE * max(spread, 0.3) / math.sqrt(n)
+        each = [st.mean(r for r, a in rows if a == who) for who in {a for _, a in rows}]
+        shared = sum(m * effect > 0 for m in each) >= 0.6 * len(each)      # most creators see it, not one
         enough = n >= MIN_VIDEOS and accounts >= min(MIN_ACCOUNTS, len({v.get("account") for v in videos if v["platform"] == p}))
-        verdict = "too early" if not enough else "no clear effect" if not sure or abs(effect) < 0.15 else "do more" if effect > 0 else "do less"
+        verdict = "too early" if not enough else "no clear effect" if not sure or not shared or abs(effect) < 0.15 else "do more" if effect > 0 else "do less"
         out.setdefault(p, {})[name] = {"effect": round(effect, 3), "times": round(2 ** effect, 2), "videos": n, "accounts": accounts, "verdict": verdict}
     return out
 
@@ -88,37 +92,41 @@ def ranks(xs):
 
 
 def correlation(a, b):
-    ra, rb = ranks(a), ranks(b)
-    ma, mb = st.mean(ra), st.mean(rb)
-    top = sum((x - ma) * (y - mb) for x, y in zip(ra, rb))
-    low = math.sqrt(sum((x - ma) ** 2 for x in ra) * sum((y - mb) ** 2 for y in rb))
+    ma, mb = st.mean(a), st.mean(b)
+    top = sum((x - ma) * (y - mb) for x, y in zip(a, b))
+    low = math.sqrt(sum((x - ma) ** 2 for x in a) * sum((y - mb) ** 2 for y in b))
     return top / low if low else 0.0
 
 
-def backtest(videos, share=0.7, shuffles=4000):
-    """Learn from each platform's older videos, then guess the newer ones it has not seen."""
+def backtest(videos, share=0.7, shuffles=2000):
+    """Learn from each platform's older videos, then guess the newer ones it has not seen.
+    Everything is ranked and shuffled inside its own platform, so a platform having a good month cannot pass as a lesson."""
     old, new = [], []
-    for p in {v["platform"] for v in videos}:
+    for p in sorted({v["platform"] for v in videos}):
         same = sorted((v for v in videos if v["platform"] == p and v.get("posted") and result(v) is not None), key=lambda v: v["posted"])
         cut = int(len(same) * share)
-        old += same[:cut]
-        new += same[cut:]
-    if len(new) < 12:
-        return {"tested_on": len(new), "says": "not enough newer videos to test"}
-    lessons = learn(old)
-    guess, real = [expected(v, lessons) for v in new], [result(v) for v in new]
-    r = correlation(guess, real)
-    rnd, shuffled = random.Random(7), real[:]
-    beat = 0
+        if len(same) - cut >= 6:
+            old += same[:cut]
+            new.append(same[cut:])
+    total = sum(map(len, new))
+    if total < 12:
+        return {"tested_on": total, "says": "not enough newer videos to test"}
+    lessons, guess, real, top, rest = learn(old), [], [], [], []
+    for vs in new:
+        g, r = [expected(v, lessons) for v in vs], [result(v) for v in vs]
+        guess.append([x / len(vs) for x in ranks(g)])
+        real.append([x / len(vs) for x in ranks(r)])
+        order, third = sorted(range(len(vs)), key=lambda i: -g[i]), max(2, len(vs) // 3)
+        top += [2 ** r[i] for i in order[:third]]
+        rest += [2 ** r[i] for i in order[third:]]
+    flat = [x for g in guess for x in g]
+    r = correlation(flat, [x for xs in real for x in xs])
+    rnd, beat = random.Random(7), 0
     for _ in range(shuffles):
-        rnd.shuffle(shuffled)
-        beat += correlation(guess, shuffled) >= r
-    order = sorted(range(len(new)), key=lambda i: -guess[i])
-    third = max(4, len(new) // 3)
-    top, rest = [2 ** real[i] for i in order[:third]], [2 ** real[i] for i in order[third:]]
+        beat += correlation(flat, [x for xs in real for x in rnd.sample(xs, len(xs))]) >= r
     luck = (beat + 1) / (shuffles + 1)
     says = ("the lessons picked better videos than chance" if luck < 0.05 else "a hint only: could still be luck" if luck < 0.2 else "no better than chance")
-    return {"learned_from": len(old), "tested_on": len(new), "correlation": round(r, 3), "chance_of_luck": round(luck, 3),
+    return {"learned_from": len(old), "tested_on": total, "correlation": round(r, 3), "chance_of_luck": round(luck, 3),
             "picked_third_median_x": round(st.median(top), 2), "others_median_x": round(st.median(rest), 2), "says": says}
 
 
