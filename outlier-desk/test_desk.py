@@ -66,3 +66,11 @@ def test_a_platform_having_a_good_month_is_not_a_lesson():
         vs.append({"platform": p, "account": f"a{i % 7}", "posted": f"2026-01-01T{i:05d}", "base": 1000, "views": 1000 * 2 ** (lift + rnd.gauss(0, 1)),
                    "text": rnd.choice(["Why?", "This happens.", "7 things you miss", "Stop doing this"]), "seconds": rnd.choice([10, 30, 60])})
     assert learn.backtest(vs)["chance_of_luck"] > 0.05
+
+
+def test_reads_the_shorts_tab_with_or_without_the_overlay():
+    a = {"shortsLockupViewModel": {"entityId": "shorts-shelf-item-abc", "accessibilityText": "Why, really? 7 facts, 1.2 million views - play Short"}}
+    b = {"shortsLockupViewModel": {"onTap": {"x": {"videoId": "def"}}, "overlayMetadata": {"primaryText": {"content": "Two"}, "secondaryText": {"content": "34K views"}}}}
+    page = "<script>var ytInitialData = " + desk.json.dumps({"items": [a, b]}) + ";</script>"
+    rows = desk.parse_shorts(page, "@Me")
+    assert [(r["url"][-3:], r["views"], r["text"]) for r in rows] == [("abc", 1_200_000, "Why, really? 7 facts"), ("def", 34_000, "Two")]

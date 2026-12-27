@@ -100,19 +100,21 @@ def parse_shorts(html, name):
     m = re.search(r"var ytInitialData\s*=\s*(\{.*?\});\s*</script>", html, re.S)
     if not m:
         raise RuntimeError("no ytInitialData on the page")
-    rows = []
+    rows, sample = [], ""
     for v in base.walk(json.loads(m.group(1)), "shortsLockupViewModel"):
-        meta = v.get("overlayMetadata") or {}
-        vid = next(base.walk(v.get("onTap") or {}, "videoId"), None)
+        meta, spoken = v.get("overlayMetadata") or {}, str(v.get("accessibilityText") or "")
+        said = re.search(r"^(.*), ([\d.,]+)( thousand| million| billion|[KMB])? views", spoken, re.S)
+        vid = next(base.walk(v.get("onTap") or {}, "videoId"), None) or str(v.get("entityId") or "").removeprefix("shorts-shelf-item-")
         views = base.number((meta.get("secondaryText") or {}).get("content"))
+        if views is None and said:
+            views = base.number(said.group(2) + (said.group(3) or "").strip()[:1])
+        title = (meta.get("primaryText") or {}).get("content") or (said.group(1) if said else "")
         if vid and views is not None:
-            rows.append(row("youtube", name.lstrip("@").lower(), f"https://www.youtube.com/shorts/{vid}",
-                            (meta.get("primaryText") or {}).get("content"), views, None, place=len(rows)))
+            rows.append(row("youtube", name.lstrip("@").lower(), f"https://www.youtube.com/shorts/{vid}", title, views, None, place=len(rows)))
+        else:
+            sample = sample or json.dumps(v)[:600]
     if not rows:
-        kinds = {}
-        for k in re.findall(r'"(\w+(?:Renderer|ViewModel))":', html):
-            kinds[k] = kinds.get(k, 0) + 1
-        raise RuntimeError(f"no Shorts found on the tab; the page holds {sorted(kinds.items(), key=lambda x: -x[1])[:12]}")
+        raise RuntimeError(f"no readable Shorts on the tab {sample}")
     return rows[:48]
 
 
@@ -147,7 +149,7 @@ def compare(rows, floor):
     return sorted(out, key=lambda v: -v["x"]), table
 
 
-def add_words(videos):
+def add_words(videos, only=None):
     """The opening words of the top outliers: TikTok's own captions for free, Instagram from a paid transcript with a cap."""
     from scrapling.fetchers import Fetcher
     top = [v for v in videos if v["x"] >= OUTLIER and not v.get("transcript")]
@@ -158,7 +160,7 @@ def add_words(videos):
             v["opening"], v["transcript"] = base.first_words(" ".join(lines), 260), base.first_words(" ".join(lines), 1800)
         except Exception as e:  # noqa: BLE001
             problems.append(f"tiktok captions: {e!r}"[:140])
-    reels = [v for v in top if v["platform"] == "instagram"][:TRANSCRIPTS]
+    reels = [v for v in top if v["platform"] == "instagram"][:TRANSCRIPTS] if only in (None, "instagram") else []
     if reels:
         try:
             got = base.run_actor("steadyfetch~instagram-reel-transcript-scraper", {"reelUrls": [v["url"] for v in reels], "includeOnScreenText": False, "maxRunSeconds": 230}, 0.13)
@@ -202,7 +204,7 @@ def run(path, only=None):
             problems.append(f"{name}: {e!r}"[:250])
     videos, accounts = compare(rows, cfg.get("min_typical_views", 0))
     if os.environ.get("APIFY_TOKEN"):
-        add_words(videos)
+        add_words(videos, only)
         try:
             note = f"Apify use this month: ${base.spent():.2f} of the free $5."
         except Exception as e:  # noqa: BLE001
