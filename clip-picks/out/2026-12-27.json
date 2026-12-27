@@ -1,5 +1,5 @@
 {
- "made": "2026-12-27 04:44 UTC",
+ "made": "2026-12-27 04:47 UTC",
  "campaigns": [
   {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
@@ -7,10 +7,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "rate_per_1k": 2,
-   "budget_left": 16758.66,
+   "budget_left": 16758.65,
    "max_payout": 700.0,
    "creators": 170,
-   "hours_to_empty": 5257.7,
+   "hours_to_empty": 5268.6,
    "platforms": [
     "instagram",
     "tiktok",
@@ -30,98 +30,15 @@
    "worth_per_clip": 0.82
   },
   {
-   "id": "f329a38e-811c-4bd2-9fc8-2cd3cc47cddf",
-   "title": "SAMSUNG AI KOELKAST - €4 per 1.000 views en €4,50 flat fee",
-   "brand": "Speaky: Content Rewards",
-   "url": "https://contentrewards.com/c/campaigns/f329a38e-811c-4bd2-9fc8-2cd3cc47cddf",
-   "rate_per_1k": 4.7,
-   "budget_left": 2053.26,
-   "max_payout": 294.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 57.1,
-   "why": [
-    "AI and the future of their job"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 1.0,
-   "views_to_get_paid": 213,
-   "worth_per_clip": 4.29
-  },
-  {
-   "id": "57f5e009-03b0-43de-8cad-d2bf8c3ed333",
-   "title": "SAMSUNG AI WASMACHINE/DROGER - €4 per 1.000 views en €4,50 flat fee",
-   "brand": "Speaky: Content Rewards",
-   "url": "https://contentrewards.com/c/campaigns/57f5e009-03b0-43de-8cad-d2bf8c3ed333",
-   "rate_per_1k": 4.7,
-   "budget_left": 2039.96,
-   "max_payout": 294.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 57.0,
-   "why": [
-    "AI and the future of their job"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 1.0,
-   "views_to_get_paid": 213,
-   "worth_per_clip": 4.29
-  },
-  {
-   "id": "e1278f75-835c-4f1a-8b24-17105322bf93",
-   "title": "[SOZOPOP] – Japan Creator Campaign",
-   "brand": "SOZOPOP",
-   "url": "https://contentrewards.com/c/campaigns/e1278f75-835c-4f1a-8b24-17105322bf93",
-   "rate_per_1k": 5.0,
-   "budget_left": 1000.0,
-   "max_payout": 150.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "score": 56.0,
-   "why": [
-    "AI and the future of their job"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 5.0,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 2.06
-  },
-  {
    "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
    "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
    "brand": "ClipHaus",
    "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
    "rate_per_1k": 1,
-   "budget_left": 9941.22,
+   "budget_left": 9940.94,
    "max_payout": 150.0,
    "creators": 16,
-   "hours_to_empty": 44474.6,
+   "hours_to_empty": 36756.5,
    "platforms": [
     "instagram",
     "tiktok",
@@ -146,10 +63,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "rate_per_1k": 2.4,
-   "budget_left": 36762.0,
+   "budget_left": 36761.56,
    "max_payout": 800.0,
    "creators": 344,
-   "hours_to_empty": 13219.6,
+   "hours_to_empty": 12973.2,
    "platforms": [
     "instagram",
     "tiktok",
@@ -201,10 +118,10 @@
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
    "rate_per_1k": 1.35,
-   "budget_left": 5085.76,
+   "budget_left": 5085.71,
    "max_payout": 400.0,
    "creators": 35,
-   "hours_to_empty": 86.0,
+   "hours_to_empty": 86.7,
    "platforms": [
     "instagram",
     "tiktok",
@@ -222,34 +139,6 @@
    "min_payout": 2.7,
    "views_to_get_paid": 2000,
    "worth_per_clip": 0.17
-  },
-  {
-   "id": "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
-   "title": "META-KLAGE | $5,000 Budget | $2 CPM",
-   "brand": "Clipping Outlaws",
-   "url": "https://contentrewards.com/c/campaigns/7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
-   "rate_per_1k": 2,
-   "budget_left": 3391.72,
-   "max_payout": 200.0,
-   "creators": 71,
-   "hours_to_empty": 385412.4,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 49.1,
-   "why": [
-    "institutions wronging ordinary people"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 2.0,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 0.82
   },
   {
    "id": "401d05a9-5b6a-4d21-b95e-e593cced9f31",
@@ -333,6 +222,117 @@
    "min_payout": 4.0,
    "views_to_get_paid": 2000,
    "worth_per_clip": 0.26
+  },
+  {
+   "id": "9516e9fe-f0a0-4241-b0f0-91b5db2baeb3",
+   "title": "Maven Branded Clipping",
+   "brand": "Dumb Money Hunter (Maven)",
+   "url": "https://contentrewards.com/c/campaigns/9516e9fe-f0a0-4241-b0f0-91b5db2baeb3",
+   "rate_per_1k": 1.5,
+   "budget_left": 574.11,
+   "max_payout": 50.0,
+   "creators": null,
+   "hours_to_empty": 4985.3,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 44.9,
+   "why": [
+    "money, rent, cost of living"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 0.3,
+   "views_to_get_paid": 200,
+   "worth_per_clip": 1.37
+  },
+  {
+   "id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
+   "brand": "Clipping Culture",
+   "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
+   "rate_per_1k": 2.5,
+   "budget_left": 10988.76,
+   "max_payout": 600.0,
+   "creators": null,
+   "hours_to_empty": 1957.7,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 44.7,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining",
+    "pay depends on the viewer's country"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 2.5,
+   "views_to_get_paid": 1000,
+   "worth_per_clip": 1.03
+  },
+  {
+   "id": "373c43c8-19eb-4026-a210-b404db951d5f",
+   "title": "TCG.nl Pokémon Clipping",
+   "brand": "TCG.nl",
+   "url": "https://contentrewards.com/c/campaigns/373c43c8-19eb-4026-a210-b404db951d5f",
+   "rate_per_1k": 3.5,
+   "budget_left": 981.03,
+   "max_payout": 150.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "tiktok"
+   ],
+   "score": 44.6,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 3.5,
+   "views_to_get_paid": 1000,
+   "worth_per_clip": 0.55
+  },
+  {
+   "id": "5528cd0e-7703-416f-a7b1-82365e74082e",
+   "title": "TestMu Conference 2026: Session Clips",
+   "brand": "TestMu AI",
+   "url": "https://contentrewards.com/c/campaigns/5528cd0e-7703-416f-a7b1-82365e74082e",
+   "rate_per_1k": 3.0,
+   "budget_left": 984.46,
+   "max_payout": 500.0,
+   "creators": null,
+   "hours_to_empty": null,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 44.6,
+   "why": [
+    "AI and the future of their job"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 3.0,
+   "views_to_get_paid": 1000,
+   "worth_per_clip": 1.24
   }
  ],
  "videos": [
@@ -352,10 +352,10 @@
    "url": "https://www.youtube.com/watch?v=nij2SeF120M",
    "text": "The Legend of Zelda – Official Trailer",
    "author": "Nintendo of America",
-   "views": 16915138,
+   "views": 16916610,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 176199,
+   "views_per_hour": 176215,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -376,10 +376,10 @@
    "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
    "text": "The Legend of Zelda (Movie) Direct 12.22.2026",
    "author": "Nintendo of America",
-   "views": 4421025,
+   "views": 4421112,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 46052,
+   "views_per_hour": 46053,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -388,10 +388,10 @@
    "url": "https://www.youtube.com/watch?v=FnahrPO4Mnk",
    "text": "The Legend of Zelda Movie - Official Trailer (2027)",
    "author": "IGN",
-   "views": 2817453,
+   "views": 2817937,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 29348,
+   "views_per_hour": 29354,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -412,10 +412,10 @@
    "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
    "text": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
    "author": "Nintendo of America",
-   "views": 1745470,
+   "views": 1745749,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 18182,
+   "views_per_hour": 18185,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -424,10 +424,10 @@
    "url": "https://www.youtube.com/watch?v=txvrAfNAtv8",
    "text": "La Leyenda de Zelda - Tráiler Oficial (Doblado)",
    "author": "SonyPicturesMéxico",
-   "views": 1260253,
+   "views": 1260474,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 13128,
+   "views_per_hour": 13130,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -485,10 +485,10 @@
    "url": "https://www.youtube.com/watch?v=KRd2QEtv-cw",
    "text": "American Dream Over? 14,000 Indians Return Home Amid US Layoffs — Boon or Burden? | Major Oberoi",
    "author": "Major Oberoi",
-   "views": 87221,
+   "views": 87277,
    "hours": 24,
    "query": "layoffs 2026",
-   "views_per_hour": 3634,
+   "views_per_hour": 3637,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -509,10 +509,10 @@
    "url": "https://www.youtube.com/watch?v=FdXnNdqlsII",
    "text": "The Legend of Zelda Movie - Official Trailer (2027)",
    "author": "IGN Movie Trailers",
-   "views": 227533,
+   "views": 227689,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 2370,
+   "views_per_hour": 2372,
    "why": [
     "games they grew up with, or big game footage"
    ]
