@@ -4,18 +4,18 @@
  "who": "Spanish-speaking adults who understand some English and freeze when they have to speak it.",
  "language": "Spanish, with the English phrases being taught",
  "claims": "none",
- "generated_utc": "2026-12-27T04:45:47+00:00",
- "note": "Apify use this month: $1.43 of the free $5.",
+ "generated_utc": "2026-12-27T04:51:08+00:00",
+ "note": "Apify use this month: $1.68 of the free $5.",
  "problems": [
-  "youtube @AmigosIngleses: RuntimeError('no Shorts found on the tab')",
-  "youtube @KaleAnders: RuntimeError('no Shorts found on the tab')",
-  "youtube @Superholly: RuntimeError('no Shorts found on the tab')",
-  "youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')",
-  "youtube @pacho8a: RuntimeError('no Shorts found on the tab')",
-  "youtube @InglesparaPerezosos: RuntimeError('no Shorts found on the tab')",
   "tiktok: No user found for paconaviza.",
   "tiktok annasarellymakeup left out: only 1 settled videos",
-  "tiktok inglesparaperezosos left out: only 2 settled videos"
+  "tiktok inglesparaperezosos left out: only 2 settled videos",
+  "youtube @AmigosIngleses: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 60), ('thumbnailViewModel', 60), ('richItemRenderer', 30), ('shortsLockupViewModel', 30), ('reelPlayerOverlayRenderer', 30), ('sheetViewModel', 30), ('listViewModel', 30), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('hotkeyDialogSectionRenderer', 4), ('chipViewModel', 3)]\")",
+  "youtube @KaleAnders: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 8), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]\")",
+  "youtube @Superholly: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('buttonViewModel', 4), ('hotkeyDialogSectionRenderer', 4)]\")",
+  "youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')",
+  "youtube @pacho8a: RuntimeError(\"no Shorts found on the tab; the page holds [('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 10), ('buttonViewModel', 8), ('hotkeyDialogSectionRenderer', 4), ('listItemViewModel', 3), ('toggleButtonViewModel', 2), ('defaultButtonViewModel', 2), ('toggledButtonViewModel', 2), ('contentMetadataViewModel', 2), ('twoColumnBrowseResultsRenderer', 1), ('tabRenderer', 1), ('richGridRenderer', 1)]\")",
+  "youtube @InglesparaPerezosos: RuntimeError(\"no Shorts found on the tab; the page holds [('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 10), ('tabRenderer', 6), ('listItemViewModel', 6), ('thumbnailViewModel', 6), ('hotkeyDialogSectionRenderer', 4), ('richItemRenderer', 3), ('shortsLockupViewModel', 3), ('reelPlayerOverlayRenderer', 3), ('sheetViewModel', 3), ('listViewModel', 3), ('buttonViewModel', 3)]\")"
  ],
  "accounts": [
   {
@@ -41,182 +41,8 @@
    "normal": 12349,
    "used": true,
    "why": ""
-  },
-  {
-   "platform": "tiktok",
-   "account": "annasarellymakeup",
-   "videos": 1,
-   "normal": 100521,
-   "used": false,
-   "why": "only 1 settled videos"
-  },
-  {
-   "platform": "tiktok",
-   "account": "inglesparaperezosos",
-   "videos": 2,
-   "normal": 1309,
-   "used": false,
-   "why": "only 2 settled videos"
   }
  ],
- "lessons": {
-  "instagram": {
-   "first line has a number=no": {
-    "effect": 0.027,
-    "times": 1.02,
-    "videos": 71,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "first line is a question=no": {
-    "effect": -0.043,
-    "times": 0.97,
-    "videos": 50,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "first line=6 to 14 words": {
-    "effect": 0.076,
-    "times": 1.05,
-    "videos": 30,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "speaks to you=no": {
-    "effect": 0.005,
-    "times": 1.0,
-    "videos": 44,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "warns or forbids=no": {
-    "effect": -0.007,
-    "times": 0.99,
-    "videos": 69,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "teaches how=no": {
-    "effect": 0.002,
-    "times": 1.0,
-    "videos": 71,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "asks for a comment=no": {
-    "effect": -0.013,
-    "times": 0.99,
-    "videos": 73,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "length=over 90 s": {
-    "effect": 0.169,
-    "times": 1.12,
-    "videos": 12,
-    "accounts": 1,
-    "verdict": "too early"
-   },
-   "speaks to you=yes": {
-    "effect": -0.006,
-    "times": 1.0,
-    "videos": 31,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "first line=under 6 words": {
-    "effect": -0.026,
-    "times": 0.98,
-    "videos": 20,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "length=45 to 90 s": {
-    "effect": -0.075,
-    "times": 0.95,
-    "videos": 45,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "first line is a question=yes": {
-    "effect": 0.077,
-    "times": 1.06,
-    "videos": 25,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "length=20 to 45 s": {
-    "effect": 0.06,
-    "times": 1.04,
-    "videos": 15,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "first line=15 words or more": {
-    "effect": -0.067,
-    "times": 0.95,
-    "videos": 25,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "teaches how=yes": {
-    "effect": -0.016,
-    "times": 0.99,
-    "videos": 4,
-    "accounts": 3,
-    "verdict": "too early"
-   },
-   "asks for a comment=yes": {
-    "effect": 0.13,
-    "times": 1.09,
-    "videos": 2,
-    "accounts": 1,
-    "verdict": "too early"
-   },
-   "warns or forbids=yes": {
-    "effect": 0.047,
-    "times": 1.03,
-    "videos": 6,
-    "accounts": 2,
-    "verdict": "no clear effect"
-   },
-   "length=under 20 s": {
-    "effect": -0.054,
-    "times": 0.96,
-    "videos": 3,
-    "accounts": 1,
-    "verdict": "too early"
-   },
-   "first line has a number=yes": {
-    "effect": -0.209,
-    "times": 0.86,
-    "videos": 4,
-    "accounts": 2,
-    "verdict": "too early"
-   }
-  }
- },
- "backtest": {
-  "learned_from": 52,
-  "tested_on": 23,
-  "correlation": 0.2,
-  "chance_of_luck": 0.187,
-  "picked_third_median_x": 0.97,
-  "others_median_x": 0.85,
-  "says": "a hint only: could still be luck"
- },
- "mix": {
-  "proven_slots": 0,
-  "trial_slots": 10,
-  "proven": [],
-  "trial": [
-   "instagram: asks for a comment=yes",
-   "instagram: length=under 20 s",
-   "instagram: teaches how=yes",
-   "instagram: first line has a number=yes",
-   "instagram: length=over 90 s"
-  ]
- },
  "videos": [
   {
    "platform": "instagram",
@@ -229,11 +55,11 @@
    "seconds": 90.633331,
    "likes": 16542,
    "comments": 50,
+   "opening": "What's bits and bobs? Bits and bobs is great. It's the same as odds and sods. When you don't want to tell someone exactly what you're doing or it's not important, you don't want to say, I'm doing laundry, I'm going to the shop, I'm going to buy some things. No",
+   "transcript": "What's bits and bobs? Bits and bobs is great. It's the same as odds and sods. When you don't want to tell someone exactly what you're doing or it's not important, you don't want to say, I'm doing laundry, I'm going to the shop, I'm going to buy some things. No, bits and bobs, errands. You go to the shop, what are you going to buy? I see, I see. You're not going to say, oh, I'm buying milk, cheese, pasta. You're not going to give them a shopping list. Bits and bobs. Or? Odds and swords? Okay. What's a poppycock? What is that? Poppycock! Okay, say something that is obviously not true. I'm blonde. Pfft! Poppycock! Ahhhh! So it's like an aww, BS. Probably the king says it because he's a bit of a nerd. Poppycock? Yeah, it's like bullshit for the very posh. That sounds very nice though, poppycock. Oh, that's such a poppycock. Oh, okay, so we don't say such a poppycock. Oh, really? That's poppycock. Or just poppycock. What's a fuffing? Faff is a verb and it's one of my favourite verbs. To faff means to waste time. For example, come on, let's stop faffing about. Fuffing about? Why are you faffing about? Let's say something that's difficult to use. Like, oh, it's such a faff. Faff. You can't do that, can you, if you're Japanese? Fafu, that's how you do it Fafu desu Fafu desu Fafu wa hanzai desu",
    "base": 15636.0,
    "x": 26.84,
    "running": false,
-   "opening": "What's bits and bobs? Bits and bobs is great. It's the same as odds and sods. When you don't want to tell someone exactly what you're doing or it's not important, you don't want to say, I'm doing laundry, I'm going to the shop, I'm going to buy some things. No",
-   "transcript": "What's bits and bobs? Bits and bobs is great. It's the same as odds and sods. When you don't want to tell someone exactly what you're doing or it's not important, you don't want to say, I'm doing laundry, I'm going to the shop, I'm going to buy some things. No, bits and bobs, errands. You go to the shop, what are you going to buy? I see, I see. You're not going to say, oh, I'm buying milk, cheese, pasta. You're not going to give them a shopping list. Bits and bobs. Or? Odds and swords? Okay. What's a poppycock? What is that? Poppycock! Okay, say something that is obviously not true. I'm blonde. Pfft! Poppycock! Ahhhh! So it's like an aww, BS. Probably the king says it because he's a bit of a nerd. Poppycock? Yeah, it's like bullshit for the very posh. That sounds very nice though, poppycock. Oh, that's such a poppycock. Oh, okay, so we don't say such a poppycock. Oh, really? That's poppycock. Or just poppycock. What's a fuffing? Faff is a verb and it's one of my favourite verbs. To faff means to waste time. For example, come on, let's stop faffing about. Fuffing about? Why are you faffing about? Let's say something that's difficult to use. Like, oh, it's such a faff. Faff. You can't do that, can you, if you're Japanese? Fafu, that's how you do it Fafu desu Fafu desu Fafu wa hanzai desu",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -256,11 +82,11 @@
    "seconds": 143.833328,
    "likes": 8601,
    "comments": 98,
+   "opening": "You know nothing about the British accent. You know nothing about the British accent. You know nothing about the British accent, lad. You know nothing about British, innit? What do you mean there's more than one British accent? Quick British accent lesson. Cog",
+   "transcript": "You know nothing about the British accent. You know nothing about the British accent. You know nothing about the British accent, lad. You know nothing about British, innit? What do you mean there's more than one British accent? Quick British accent lesson. Cogni, like Kaya Scodelario in The Gentleman. RP, received pronunciation, spoken by Theo James in The Gentleman. MLE, spoken by Michael Vu in The Gentleman. And the Scouse accent, like Peter Serafinowicz in The Gentleman. Each accent has unique sounds which sound adorable. For example, listen to how each accent says the word nothing. There's nothing you can do about it. It's lovely. It's not nasty. Cockney and MLE very often use glottal Ts like in Bottle of Water, Harry Potter. Wait a minute. In RP, we would pronounce the true T. Wait a minute. But in Scouse, it's really interesting. Sometimes they drop the T completely. Wait a minute, and Scouse has that H sound, like in Chechen. RP sounds horribly repressed both emotionally and physically in the mouth The less movement in the mouth the better oh my word but sometimes sometimes some of the accents have shared characteristics for example listen to how scouse and upper rp pronounce the r in america the death situation regarding america but i've been doing some gigs in america so this is like a flap r you use your tongue the tongue touches just behind the front teeth here it's similar to how americans pronounce the t in butter like butter butter but for us it's softer we're british we're soft cockney and scouse they share one characteristic where we change the word my for me i don't know why me which also means replacing me now with us. So give me my phone because... Because me phone. And Cogni and Emily heavily changed the L sounds at the end of words like girl or worl",
    "base": 15636.0,
    "x": 8.24,
    "running": false,
-   "opening": "You know nothing about the British accent. You know nothing about the British accent. You know nothing about the British accent, lad. You know nothing about British, innit? What do you mean there's more than one British accent? Quick British accent lesson. Cog",
-   "transcript": "You know nothing about the British accent. You know nothing about the British accent. You know nothing about the British accent, lad. You know nothing about British, innit? What do you mean there's more than one British accent? Quick British accent lesson. Cogni, like Kaya Scodelario in The Gentleman. RP, received pronunciation, spoken by Theo James in The Gentleman. MLE, spoken by Michael Vu in The Gentleman. And the Scouse accent, like Peter Serafinowicz in The Gentleman. Each accent has unique sounds which sound adorable. For example, listen to how each accent says the word nothing. There's nothing you can do about it. It's lovely. It's not nasty. Cockney and MLE very often use glottal Ts like in Bottle of Water, Harry Potter. Wait a minute. In RP, we would pronounce the true T. Wait a minute. But in Scouse, it's really interesting. Sometimes they drop the T completely. Wait a minute, and Scouse has that H sound, like in Chechen. RP sounds horribly repressed both emotionally and physically in the mouth The less movement in the mouth the better oh my word but sometimes sometimes some of the accents have shared characteristics for example listen to how scouse and upper rp pronounce the r in america the death situation regarding america but i've been doing some gigs in america so this is like a flap r you use your tongue the tongue touches just behind the front teeth here it's similar to how americans pronounce the t in butter like butter butter but for us it's softer we're british we're soft cockney and scouse they share one characteristic where we change the word my for me i don't know why me which also means replacing me now with us. So give me my phone because... Because me phone. And Cogni and Emily heavily changed the L sounds at the end of words like girl or worl",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -283,11 +109,11 @@
    "seconds": 66.366669,
    "likes": 1602,
    "comments": 42,
+   "opening": "Fanny around. We'll learn in British words with Merchus Samurai. Doodled. Doodled. Doodled. When you're walking somewhere, do you walk really fast or do you take your time? I take my time. You doodle. Ah. Stop doodling. Walk. That is so British. If I call you ",
+   "transcript": "Fanny around. We'll learn in British words with Merchus Samurai. Doodled. Doodled. Doodled. When you're walking somewhere, do you walk really fast or do you take your time? I take my time. You doodle. Ah. Stop doodling. Walk. That is so British. If I call you and you're not doing anything productive, you could say... Faffing about. Faffing about. But a lot of people also say to fanny around Really? Like fanny Yeah Stop fannying around That's not You could use it as I'm not doing anything serious or productive I'm just fannying around Or you could tell someone off You could scold them if they're being silly or wasting time Come on, stop fannying around If I hear that though, I'll be like what the fudge Tell them what does fanny mean? It's sad. I'm always fanning around in my video especially.",
    "base": 15636.0,
    "x": 5.14,
    "running": false,
-   "opening": "Fanny around. We'll learn in British words with Merchus Samurai. Doodled. Doodled. Doodled. When you're walking somewhere, do you walk really fast or do you take your time? I take my time. You doodle. Ah. Stop doodling. Walk. That is so British. If I call you ",
-   "transcript": "Fanny around. We'll learn in British words with Merchus Samurai. Doodled. Doodled. Doodled. When you're walking somewhere, do you walk really fast or do you take your time? I take my time. You doodle. Ah. Stop doodling. Walk. That is so British. If I call you and you're not doing anything productive, you could say... Faffing about. Faffing about. But a lot of people also say to fanny around Really? Like fanny Yeah Stop fannying around That's not You could use it as I'm not doing anything serious or productive I'm just fannying around Or you could tell someone off You could scold them if they're being silly or wasting time Come on, stop fannying around If I hear that though, I'll be like what the fudge Tell them what does fanny mean? It's sad. I'm always fanning around in my video especially.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -310,11 +136,11 @@
    "seconds": 61.266666,
    "likes": 2188,
    "comments": 98,
+   "opening": "I'm going to the shop. Do we need anything? Well, I actually have a list here. So we need tomatoes. You mean tomatoes? And also some vitamins. Vitamins. We also need some herbs. Herbs. Herbs. Herbs. We definitely need some water. Water, surely. You mean water.",
+   "transcript": "I'm going to the shop. Do we need anything? Well, I actually have a list here. So we need tomatoes. You mean tomatoes? And also some vitamins. Vitamins. We also need some herbs. Herbs. Herbs. Herbs. We definitely need some water. Water, surely. You mean water. Say it right. right water water water water water okay anything else and we have to pick up some aluminum What do you mean the aluminium for? Herbs. Enough. Water. Can I block you from my life? Is that... Is that alright?",
    "base": 15636.0,
    "x": 3.21,
    "running": false,
-   "opening": "I'm going to the shop. Do we need anything? Well, I actually have a list here. So we need tomatoes. You mean tomatoes? And also some vitamins. Vitamins. We also need some herbs. Herbs. Herbs. Herbs. We definitely need some water. Water, surely. You mean water.",
-   "transcript": "I'm going to the shop. Do we need anything? Well, I actually have a list here. So we need tomatoes. You mean tomatoes? And also some vitamins. Vitamins. We also need some herbs. Herbs. Herbs. Herbs. We definitely need some water. Water, surely. You mean water. Say it right. right water water water water water okay anything else and we have to pick up some aluminum What do you mean the aluminium for? Herbs. Enough. Water. Can I block you from my life? Is that... Is that alright?",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -337,11 +163,11 @@
    "seconds": 20.833334,
    "likes": 1340,
    "comments": 21,
+   "opening": "Are you crazy? Are you mental? He's really annoying me. Yeah, he's doing my nutting. Are you freaking kidding me? Are you having a laugh, mate? This is terrible. This is rubbish. I'm getting angry. I'm losing my rag with you.",
+   "transcript": "Are you crazy? Are you mental? He's really annoying me. Yeah, he's doing my nutting. Are you freaking kidding me? Are you having a laugh, mate? This is terrible. This is rubbish. I'm getting angry. I'm losing my rag with you.",
    "base": 15636.0,
    "x": 3.17,
    "running": false,
-   "opening": "Are you crazy? Are you mental? He's really annoying me. Yeah, he's doing my nutting. Are you freaking kidding me? Are you having a laugh, mate? This is terrible. This is rubbish. I'm getting angry. I'm losing my rag with you.",
-   "transcript": "Are you crazy? Are you mental? He's really annoying me. Yeah, he's doing my nutting. Are you freaking kidding me? Are you having a laugh, mate? This is terrible. This is rubbish. I'm getting angry. I'm losing my rag with you.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -364,11 +190,11 @@
    "seconds": 33.483173,
    "likes": 2433,
    "comments": 21,
+   "opening": "Aprender a decir en inglés que algo está en mal estado me parece de primera necesidad, así que vamos allá. Para decir que algo está caducado decimos que está out of date, it is out of date, it is stale, para decir que está duro o pasado. Una expresión un tanto",
+   "transcript": "Aprender a decir en inglés que algo está en mal estado me parece de primera necesidad, así que vamos allá. Para decir que algo está caducado decimos que está out of date, it is out of date, it is stale, para decir que está duro o pasado. Una expresión un tanto british para decir que la leche está mala, está pasada, sería go off. Milk goes off if you don't keep it in the fridge. This is rotten, está podrido y it is moldy, tiene mold. Te dejo el spelling British and the American. Sígame para más Everyday English. Bye.",
    "base": 22268,
    "x": 2.83,
    "running": false,
-   "opening": "Aprender a decir en inglés que algo está en mal estado me parece de primera necesidad, así que vamos allá. Para decir que algo está caducado decimos que está out of date, it is out of date, it is stale, para decir que está duro o pasado. Una expresión un tanto",
-   "transcript": "Aprender a decir en inglés que algo está en mal estado me parece de primera necesidad, así que vamos allá. Para decir que algo está caducado decimos que está out of date, it is out of date, it is stale, para decir que está duro o pasado. Una expresión un tanto british para decir que la leche está mala, está pasada, sería go off. Milk goes off if you don't keep it in the fridge. This is rotten, está podrido y it is moldy, tiene mold. Te dejo el spelling British and the American. Sígame para más Everyday English. Bye.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -391,11 +217,11 @@
    "seconds": 111.802628,
    "likes": 1812,
    "comments": 18,
+   "opening": "You come to England one day and you're like, I don't understand anyone. What language are you speaking? What accent is this? This is what we would call an estuary accent. Total T's, yep, quite common everywhere. I've thought about this a lot. Including in word",
+   "transcript": "You come to England one day and you're like, I don't understand anyone. What language are you speaking? What accent is this? This is what we would call an estuary accent. Total T's, yep, quite common everywhere. I've thought about this a lot. Including in words in which the T is separated by two vowel sounds. When I started out, I was sort of a writer-director. Traditionally, you probably wouldn't do that if you wanted to sound smart. But that's how people see accents in England. so better hotter he would pronounce as better hotter this is as good as it'll ever be it's not like i'll get better do you know i mean words in which the l sound finish the word or come before a consonant sound that l becomes an l sound so for example i'm ill would sound like i'm ill if i could make people ill through thought because that l sound finishes the word ill ill to ill i will becomes i will and so on an rp accent might not do this so for example the word film might have a very audible l sound however in this accent the l is changed to a w so film becomes film particularly with a film and if i do a film film i know so little that i don't know what question to ask one thing that is super interesting is that remember be not and have not can be changed to ain't i ain't late you're late well with this accent ain't is taken one step further it's contracted to in i'm not late might sound in this accent like i ain't late you're late or a sentence like I haven't got any I ain't got any I've got £50,000 saved you ain't",
    "base": 15636.0,
    "x": 2.83,
    "running": false,
-   "opening": "You come to England one day and you're like, I don't understand anyone. What language are you speaking? What accent is this? This is what we would call an estuary accent. Total T's, yep, quite common everywhere. I've thought about this a lot. Including in word",
-   "transcript": "You come to England one day and you're like, I don't understand anyone. What language are you speaking? What accent is this? This is what we would call an estuary accent. Total T's, yep, quite common everywhere. I've thought about this a lot. Including in words in which the T is separated by two vowel sounds. When I started out, I was sort of a writer-director. Traditionally, you probably wouldn't do that if you wanted to sound smart. But that's how people see accents in England. so better hotter he would pronounce as better hotter this is as good as it'll ever be it's not like i'll get better do you know i mean words in which the l sound finish the word or come before a consonant sound that l becomes an l sound so for example i'm ill would sound like i'm ill if i could make people ill through thought because that l sound finishes the word ill ill to ill i will becomes i will and so on an rp accent might not do this so for example the word film might have a very audible l sound however in this accent the l is changed to a w so film becomes film particularly with a film and if i do a film film i know so little that i don't know what question to ask one thing that is super interesting is that remember be not and have not can be changed to ain't i ain't late you're late well with this accent ain't is taken one step further it's contracted to in i'm not late might sound in this accent like i ain't late you're late or a sentence like I haven't got any I ain't got any I've got £50,000 saved you ain't",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -418,11 +244,11 @@
    "seconds": 47.901314,
    "likes": 2609,
    "comments": 1966,
+   "opening": "¿Qué cinco cosas haría yo si quisiera prepararme para los exámenes de Cambridge B2 o C1 por mi cuenta? Soy Marta y llevo 10 años preparando alumnos para Cambridge de distintos niveles. Lo primero que haría sería comprar un libro que tuviera ejercicios como los",
+   "transcript": "¿Qué cinco cosas haría yo si quisiera prepararme para los exámenes de Cambridge B2 o C1 por mi cuenta? Soy Marta y llevo 10 años preparando alumnos para Cambridge de distintos niveles. Lo primero que haría sería comprar un libro que tuviera ejercicios como los del examen, siempre con respuestas para poder autocorregirme. Es importante que conozcas los tiempos del examen y que practiques respetándolos. Segundo, tendría una libreta de estudio organizada en diferentes secciones para ir registrando todo lo que voy aprendiendo con mi libro de práctica. Y por supuesto la utilizaría para hacer ahí mis writings. Vería todas las series posibles en inglés. Por aquí te dejo mis favoritas. Y me pondría como objetivo escuchar al menos un audiolibro completo. Por último, buscaría intercambios de idioma en mi ciudad para poner en práctica y en la vida real todo lo que voy aprendiendo. Comenta plan y te mando un PDF con todo esto más desarrollado.",
    "base": 22268,
    "x": 2.8,
    "running": false,
-   "opening": "¿Qué cinco cosas haría yo si quisiera prepararme para los exámenes de Cambridge B2 o C1 por mi cuenta? Soy Marta y llevo 10 años preparando alumnos para Cambridge de distintos niveles. Lo primero que haría sería comprar un libro que tuviera ejercicios como los",
-   "transcript": "¿Qué cinco cosas haría yo si quisiera prepararme para los exámenes de Cambridge B2 o C1 por mi cuenta? Soy Marta y llevo 10 años preparando alumnos para Cambridge de distintos niveles. Lo primero que haría sería comprar un libro que tuviera ejercicios como los del examen, siempre con respuestas para poder autocorregirme. Es importante que conozcas los tiempos del examen y que practiques respetándolos. Segundo, tendría una libreta de estudio organizada en diferentes secciones para ir registrando todo lo que voy aprendiendo con mi libro de práctica. Y por supuesto la utilizaría para hacer ahí mis writings. Vería todas las series posibles en inglés. Por aquí te dejo mis favoritas. Y me pondría como objetivo escuchar al menos un audiolibro completo. Por último, buscaría intercambios de idioma en mi ciudad para poner en práctica y en la vida real todo lo que voy aprendiendo. Comenta plan y te mando un PDF con todo esto más desarrollado.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -448,6 +274,8 @@
    "base": 11847,
    "x": 2.1,
    "running": false,
+   "opening": "What's the last thing you say before you leave someone's home? Many English learners say, thank you for the food or just bye. But native English speakers often say, thanks for having me. It means thank you for inviting me and welcoming me into your home. It th",
+   "transcript": "What's the last thing you say before you leave someone's home? Many English learners say, thank you for the food or just bye. But native English speakers often say, thanks for having me. It means thank you for inviting me and welcoming me into your home. It thanks the person for the whole experience, not just one part. Here's how it sounds. Well, I'd better get going. Thanks so much for having me. Of course, come back anytime. You see, you can also use this after an event or even an interview to let the person know you appreciated the entire experience. So the next time you're leaving someone's home, don't just say goodbye. Say, thanks for having me.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -2159,5 +1987,163 @@
     "length": "over 90 s"
    }
   }
- ]
+ ],
+ "lessons": {
+  "instagram": {
+   "first line has a number=no": {
+    "effect": 0.027,
+    "times": 1.02,
+    "videos": 71,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "first line is a question=no": {
+    "effect": -0.043,
+    "times": 0.97,
+    "videos": 50,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "first line=6 to 14 words": {
+    "effect": 0.076,
+    "times": 1.05,
+    "videos": 30,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "speaks to you=no": {
+    "effect": 0.005,
+    "times": 1.0,
+    "videos": 44,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "warns or forbids=no": {
+    "effect": -0.007,
+    "times": 0.99,
+    "videos": 69,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "teaches how=no": {
+    "effect": 0.002,
+    "times": 1.0,
+    "videos": 71,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "asks for a comment=no": {
+    "effect": -0.013,
+    "times": 0.99,
+    "videos": 73,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "length=over 90 s": {
+    "effect": 0.169,
+    "times": 1.12,
+    "videos": 12,
+    "accounts": 1,
+    "verdict": "too early"
+   },
+   "speaks to you=yes": {
+    "effect": -0.006,
+    "times": 1.0,
+    "videos": 31,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "first line=under 6 words": {
+    "effect": -0.026,
+    "times": 0.98,
+    "videos": 20,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "length=45 to 90 s": {
+    "effect": -0.075,
+    "times": 0.95,
+    "videos": 45,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "first line is a question=yes": {
+    "effect": 0.077,
+    "times": 1.06,
+    "videos": 25,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "length=20 to 45 s": {
+    "effect": 0.06,
+    "times": 1.04,
+    "videos": 15,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "first line=15 words or more": {
+    "effect": -0.067,
+    "times": 0.95,
+    "videos": 25,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "teaches how=yes": {
+    "effect": -0.016,
+    "times": 0.99,
+    "videos": 4,
+    "accounts": 3,
+    "verdict": "too early"
+   },
+   "asks for a comment=yes": {
+    "effect": 0.13,
+    "times": 1.09,
+    "videos": 2,
+    "accounts": 1,
+    "verdict": "too early"
+   },
+   "warns or forbids=yes": {
+    "effect": 0.047,
+    "times": 1.03,
+    "videos": 6,
+    "accounts": 2,
+    "verdict": "no clear effect"
+   },
+   "length=under 20 s": {
+    "effect": -0.054,
+    "times": 0.96,
+    "videos": 3,
+    "accounts": 1,
+    "verdict": "too early"
+   },
+   "first line has a number=yes": {
+    "effect": -0.209,
+    "times": 0.86,
+    "videos": 4,
+    "accounts": 2,
+    "verdict": "too early"
+   }
+  }
+ },
+ "backtest": {
+  "learned_from": 52,
+  "tested_on": 23,
+  "correlation": 0.2,
+  "chance_of_luck": 0.187,
+  "picked_third_median_x": 0.97,
+  "others_median_x": 0.85,
+  "says": "a hint only: could still be luck"
+ },
+ "mix": {
+  "proven_slots": 0,
+  "trial_slots": 10,
+  "proven": [],
+  "trial": [
+   "instagram: asks for a comment=yes",
+   "instagram: length=under 20 s",
+   "instagram: teaches how=yes",
+   "instagram: first line has a number=yes",
+   "instagram: length=over 90 s"
+  ]
+ }
 }

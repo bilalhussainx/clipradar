@@ -1,6 +1,6 @@
 # Blood sugar coach
 
-Checked 2026-12-27T04:45:47+00:00. Apify use this month: $1.28 of the free $5.
+Checked 2026-12-27T04:51:08+00:00. Apify use this month: $1.56 of the free $5.
 
 | Times normal | Views | Normal | Age days | Video |
 |---|---|---|---|---|
@@ -12,14 +12,14 @@ Checked 2026-12-27T04:45:47+00:00. Apify use this month: $1.28 of the free $5.
 | 9.99x | 137,962 | 13,807 | 9 | instagram: [And no, there's not human meat in any of these fast food patties. Number two is Wendy's. 100% clean. It's only 100% USDA](https://www.instagram.com/p/DhEE4CGhE5k) by kendberry.md |
 | 9.55x | 215,236 | 22,536 | 43 | instagram: [Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss.](https://www.instagram.com/p/DfsKuyFO3GP) by drjasonfung |
 | 7.81x | 1,673,854 | 214,325 | 103 | instagram: [This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's](https://www.instagram.com/p/DdRtB_4PhYn) by nutritionbykylie |
-| 7.63x | 1,636,092 | 214,325 | 213 | instagram: [Episode 1 of Nutrition Tips that Make Life Easier: meal prep your breakfast burritos! If breakfast is the meal you const](https://www.instagram.com/p/DY27SWey9GD) by nutritionbykylie |
-| 6.47x | 89,342 | 13,807 | 14 | instagram: [What if your doctor’s only answer was “double the dose”? Kirk Cameron had a blockage in his heart. A top cholesterol spe](https://www.instagram.com/p/Dg3OFH4u7LJ) by kendberry.md |
-| 6.02x | 135,743 | 22,536 | 23 | instagram: [Change one hormone and the weight moves. So what’s going on? Well, your body weight works like a thermostat. And some ho](https://www.instagram.com/p/Dgfzt3FNWME) by drjasonfung |
-| 4.74x | 1,016,896 | 214,325 | 155 | instagram: [Protein bar taste test ft. @questnutrition I compared four Quest bars to see how they stack up in taste, texture, and nu](https://www.instagram.com/p/DbMZWloPKGo) by nutritionbykylie |
-| 3.92x | 840,145 | 214,325 | 39 | instagram: [Day 1 of Here for the Sides, where I’m sharing fresh, flavorful sides to help you plan your holiday menu First up: my fa](https://www.instagram.com/p/Df29FOKBJy0) by nutritionbykylie |
-| 3.78x | 23,349 | 6,172 | 11 | instagram: [#insulinresistance #metabolism #lowcarb](https://www.instagram.com/p/Dg-qXKjJ7-6) by benbikmanphd |
-| 3.76x | 51,956 | 13,807 | 9 | instagram: [I know this one’s going to make a few people lose their minds. Would you eat a McDonald’s quarter-pound patty on the roa](https://www.instagram.com/p/DhD-YYhx669) by kendberry.md |
-| 3.39x | 52,549 | 15,515 | 7 | instagram: [🧬 Could GLP-1 medications improve sexual function and boost testosterone? I explore this with urologist Dr. Rena Malik. ](https://www.instagram.com/p/DhKpVxmBiUv) by drwilliamli |
+| 7.63x | 1,636,092 | 214,325 | 213 | instagram: [If you struggle with breakfast, then make sheet pan breakfast burritos. Welcome to my series, Nutrition Tips That Make L](https://www.instagram.com/p/DY27SWey9GD) by nutritionbykylie |
+| 6.47x | 89,342 | 13,807 | 14 | instagram: [I want you to go talk to this other guy over at Cedars-Sinai. He's the guru of the cholesterol stuff. You go talk to him](https://www.instagram.com/p/Dg3OFH4u7LJ) by kendberry.md |
+| 6.02x | 135,743 | 22,536 | 23 | instagram: [I can make you gain weight, and it wouldn't matter how much you exercise or how much willpower you have, you'll still ga](https://www.instagram.com/p/Dgfzt3FNWME) by drjasonfung |
+| 4.74x | 1,016,896 | 214,325 | 155 | instagram: [So what actually makes a good protein bar? As a dietician, nutrition obviously matters. So do taste and texture. So let'](https://www.instagram.com/p/DbMZWloPKGo) by nutritionbykylie |
+| 3.92x | 840,145 | 214,325 | 39 | instagram: [Every year for Thanksgiving, I make this salad because people will always request it. It is the most popular recipe on m](https://www.instagram.com/p/Df29FOKBJy0) by nutritionbykylie |
+| 3.78x | 23,349 | 6,172 | 11 | instagram: [To improve metabolic health, we often talk about what to eat, but we don't often discuss when to eat it, and specificall](https://www.instagram.com/p/Dg-qXKjJ7-6) by benbikmanphd |
+| 3.76x | 51,956 | 13,807 | 9 | instagram: [So I recently made a post about the top 10 burger joints and which one of their quarter pound patties were actually clea](https://www.instagram.com/p/DhD-YYhx669) by kendberry.md |
+| 3.39x | 52,549 | 15,515 | 7 | instagram: [Is there any link between GLP-1 and sexual function? So GLP-1s are, we're learning so much about them in so many multipl](https://www.instagram.com/p/DhKpVxmBiUv) by drwilliamli |
 | 3.35x | 717,248 | 214,325 | 138 | instagram: [#KashiPartner One of the easiest ways to meet your fiber goals ft. @kashi’s Gut Health Granola (a straightforward and de](https://www.instagram.com/p/Db4U5wwuqjP) by nutritionbykylie |
 | 3.33x | 2,560,271 | 767,827 | 46 | instagram: [I love you my kids so much and I am exhausted!!](https://www.instagram.com/p/DfmtxzSCazp) by glucosegoddess |
 | 3.29x | 2,522,614 | 767,827 | 39 | instagram: [This hack is perfect for the winter months when you don't feel like going for a walk after a meal. Here's why it works: ](https://www.instagram.com/p/Df2g9Yjig2C) by glucosegoddess |
@@ -53,12 +53,12 @@ Test on newer videos: {"learned_from": 161, "tested_on": 69, "correlation": 0.13
 
 ## Left out or failed
 
-- youtube @Drberg: RuntimeError('no Shorts found on the tab')
-- youtube @GlucoseRevolution: RuntimeError('no Shorts found on the tab')
-- youtube @DrMindyPelz: RuntimeError('no Shorts found on the tab')
-- youtube @BenAzadi: RuntimeError('HTTP 404')
-- youtube @KenDBerryMD: RuntimeError('no Shorts found on the tab')
-- youtube @drjasonfung: RuntimeError('no Shorts found on the tab')
 - tiktok drericbergdc left out: only 1 settled videos
 - tiktok drmarkhyman left out: only 6 settled videos
 - tiktok drmindypelz left out: only 2 settled videos
+- youtube @Drberg: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 7), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
+- youtube @GlucoseRevolution: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
+- youtube @DrMindyPelz: RuntimeError("no Shorts found on the tab; the page holds [('buttonViewModel', 414), ('listItemViewModel', 271), ('toggleButtonViewModel', 164), ('defaultButtonViewModel', 164), ('toggledButtonViewModel', 164), ('avatarViewModel', 121), ('listViewModel', 94), ('unifiedSharePanelRenderer', 94), ('contentMetadataViewModel', 83), ('lockupViewModel', 82), ('thumbnailViewModel', 82), ('thumbnailBottomOverlayViewModel', 82)]")
+- youtube @KenDBerryMD: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 7), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]")
+- youtube @drjasonfung: RuntimeError("no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('buttonViewModel', 5), ('hotkeyDialogSectionRenderer', 4)]")
+- youtube @BenAzadi: RuntimeError('HTTP 404')

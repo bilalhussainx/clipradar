@@ -4,18 +4,18 @@
  "who": "People in their 30s to 60s who are told their blood sugar is creeping up and want everyday changes.",
  "language": "English",
  "claims": "health",
- "generated_utc": "2026-12-27T04:45:47+00:00",
- "note": "Apify use this month: $1.28 of the free $5.",
+ "generated_utc": "2026-12-27T04:51:08+00:00",
+ "note": "Apify use this month: $1.56 of the free $5.",
  "problems": [
-  "youtube @Drberg: RuntimeError('no Shorts found on the tab')",
-  "youtube @GlucoseRevolution: RuntimeError('no Shorts found on the tab')",
-  "youtube @DrMindyPelz: RuntimeError('no Shorts found on the tab')",
-  "youtube @BenAzadi: RuntimeError('HTTP 404')",
-  "youtube @KenDBerryMD: RuntimeError('no Shorts found on the tab')",
-  "youtube @drjasonfung: RuntimeError('no Shorts found on the tab')",
   "tiktok drericbergdc left out: only 1 settled videos",
   "tiktok drmarkhyman left out: only 6 settled videos",
-  "tiktok drmindypelz left out: only 2 settled videos"
+  "tiktok drmindypelz left out: only 2 settled videos",
+  "youtube @Drberg: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 7), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]\")",
+  "youtube @GlucoseRevolution: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]\")",
+  "youtube @DrMindyPelz: RuntimeError(\"no Shorts found on the tab; the page holds [('buttonViewModel', 414), ('listItemViewModel', 271), ('toggleButtonViewModel', 164), ('defaultButtonViewModel', 164), ('toggledButtonViewModel', 164), ('avatarViewModel', 121), ('listViewModel', 94), ('unifiedSharePanelRenderer', 94), ('contentMetadataViewModel', 83), ('lockupViewModel', 82), ('thumbnailViewModel', 82), ('thumbnailBottomOverlayViewModel', 82)]\")",
+  "youtube @KenDBerryMD: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 7), ('hotkeyDialogSectionRenderer', 4), ('continuationItemRenderer', 3)]\")",
+  "youtube @drjasonfung: RuntimeError(\"no Shorts found on the tab; the page holds [('listItemViewModel', 96), ('thumbnailViewModel', 96), ('richItemRenderer', 48), ('shortsLockupViewModel', 48), ('reelPlayerOverlayRenderer', 48), ('sheetViewModel', 48), ('listViewModel', 48), ('hotkeyDialogSectionOptionRenderer', 26), ('buttonRenderer', 11), ('tabRenderer', 6), ('buttonViewModel', 5), ('hotkeyDialogSectionRenderer', 4)]\")",
+  "youtube @BenAzadi: RuntimeError('HTTP 404')"
  ],
  "accounts": [
   {
@@ -89,184 +89,8 @@
    "normal": 5676,
    "used": true,
    "why": ""
-  },
-  {
-   "platform": "tiktok",
-   "account": "drericbergdc",
-   "videos": 1,
-   "normal": 9,
-   "used": false,
-   "why": "only 1 settled videos"
-  },
-  {
-   "platform": "tiktok",
-   "account": "drmarkhyman",
-   "videos": 7,
-   "normal": 894,
-   "used": false,
-   "why": "only 6 settled videos"
-  },
-  {
-   "platform": "tiktok",
-   "account": "drmindypelz",
-   "videos": 2,
-   "normal": 918,
-   "used": false,
-   "why": "only 2 settled videos"
   }
  ],
- "lessons": {
-  "instagram": {
-   "first line has a number=no": {
-    "effect": -0.049,
-    "times": 0.97,
-    "videos": 193,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "first line is a question=no": {
-    "effect": -0.063,
-    "times": 0.96,
-    "videos": 177,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "first line=under 6 words": {
-    "effect": 0.339,
-    "times": 1.26,
-    "videos": 16,
-    "accounts": 8,
-    "verdict": "no clear effect"
-   },
-   "speaks to you=yes": {
-    "effect": 0.081,
-    "times": 1.06,
-    "videos": 101,
-    "accounts": 8,
-    "verdict": "no clear effect"
-   },
-   "warns or forbids=no": {
-    "effect": 0.002,
-    "times": 1.0,
-    "videos": 225,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "teaches how=no": {
-    "effect": -0.026,
-    "times": 0.98,
-    "videos": 221,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "asks for a comment=no": {
-    "effect": 0.035,
-    "times": 1.02,
-    "videos": 183,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "length=45 to 90 s": {
-    "effect": 0.129,
-    "times": 1.09,
-    "videos": 129,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "first line is a question=yes": {
-    "effect": 0.195,
-    "times": 1.15,
-    "videos": 53,
-    "accounts": 8,
-    "verdict": "no clear effect"
-   },
-   "first line=6 to 14 words": {
-    "effect": 0.073,
-    "times": 1.05,
-    "videos": 131,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "first line has a number=yes": {
-    "effect": 0.225,
-    "times": 1.17,
-    "videos": 37,
-    "accounts": 8,
-    "verdict": "no clear effect"
-   },
-   "speaks to you=no": {
-    "effect": -0.064,
-    "times": 0.96,
-    "videos": 129,
-    "accounts": 9,
-    "verdict": "no clear effect"
-   },
-   "length=over 90 s": {
-    "effect": -0.156,
-    "times": 0.9,
-    "videos": 46,
-    "accounts": 5,
-    "verdict": "no clear effect"
-   },
-   "teaches how=yes": {
-    "effect": 0.401,
-    "times": 1.32,
-    "videos": 9,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "first line=15 words or more": {
-    "effect": -0.196,
-    "times": 0.87,
-    "videos": 83,
-    "accounts": 9,
-    "verdict": "do less"
-   },
-   "asks for a comment=yes": {
-    "effect": -0.126,
-    "times": 0.92,
-    "videos": 47,
-    "accounts": 6,
-    "verdict": "no clear effect"
-   },
-   "length=20 to 45 s": {
-    "effect": -0.181,
-    "times": 0.88,
-    "videos": 49,
-    "accounts": 7,
-    "verdict": "no clear effect"
-   },
-   "length=under 20 s": {
-    "effect": 0.053,
-    "times": 1.04,
-    "videos": 6,
-    "accounts": 3,
-    "verdict": "no clear effect"
-   },
-   "warns or forbids=yes": {
-    "effect": -0.033,
-    "times": 0.98,
-    "videos": 5,
-    "accounts": 2,
-    "verdict": "no clear effect"
-   }
-  }
- },
- "backtest": {
-  "learned_from": 161,
-  "tested_on": 69,
-  "correlation": 0.137,
-  "chance_of_luck": 0.141,
-  "picked_third_median_x": 1.06,
-  "others_median_x": 0.89,
-  "says": "a hint only: could still be luck"
- },
- "mix": {
-  "proven_slots": 0,
-  "trial_slots": 10,
-  "proven": [],
-  "trial": []
- },
  "videos": [
   {
    "platform": "instagram",
@@ -279,11 +103,11 @@
    "seconds": 62.06694,
    "likes": 2219,
    "comments": 86,
+   "opening": "You talked about the signals, and then you talked about not fighting your body, and that your body thinks a thought from threat and shame. It actually can work against you. That's right. When we say things out loud or with the conversations that we have in our",
+   "transcript": "You talked about the signals, and then you talked about not fighting your body, and that your body thinks a thought from threat and shame. It actually can work against you. That's right. When we say things out loud or with the conversations that we have in our head every single day, like my body is broken, I'm an overweight person, or you're identifying with your diagnosis, whatever it is, Hashimoto's, diabetes, those thoughts are signals too, and they communicate with ourselves. So I talk about changing the conversation. There's an entire chapter called, You Are the Most Influential Person You'll Speak to Today. So I talk about this idea of your self-image, how you view yourself at a subconscious level. And those conversations you're having with yourself are so vital. Change the narrative. It's another form of signals that you're changing. You change that narrative, you'll change the outcome. And the great thing about doing it this way, Bianca, you make lasting changes where you're not yo-yo dieting or yo-yo weight lossing. You get five pounds off, 10 pounds off, and you eventually achieve your goal weight when you fix the thoughts and the conversations you're having every single day.",
    "base": 5476.5,
    "x": 30.62,
    "running": false,
-   "opening": "You talked about the signals, and then you talked about not fighting your body, and that your body thinks a thought from threat and shame. It actually can work against you. That's right. When we say things out loud or with the conversations that we have in our",
-   "transcript": "You talked about the signals, and then you talked about not fighting your body, and that your body thinks a thought from threat and shame. It actually can work against you. That's right. When we say things out loud or with the conversations that we have in our head every single day, like my body is broken, I'm an overweight person, or you're identifying with your diagnosis, whatever it is, Hashimoto's, diabetes, those thoughts are signals too, and they communicate with ourselves. So I talk about changing the conversation. There's an entire chapter called, You Are the Most Influential Person You'll Speak to Today. So I talk about this idea of your self-image, how you view yourself at a subconscious level. And those conversations you're having with yourself are so vital. Change the narrative. It's another form of signals that you're changing. You change that narrative, you'll change the outcome. And the great thing about doing it this way, Bianca, you make lasting changes where you're not yo-yo dieting or yo-yo weight lossing. You get five pounds off, 10 pounds off, and you eventually achieve your goal weight when you fix the thoughts and the conversations you're having every single day.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -306,11 +130,11 @@
    "seconds": 64.087074,
    "likes": 1220,
    "comments": 20,
+   "opening": "Stand in front of a mirror and I want you to lift your arm up. There should always be an indent in your armpit. If there is no indent, if it's more flat, there is going to be fluid sitting there. Now, why is that an issue? Our armpit is one of our main drainag",
+   "transcript": "Stand in front of a mirror and I want you to lift your arm up. There should always be an indent in your armpit. If there is no indent, if it's more flat, there is going to be fluid sitting there. Now, why is that an issue? Our armpit is one of our main drainage choke points for our upper body. All of the fluid from your belly button to your collarbones, breastbone or sternum to your spine is all going to drain into that armpit. And why that's an issue is because that's waste fluid. It's like the sewage system of your body. And so the longer it sits there, the more toxins, the more inflammation are just going to sit there and build up. Just because you're a larger individual doesn't mean you should not have a pit. It says armpit for a reason. And I cannot tell you the hundreds, probably thousands now of women mainly who will comment and be like, oh my god I'm getting a pit back for the first time in x number of decades",
    "base": 5476.5,
    "x": 19.65,
    "running": false,
-   "opening": "Stand in front of a mirror and I want you to lift your arm up. There should always be an indent in your armpit. If there is no indent, if it's more flat, there is going to be fluid sitting there. Now, why is that an issue? Our armpit is one of our main drainag",
-   "transcript": "Stand in front of a mirror and I want you to lift your arm up. There should always be an indent in your armpit. If there is no indent, if it's more flat, there is going to be fluid sitting there. Now, why is that an issue? Our armpit is one of our main drainage choke points for our upper body. All of the fluid from your belly button to your collarbones, breastbone or sternum to your spine is all going to drain into that armpit. And why that's an issue is because that's waste fluid. It's like the sewage system of your body. And so the longer it sits there, the more toxins, the more inflammation are just going to sit there and build up. Just because you're a larger individual doesn't mean you should not have a pit. It says armpit for a reason. And I cannot tell you the hundreds, probably thousands now of women mainly who will comment and be like, oh my god I'm getting a pit back for the first time in x number of decades",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -333,11 +157,11 @@
    "seconds": 47.508026,
    "likes": 751,
    "comments": 46,
+   "opening": "I think that movement's part of it, but age, people feel like, is it too late for me? And prime human says, no, it's never too late. And over 50, there are also a lot of opportunities, especially for women who are facing premenopause and menopause. Absolutely.",
+   "transcript": "I think that movement's part of it, but age, people feel like, is it too late for me? And prime human says, no, it's never too late. And over 50, there are also a lot of opportunities, especially for women who are facing premenopause and menopause. Absolutely. Our cells don't check our driver's license. It's not age that slows us down. I hear that all the time. The reason why I have extra belly fat or I have joint pain or brain fog is because I've turned 50 or 60. That's not the reason why. You could enter your second prime of life if you're watching this in your 50s, 60s and beyond. I've seen it time after time. You change the signal, your body will respond. The body has everything it needs to heal. It's our job to identify the interference, remove it, and then the body heals itself. So your best years are not behind you. They're ahead of you, and you change it by just changing one signal at a time. Wow.",
    "base": 5476.5,
    "x": 17.33,
    "running": false,
-   "opening": "I think that movement's part of it, but age, people feel like, is it too late for me? And prime human says, no, it's never too late. And over 50, there are also a lot of opportunities, especially for women who are facing premenopause and menopause. Absolutely.",
-   "transcript": "I think that movement's part of it, but age, people feel like, is it too late for me? And prime human says, no, it's never too late. And over 50, there are also a lot of opportunities, especially for women who are facing premenopause and menopause. Absolutely. Our cells don't check our driver's license. It's not age that slows us down. I hear that all the time. The reason why I have extra belly fat or I have joint pain or brain fog is because I've turned 50 or 60. That's not the reason why. You could enter your second prime of life if you're watching this in your 50s, 60s and beyond. I've seen it time after time. You change the signal, your body will respond. The body has everything it needs to heal. It's our job to identify the interference, remove it, and then the body heals itself. So your best years are not behind you. They're ahead of you, and you change it by just changing one signal at a time. Wow.",
    "choices": {
     "first line has a number": "yes",
     "first line is a question": "yes",
@@ -360,11 +184,11 @@
    "seconds": 61.416779,
    "likes": 786,
    "comments": 12,
+   "opening": "Never start at your toes, never start at your fingers, if your goal is lymphatic drain. I see them starting at the very tips of the fingers or the very tips of the toes and just trying to push all the fluid up and then bring it down to the heart. Well, if you ",
+   "transcript": "Never start at your toes, never start at your fingers, if your goal is lymphatic drain. I see them starting at the very tips of the fingers or the very tips of the toes and just trying to push all the fluid up and then bring it down to the heart. Well, if you think about it, our heart is here, but my collarbone is here. It all has to come up to my collarbone to drain. It's not the heart. It eventually gets to the heart, but it has to drain out our collarbones first before it returns to the blood and goes to the heart. What you need to do is you need to start closest to the end point, which is your collarbone, and work your way down. You would start at your shoulder, and you would bring it to your collarbone. And then we would just continue to move down towards our fingers, but always pulling the fluid up. So start closest to the end point, and then with gentle, small strokes, you will get so much better results.",
    "base": 5476.5,
    "x": 13.63,
    "running": false,
-   "opening": "Never start at your toes, never start at your fingers, if your goal is lymphatic drain. I see them starting at the very tips of the fingers or the very tips of the toes and just trying to push all the fluid up and then bring it down to the heart. Well, if you ",
-   "transcript": "Never start at your toes, never start at your fingers, if your goal is lymphatic drain. I see them starting at the very tips of the fingers or the very tips of the toes and just trying to push all the fluid up and then bring it down to the heart. Well, if you think about it, our heart is here, but my collarbone is here. It all has to come up to my collarbone to drain. It's not the heart. It eventually gets to the heart, but it has to drain out our collarbones first before it returns to the blood and goes to the heart. What you need to do is you need to start closest to the end point, which is your collarbone, and work your way down. You would start at your shoulder, and you would bring it to your collarbone. And then we would just continue to move down towards our fingers, but always pulling the fluid up. So start closest to the end point, and then with gentle, small strokes, you will get so much better results.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -387,11 +211,11 @@
    "seconds": 58.142765,
    "likes": 370,
    "comments": 8,
+   "opening": "Stand in front of the mirror and lift your arm. What do you see? Do you see armpit or do you see arm puff? Most people think that puff is just extra weight. Something you fix with more cardio, fewer carbs, caloric restriction. But my guest today says that's no",
+   "transcript": "Stand in front of the mirror and lift your arm. What do you see? Do you see armpit or do you see arm puff? Most people think that puff is just extra weight. Something you fix with more cardio, fewer carbs, caloric restriction. But my guest today says that's not fat. It's fluid. Just because you're a larger individual doesn't mean you should not have a pit. It says armpit for a reason. Never start at your toes. Never start at your fingers. If your goal is lymphatic drainage. I've never seen somebody properly hydrated when they have chronic symptoms and they're telling me they go pee every hour. Dietary fat doesn't get absorbed into the bloodstream. It actually gets absorbed into the lymphatic system and then returned to the bloodstream. I will say that I've never met somebody that has a gut problem that doesn't also have a lymphatic problem. That's a bold statement right there.",
    "base": 5476.5,
    "x": 12.84,
    "running": false,
-   "opening": "Stand in front of the mirror and lift your arm. What do you see? Do you see armpit or do you see arm puff? Most people think that puff is just extra weight. Something you fix with more cardio, fewer carbs, caloric restriction. But my guest today says that's no",
-   "transcript": "Stand in front of the mirror and lift your arm. What do you see? Do you see armpit or do you see arm puff? Most people think that puff is just extra weight. Something you fix with more cardio, fewer carbs, caloric restriction. But my guest today says that's not fat. It's fluid. Just because you're a larger individual doesn't mean you should not have a pit. It says armpit for a reason. Never start at your toes. Never start at your fingers. If your goal is lymphatic drainage. I've never seen somebody properly hydrated when they have chronic symptoms and they're telling me they go pee every hour. Dietary fat doesn't get absorbed into the bloodstream. It actually gets absorbed into the lymphatic system and then returned to the bloodstream. I will say that I've never met somebody that has a gut problem that doesn't also have a lymphatic problem. That's a bold statement right there.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -414,11 +238,11 @@
    "seconds": 60.833332,
    "likes": 4853,
    "comments": 598,
+   "opening": "And no, there's not human meat in any of these fast food patties. Number two is Wendy's. 100% clean. It's only 100% USDA beef and salt. That's all. That's it, okay? They don't cook any of these in seed oil. They don't add anything. They don't add any seasoning",
+   "transcript": "And no, there's not human meat in any of these fast food patties. Number two is Wendy's. 100% clean. It's only 100% USDA beef and salt. That's all. That's it, okay? They don't cook any of these in seed oil. They don't add anything. They don't add any seasoning other than what I just told you. Number three is Culver's. It's ground beef and salt and pepper, okay? 100% USDA ground beef. So Culver's is 100% clean. And then the fourth one that's 100% clean is Five Guys. They have 100% USDA beef with no salt or pepper even. So if you just want just beef, then it's Five Guys, okay? If you're fine with salt and pepper, then it's McDonald's and Culver's. If you're fine with just salt, then it's Wendy's. These are 100% clean anywhere in the United States. And a lot of people say, well, they're gonna lie to you. No, they have a reputation to uphold. There would be a class action lawsuit immediately and they would lose millions of dollars and it would hurt their reputation if they were lying about this. And no, there's not human meat in any of these fast food patties.",
    "base": 13807,
    "x": 9.99,
    "running": false,
-   "opening": "And no, there's not human meat in any of these fast food patties. Number two is Wendy's. 100% clean. It's only 100% USDA beef and salt. That's all. That's it, okay? They don't cook any of these in seed oil. They don't add anything. They don't add any seasoning",
-   "transcript": "And no, there's not human meat in any of these fast food patties. Number two is Wendy's. 100% clean. It's only 100% USDA beef and salt. That's all. That's it, okay? They don't cook any of these in seed oil. They don't add anything. They don't add any seasoning other than what I just told you. Number three is Culver's. It's ground beef and salt and pepper, okay? 100% USDA ground beef. So Culver's is 100% clean. And then the fourth one that's 100% clean is Five Guys. They have 100% USDA beef with no salt or pepper even. So if you just want just beef, then it's Five Guys, okay? If you're fine with salt and pepper, then it's McDonald's and Culver's. If you're fine with just salt, then it's Wendy's. These are 100% clean anywhere in the United States. And a lot of people say, well, they're gonna lie to you. No, they have a reputation to uphold. There would be a class action lawsuit immediately and they would lose millions of dollars and it would hurt their reputation if they were lying about this. And no, there's not human meat in any of these fast food patties.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -441,11 +265,11 @@
    "seconds": 139.625,
    "likes": 4512,
    "comments": 201,
+   "opening": "Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss. It doesn't restrict calories in any way, right? What it does is it reduces hunger. How? Well, it pushes that thermostat down, right? So the",
+   "transcript": "Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss. It doesn't restrict calories in any way, right? What it does is it reduces hunger. How? Well, it pushes that thermostat down, right? So therefore, that turns hunger right off. You don't want to eat and you lose weight. But it didn't restrict calories, right? It changed the hormone balance. And that's the important lesson of Ozempic is that the way we think about our weight has to change. It has to think about, you have to think about that thermostat. Why is it going up? So if you understand why it's going up, then you can say, hey, if insulin is a problem, how am I going to lower the insulin? If cortisol is the problem, how am I going to lower cortisol, right? Do I need to get better sleep? Do I need to meditate? Do I need to be more mindful? Is it gratitude? All of these things are going to affect the cortisol system, but not necessarily insulin. The sympathetic nervous system is another hormonal system that changes the body fat thermostat Again you can look at a drug like nicotine People who smoke actually weigh less They lose their appetite But why did they lose their appetite? It was because it stimulated the sympathetic nervous system, which pushed the thermostat down, which made you lose your hunger. And then that's what made you lose weight, right? This is so fascinating. It's one of those things, of course, like we're just living life and it's hiding in plain sight. And so what we are often trying to do now when we have pushed ourselves into a place where that thermostat is set in a way that we have accumulated a lot of body fat and we're trying to just target a diet or target an exercise program and not understanding that our biology is essen",
    "base": 22536.0,
    "x": 9.55,
    "running": false,
-   "opening": "Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss. It doesn't restrict calories in any way, right? What it does is it reduces hunger. How? Well, it pushes that thermostat down, right? So the",
-   "transcript": "Ozempic is a great example of another hormonal system, which is the GLP-1 system. And we all know it causes weight loss. It doesn't restrict calories in any way, right? What it does is it reduces hunger. How? Well, it pushes that thermostat down, right? So therefore, that turns hunger right off. You don't want to eat and you lose weight. But it didn't restrict calories, right? It changed the hormone balance. And that's the important lesson of Ozempic is that the way we think about our weight has to change. It has to think about, you have to think about that thermostat. Why is it going up? So if you understand why it's going up, then you can say, hey, if insulin is a problem, how am I going to lower the insulin? If cortisol is the problem, how am I going to lower cortisol, right? Do I need to get better sleep? Do I need to meditate? Do I need to be more mindful? Is it gratitude? All of these things are going to affect the cortisol system, but not necessarily insulin. The sympathetic nervous system is another hormonal system that changes the body fat thermostat Again you can look at a drug like nicotine People who smoke actually weigh less They lose their appetite But why did they lose their appetite? It was because it stimulated the sympathetic nervous system, which pushed the thermostat down, which made you lose your hunger. And then that's what made you lose weight, right? This is so fascinating. It's one of those things, of course, like we're just living life and it's hiding in plain sight. And so what we are often trying to do now when we have pushed ourselves into a place where that thermostat is set in a way that we have accumulated a lot of body fat and we're trying to just target a diet or target an exercise program and not understanding that our biology is essen",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -468,11 +292,11 @@
    "seconds": 57.066666,
    "likes": 3880,
    "comments": 34,
+   "opening": "This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's really delicious, but because it has around 17 grams of fiber, which is more than half of the recommended daily amount for most adults. Fir",
+   "transcript": "This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's really delicious, but because it has around 17 grams of fiber, which is more than half of the recommended daily amount for most adults. First, you're going to mix together tahini, olive oil, lemon juice, Dijon mustard, salt and pepper. Then add your chickpeas and mash. Chickpeas are such an easy way to add both fiber and plant-based protein to a meal. I'm going to add some veggies like celery and red onion for a little more crunching flavor. For bread, I'm going to use Day's Killer Bread Good Seat Bread, which is certified USDA organic. As a dietician, I love this bread not only because of the texture, but because it provides 5 grams of protein, 3 grams of fiber, and 14 grams of whole grains per slice. In this sandwich, I'm going to add crispy green leaf lettuce, alfalfa sprouts, avocado, my chickpea salad, and sliced tomatoes. Since I'm going on a picnic, I'm packing this sandwich along with the Dave's Killer Bread Shredding Cheddar Snack Bites as a snack, which is also certified USDA organic and baked with organic nuts, seeds, and whole grains. It's an easy picnic lunch that's satisfying, packed with flavor and texture, and gives you plenty of fiber without making things complicated.",
    "base": 214325,
    "x": 7.81,
    "running": false,
-   "opening": "This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's really delicious, but because it has around 17 grams of fiber, which is more than half of the recommended daily amount for most adults. Fir",
-   "transcript": "This lemon tahini chickpea salad sandwich is going to be your new favorite summer picnic sandwich. Not only because it's really delicious, but because it has around 17 grams of fiber, which is more than half of the recommended daily amount for most adults. First, you're going to mix together tahini, olive oil, lemon juice, Dijon mustard, salt and pepper. Then add your chickpeas and mash. Chickpeas are such an easy way to add both fiber and plant-based protein to a meal. I'm going to add some veggies like celery and red onion for a little more crunching flavor. For bread, I'm going to use Day's Killer Bread Good Seat Bread, which is certified USDA organic. As a dietician, I love this bread not only because of the texture, but because it provides 5 grams of protein, 3 grams of fiber, and 14 grams of whole grains per slice. In this sandwich, I'm going to add crispy green leaf lettuce, alfalfa sprouts, avocado, my chickpea salad, and sliced tomatoes. Since I'm going on a picnic, I'm packing this sandwich along with the Dave's Killer Bread Shredding Cheddar Snack Bites as a snack, which is also certified USDA organic and baked with organic nuts, seeds, and whole grains. It's an easy picnic lunch that's satisfying, packed with flavor and texture, and gives you plenty of fiber without making things complicated.",
    "choices": {
     "first line has a number": "yes",
     "first line is a question": "no",
@@ -498,6 +322,8 @@
    "base": 214325,
    "x": 7.63,
    "running": false,
+   "opening": "If you struggle with breakfast, then make sheet pan breakfast burritos. Welcome to my series, Nutrition Tips That Make Life Easier. Since a lot of the ingredients cook on one sheet pan, this cuts down on time and dishes while giving you two weeks of breakfast.",
+   "transcript": "If you struggle with breakfast, then make sheet pan breakfast burritos. Welcome to my series, Nutrition Tips That Make Life Easier. Since a lot of the ingredients cook on one sheet pan, this cuts down on time and dishes while giving you two weeks of breakfast. First, add three Yukon gold potatoes, two bell peppers, and half yellow onion to a sheet pan. Drizzle with olive oil and season with salt, paprika, chili powder, garlic powder, and pepper. You're going to roast this at 400 for 15 minutes, and then add some protein of your choice before you roast for another 15 minutes. Today, I'm using ground Italian sausage. Then whisk together a dozen eggs, salt, pepper, garlic powder, and a little water and add to the sheet pan and cook for another 15 minutes You can also use cottage cheese here, but some of these are going to be for my dairy-free friends So i'm omitting that today then just slice into 12 sections for 12 burritos to my tortilla I added heated up refried beans shredded cheese the eggs with peppers potatoes onions and sausage and topped it with a chipotle sauce I then brown each burrito on a skillet and wrapped each one up since this is so customizable I change it up depending on what I'm in the mood for that week. And since they freeze well, all you have to do is microwave for two to three minutes and you have breakfast. This is one of those recipes that genuinely makes mornings easier because breakfast is already done before the week even starts.",
    "choices": {
     "first line has a number": "yes",
     "first line is a question": "no",
@@ -523,6 +349,8 @@
    "base": 13807,
    "x": 6.47,
    "running": false,
+   "opening": "I want you to go talk to this other guy over at Cedars-Sinai. He's the guru of the cholesterol stuff. You go talk to him. And I went and talked to him, and he basically said the same thing. I said, is it possible that this hypothesis is correct, that it's infl",
+   "transcript": "I want you to go talk to this other guy over at Cedars-Sinai. He's the guru of the cholesterol stuff. You go talk to him. And I went and talked to him, and he basically said the same thing. I said, is it possible that this hypothesis is correct, that it's inflammation in the arterial wall that is calling for all of this cholesterol to come in and smooth and heal to repair, rather than the cholesterol itself causing the inflammation? We don't know which one it is, so basically we're going to take care of both. Try to reduce your inflammation as much as possible and reduce that cholesterol. as much as possible. So he said, stay on the statin. If you're not having any side effects, double the dose. And then I called him back and he says, any side effects? I said, not very many. He says, double the dose. And I got up to the maximum dose. And he said, you stay there as long as you can. If not, we're going to go to Repatha and drop that sucker down to zero. Is my body really that stupid that it's making all of this cholesterol that needs to be eliminated? And I was just so relieved to hear about all of these studies that say, no, that, you know, All cause mortality is lower in people who have more cholesterol in their old age. Yeah. Less cancer, live longer. If you don't die young and you get older, you want as much of that cholesterol as you can get for your immune system, for your brain, cognitive function, all that stuff. I thought, man, that makes sense. And so I was able to get off all of the medications. I feel great.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "yes",
@@ -548,6 +376,8 @@
    "base": 22536.0,
    "x": 6.02,
    "running": false,
+   "opening": "I can make you gain weight, and it wouldn't matter how much you exercise or how much willpower you have, you'll still gain weight. How? I just give you insulin. Everybody who goes on enough insulin gains weight, and it's the same with the medication prednisone",
+   "transcript": "I can make you gain weight, and it wouldn't matter how much you exercise or how much willpower you have, you'll still gain weight. How? I just give you insulin. Everybody who goes on enough insulin gains weight, and it's the same with the medication prednisone, which is basically synthetic cortisol, which is the stress hormone. If you give it to people, they gain weight. A lot of antidepressants, the same thing. Now, did any of those pills have calories? No. What they did is they changed your hormones. And your body did exactly what the hormones told them to do. And it goes the other way too. Osampic, Minjaro, people lose weight. Back in the 60s, doctors used amphetamine. They called the drug called speed. In the 90s, it was fen-fen. And smokers tend to be thinner because nicotine revs up the sympathetic nervous system, the fight or flight. But these are the cleanest experiments we have. Change one hormone and the weight moves. So what's going on? Well, your body weight works like a thermostat and some hormones are going to push that thermostat up and some are going to push it down. If the hormones push it up, then you're going to get hungry so that you hang on to more of the fat. You push it down, the hunger fades and it's just easy to come off. And that's why most diets fail. You can control the calories, but the thermostat's too high. Your body's fighting you, you're hungry, you're tired, and the weight comes back, and everybody just blames you. One of the biggest dials on the thermostat is the hormone insulin. So you have to bring down insulin, and that's where it starts.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -573,6 +403,8 @@
    "base": 214325,
    "x": 4.74,
    "running": false,
+   "opening": "So what actually makes a good protein bar? As a dietician, nutrition obviously matters. So do taste and texture. So let's compare four options. First up is the Quest Stacks Cinnamon Brown Sugar. It's like a cinnamon cereal bar with crispy, chewy, and gooey lay",
+   "transcript": "So what actually makes a good protein bar? As a dietician, nutrition obviously matters. So do taste and texture. So let's compare four options. First up is the Quest Stacks Cinnamon Brown Sugar. It's like a cinnamon cereal bar with crispy, chewy, and gooey layers. This one has 20 grams of protein, 12 grams of fiber, and no added sugar. Now I'm going to try the Quest Overload Sundae Fundae Bar. That tastes like a candy bar. It's sweet, milky, and has this perfectly chewy texture to it. Since Quest uses whey protein isolate, This bar actually has complete high quality protein that's easily absorbed and provides all nine essential amino acids that our bodies can't make on their own. Now I'm trying the Quest Crispy Fruit Cereal Protein Bars. This one has the same texture as a crispy cereal marshmallow treat. Truly the perfect texture. Look at that cross-section. I would say that this one is perfect for those who don't love a dense or chewy bar, want something lighter but still want the same amount of protein. Lastly, I'm having the Classic Quest Chocolate Chip Cookie Dope Protein Bar. This is the densest and chewiest of the four, but the same macros. All four of these have completely different textures and eating experiences, so there's really something different for everyone. But they all have the same nutritional foundation that I look for. A lot of protein bars can offer high protein, but these also are rich in fiber and not packed with a lot of sugar, which is really unique to Quest. But from a cheese perspective, I think that my favorite is the Quest Stacks cinnamon brown sugar. Let me know if you have a favorite in the comments.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -598,6 +430,8 @@
    "base": 214325,
    "x": 3.92,
    "running": false,
+   "opening": "Every year for Thanksgiving, I make this salad because people will always request it. It is the most popular recipe on my website and every year without fail, I get hundreds of messages from people who have tried it who absolutely love it. So just in case you ",
+   "transcript": "Every year for Thanksgiving, I make this salad because people will always request it. It is the most popular recipe on my website and every year without fail, I get hundreds of messages from people who have tried it who absolutely love it. So just in case you haven't tried it yet, I'm going to show you how to make it. First slice sweet potatoes and toss with olive oil, paprika, garlic powder, salt and pepper. Then rinse and dry two cans of chickpeas and toss in olive oil, chili powder, garlic powder, salt and pepper. Now you're going to roast both of these at the same time at 425 for 30 minutes. Then shred Brussels sprouts and toss with olive oil, salt and pepper. If you have the space, add it in the oven for 15 minutes. If not, wait until the sweet potatoes and chickpeas are done and then add them in. Now you're going to make the tahini Caesar dressing by blending extra virgin olive oil, parmesan, tahini, lemon juice, Dijon mustard, Worcestershire sauce, salt, and pepper. Then just massage the dressing into your kit before adding all your toppings, the roasted sweet potatoes, roasted brussel sprouts, sunflower seeds, avocado, and roasted chickpeas. I love having a mix of foods in my Thanksgiving plate, and this salad is one I look forward to just as much as the stuffing and mashed potatoes. This week, I'm sharing more easy, colorful, flavor-packed sides to help you plan your holiday menu, so stick around.",
    "choices": {
     "first line has a number": "yes",
     "first line is a question": "no",
@@ -623,6 +457,8 @@
    "base": 6171.5,
    "x": 3.78,
    "running": false,
+   "opening": "To improve metabolic health, we often talk about what to eat, but we don't often discuss when to eat it, and specifically I mean within a given meal. Of course, we have three macronutrients, carbohydrates, proteins, fats. This study did something very interest",
+   "transcript": "To improve metabolic health, we often talk about what to eat, but we don't often discuss when to eat it, and specifically I mean within a given meal. Of course, we have three macronutrients, carbohydrates, proteins, fats. This study did something very interesting. They just changed the order in which the people ate those macronutrients. When they ate the meat and the fibery vegetables first, then the starchy things like the rice, the glucose response at 60 minutes was about 70% lower. And the insulin response was about half, all by just changing the order. And of course, that compared with when the rice or the starchy foods came first. So as we think about the dietary changes that we're making to improve metabolic health and reverse insulin resistance, yes, we absolutely should focus on our macros and how much we're eating. But also, one easy intervention is just to change the order of them. And the simple rule is the carbs come last, that those starchy, sugary carbs, if you put them at the end of the meal by eating the meat and the fibery vegetables first, you significantly slow down the rate at which the food leaves the stomach, and thus you blunt significantly the insulin and the glucose.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -648,6 +484,8 @@
    "base": 13807,
    "x": 3.76,
    "running": false,
+   "opening": "So I recently made a post about the top 10 burger joints and which one of their quarter pound patties were actually clean, meaning not having any seed oils or any kind of weird additives or preservatives or anything. And a few people kind of lost their mind. B",
+   "transcript": "So I recently made a post about the top 10 burger joints and which one of their quarter pound patties were actually clean, meaning not having any seed oils or any kind of weird additives or preservatives or anything. And a few people kind of lost their mind. But I just wanted to tell you once again, just so you know, I want you to cook your meat at home. I want you to buy meat from a local rancher, grow up and cook your meat, grow up and eat your meat. But if you're on the road, if you're traveling, if you're out and you're like, dude, it's time to eat, but I cannot go home and cook. Then here are the four restaurants out of the 10 that have completely clean ingredients, 100 percent, if you get the quarter pound patty. Now, if you get just a little single burger or the Big Mac or the Whopper, I can't make any guarantees there. I didn't look into them. I'm talking about just the quarter pound patties. Number one is McDonald's. I know people think that they've got human meat in them. I actually do know where that came from. I'm about to make a post about that. It's one of the most classic modern myths out there that McDonald's has human meat in it. No, it doesn't. It's 100% USDA beef, salt and pepper. That's all a McDonald's quarter pound patty has.",
    "choices": {
     "first line has a number": "no",
     "first line is a question": "no",
@@ -673,6 +511,8 @@
    "base": 15515,
    "x": 3.39,
    "running": false,
+   "opening": "Is there any link between GLP-1 and sexual function? So GLP-1s are, we're learning so much about them in so many multiple areas of medicine. Now in urology, there's a few things that have come up. So one is GLP-1s improve metabolic health, right? So they impro",
+   "transcript": "Is there any link between GLP-1 and sexual function? So GLP-1s are, we're learning so much about them in so many multiple areas of medicine. Now in urology, there's a few things that have come up. So one is GLP-1s improve metabolic health, right? So they improve blood vessel health. And because of that, we see people's sexual function can also improve because they're losing weight, their blood vessels are getting healthier, which means they can get blood flow to their genitals more easily. And so oftentimes we're seeing improvements in sexual function. So that's one. Recently, in 2026, the American Urological Association, there was an abstract published looking at giving GLP-1s and how it affected testosterone. Now without knowing anything, somebody would assume, well, if you lose fat, you should improve your testosterone because we know that anecdotally from multiple studies that weight loss improves testosterone. But, so that of course showed that, but when they controlled for the weight in the study, they still saw improvements in testosterone. So more than just weight loss alone.",
    "choices": {
     "first line has a number": "yes",
     "first line is a question": "yes",
@@ -6459,5 +6299,157 @@
     "length": "45 to 90 s"
    }
   }
- ]
+ ],
+ "lessons": {
+  "instagram": {
+   "first line has a number=no": {
+    "effect": -0.049,
+    "times": 0.97,
+    "videos": 193,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "first line is a question=no": {
+    "effect": -0.063,
+    "times": 0.96,
+    "videos": 177,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "first line=under 6 words": {
+    "effect": 0.339,
+    "times": 1.26,
+    "videos": 16,
+    "accounts": 8,
+    "verdict": "no clear effect"
+   },
+   "speaks to you=yes": {
+    "effect": 0.081,
+    "times": 1.06,
+    "videos": 101,
+    "accounts": 8,
+    "verdict": "no clear effect"
+   },
+   "warns or forbids=no": {
+    "effect": 0.002,
+    "times": 1.0,
+    "videos": 225,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "teaches how=no": {
+    "effect": -0.026,
+    "times": 0.98,
+    "videos": 221,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "asks for a comment=no": {
+    "effect": 0.035,
+    "times": 1.02,
+    "videos": 183,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "length=45 to 90 s": {
+    "effect": 0.129,
+    "times": 1.09,
+    "videos": 129,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "first line is a question=yes": {
+    "effect": 0.195,
+    "times": 1.15,
+    "videos": 53,
+    "accounts": 8,
+    "verdict": "no clear effect"
+   },
+   "first line=6 to 14 words": {
+    "effect": 0.073,
+    "times": 1.05,
+    "videos": 131,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "first line has a number=yes": {
+    "effect": 0.225,
+    "times": 1.17,
+    "videos": 37,
+    "accounts": 8,
+    "verdict": "no clear effect"
+   },
+   "speaks to you=no": {
+    "effect": -0.064,
+    "times": 0.96,
+    "videos": 129,
+    "accounts": 9,
+    "verdict": "no clear effect"
+   },
+   "length=over 90 s": {
+    "effect": -0.156,
+    "times": 0.9,
+    "videos": 46,
+    "accounts": 5,
+    "verdict": "no clear effect"
+   },
+   "teaches how=yes": {
+    "effect": 0.401,
+    "times": 1.32,
+    "videos": 9,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "first line=15 words or more": {
+    "effect": -0.196,
+    "times": 0.87,
+    "videos": 83,
+    "accounts": 9,
+    "verdict": "do less"
+   },
+   "asks for a comment=yes": {
+    "effect": -0.126,
+    "times": 0.92,
+    "videos": 47,
+    "accounts": 6,
+    "verdict": "no clear effect"
+   },
+   "length=20 to 45 s": {
+    "effect": -0.181,
+    "times": 0.88,
+    "videos": 49,
+    "accounts": 7,
+    "verdict": "no clear effect"
+   },
+   "length=under 20 s": {
+    "effect": 0.053,
+    "times": 1.04,
+    "videos": 6,
+    "accounts": 3,
+    "verdict": "no clear effect"
+   },
+   "warns or forbids=yes": {
+    "effect": -0.033,
+    "times": 0.98,
+    "videos": 5,
+    "accounts": 2,
+    "verdict": "no clear effect"
+   }
+  }
+ },
+ "backtest": {
+  "learned_from": 161,
+  "tested_on": 69,
+  "correlation": 0.137,
+  "chance_of_luck": 0.141,
+  "picked_third_median_x": 1.06,
+  "others_median_x": 0.89,
+  "says": "a hint only: could still be luck"
+ },
+ "mix": {
+  "proven_slots": 0,
+  "trial_slots": 10,
+  "proven": [],
+  "trial": []
+ }
 }
