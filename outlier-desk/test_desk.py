@@ -71,6 +71,7 @@ def test_a_platform_having_a_good_month_is_not_a_lesson():
 def test_reads_the_shorts_tab_with_or_without_the_overlay():
     a = {"shortsLockupViewModel": {"entityId": "shorts-shelf-item-abc", "accessibilityText": "Why, really? 7 facts, 1.2 million views - play Short"}}
     b = {"shortsLockupViewModel": {"onTap": {"x": {"videoId": "def"}}, "overlayMetadata": {"primaryText": {"content": "Two"}, "secondaryText": {"content": "34K views"}}}}
-    page = "<script>var ytInitialData = " + desk.json.dumps({"items": [a, b]}) + ";</script>"
+    c = {"shortsLockupViewModel": {"entityId": "shorts-shelf-item-ghi", "accessibilityText": "Three, 22 thousand views - play Short"}}
+    page = "<script>var ytInitialData = " + desk.json.dumps({"items": [a, b, c]}) + ";</script>"
     rows = desk.parse_shorts(page, "@Me")
-    assert [(r["url"][-3:], r["views"], r["text"]) for r in rows] == [("abc", 1_200_000, "Why, really? 7 facts"), ("def", 34_000, "Two")]
+    assert [(r["url"][-3:], r["views"], r["text"]) for r in rows] == [("abc", 1_200_000, "Why, really? 7 facts"), ("def", 34_000, "Two"), ("ghi", 22_000, "Three")]

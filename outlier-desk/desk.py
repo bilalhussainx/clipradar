@@ -107,7 +107,7 @@ def parse_shorts(html, name):
         vid = next(base.walk(v.get("onTap") or {}, "videoId"), None) or str(v.get("entityId") or "").removeprefix("shorts-shelf-item-")
         views = base.number((meta.get("secondaryText") or {}).get("content"))
         if views is None and said:
-            views = base.number(said.group(2) + (said.group(3) or "").strip()[:1])
+            views = base.number(said.group(2) + {"t": "K"}.get((said.group(3) or "").strip()[:1], (said.group(3) or "").strip()[:1]))
         title = (meta.get("primaryText") or {}).get("content") or (said.group(1) if said else "")
         if vid and views is not None:
             rows.append(row("youtube", name.lstrip("@").lower(), f"https://www.youtube.com/shorts/{vid}", title, views, None, place=len(rows)))
