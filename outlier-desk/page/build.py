@@ -9,7 +9,7 @@ for path in sorted((HERE.parent / "out").glob("*.json")):
     d = json.loads(path.read_text())
     videos = []
     for v in d["videos"]:
-        small = {k: v[k] for k in KEEP if v.get(k) not in (None, "", False)}
+        small = {k: v[k] for k in KEEP if v.get(k) not in (None, "", False)} | {"text": v["text"]}
         if v["x"] < 2:              # ordinary videos are only dots on the chart
             small = {k: v[k] for k in ("platform", "account", "url", "x")} | {"text": ""}
         videos.append(small)
