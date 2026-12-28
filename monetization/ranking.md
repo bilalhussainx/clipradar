@@ -85,7 +85,7 @@ Weights: eligible_now 20, speed 20, pay 15, reliability 15, safety 15, fit 10, a
 
 ## Watched pages
 
-- https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/: status 200, checked 2026-12-28
+- https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/: status 500, checked 2026-12-28
 - https://contentrewards.com/article/whop-clipping-alternatives: status 200, checked 2026-12-28
 - https://ttcalculator.net/learn/tiktok-pay-canada-earnings/: status 200, checked 2026-12-28
 - https://www.beehiiv.com/ad-network-offer: status 200, checked 2026-12-28
