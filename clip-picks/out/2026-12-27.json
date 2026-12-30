@@ -1,5 +1,5 @@
 {
- "made": "2026-12-27 04:48 UTC",
+ "made": "2026-12-27 18:52 UTC",
  "campaigns": [
   {
    "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
@@ -7,16 +7,16 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
    "rate_per_1k": 2,
-   "budget_left": 16758.64,
+   "budget_left": 15247.81,
    "max_payout": 700.0,
-   "creators": 170,
-   "hours_to_empty": 5279.9,
+   "creators": 197,
+   "hours_to_empty": 197.5,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 58.7,
+   "score": 50.5,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -26,91 +26,7 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 2.0,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 0.82
-  },
-  {
-   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
-   "brand": "ClipHaus",
-   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
-   "rate_per_1k": 1,
-   "budget_left": 9940.94,
-   "max_payout": 150.0,
-   "creators": 16,
-   "hours_to_empty": 36875.9,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 55.0,
-   "why": [
-    "games they grew up with, or big game footage"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 1.5,
-   "views_to_get_paid": 1500,
-   "worth_per_clip": 0.13
-  },
-  {
-   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
-   "brand": "Clipping Culture",
-   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
-   "rate_per_1k": 2.4,
-   "budget_left": 36760.96,
-   "max_payout": 800.0,
-   "creators": 344,
-   "hours_to_empty": 13015.3,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 53.9,
-   "why": [
-    "games they grew up with, or big game footage"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 2.4,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 0.99
-  },
-  {
-   "id": "d4377cd4-a89b-4b0f-b76c-e6a45f832543",
-   "title": "[SOZOPOP] – North America Creator Campaign",
-   "brand": "SOZOPOP",
-   "url": "https://contentrewards.com/c/campaigns/d4377cd4-a89b-4b0f-b76c-e6a45f832543",
-   "rate_per_1k": 3.0,
-   "budget_left": 1000.0,
-   "max_payout": 150.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "tiktok",
-    "youtube"
-   ],
-   "score": 50.1,
-   "why": [
-    "AI and the future of their job"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 2.0,
-   "views_to_get_paid": 667,
-   "worth_per_clip": 1.79
+   "views_to_get_paid": 1000
   },
   {
    "id": "0920f245-8601-407a-8531-c1ecd26233de",
@@ -118,16 +34,16 @@
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/0920f245-8601-407a-8531-c1ecd26233de",
    "rate_per_1k": 1.35,
-   "budget_left": 5085.53,
+   "budget_left": 4991.37,
    "max_payout": 400.0,
    "creators": 35,
-   "hours_to_empty": 86.9,
+   "hours_to_empty": 229.6,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 49.8,
+   "score": 48.1,
    "why": [
     "institutions wronging ordinary people"
    ],
@@ -137,8 +53,7 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 2.7,
-   "views_to_get_paid": 2000,
-   "worth_per_clip": 0.17
+   "views_to_get_paid": 2000
   },
   {
    "id": "401d05a9-5b6a-4d21-b95e-e593cced9f31",
@@ -164,36 +79,86 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 5.0,
-   "views_to_get_paid": 2857,
-   "worth_per_clip": 0.0
+   "views_to_get_paid": 2857
   },
   {
-   "id": "27373fdf-e0f4-436e-a420-1102914639f4",
-   "title": "Stylit AI Outfit App | Up to $1,000 per Video",
-   "brand": "Gorka Studio",
-   "url": "https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4",
-   "rate_per_1k": 3,
-   "budget_left": 2002.02,
-   "max_payout": 1000.0,
-   "creators": 38,
-   "hours_to_empty": null,
+   "id": "736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "title": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+   "brand": "ClipHaus",
+   "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
+   "rate_per_1k": 1,
+   "budget_left": 9768.75,
+   "max_payout": 150.0,
+   "creators": 46,
+   "hours_to_empty": 1117.0,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 45.7,
+   "score": 46.5,
    "why": [
-    "AI and the future of their job"
+    "games they grew up with, or big game footage"
    ],
    "risks": [
     "rules not read yet: check the audience country rule after joining"
    ],
    "rules_read": false,
    "checked_live": true,
-   "min_payout": 3.0,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 1.24
+   "min_payout": 1.5,
+   "views_to_get_paid": 1500
+  },
+  {
+   "id": "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
+   "rate_per_1k": 2.4,
+   "budget_left": 36539.47,
+   "max_payout": 800.0,
+   "creators": 352,
+   "hours_to_empty": 3036.7,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 44.0,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 2.4,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "02537d10-f69b-425b-ba72-95508d3f2253",
+   "title": "Create Hype around my Documentary",
+   "brand": "Lady Whistledowntherail",
+   "url": "https://contentrewards.com/c/campaigns/02537d10-f69b-425b-ba72-95508d3f2253",
+   "rate_per_1k": 1.0,
+   "budget_left": 997.4,
+   "max_payout": 10.0,
+   "creators": null,
+   "hours_to_empty": 123473.3,
+   "platforms": [
+    "tiktok"
+   ],
+   "score": 42.7,
+   "why": [
+    "institutions wronging ordinary people"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 2000
   },
   {
    "id": "9fe04686-f4b9-4725-bbc3-5fab7e70d1ec",
@@ -202,7 +167,7 @@
    "url": "https://contentrewards.com/c/campaigns/9fe04686-f4b9-4725-bbc3-5fab7e70d1ec",
    "rate_per_1k": 2.0,
    "budget_left": 2000.0,
-   "max_payout": 150.0,
+   "max_payout": 200.0,
    "creators": null,
    "hours_to_empty": null,
    "platforms": [
@@ -210,7 +175,7 @@
     "tiktok",
     "youtube"
    ],
-   "score": 45.1,
+   "score": 42.5,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -219,26 +184,52 @@
    ],
    "rules_read": false,
    "checked_live": true,
-   "min_payout": 4.0,
-   "views_to_get_paid": 2000,
-   "worth_per_clip": 0.26
+   "min_payout": 2.0,
+   "views_to_get_paid": 1000
   },
   {
-   "id": "9516e9fe-f0a0-4241-b0f0-91b5db2baeb3",
-   "title": "Maven Branded Clipping",
-   "brand": "Dumb Money Hunter (Maven)",
-   "url": "https://contentrewards.com/c/campaigns/9516e9fe-f0a0-4241-b0f0-91b5db2baeb3",
-   "rate_per_1k": 1.5,
-   "budget_left": 574.11,
-   "max_payout": 50.0,
-   "creators": null,
-   "hours_to_empty": 5001.5,
+   "id": "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
+   "title": "META-KLAGE | $5,000 Budget | $2 CPM",
+   "brand": "Clipping Outlaws",
+   "url": "https://contentrewards.com/c/campaigns/7b094e71-4021-4c56-95ad-e1c0c3cd7f1a",
+   "rate_per_1k": 2,
+   "budget_left": 3379.82,
+   "max_payout": 200.0,
+   "creators": 72,
+   "hours_to_empty": 5602.1,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 44.9,
+   "score": 40.9,
+   "why": [
+    "institutions wronging ordinary people"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 2.0,
+   "views_to_get_paid": 1000
+  },
+  {
+   "id": "bb4701cb-8d93-4387-854a-8579008a9971",
+   "title": "Clips de deudas en español – Saldar Deudas",
+   "brand": "Finlab LLC",
+   "url": "https://contentrewards.com/c/campaigns/bb4701cb-8d93-4387-854a-8579008a9971",
+   "rate_per_1k": 4.0,
+   "budget_left": 835.13,
+   "max_payout": 150.0,
+   "creators": null,
+   "hours_to_empty": 690.1,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 40.8,
    "why": [
     "money, rent, cost of living"
    ],
@@ -247,38 +238,8 @@
    ],
    "rules_read": false,
    "checked_live": true,
-   "min_payout": 0.3,
-   "views_to_get_paid": 200,
-   "worth_per_clip": 1.37
-  },
-  {
-   "id": "36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
-   "title": "SEGA - Persona 4 Revival TGA Orchestra Clipping",
-   "brand": "Clipping Culture",
-   "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
-   "rate_per_1k": 2.5,
-   "budget_left": 10988.76,
-   "max_payout": 600.0,
-   "creators": null,
-   "hours_to_empty": 1964.0,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 44.7,
-   "why": [
-    "games they grew up with, or big game footage"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining",
-    "pay depends on the viewer's country"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 2.5,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 1.03
+   "min_payout": 10.0,
+   "views_to_get_paid": 2500
   },
   {
    "id": "373c43c8-19eb-4026-a210-b404db951d5f",
@@ -293,7 +254,7 @@
    "platforms": [
     "tiktok"
    ],
-   "score": 44.6,
+   "score": 39.1,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -303,17 +264,43 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 3.5,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 0.55
+   "views_to_get_paid": 1000
   },
   {
-   "id": "5528cd0e-7703-416f-a7b1-82365e74082e",
-   "title": "TestMu Conference 2026: Session Clips",
-   "brand": "TestMu AI",
-   "url": "https://contentrewards.com/c/campaigns/5528cd0e-7703-416f-a7b1-82365e74082e",
-   "rate_per_1k": 3.0,
-   "budget_left": 984.46,
+   "id": "8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
+   "title": "Eneba - Never Pay Full Price for Games",
+   "brand": "Eneba",
+   "url": "https://contentrewards.com/c/campaigns/8c8542f8-5c6c-4d80-bb9b-91519d597b3c",
+   "rate_per_1k": 2.5,
+   "budget_left": 4238.09,
    "max_payout": 500.0,
+   "creators": 60,
+   "hours_to_empty": 15603.1,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 38.6,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 5.0,
+   "views_to_get_paid": 2000
+  },
+  {
+   "id": "a0458f8f-f182-4639-848a-1b685aa3660d",
+   "title": "Adams Out There — Myanmar Travel Documentary",
+   "brand": "Adamsoutthere",
+   "url": "https://contentrewards.com/c/campaigns/a0458f8f-f182-4639-848a-1b685aa3660d",
+   "rate_per_1k": 2.0,
+   "budget_left": 968.9,
+   "max_payout": 150.0,
    "creators": null,
    "hours_to_empty": null,
    "platforms": [
@@ -321,9 +308,9 @@
     "tiktok",
     "youtube"
    ],
-   "score": 44.6,
+   "score": 38.5,
    "why": [
-    "AI and the future of their job"
+    "institutions wronging ordinary people"
    ],
    "risks": [
     "rules not read yet: check the audience country rule after joining"
@@ -331,103 +318,18 @@
    "rules_read": false,
    "checked_live": true,
    "min_payout": 3.0,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 1.24
+   "views_to_get_paid": 1500
   }
  ],
  "videos": [
   {
-   "url": "https://www.youtube.com/watch?v=yW3DHx51x-o",
-   "text": "THE LEGEND OF ZELDA - Official Movie Trailer | In Theatres April 30, 2027 (4K)",
-   "author": "Sony Pictures Entertainment",
-   "views": 23555091,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 245366,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=nij2SeF120M",
-   "text": "The Legend of Zelda – Official Trailer",
-   "author": "Nintendo of America",
-   "views": 16916610,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 176215,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=gKKxeAz9Wmk",
-   "text": "A Lenda de Zelda | Trailer Oficial | Dublado",
-   "author": "Sony Pictures Brasil",
-   "views": 12776824,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 133092,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=vCSXGgZgC1g",
-   "text": "The Legend of Zelda (Movie) Direct 12.22.2026",
-   "author": "Nintendo of America",
-   "views": 4421112,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 46053,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=FnahrPO4Mnk",
-   "text": "The Legend of Zelda Movie - Official Trailer (2027)",
-   "author": "IGN",
-   "views": 2817937,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 29354,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=wuH7V2JKdOk",
-   "text": "The Legend of Zelda | Live-Action | Official Dubbed Trailer",
-   "author": "ingresso.com",
-   "views": 2073827,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 21602,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=DQkzaW_jhP0",
    "text": "STAR WARS: Knights of the Old Republic Remake – Announcement Trailer – Nintendo Switch 2",
    "author": "Nintendo of America",
-   "views": 1745749,
+   "views": 1785013,
    "hours": 96,
    "query": "game remake trailer",
-   "views_per_hour": 18185,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=txvrAfNAtv8",
-   "text": "La Leyenda de Zelda - Tráiler Oficial (Doblado)",
-   "author": "SonyPicturesMéxico",
-   "views": 1260474,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 13130,
+   "views_per_hour": 18594,
    "why": [
     "games they grew up with, or big game footage"
    ]
@@ -436,47 +338,23 @@
    "url": "https://www.youtube.com/watch?v=Agu85WQi5wg",
    "text": "14,000 Indians Leave America! | H-1B Visa Crisis & AI Layoffs Ankit Avasthi Sir।",
    "author": "Ankit Avasthi Insights",
-   "views": 294238,
-   "hours": 24,
+   "views": 352113,
+   "hours": 48,
    "query": "ai replacing jobs",
-   "views_per_hour": 12260,
+   "views_per_hour": 7336,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=Qc8Pp4KJUpY",
-   "text": "THE LEGEND OF ZELDA Trailer (2027)",
-   "author": "KinoCheck",
-   "views": 1072398,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 11171,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=o_Eg1iH7yoE",
-   "text": "30 NEW Games That Will BLOW UP the GAMING INDUSTRY in 2027–2028!",
-   "author": "GameRax",
-   "views": 865259,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 9013,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
    "url": "https://www.youtube.com/watch?v=3ru2yKzkd_w",
    "text": "\"Layoffs possible based on potential crisis alone\"... The Supreme Court's shocking ruling and jud...",
    "author": "MBCNEWS",
-   "views": 97105,
+   "views": 114864,
    "hours": 24,
    "query": "layoffs 2026",
-   "views_per_hour": 4046,
+   "views_per_hour": 4786,
    "why": [
     "work, bosses, pay, burnout"
    ]
@@ -485,40 +363,150 @@
    "url": "https://www.youtube.com/watch?v=KRd2QEtv-cw",
    "text": "American Dream Over? 14,000 Indians Return Home Amid US Layoffs — Boon or Burden? | Major Oberoi",
    "author": "Major Oberoi",
-   "views": 87277,
-   "hours": 24,
+   "views": 106302,
+   "hours": 48,
    "query": "layoffs 2026",
-   "views_per_hour": 3637,
+   "views_per_hour": 2215,
    "why": [
     "work, bosses, pay, burnout"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=NcBDasT5-tM",
-   "text": "THE LEGEND OF ZELDA Official Trailer (2027)",
-   "author": "KinoCheck.com",
-   "views": 294023,
+   "url": "https://www.youtube.com/watch?v=Cjp_0n2z918",
+   "text": "Rising cost of living sparks protests across Europe | #SBTBrasil",
+   "author": "SBT News and SBT Jornalismo",
+   "views": 176447,
    "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 3063,
+   "query": "cost of living crisis",
+   "views_per_hour": 1838,
    "why": [
-    "games they grew up with, or big game footage"
+    "money, rent, cost of living"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=FdXnNdqlsII",
-   "text": "The Legend of Zelda Movie - Official Trailer (2027)",
-   "author": "IGN Movie Trailers",
-   "views": 227689,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 2372,
+   "url": "https://www.youtube.com/watch?v=WGZ5eOKrlDc",
+   "text": "AI Isn't Firing $150K Employees. It's Doing Something Far Worse.",
+   "author": "The Analyst Files",
+   "views": 23611,
+   "hours": 13,
+   "query": "ai replacing jobs",
+   "views_per_hour": 1816,
    "why": [
-    "games they grew up with, or big game footage"
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=TqbSCSLceCA",
+   "text": "Companies Are Replacing Job Interviews With AI... And It's Backfiring",
+   "author": "A Homestead Journey",
+   "views": 170470,
+   "hours": 96,
+   "query": "ai replacing jobs",
+   "views_per_hour": 1776,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=7Mw8wiZ3PTo",
+   "text": "ALERT: Brutal GCC Cuts Prove the 'Safe' Tech Job Is a Myth",
+   "author": "AIM Network",
+   "views": 92776,
+   "hours": 96,
+   "query": "layoffs 2026",
+   "views_per_hour": 966,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BEfcQf8vqlI",
+   "text": "Oracle Layoffs : टेक इंडस्ट्रीत उलथापालथ, AI मुळे लाखो नोकऱ्यांवर संकट? | Vishaych Bhari",
+   "author": "Vishaych Bhari",
+   "views": 66829,
+   "hours": 72,
+   "query": "ai replacing jobs",
+   "views_per_hour": 928,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oTTYMlbnap4",
+   "text": "Lacy BETRAYS His Whole Team For AI..",
+   "author": "Officially Ronny",
+   "views": 86393,
+   "hours": 96,
+   "query": "ai replacing jobs",
+   "views_per_hour": 900,
+   "why": [
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=W4T5deGdQ9Y",
+   "text": "AI Revenue வெறும் 5% தான்! TCS, Infosys லாபம் +10% ஏறியும் Layoff ஏன்? | ITJobs | Tamil2026 |",
+   "author": "Makkal Pechu",
+   "views": 62099,
+   "hours": 72,
+   "query": "layoffs 2026",
+   "views_per_hour": 862,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=1SZXMnPNbKA",
+   "text": "The Opioid Empire: Inside the Biggest Drug Scandal in American History",
+   "author": "DISPATCH",
+   "views": 62037,
+   "hours": 72,
+   "query": "corporate scandal",
+   "views_per_hour": 862,
+   "why": [
+    "institutions wronging ordinary people"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Xis2OZ1JauY",
+   "text": "Oracle To Layoff 41,000 Employees In U.S.| Indians in the U.S.",
+   "author": "TimesXP",
+   "views": 79878,
+   "hours": 96,
+   "query": "layoffs 2026",
+   "views_per_hour": 832,
+   "why": [
+    "work, bosses, pay, burnout"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rMfzAPXy__8",
+   "text": "'No Money To Buy Bread': Americans In Distress As Affordability Crisis Deepens | Raw Emotions On Cam",
+   "author": "Firstpost",
+   "views": 75048,
+   "hours": 96,
+   "query": "cost of living crisis",
+   "views_per_hour": 782,
+   "why": [
+    "money, rent, cost of living"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=mgJiABK6JaU",
+   "text": "Silicon Valley AI Expert: AI Will NEVER Replace Software Engineers!",
+   "author": "Sajjaad Khader",
+   "views": 48021,
+   "hours": 72,
+   "query": "ai replacing jobs",
+   "views_per_hour": 667,
+   "why": [
+    "AI and the future of their job"
    ]
   }
  ],
- "problems": [
-  "youtube 'burnout work': RuntimeError('no ytInitialData on the page')"
- ]
+ "problems": []
 }

@@ -1,0 +1,40 @@
+name: brief-crosspost
+# Posts one Big Ideas Brief post to Bluesky and dev.to from the cloud (scraper/crosspost.py).
+# Run it by hand after the post's page is live: Actions > brief-crosspost > Run workflow, give the post file name.
+# Each outlet is skipped until its secret exists (BSKY_HANDLE + BSKY_APP_PASSWORD, DEVTO_API_KEY),
+# and each checks for an earlier post of the same page first, so running it twice never posts twice.
+on:
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "Post file in blog/posts, e.g. 2026-12-26-stuck-clamp-spacewalk.md"
+        required: true
+      dry_run:
+        description: "Print what would be sent, send nothing"
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: { group: brief-crosspost, cancel-in-progress: false }
+jobs:
+  crosspost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Check the page is live
+        if: ${{ !inputs.dry_run }}
+        env: { POST: "${{ inputs.post }}" }
+        run: |
+          slug="$(basename "$POST" .md | cut -c12-)"
+          curl -sfo /dev/null "https://bilalhussainx.github.io/clipradar/brief/$slug/" || { echo "Page not live yet: brief/$slug/"; exit 1; }
+      - name: Cross-post
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          POST: ${{ inputs.post }}
+          DRY: ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python scraper/crosspost.py "blog/posts/$POST" $DRY
