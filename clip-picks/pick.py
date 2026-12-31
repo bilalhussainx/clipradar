@@ -20,6 +20,7 @@ sys.path[:0] = [str(ROOT / "scraper"), str(ROOT / "video-ideas")]
 CFG = json.loads((HERE / "config.json").read_text(encoding="utf-8"))
 KNOWN = json.loads((HERE / "known.json").read_text(encoding="utf-8"))  # campaigns whose rules we have read, by id
 OURS = {"tiktok", "instagram", "youtube"}
+VIEWS = json.loads((HERE / "our_views.json").read_text(encoding="utf-8"))["views"]  # what our own clips reached, per platform
 
 
 def has(word, text):
@@ -77,6 +78,17 @@ def judge(c, now):
     return {**{k: c.get(k) for k in keep}, "platforms": sorted(platforms), "score": round(score, 1), "why": why, "risks": risks, "rules_read": bool(known), "checked_live": False}
 
 
+def worth(row):
+    """Dollars one clip posted on every allowed platform would have earned on average, going by our own past views."""
+    total = 0
+    for platform in row["platforms"]:
+        seen = VIEWS.get(platform) or []
+        pays = [v / 1000 * row["rate_per_1k"] for v in seen]
+        pays = [min(x, row.get("max_payout") or x) if x >= (row.get("min_payout") or 0) else 0 for x in pays]
+        total += sum(pays) / len(pays) if pays else 0
+    return round(total, 2)
+
+
 def live_facts(page):
     """Status, budget and minimum payout from a /c/campaigns/<id>.md page."""
     from scrape import md_field, money
@@ -108,6 +120,8 @@ def check_live(rows):
                 if r["views_to_get_paid"] > 5000:
                     r["score"] = round(r["score"] - 20, 1)
                     r["risks"].append(f"pays nothing below {r['views_to_get_paid']:,} views")
+        r["worth_per_clip"] = worth(r) if r["checked_live"] else None
+        r["score"] = round(r["score"] + min(r["worth_per_clip"] or 0, 2) * 10, 1)
         out.append(r)
     return sorted(out, key=lambda r: -r["score"])
 
@@ -134,10 +148,11 @@ def markdown(result):
     cell = lambda s: str(s).replace("|", "/").replace("\n", " ")
     lines = [f"# Clip picks, {result['made']}", "", f"Viewer: {CFG['viewer']}.", "",
              "Read each campaign's own rules before cutting; this list only sees the public page.", "",
-             "| Score | Campaign | $/1K | Left | Views before pay | Why | Watch out |", "|---|---|---|---|---|---|---|"]
+             "| Score | Campaign | $/1K | Left | Views before pay | Worth to us per clip | Why | Watch out |", "|---|---|---|---|---|---|---|---|"]
     for c in result["campaigns"]:
         need = f"{c['views_to_get_paid']:,}" if c.get("views_to_get_paid") else "none shown" if c["checked_live"] else "not checked"
-        lines.append(f"| {c['score']} | [{cell(c['title'])}]({c['url']}) | {c['rate_per_1k']} | ${c['budget_left']:,.0f} | {need} | {cell('; '.join(c['why']))} | {cell('; '.join(c['risks']) or '-')} |")
+        ours = f"${c['worth_per_clip']:.2f}" if c.get("worth_per_clip") is not None else "not checked"
+        lines.append(f"| {c['score']} | [{cell(c['title'])}]({c['url']}) | {c['rate_per_1k']} | ${c['budget_left']:,.0f} | {need} | {ours} | {cell('; '.join(c['why']))} | {cell('; '.join(c['risks']) or '-')} |")
     lines += ["", "## Rising on YouTube this week (topics only, no rights to the footage)", "", "| Views/h | Views | Age h | Video | Why |", "|---|---|---|---|---|"]
     for v in result["videos"]:
         lines.append(f"| {v['views_per_hour']:,} | {v['views']:,} | {v['hours']:.0f} | [{cell(v['text'])}]({v['url']}) by {cell(v['author'])} | {cell('; '.join(v['why']))} |")

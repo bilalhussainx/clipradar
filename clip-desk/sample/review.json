@@ -1,0 +1,142 @@
+{
+ "campaign": "Test on our own clips: documentary campaign",
+ "made": "2026-12-27T05:00:00+00:00",
+ "clips": 8,
+ "suggested": {
+  "flag": 0,
+  "reject": 0,
+  "check": 3,
+  "approve": 0,
+  "wait": 5
+ },
+ "views": 3086,
+ "median_views": 142,
+ "pay_if_approved": 0,
+ "pay_held_back": 0,
+ "rules_most_broken": [],
+ "queue": [
+  {
+   "url": "https://www.tiktok.com/@pod.clips.daily5/video/7718568298450898196",
+   "platform": "tiktok",
+   "author": "bigideasclips",
+   "views": 2604,
+   "likes": 43,
+   "suggest": "check",
+   "why": [
+    "2,604 views, against about 214 on this account's other clips",
+    "Over 1,000 views, so ask for a screen recording of the post's analytics."
+   ],
+   "rules": [],
+   "signs": [
+    "2,604 views, against about 214 on this account's other clips"
+   ],
+   "pay_if_approved": 2.6,
+   "review_days_left": -7
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=AG_k_p4UPfc",
+   "platform": "youtube",
+   "author": "bigideasclips",
+   "views": null,
+   "likes": null,
+   "suggest": "check",
+   "why": [
+    "The clip could not be read. It may be deleted or private."
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -7
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=oFar5082FVU",
+   "platform": "youtube",
+   "author": "bigideasclips",
+   "views": 2,
+   "likes": null,
+   "suggest": "check",
+   "why": [
+    "Caption text was not readable here. Look for: Watch the full documentary on VICE's YouTube channel.; @VICE"
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -8
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg59IFGBVve/",
+   "platform": "instagram",
+   "author": "bigideasclips",
+   "views": 144,
+   "likes": 2,
+   "suggest": "wait",
+   "why": [
+    "No rule is broken, but it has not reached the smallest payout yet."
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -6
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg3hOSGO6cN/",
+   "platform": "instagram",
+   "author": "bigideasclips",
+   "views": 142,
+   "likes": 1,
+   "suggest": "wait",
+   "why": [
+    "No rule is broken, but it has not reached the smallest payout yet."
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -7
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg3cpLah5_W/",
+   "platform": "instagram",
+   "author": "bigideasclips",
+   "views": 5,
+   "likes": 0,
+   "suggest": "wait",
+   "why": [
+    "No rule is broken, but it has not reached the smallest payout yet."
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -7
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dg3THMdAHhw/",
+   "platform": "instagram",
+   "author": "bigideasclips",
+   "views": 3,
+   "likes": 0,
+   "suggest": "wait",
+   "why": [
+    "No rule is broken, but it has not reached the smallest payout yet."
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -7
+  },
+  {
+   "url": "https://www.tiktok.com/@pod.clips.daily5/video/7718536349824994561",
+   "platform": "tiktok",
+   "author": "bigideasclips",
+   "views": 186,
+   "likes": 4,
+   "suggest": "wait",
+   "why": [
+    "No rule is broken, but it has not reached the smallest payout yet."
+   ],
+   "rules": [],
+   "signs": [],
+   "pay_if_approved": 0.0,
+   "review_days_left": -7
+  }
+ ]
+}
