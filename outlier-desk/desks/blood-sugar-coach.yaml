@@ -1,0 +1,11 @@
+# Demo desk: a coach who talks about blood sugar and metabolic health.
+name: Blood sugar coach
+language: English
+who: People in their 30s to 60s who are told their blood sugar is creeping up and want everyday changes.
+# health scripts must name a source for every claim, and never promise a cure or tell anyone to stop a medicine
+claims: health
+min_typical_views: 3000     # an account whose normal video gets less than this is an impostor or asleep: skipped
+accounts:
+  instagram: [glucosegoddess, drmarkhyman, drericberg, drmindypelz, thebenazadi, drjasonfung, benbikmanphd, kendberry.md, drwilliamli, nutritionbykylie]
+  tiktok: [reversingdiabetesrvltn, type2diabetes.nutrition, masteringdiabetes]
+  youtube: ["@Drberg", "@GlucoseRevolution", "@DrMindyPelz", "@KenDBerryMD", "@drjasonfung", "@BenAzadi"]

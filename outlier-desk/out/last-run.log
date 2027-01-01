@@ -1,0 +1,49 @@
+[blood-sugar-coach] youtube: 192 videos
+[blood-sugar-coach] tiktok: 40 videos
+[blood-sugar-coach] instagram: 247 videos
+[transcripts] 8 of 8
+{
+ "desk": "blood-sugar-coach",
+ "judged": 459,
+ "outliers": 86,
+ "backtest": {
+  "learned_from": 174,
+  "tested_on": 75,
+  "correlation": 0.116,
+  "chance_of_luck": 0.171,
+  "picked_third_median_x": 1.0,
+  "others_median_x": 0.93,
+  "says": "a hint only: could still be luck"
+ },
+ "problems": [
+  "youtube @BenAzadi: RuntimeError('HTTP 404')",
+  "youtube @DrMindyPelz: RuntimeError('no readable Shorts on the tab ')",
+  "tiktok reversingdiabetesrvltn: This profile/hashtag does not exist.",
+  "tiktok masteringdiabetes left out: normal is 659 views"
+ ],
+ "note": "Apify use this month: $1.94 of the free $5."
+}
+[english-for-spanish] youtube: 129 videos
+[english-for-spanish] tiktok: 60 videos
+[english-for-spanish] instagram: 228 videos
+[transcripts] 3 of 8
+{
+ "desk": "english-for-spanish",
+ "judged": 353,
+ "outliers": 75,
+ "backtest": {
+  "learned_from": 153,
+  "tested_on": 66,
+  "correlation": 0.105,
+  "chance_of_luck": 0.208,
+  "picked_third_median_x": 0.9,
+  "others_median_x": 0.98,
+  "says": "no better than chance"
+ },
+ "problems": [
+  "youtube @AprendeInglesconIsa: RuntimeError('HTTP 404')",
+  "youtube @pacho8a: RuntimeError('no readable Shorts on the tab ')",
+  "youtube inglesparaperezosos left out: only 0 settled videos"
+ ],
+ "note": "Apify use this month: $2.25 of the free $5."
+}
