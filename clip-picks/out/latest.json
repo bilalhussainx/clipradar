@@ -1,5 +1,5 @@
 {
- "made": "2026-12-31 20:55 UTC",
+ "made": "2027-01-01 21:19 UTC",
  "campaigns": [
   {
    "id": "eaa90991-b29d-4713-9985-92e2f5b72912",
@@ -7,10 +7,10 @@
    "brand": "NXID",
    "url": "https://contentrewards.com/c/campaigns/eaa90991-b29d-4713-9985-92e2f5b72912",
    "rate_per_1k": 1.5,
-   "budget_left": 1990.05,
+   "budget_left": 1959.55,
    "max_payout": 100.0,
-   "creators": 4,
-   "hours_to_empty": null,
+   "creators": 7,
+   "hours_to_empty": 1571.5,
    "platforms": [
     "instagram",
     "tiktok",
@@ -35,10 +35,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/36fcb21f-b84c-439f-94dd-cb9cd4ca8853",
    "rate_per_1k": 2.5,
-   "budget_left": 10668.46,
+   "budget_left": 10451.44,
    "max_payout": 600.0,
-   "creators": 57,
-   "hours_to_empty": null,
+   "creators": 60,
+   "hours_to_empty": 1178.0,
    "platforms": [
     "instagram",
     "tiktok",
@@ -63,10 +63,10 @@
    "brand": "Clipping Culture",
    "url": "https://contentrewards.com/c/campaigns/aa0b3e29-0080-42c8-9e0d-a1cce1d3a738",
    "rate_per_1k": 2.4,
-   "budget_left": 20936.1,
+   "budget_left": 13989.08,
    "max_payout": 800.0,
-   "creators": 433,
-   "hours_to_empty": null,
+   "creators": 468,
+   "hours_to_empty": 49.3,
    "platforms": [
     "instagram",
     "tiktok",
@@ -91,7 +91,7 @@
    "brand": "GoKiwi",
    "url": "https://contentrewards.com/c/campaigns/5bb28eb0-96bd-4944-a97e-86602bada394",
    "rate_per_1k": 3.5,
-   "budget_left": 914.53,
+   "budget_left": 984.63,
    "max_payout": 150.0,
    "creators": null,
    "hours_to_empty": null,
@@ -100,7 +100,7 @@
     "tiktok",
     "youtube"
    ],
-   "score": 53.3,
+   "score": 53.4,
    "why": [
     "AI and the future of their job"
    ],
@@ -114,21 +114,20 @@
    "worth_per_clip": 1.13
   },
   {
-   "id": "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "title": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
-   "brand": "Clipping Culture",
-   "url": "https://contentrewards.com/c/campaigns/a41d2260-f9c7-4af3-9c69-a6cc9b13ce91",
-   "rate_per_1k": 2,
-   "budget_left": 9660.37,
-   "max_payout": 700.0,
-   "creators": 329,
+   "id": "11b55334-6b96-400b-aab2-00dfab1f4ce5",
+   "title": "Revlords: the car culture card game",
+   "brand": "Revlords",
+   "url": "https://contentrewards.com/c/campaigns/11b55334-6b96-400b-aab2-00dfab1f4ce5",
+   "rate_per_1k": 2.0,
+   "budget_left": 1000.0,
+   "max_payout": 100.0,
+   "creators": null,
    "hours_to_empty": null,
    "platforms": [
     "instagram",
-    "tiktok",
-    "youtube"
+    "tiktok"
    ],
-   "score": 50.4,
+   "score": 51.1,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -137,9 +136,9 @@
    ],
    "rules_read": false,
    "checked_live": true,
-   "min_payout": 2.0,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 0.82
+   "min_payout": 4.0,
+   "views_to_get_paid": 2000,
+   "worth_per_clip": 0.26
   },
   {
    "id": "d4377cd4-a89b-4b0f-b76c-e6a45f832543",
@@ -195,49 +194,21 @@
    "worth_per_clip": 0.0
   },
   {
-   "id": "b580734e-af09-427f-bca5-61bfb4b7daa9",
-   "title": "SixFiveNine.io Clipping",
-   "brand": "ClipLaunch",
-   "url": "https://contentrewards.com/c/campaigns/b580734e-af09-427f-bca5-61bfb4b7daa9",
-   "rate_per_1k": 1.5,
-   "budget_left": 3040.22,
-   "max_payout": 300.0,
-   "creators": null,
-   "hours_to_empty": null,
-   "platforms": [
-    "instagram",
-    "tiktok",
-    "youtube"
-   ],
-   "score": 47.9,
-   "why": [
-    "games they grew up with, or big game footage"
-   ],
-   "risks": [
-    "rules not read yet: check the audience country rule after joining"
-   ],
-   "rules_read": false,
-   "checked_live": true,
-   "min_payout": 1.5,
-   "views_to_get_paid": 1000,
-   "worth_per_clip": 0.62
-  },
-  {
    "id": "8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
    "title": "TrollHeim: Gnomes Clipping",
    "brand": "ClipUp Official",
    "url": "https://contentrewards.com/c/campaigns/8d3ea365-38c8-4aec-aa03-cd1f97a3fad3",
    "rate_per_1k": 2,
-   "budget_left": 3896.51,
+   "budget_left": 3752.76,
    "max_payout": 500.0,
-   "creators": 9,
-   "hours_to_empty": null,
+   "creators": 18,
+   "hours_to_empty": 638.5,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 47.0,
+   "score": 46.9,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -310,16 +281,16 @@
    "brand": "ClipHaus",
    "url": "https://contentrewards.com/c/campaigns/736e22e1-bc63-4ff7-b6d2-679db5414744",
    "rate_per_1k": 1,
-   "budget_left": 5810.94,
+   "budget_left": 5773.06,
    "max_payout": 150.0,
    "creators": 68,
-   "hours_to_empty": null,
+   "hours_to_empty": 3722.8,
    "platforms": [
     "instagram",
     "tiktok",
     "youtube"
    ],
-   "score": 43.9,
+   "score": 43.8,
    "why": [
     "games they grew up with, or big game footage"
    ],
@@ -331,17 +302,58 @@
    "min_payout": 1.5,
    "views_to_get_paid": 1500,
    "worth_per_clip": 0.13
+  },
+  {
+   "id": "079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
+   "title": "Pokemon Clipping !",
+   "brand": "Clipperazzi",
+   "url": "https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258",
+   "rate_per_1k": 1.5,
+   "budget_left": 1465.25,
+   "max_payout": 250.0,
+   "creators": 122,
+   "hours_to_empty": 218.0,
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "score": 43.7,
+   "why": [
+    "games they grew up with, or big game footage"
+   ],
+   "risks": [
+    "rules not read yet: check the audience country rule after joining"
+   ],
+   "rules_read": false,
+   "checked_live": true,
+   "min_payout": 0.8,
+   "views_to_get_paid": 533,
+   "worth_per_clip": 1.16
   }
  ],
  "videos": [
   {
+   "url": "https://www.youtube.com/watch?v=lPp3QBUK5iU",
+   "text": "Can Final Fantasy 7 Revelation Do the Greatest RPG Story Justice?",
+   "author": "IGN",
+   "views": 192057,
+   "hours": 24,
+   "query": "game remake trailer",
+   "views_per_hour": 8002,
+   "why": [
+    "institutions wronging ordinary people",
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
    "url": "https://www.youtube.com/watch?v=zWS9jjr7VFI",
    "text": "AI Layoffs Are Real! Even Experienced Software Developers Are Struggling",
    "author": "Inside Ayan's Mind",
-   "views": 406794,
-   "hours": 72,
-   "query": "layoffs 2026",
-   "views_per_hour": 5650,
+   "views": 474399,
+   "hours": 96,
+   "query": "ai replacing jobs",
+   "views_per_hour": 4942,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
@@ -351,59 +363,111 @@
    "url": "https://www.youtube.com/watch?v=hdtBChXH3jw",
    "text": "Don't Quit Your Job... Mass Layoffs Are Getting Worse in 2027",
    "author": "A Homestead Journey",
-   "views": 396870,
-   "hours": 72,
+   "views": 454619,
+   "hours": 96,
    "query": "layoffs 2026",
-   "views_per_hour": 5512,
+   "views_per_hour": 4736,
    "why": [
     "work, bosses, pay, burnout"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=IGj8_BueCfQ",
-   "text": "Congress Could Summon Tech Billionaires Over AI’s Impact on Humanity",
-   "author": "Haqeeqat TV - Science & Health",
-   "views": 99053,
+   "url": "https://www.youtube.com/watch?v=kXPf2cxrT-Q",
+   "text": "আপনার চিন্তার চাইতেও পাওয়ারফুল হয়ে গেছে AI. সবার চাকরি কেড়ে নিলে শেষে কি হবে? এআই | Shahedin | 2027",
+   "author": "সরল কথক শাহিদিন-Shahedin",
+   "views": 105656,
    "hours": 24,
    "query": "ai replacing jobs",
-   "views_per_hour": 4127,
+   "views_per_hour": 4402,
    "why": [
     "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=aJzbYdFsq5A",
+   "text": "Dating apps are making us worse people | Christine Emba: Full Interview",
+   "author": "Big Think",
+   "views": 27432,
+   "hours": 7,
+   "query": "dating apps problem",
+   "views_per_hour": 3919,
+   "why": [
+    "dating apps, loneliness",
+    "talk footage we can cut and comment on"
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=Iie8sQnp4tQ",
    "text": "Ocarina of Time sales SURGE after Zelda film trailer. Sh*t libs SEETHE: not casting trans Zelda WINS",
    "author": "Doctor Disaster",
-   "views": 160179,
-   "hours": 48,
+   "views": 169324,
+   "hours": 72,
    "query": "game remake trailer",
-   "views_per_hour": 3337,
+   "views_per_hour": 2352,
    "why": [
     "games they grew up with, or big game footage"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=h1zSmPgH3Eg",
-   "text": "Jensen's Spy Cheating Scandal JUST got CRAZIER",
-   "author": "Meet Kevin",
-   "views": 69914,
-   "hours": 24,
-   "query": "corporate scandal",
-   "views_per_hour": 2913,
+   "url": "https://www.youtube.com/watch?v=IGj8_BueCfQ",
+   "text": "Congress Could Summon Tech Billionaires Over AI’s Impact on Humanity",
+   "author": "Haqeeqat TV - Science & Health",
+   "views": 105069,
+   "hours": 48,
+   "query": "ai replacing jobs",
+   "views_per_hour": 2189,
    "why": [
-    "institutions wronging ordinary people"
+    "AI and the future of their job"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=fVkJUwbld94",
-   "text": "Replacing Humans With AI Completely BACKFIRED",
-   "author": "Casey Simpson",
-   "views": 277730,
+   "url": "https://www.youtube.com/watch?v=Fttpwe7Lm9Y",
+   "text": "The AI Layoffs Are Just Starting",
+   "author": "Outside The Order",
+   "views": 95692,
+   "hours": 48,
+   "query": "layoffs 2026",
+   "views_per_hour": 1994,
+   "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=01doXTVScuA",
+   "text": "Elon Musk: Will AI Take Your Job — or Make Everything Free?",
+   "author": "PodClip Daily",
+   "views": 168968,
    "hours": 96,
    "query": "ai replacing jobs",
-   "views_per_hour": 2893,
+   "views_per_hour": 1760,
    "why": [
+    "work, bosses, pay, burnout",
+    "AI and the future of their job"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=BG--e7WuzIM",
+   "text": "Poppy Playtime: Remake - Official Intro VHS",
+   "author": "Occulta Studio",
+   "views": 166168,
+   "hours": 96,
+   "query": "game remake trailer",
+   "views_per_hour": 1731,
+   "why": [
+    "games they grew up with, or big game footage"
+   ]
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=N0oqlHfH2fQ",
+   "text": "Nvidia's Chinese Spy Nightmare: The Scandal That Broke the AI King",
+   "author": "History of Everything Podcast",
+   "views": 40644,
+   "hours": 24,
+   "query": "corporate scandal",
+   "views_per_hour": 1694,
+   "why": [
+    "institutions wronging ordinary people",
     "AI and the future of their job"
    ]
   },
@@ -411,110 +475,49 @@
    "url": "https://www.youtube.com/watch?v=iwrfhYzFyjM",
    "text": "December 2026: A Wave of Layoffs Hits the Mainland! Countless Workers Suddenly Unemployed! No Yea...",
    "author": "今日中國",
-   "views": 61782,
-   "hours": 24,
+   "views": 78580,
+   "hours": 48,
    "query": "layoffs 2026",
-   "views_per_hour": 2574,
+   "views_per_hour": 1637,
    "why": [
     "work, bosses, pay, burnout"
    ]
   },
   {
-   "url": "https://www.youtube.com/watch?v=01doXTVScuA",
-   "text": "Elon Musk: Will AI Take Your Job — or Make Everything Free?",
-   "author": "PodClip Daily",
-   "views": 160598,
-   "hours": 72,
-   "query": "ai replacing jobs",
-   "views_per_hour": 2231,
+   "url": "https://www.youtube.com/watch?v=h1zSmPgH3Eg",
+   "text": "Jensen's Spy Cheating Scandal JUST got CRAZIER",
+   "author": "Meet Kevin",
+   "views": 71110,
+   "hours": 48,
+   "query": "corporate scandal",
+   "views_per_hour": 1481,
    "why": [
-    "work, bosses, pay, burnout",
-    "AI and the future of their job"
+    "institutions wronging ordinary people"
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=Y32rOQhc3w0",
    "text": "2026: The year XBOX made a comeback?",
    "author": "Cultura VJ",
-   "views": 99345,
-   "hours": 48,
+   "views": 104643,
+   "hours": 72,
    "query": "layoffs 2026",
-   "views_per_hour": 2070,
+   "views_per_hour": 1453,
    "why": [
     "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Aj09TozyF54",
-   "text": "Final Fantasy VI HD-2D | Fan Remaster Trailer",
-   "author": "Lets All Game",
-   "views": 195367,
-   "hours": 96,
-   "query": "game remake trailer",
-   "views_per_hour": 2035,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=jdNnO4X21ek",
-   "text": "Anthropic’s Privacy Scandal Could Cost It Billions",
-   "author": "Finance Bureau",
-   "views": 84321,
-   "hours": 48,
-   "query": "corporate scandal",
-   "views_per_hour": 1757,
-   "why": [
-    "institutions wronging ordinary people"
    ]
   },
   {
    "url": "https://www.youtube.com/watch?v=bq11VKGSm-Q",
    "text": "14,000 Indians RETURN from America! | H-1B Visa Crisis & AI Layoffs ankit Sir",
    "author": "ANKIT AVASTHI",
-   "views": 122996,
-   "hours": 72,
+   "views": 138737,
+   "hours": 96,
    "query": "layoffs 2026",
-   "views_per_hour": 1708,
+   "views_per_hour": 1445,
    "why": [
     "work, bosses, pay, burnout",
     "AI and the future of their job"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=Gvi41LCusmg",
-   "text": "UNDERTALE HD-2D Remake | Announcement Trailer (4K)",
-   "author": "AeroFish",
-   "views": 117583,
-   "hours": 72,
-   "query": "game remake trailer",
-   "views_per_hour": 1633,
-   "why": [
-    "games they grew up with, or big game footage"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=F6wRqQzMHGU",
-   "text": "Weibo Layoffs: How Did the Days of Stability Slowly Fade Away? A Laid-off Employee’s Perspective ...",
-   "author": "蛋小黄",
-   "views": 34240,
-   "hours": 24,
-   "query": "layoffs 2026",
-   "views_per_hour": 1427,
-   "why": [
-    "work, bosses, pay, burnout"
-   ]
-  },
-  {
-   "url": "https://www.youtube.com/watch?v=mUKB3n9PEbg",
-   "text": "Dollar Tree Shoplifting… Is This What We've Come To in This Economy?",
-   "author": "Lindey Glenn",
-   "views": 126828,
-   "hours": 96,
-   "query": "cost of living crisis",
-   "views_per_hour": 1321,
-   "why": [
-    "money, rent, cost of living"
    ]
   }
  ],
