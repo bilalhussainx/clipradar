@@ -1,0 +1,33 @@
+[
+{
+"id": "c1",
+"text": "Ask ChatGPT for a dentist in Toronto, and it doesn't only read dentists' websites.",
+"cap": "Ask ChatGPT for a dentist in Toronto,|and it doesn't only read|dentists' websites."
+},
+{
+"id": "c2",
+"text": "In one study of eight hundred local searches, forty two percent of the sources it showed were directories and other sites that mention businesses.",
+"cap": "In one study of 800 local searches,|42% of the sources it showed|were directories and other sites|that mention businesses."
+},
+{
+"id": "c3",
+"text": "So we mapped which websites link to one thousand and ninety two independent dental clinics in Toronto.",
+"cap": "So we mapped which websites link|to 1,092 independent|dental clinics in Toronto."
+},
+{
+"id": "c4",
+"text": "Nine hundred and twenty seven of them link to at least two clinics in Ontario. DentistFind links to forty three in Toronto alone.",
+"cap": "927 of them link to at least two|clinics in Ontario.|DentistFind links to 43|in Toronto alone."
+},
+{
+"id": "c5",
+"text": "If the clinics near you are on these sites and you're not, that's where to start.",
+"cap": "If the clinics near you are on these sites|and you're not,|that's where to start."
+},
+{
+"id": "c6",
+"text": "Check your business for free, at bilal hussain dot dev slash, A.I. visibility.",
+"say": "Check your business for free, at Belal Husain dot dev, slash, ay eye visibility.",
+"cap": "Check your business for free, at|bilalhussain.dev/ai-visibility"
+}
+]

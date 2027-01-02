@@ -1,0 +1,8 @@
+// node sheet.js <dir> <out.jpg> <cols> <scale> t1 t2 ...   | or a:b:step
+const {chromium}=require('playwright'),path=require('path'),http=require('http'),fs=require('fs');
+(async()=>{const [dir,out,cols,sc,...ts]=process.argv.slice(2);let T=[];for(const t of ts){if(t.includes(':')){const[a,b,s]=t.split(':').map(Number);for(let x=a;x<=b+1e-6;x+=s)T.push(+x.toFixed(3))}else T.push(+t)}
+const srv=http.createServer((q,r)=>{const f=path.join(path.resolve(dir),decodeURIComponent(q.url.split('?')[0]));fs.readFile(f,(e,d)=>{if(e){r.writeHead(404);r.end()}else{const m={'.html':'text/html','.js':'text/javascript','.png':'image/png','.ttf':'font/ttf','.json':'application/json'}[path.extname(f)]||'application/octet-stream';r.writeHead(200,{'content-type':m});r.end(d)}})}).listen(0);
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',e=>{console.log('ERR',e.message)});
+await p.goto(`http://127.0.0.1:${srv.address().port}/index.html`);await p.waitForFunction(()=>window.READY===true);
+const url=await p.evaluate(({T,cols,sc})=>{const W=1080*sc,H=1920*sc,c=document.createElement('canvas'),n=Math.ceil(T.length/cols);c.width=cols*(W+8);c.height=n*(H+8);const x=c.getContext('2d');x.fillStyle='#f0f';x.fillRect(0,0,c.width,c.height);const s=document.getElementById('c');T.forEach((t,i)=>{render(t);const X=(i%cols)*(W+8),Y=Math.floor(i/cols)*(H+8);x.drawImage(s,X,Y,W,H);x.fillStyle='#ff0';x.fillRect(X,Y,58,20);x.fillStyle='#000';x.font='16px monospace';x.fillText(t.toFixed(2),X+3,Y+15)});return c.toDataURL('image/jpeg',.88)},{T,cols:+cols,sc:+sc});
+fs.writeFileSync(out,Buffer.from(url.split(',')[1],'base64'));await b.close();srv.close();process.exit(0)})()

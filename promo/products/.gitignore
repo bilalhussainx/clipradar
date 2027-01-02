@@ -1,0 +1,8 @@
+*/out/
+*/voice_*/
+*/*.ttf
+*/gsap.min.js
+*/lib.js
+*/kit.js
+stills/
+__pycache__/
