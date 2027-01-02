@@ -1,0 +1,33 @@
+[
+{
+"id": "c1",
+"text": "Ask ChatGPT for a dentist in Kelowna, and it doesn't only read dentists' websites.",
+"cap": "Ask ChatGPT for a dentist in Kelowna,|and it doesn't only read|dentists' websites."
+},
+{
+"id": "c2",
+"text": "In one study of eight hundred local searches, forty two percent of the sources it showed were directories and other sites that mention businesses.",
+"cap": "In one study of 800 local searches,|42% of the sources it showed|were directories and other sites|that mention businesses."
+},
+{
+"id": "c3",
+"text": "So we mapped which websites link to all seventy independent dental clinics we list in Kelowna.",
+"cap": "So we mapped which websites link|to all 70 independent|dental clinics we list in Kelowna."
+},
+{
+"id": "c4",
+"text": "Four hundred and thirty three sites link to at least two clinics in B C. Smile directory dot C A links to twenty one in Kelowna alone.",
+"cap": "433 sites link to at least two|clinics in BC.|smiledirectory.ca links to 21|in Kelowna alone."
+},
+{
+"id": "c5",
+"text": "If the clinics near you are on these sites and you're not, that's where to start.",
+"cap": "If the clinics near you are on these sites|and you're not,|that's where to start."
+},
+{
+"id": "c6",
+"text": "Check your business for free, at bilal hussain dot dev slash, A.I. visibility.",
+"say": "Check your business for free, at Belal Husain dot dev, slash, ay eye visibility.",
+"cap": "Check your business for free, at|bilalhussain.dev/ai-visibility"
+}
+]

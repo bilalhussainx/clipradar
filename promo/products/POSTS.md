@@ -75,3 +75,19 @@ Free check for 12 trades across Canada: https://bilalhussain.dev/ai-visibility/?
 #DentalPractice #LocalSEO #Toronto
 
 **TikTok / Instagram caption:** ChatGPT's sources include directories, not just clinic websites. 927 sites link to Toronto dental clinics. Is yours on them? No tool can promise AI will name you. Free check at bilalhussain.dev/ai-visibility #dentist #toronto #chatgpt #localseo
+
+---
+
+## 4 and 5. City versions (AI Visibility Report) `law-calgary/out/final.mp4`, `dent-kelowna/out/final.mp4`
+
+Same film as #3, built from `city-film.js` and each folder's `cfg.js`, with figures from the city page.
+
+**Calgary law firms (42.1 s)**
+- YouTube title: Which websites mention Calgary law firms? (Sources ChatGPT can draw on)
+- Description: 202 websites link to at least two of the 238 independent law firms we list in Calgary; canadalawlist.com links to 25 in Calgary alone. In BrightLocal's study of 800 local searches in US cities (late 2024), 42% of the sources ChatGPT showed were directories and other sites that mention businesses. Being listed doesn't guarantee an AI tool will name you. Free check: https://bilalhussain.dev/ai-visibility/?ref=yt-law-calgary · Links: Common Crawl, Oct to Dec 2026. AI voice. #lawfirm #calgary #localseo
+- TikTok / Instagram: ChatGPT's sources include legal directories, not just firm websites. 202 sites link to Calgary law firms. Is yours on them? Free check at bilalhussain.dev/ai-visibility #lawyer #calgary
+
+**Kelowna dentists (43.4 s)**
+- YouTube title: Which websites mention Kelowna dentists? (Sources ChatGPT can draw on)
+- Description: We checked links to all 70 independent dental clinics we list in Kelowna; 433 sites link to at least two clinics in BC, and smiledirectory.ca links to 21 in Kelowna. Same BrightLocal context and caveat as above. Free check: https://bilalhussain.dev/ai-visibility/?ref=yt-dent-kelowna · AI voice. #dentist #kelowna #localseo
+- TikTok / Instagram: 70 dental clinics in Kelowna, 433 sites that mention clinics across BC. Is yours on the right ones? Free check at bilalhussain.dev/ai-visibility #kelowna #dentist
