@@ -89,7 +89,7 @@ function s6(t) {
   g.save(); g.globalAlpha = 1 - out;
   lookup(t, a, "Greater Vancouver Food Bank", [{ name: "Its funders, years and totals" }, { name: "Beedie Foundation", v: "2023–2025" }, { name: "Vancouver Foundation", v: "2023–2025", hi: 1 }], { y: 460 });
   g.restore();
-  if (out > 0) { g.save(); g.globalAlpha = out; endCard(t, a + 4.2, "bilalhussain.dev/funders", ["Note the names that repeat.", "Free lookup, or $49 for 100 new funders ranked for you"], "CRA T3010 open data. Past giving isn't an open call. AI voice."); g.restore(); }
+  if (out > 0) { g.save(); g.globalAlpha = out; endCard(t, a + 4.2, "bilalhussain.dev/funders", ["Note the names that repeat.", "Or $49: 100 new funders, ranked for you"], "CRA T3010 open data. Past giving isn't an open call. AI voice."); g.restore(); }
 }
 const SCENES = [[0, s1], [at("b2") - 0.1, s2], [at("b3") - 0.1, s3], [at("b4") - 0.1, s4], [at("b5") - 0.1, s5], [at("b6") - 0.1, s6]];
 function render(u) { setG(document.getElementById("c").getContext("2d")); const t = clamp(u, 0, DUR - 1e-4); play(t, SCENES); if (!window.NOCAPS) caps(t); }

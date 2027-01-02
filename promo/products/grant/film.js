@@ -94,7 +94,7 @@ function s5(t) {
   g.save(); g.globalAlpha = 1 - out;
   lookup(t, a, "Daily Bread Food Bank", [{ name: "Who funded it, which years, how much" }, { name: "Toronto Foundation", v: "typical $5,000" }, { name: "The Sprott Foundation", v: "typical $125K", hi: 1 }], { y: 460 });
   g.restore();
-  if (out > 0) { g.save(); g.globalAlpha = out; endCard(t, a + 4.0, "bilalhussain.dev/funders", ["Check before you ask.", "Free lookup, or $49 for 100 new funders ranked for you"], "Medians from CRA T3010 open data. AI voice."); g.restore(); }
+  if (out > 0) { g.save(); g.globalAlpha = out; endCard(t, a + 4.0, "bilalhussain.dev/funders", ["Check before you ask.", "Or $49: 100 new funders, ranked for you"], "Medians from CRA T3010 open data. AI voice."); g.restore(); }
 }
 const SCENES = [[0, s1], [at("a3") - 0.1, s2], [at("a5") - 0.1, s3], [at("a6") - 0.1, s4], [at("a7") - 0.1, s5]];
 function render(u) { setG(document.getElementById("c").getContext("2d")); const t = clamp(u, 0, DUR - 1e-4); play(t, SCENES); if (!window.NOCAPS) caps(t); }
