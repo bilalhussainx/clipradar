@@ -31,6 +31,8 @@ And funders differ a lot. Two funders of the same Toronto food bank have typical
 
 Before you pick an ask, check what that foundation usually gives. Free lookup: https://bilalhussain.dev/funders/?ref=li-grant
 
+If you want the next step done for you, the $49 report ranks the 100 foundations that fund charities like yours but not yet you, with each one's typical gift. Sample: https://bilalhussain.dev/funders/r/sample/?ref=li-grant-sample
+
 #CanadianCharities #Fundraising #GrantWriting
 
 **TikTok / Instagram caption:** The average foundation grant in Canada is $59,600. Don't plan around it. Free lookup of who funds any Canadian charity at bilalhussain.dev/funders (link in bio) #grantwriting #nonprofitcanada #fundraising
@@ -46,7 +48,7 @@ Free lookup: https://bilalhussain.dev/funders/?ref=yt-foodbank
 Source: CRA T3010 open data, fiscal years ending 2023 to 2025. Food banks found by name. Past giving doesn't mean a foundation takes applications. AI voice.
 #foodbank #canadiancharities #grantwriting
 
-**LinkedIn (video or `stills/foodbank-carousel.pdf`):** use the food bank LinkedIn post already drafted in `tenth-stream/promo/04-food-banks.md`, with the link changed to https://bilalhussain.dev/funders/?ref=li-foodbank
+**LinkedIn (video or `stills/foodbank-carousel.pdf`):** use the food bank LinkedIn post already drafted in `tenth-stream/promo/04-food-banks.md`, with the link changed to https://bilalhussain.dev/funders/?ref=li-foodbank, and this last line added: "Want the list built for you? The $49 report ranks the 100 foundations that fund food banks like yours but not yet you. Sample: https://bilalhussain.dev/funders/r/sample/?ref=li-foodbank-sample"
 
 **TikTok / Instagram caption:** 1,073 foundations fund Canadian food banks, but most give to just one. Find the ones near you free at bilalhussain.dev/funders #foodbank #nonprofitcanada
 
