@@ -1,37 +1,72 @@
 name: funders-deliver
-# Lives on the default branch so the schedule runs; the code and site live on the funders branch.
+# Must live on the default branch (main). The funders Worker starts it when Stripe reports a paid checkout;
+# it can also be run by hand (Actions > funders-deliver > Run workflow). The schedule is only a safety net.
+# Paid reports go to the Worker's private storage. Nothing about an order is committed, and the job log
+# shows report ids and statuses only.
 on:
-  schedule:
-    - cron: "*/10 * * * *"
-    - cron: "17 9 * * 1"   # weekly CRA data refresh, Monday
   workflow_dispatch:
-permissions:
-  contents: write
+    inputs:
+      session_id: { description: "Stripe Checkout Session id (leave empty to sweep all paid sessions)", required: false, default: "" }
+      livemode: { description: "true for live payments, false for Stripe test mode", required: false, default: "true" }
+      bn: { description: "9-digit CRA number, only to finish an order whose charity name could not be matched", required: false, default: "" }
+  schedule:
+    - cron: "23 */6 * * *"   # safety net; GitHub starts these hours late, so it is not the main path
+    - cron: "17 9 * * 1"     # weekly CRA data refresh, Monday
 concurrency: { group: funders-deliver, cancel-in-progress: false }
 jobs:
   deliver:
+    if: github.event.schedule != '17 9 * * 1'
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      id-token: write   # OIDC token the Worker checks instead of a shared secret
     env:
-      STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
       FUNDERS_BRANCH: claude/project-thread-jqp96x
+      STRIPE_KEY: ${{ secrets.STRIPE_KEY }}
+      STRIPE_TEST_KEY: ${{ secrets.STRIPE_TEST_KEY }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASS: ${{ secrets.SMTP_PASS }}
+      MAIL_FROM: ${{ secrets.MAIL_FROM }}
+      ALERT_TO: ${{ secrets.ALERT_TO }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.FUNDERS_BRANCH }}" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Deliver one order
+        if: github.event_name == 'workflow_dispatch' && inputs.session_id != ''
+        env: { SESSION: "${{ inputs.session_id }}", LIVE: "${{ inputs.livemode }}", BN: "${{ inputs.bn }}" }
+        run: python funders/pipeline/deliver.py --session "$SESSION" --livemode "$LIVE" --bn "$BN"
+      - name: Sweep for missed orders
+        if: github.event_name == 'schedule' || inputs.session_id == ''
+        run: python funders/pipeline/deliver.py --sweep
+      - name: Alert on failure
+        if: failure()
+        run: python funders/pipeline/deliver.py --alert "funders-deliver run ${{ github.run_id }} failed (${{ github.event_name }}). See the Actions log."
+  refresh:
+    if: github.event.schedule == '17 9 * * 1'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    env: { FUNDERS_BRANCH: claude/project-thread-jqp96x }
     steps:
       - uses: actions/checkout@v4
         with: { ref: "${{ env.FUNDERS_BRANCH }}" }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Weekly data refresh
-        if: github.event.schedule == '17 9 * * 1'
         run: |
           python funders/pipeline/fetch.py
           python funders/pipeline/prepare.py
           python funders/pipeline/build.py --sample
-      - name: Deliver paid reports
-        run: python funders/pipeline/deliver.py
-      - name: Commit
+      - name: Commit public data only
         run: |
           git config user.name "funders-bot"
           git config user.email "funders-bot@users.noreply.github.com"
-          git add funders/site funders/orders funders/data 2>/dev/null || true
+          git add funders/data funders/site ':!funders/site/r/*/' 2>/dev/null || true
+          git reset -q -- funders/orders 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "funders: deliver $(date -u +%FT%TZ)"
+          git commit -m "funders: weekly data refresh $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase -q origin "$FUNDERS_BRANCH" && git push origin HEAD:"$FUNDERS_BRANCH" && break; sleep 5; done
