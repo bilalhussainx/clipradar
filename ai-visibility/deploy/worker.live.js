@@ -80,8 +80,8 @@ async function checkSite(input, f = fetch) {
 // To publish a change: push it, then bundle and paste as the README says.
 // Optional secret STRIPE_KEY (restricted, Checkout Sessions: read). With it, a report opens only for a paid order.
 // Without it, any well-formed checkout id opens one: the list behind it is public data, and no buyer details are shown.
-const COMMIT = "8d132fc4ceac168ec12ee8fb832faa2446d04464", LINK = "plink_1UtJi8Cvx3JX9BYYM3i4bZsE", RAW = "https://raw.githubusercontent.com/bilalhussainx/clipradar/";
-const TYPES = { html: "text/html; charset=utf-8", xml: "application/xml", css: "text/css", js: "application/javascript; charset=utf-8", json: "application/json; charset=utf-8" };
+const COMMIT = "70405e97348839de0c8a830f3581f21d0759b18b", LINK = "plink_1UtJi8Cvx3JX9BYYM3i4bZsE", RAW = "https://raw.githubusercontent.com/bilalhussainx/clipradar/";
+const TYPES = { html: "text/html; charset=utf-8", xml: "application/xml", png: "image/png", css: "text/css", js: "application/javascript; charset=utf-8", json: "application/json; charset=utf-8" };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": TYPES.json, "cache-control": "no-store", "x-robots-tag": "noindex" } });
 async function order(s, env, f = fetch) {
   if (!/^cs_live_[A-Za-z0-9]{20,200}$/.test(s || "")) return [404, {}];
