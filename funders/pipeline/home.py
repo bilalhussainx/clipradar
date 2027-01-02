@@ -9,7 +9,7 @@ const $=s=>document.querySelector(s);let meta=null,cache={};
 async function J(u){if(cache[u])return cache[u];const r=await fetch(u);if(!r.ok)throw 0;return cache[u]=await r.json()}
 const money=x=>x>=1e6?'$'+(x/1e6).toFixed(1)+'M':x>=1e4?'$'+Math.round(x/1e3)+'K':'$'+x.toLocaleString();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function key(n){for(const c of n.toLowerCase()){if(/[a-z0-9]/.test(c))return c}return '0'}
+function key(n){n=n.toLowerCase().trim();const m=n.replace(/^(the|la|le|les|an|a)\s+|^l['’]\s*/,'');if(m)n=m;for(const c of n){if(/[a-z0-9]/.test(c))return c}return '0'}
 let t=null;
 $('#q').addEventListener('input',e=>{clearTimeout(t);t=setTimeout(()=>search(e.target.value),200)});
 async function search(q){q=q.trim();const box=$('#results');if(q.length<3){box.innerHTML='';return}

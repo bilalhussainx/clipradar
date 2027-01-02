@@ -69,6 +69,21 @@ def is_conduit(c):
     return bool(c and CONDUIT.search(c["name"]))
 
 
+STOP = set("""the and for with from that this are was were have has had its our their they them into onto over under about also such other
+which who whom whose all any each more most some than then there these those been being will would can could may might
+inc ltd society foundation association canada canadian charity charitable organization organisation program programs
+programme provide provides provided providing support supports supported supporting services service through
+community communities people persons individuals activities activity operate operates operated operating including
+include includes year years fund funds funding raise raised raising donations donation donors work works working
+help helps helping local regional national well based various area areas related purpose purposes mission new
+act income tax taxes section exempt registered thus while dates core promote promotes encourage benefit benefits members gain
+skills primary study general public receipts qualified donees gifts grants granted""".split())
+
+
+def tokens(text):
+    return {t for t in re.findall(r"[a-z]{3,}", (text or "").lower()) if t not in STOP}
+
+
 class Index:
     def __init__(self, ch, gifts, dirs):
         self.ch, self.dirs = ch, dirs
@@ -91,6 +106,24 @@ class Index:
         self.peers_cat = defaultdict(list)
         for b, c in ch.items():
             self.peers_cat[(c["cat"], c["prov"])].append(b)
+        # program-text index over charities that received funder gifts, used when the CRA category misleads
+        self._tok, self._post = {}, defaultdict(list)
+        for d in self.by_donee:
+            c = ch.get(d)
+            if not c:
+                continue
+            tk = tokens(c["name"] + " " + c.get("program", ""))
+            if tk:
+                self._tok[d] = tk
+                for t in tk:
+                    self._post[t].append(d)
+        n = len(self._tok) or 1
+        self._idf = {t: math.log(n / len(v)) for t, v in self._post.items()}
+
+    def _theme_share(self, g, theme):
+        rows = self.by_giver.get(g, [])
+        tot = sum(a for _, _, a in rows)
+        return sum(a for _, d, a in rows if d in theme) / tot if tot else 0.0
 
     def giver_stats(self, g):
         rows = self.by_giver.get(g, [])
@@ -124,27 +157,82 @@ class Index:
             p = self._prof[g] = ({k: v / tot for k, v in cat.items()} if tot else {}, {k: v / cnt for k, v in prov.items()} if cnt else {})
         return p
 
+    def similar(self, bn, k=300):
+        """Charities whose name and program text are closest to `bn`'s (IDF-weighted overlap), any category."""
+        me = self.ch[bn]
+        q = tokens(me["name"] + " " + me.get("program", ""))
+        q = {t for t in q if t in self._idf and self._idf[t] > 1.5}
+        if not q:
+            return []
+        qn = math.sqrt(sum(self._idf[t] ** 2 for t in q))
+        score = defaultdict(float)
+        for t in q:
+            w = self._idf[t] ** 2
+            for d in self._post[t]:
+                score[d] += w
+        strong = {t for t in q if self._idf[t] > 3}
+        out = []
+        for d, sc in score.items():
+            if d == bn or self.ch[d]["cat"] == "0210" or len(strong & self._tok[d]) < 2:
+                continue
+            dn = math.sqrt(sum(self._idf.get(t, 0) ** 2 for t in self._tok[d])) or 1
+            out.append((sc / (qn * dn), d))
+        out.sort(reverse=True)
+        return [(s, d) for s, d in out[:k] if s >= 0.15]
+
+    def category_check(self, bn, sim):
+        """Is the CRA category misleading? Yes when the closest program-text neighbours mostly sit in one other
+        category. Returns (category weight, dominant other category or None)."""
+        me = self.ch[bn]
+        top = [d for _, d in sim[:50]]
+        if len(top) < 10:
+            return 1.0, None
+        cnt = defaultdict(int)
+        for d in top:
+            cnt[self.ch[d]["cat"]] += 1
+        own = cnt.get(me["cat"], 0) / len(top)
+        c2, n2 = max(((c, n) for c, n in cnt.items() if c != me["cat"]), key=lambda x: x[1], default=(None, 0))
+        if c2 and n2 / len(top) >= 0.25 and n2 / len(top) >= 2 * own:
+            return 0.2, c2
+        return 1.0, None
+
     def match(self, bn, limit=100):
-        """Rank funders for charity `bn`: funded similar charities (same CRA category, same province first),
-        recently, and focus on this cause and region. Skips conduits and single-recipient foundations."""
+        """Rank funders for charity `bn`: funded similar charities, recently, and focus on this cause and region.
+        'Similar' = same CRA category (same province first) plus charities with similar program text. When few
+        text-neighbours share the CRA category (the category is misleading, e.g. a water and sanitation charity
+        filed as supportive health care), category peers are down-weighted and text peers carry the ranking.
+        Skips conduits and single-recipient foundations."""
         me = self.ch[bn]
         city = (me["city"] or "").lower()
+        sim = self.similar(bn)
+        cat_w, alt = self.category_check(bn, sim)
+        self.last_cat_weight, self.last_alt_cat = cat_w, alt
+        tw = 1.2 if alt else 0.4
         rel = defaultdict(float)
         peers_hit = defaultdict(set)
         amts = defaultdict(list)
+
+        def add(p, w):
+            for y, g, a in self.by_donee.get(p, []):
+                rel[g] += w * YEARW.get(y, 0.5)
+                peers_hit[g].add(p)
+                amts[g].append(a)
         for (cat, prov), plist in self.peers_cat.items():
             if cat != me["cat"]:
                 continue
-            w0 = 1.0 if prov == me["prov"] else 0.15
+            w0 = (1.0 if prov == me["prov"] else 0.15) * cat_w
             for p in plist:
                 if p == bn:
                     continue
                 pc = self.ch[p]
-                w = w0 * (1.6 if city and prov == me["prov"] and pc["city"].lower() == city else 1.0)
-                for y, g, a in self.by_donee.get(p, []):
-                    rel[g] += w * YEARW.get(y, 0.5)
-                    peers_hit[g].add(p)
-                    amts[g].append(a)
+                add(p, w0 * (1.6 if city and prov == me["prov"] and pc["city"].lower() == city else 1.0))
+        if sim:
+            smax = sim[0][0]
+            for s_, p in sim:
+                if self.ch[p]["cat"] == me["cat"]:
+                    continue  # already counted above
+                add(p, tw * (s_ / smax) * (1.0 if self.ch[p]["prov"] == me["prov"] else 0.6))
+        theme = {d for _, d in sim}
         existing = {g for _, g, _ in self.by_donee.get(bn, [])}
         out = []
         for g, r in rel.items():
@@ -152,7 +240,8 @@ class Index:
             if not gc or g == bn or g in self.dedicated or g in existing:
                 continue
             fc, fp = self._profile(g)
-            s = r * (0.25 + fc.get(me["cat"], 0)) * (0.1 + fp.get(me["prov"], 0)) * (1.25 if gc["des"] in ("A", "B") else 1.0)
+            focus = cat_w * fc.get(me["cat"], 0) + (1 - cat_w) * (self._theme_share(g, theme) + 0.5 * fc.get(alt, 0))
+            s = r * ((0.05 if alt else 0.25) + focus) * (0.1 + fp.get(me["prov"], 0)) * (1.25 if gc["des"] in ("A", "B") else 1.0)
             out.append((s, g))
         out.sort(reverse=True)
         res = []
@@ -160,7 +249,8 @@ class Index:
             a = amts[g]
             fc, fp = self._profile(g)
             res.append({"bn": g, "score": round(s, 3), "peers": len(peers_hit[g]), "median": statistics.median(a),
-                        "max": max(a), "grants": len(a), "cat_share": fc.get(me["cat"], 0), "prov_share": fp.get(me["prov"], 0)})
+                        "max": max(a), "grants": len(a), "cat_share": cat_w * fc.get(me["cat"], 0) + (1 - cat_w) * min(1.0, self._theme_share(g, theme) + 0.5 * fc.get(alt, 0)),
+                        "prov_share": fp.get(me["prov"], 0)})
         ex = []
         for g in existing:
             rows = [(y, a) for y, gg, a in self.by_donee[bn] if gg == g]

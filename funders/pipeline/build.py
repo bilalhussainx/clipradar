@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the static Funder Finder Canada site into funders/site/ from funders/data/."""
-import json, os, shutil, statistics, sys
+import json, os, re, shutil, statistics, sys
 from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib
@@ -15,6 +15,16 @@ def w(path, text):
     os.makedirs(os.path.dirname(p), exist_ok=True)
     with open(p, "w", encoding="utf-8") as f:
         f.write(text)
+
+
+ARTICLE = re.compile(r"^(the|la|le|les|an|a)\s+|^l['’]\s*")
+
+
+def norm_keys(name):
+    """Name-file keys for the lookup: first letter of the name, and of the name without a leading article,
+    so 'Ottawa Food Bank' finds 'The Ottawa Food Bank' (the page's key() strips the same articles)."""
+    n = name.lower().strip()
+    return {norm_key(n), norm_key(ARTICLE.sub("", n) or n)}
 
 
 def norm_key(name):
@@ -159,7 +169,8 @@ def main():
     # ---------- data for the free lookup ----------
     names = defaultdict(list)
     for b, c in ch.items():
-        names[norm_key(c["name"])].append([b, c["name"], c["city"], c["prov"], c["cat"]])
+        for k in norm_keys(c["name"]):
+            names[k].append([b, c["name"], c["city"], c["prov"], c["cat"]])
     for k, v in names.items():
         v.sort(key=lambda x: x[1].lower())
         w(f"data/n/{k}.json", json.dumps(v, separators=(",", ":"), ensure_ascii=False))
