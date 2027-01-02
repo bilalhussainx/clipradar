@@ -1,0 +1,10 @@
+*/out/
+*/voice_*/
+*/*.ttf
+*/gsap.min.js
+*/lib.js
+*/kit.js
+*/cfg.js.bak
+stills/
+__pycache__/
+*/.hyperframes/

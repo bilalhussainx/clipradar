@@ -1,0 +1,38 @@
+[
+{
+"id": "a1",
+"text": "The average foundation grant in Canada is fifty nine thousand, six hundred dollars.",
+"cap": "The average foundation grant|in Canada is $59,600."
+},
+{
+"id": "a2",
+"text": "Please don't put that number in your grant plan.",
+"cap": "Please don't put that number|in your grant plan."
+},
+{
+"id": "a3",
+"text": "Foundations reported seventy six thousand gifts to the CRA for twenty twenty five.",
+"cap": "Foundations reported 76,000 gifts|to the CRA for 2025."
+},
+{
+"id": "a4",
+"text": "A few huge gifts drag the average up. The typical gift is six thousand five hundred.",
+"cap": "A few huge gifts drag the average up.|The typical gift is $6,500."
+},
+{
+"id": "a5",
+"text": "From a private foundation, it's ten thousand. From a community foundation, five.",
+"cap": "From a private foundation, it's $10,000.|From a community foundation, five."
+},
+{
+"id": "a6",
+"text": "And each funder is different. Two funders of the same food bank: one typically gives five thousand. The other, a hundred and twenty five thousand.",
+"cap": "And each funder is different.|Two funders of the same food bank:|one typically gives $5,000.|The other, $125,000."
+},
+{
+"id": "a7",
+"text": "So check what a foundation really gives before you ask. Look up any Canadian charity's funders for free, at bilal hussain dot dev slash funders.",
+"say": "So check what a foundation really gives before you ask. Look up any Canadian charity's funders for free, at Belal Husain dot dev, slash funders.",
+"cap": "So check what a foundation really gives|before you ask.|Look up any Canadian charity's funders|for free, at bilalhussain.dev/funders"
+}
+]
