@@ -89,7 +89,7 @@ source: NASA, The Europa Concept (film transcript, about 38:33 to 39:09) | https
 
 ## What the clip leaves out
 
-**Not everyone was willing to just launch and hope.** The mission's science lead says there was talk of "Of course we have to launch this mission. We'll see what we get," and that he "was not in tune with that argument at all." Another engineer asks, "What if our spacecraft can only last half as long?"
+**Not everyone was willing to just launch and hope.** The mission's science lead says there was talk of "Of course we have to launch this mission. We'll see what we get," and that they were "not in tune with that argument at all." Another engineer asks, "What if our spacecraft can only last half as long?"
 
 **The rest of the team was kept away on purpose.** Managers told everyone outside the tiger team to stay on their own jobs: "Don't try to keep score on MOSFETs." The spacecraft had already shipped to Florida, and the launch window would not wait.
 
