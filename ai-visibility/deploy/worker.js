@@ -4,7 +4,7 @@
 // Without it, any well-formed checkout id opens one: the list behind it is public data, and no buyer details are shown.
 import { checkSite } from "./check.js";
 const COMMIT = "__COMMIT__", LINK = "__PLINK__", RAW = "https://raw.githubusercontent.com/bilalhussainx/clipradar/";
-const TYPES = { html: "text/html; charset=utf-8", xml: "application/xml", css: "text/css", js: "application/javascript; charset=utf-8", json: "application/json; charset=utf-8" };
+const TYPES = { html: "text/html; charset=utf-8", xml: "application/xml", png: "image/png", css: "text/css", js: "application/javascript; charset=utf-8", json: "application/json; charset=utf-8" };
 const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "content-type": TYPES.json, "cache-control": "no-store", "x-robots-tag": "noindex" } });
 export async function order(s, env, f = fetch) {
   if (!/^cs_live_[A-Za-z0-9]{20,200}$/.test(s || "")) return [404, {}];
