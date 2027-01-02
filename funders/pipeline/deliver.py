@@ -3,7 +3,7 @@
 Reads completed Stripe Checkout Sessions of the report Payment Link, builds each new report at
 site/r/<sha256(session)[:24]>/ (the address the buyer's thank-you page polls), and appends the order to
 orders/log.csv (no emails or names of people: the repo is public). Env: STRIPE_KEY, STRIPE_FUNDERS_LINK."""
-import base64, csv, datetime, json, os, sys, urllib.parse, urllib.request
+import base64, csv, datetime, json, os, sys, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lib, report
 
@@ -19,6 +19,17 @@ def stripe(path, params):
         return json.load(r)
 
 
+def private_status(rid):
+    try:
+        req = urllib.request.Request(f"https://bilalhussain.dev/funders/r/{rid}/", headers={"user-agent": "funders-deliver"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return r.status
+    except urllib.error.HTTPError as e:
+        return e.code
+    except Exception:
+        return 0
+
+
 def main():
     if not SK:
         print("deliver: STRIPE_KEY not set, skipping")
@@ -30,10 +41,16 @@ def main():
         if not page.get("has_more"):
             break
         params["starting_after"] = page["data"][-1]["id"]
-    todo = [s for s in sessions if s.get("payment_status") == "paid" and not os.path.exists(os.path.join(lib.SITE, "r", report.rid_for(s["id"]), "index.html"))]
-    print("paid sessions", len(sessions), "new", len(todo))
-    if not todo:
-        return
+    paid = [s for s in sessions if s.get("payment_status") == "paid"]
+    # Reports are now private (served by the Worker from Cloudflare KV), never committed here.
+    # Until the new delivery workflow is merged to main, this job only checks that every paid order
+    # has a private report, and fails loudly (GitHub emails the owner) if one is missing.
+    todo = [s for s in paid if private_status(report.rid_for(s["id"])) != 200]
+    print("paid sessions", len(paid), "waiting", len(todo))
+    if todo:
+        print("deliver: a paid order has no report yet; run the new delivery workflow. Report ids:", " ".join(report.rid_for(s["id"]) for s in todo))
+        sys.exit(1)
+    return
     ch, gifts, dirs = lib.load()
     ix = lib.Index(ch, gifts, dirs)
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
