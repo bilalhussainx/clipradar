@@ -29,4 +29,4 @@ main[hidden]{display:none}label{font-size:14px;color:var(--muted)}label select,l
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
 td{overflow-wrap:anywhere}td.n{overflow-wrap:normal}header{flex-wrap:wrap}nav a{display:inline-block;padding:10px 0}
 @media(max-width:600px){th{text-transform:none;letter-spacing:0}td.n,th.n{white-space:normal;max-width:84px}td:nth-last-child(n+3){min-width:130px}td:first-child:has(b){min-width:150px}header nav a:first-child{margin-left:0}}
-.preview{margin:0;padding:10px 16px;text-align:center;background:var(--brand2);color:var(--brand);font-size:14px}
+@media print{.noprint,header{display:none}}

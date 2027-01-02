@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Visibility Report: see who mentions your competitors, but not you</title><meta name="description" content="See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 CAD report."><link rel="canonical" href="https://bilalhussain.dev/ai-visibility/"><meta property="og:title" content="AI Visibility Report: see who mentions your competitors, but not you"><meta property="og:description" content="See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 CAD report."><meta property="og:type" content="website"><meta property="og:url" content="https://bilalhussain.dev/ai-visibility/"><link rel="stylesheet" href="/ai-visibility/s.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"AI Visibility Report","description":"See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 CAD report.","offers":{"@type":"Offer","price":"49","priceCurrency":"CAD","url":"https://bilalhussain.dev/ai-visibility/"}}</script></head><body>
+<header><a class="logo" href="/ai-visibility/">AI Visibility <span>Report</span></a><nav><a href="#lookup">Free lookup</a><a href="/ai-visibility/cities/">By city</a><a href="/ai-visibility/r/sample/">Sample</a></nav></header>
+<main>
+<h1>See who mentions your competitors, but not you</h1>
+<p class="lead">When people ask ChatGPT for a local business, it reads other websites as well as yours. Find the directories, associations and local sites that link to your peers and leave you out.</p>
+<div class="card" id="lookup"></div><div id="out"></div>
+<h2 id="report">The report</h2>
+<div class="grid3"><div class="card"><div class="price">$49 <span class="muted small">CAD, one time</span></div><p>For one business. It opens as soon as you pay, at a private link. Look up your business above to buy.</p><p><a class="btn alt" href="/ai-visibility/r/sample/">Read a full sample</a></p></div>
+<div class="card"><b>What's inside</b><ul class="list small"><li>Up to 100 websites that link to your peers and not to you, best first</li><li>How many peers each one has, and which</li><li>What kind of site it is and how to get on it</li><li>Whether AI search can read your own site</li><li>A spreadsheet to work through</li></ul></div>
+<div class="card"><b>How it compares</b><p class="small">Free checkers from HubSpot and BrightLocal tell you whether AI names you. This tells you where to go next. Whitespark's citation finder does a similar job and keeps tracking, from US$33 a month. Big SEO suites include link comparisons from about US$129 a month.</p><p class="small"><b>Guarantee:</b> full refund within 14 days if your report has fewer than 25 websites.</p></div></div>
+<h2>Questions</h2>
+<p><b>Will this make ChatGPT recommend me?</b> Nobody can promise that. In BrightLocal's study of 800 local searches in US cities (late 2024), 42% of the sources ChatGPT showed were directories and other sites that mention businesses. The other 58% were the businesses' own websites. Being on more of them gives it more to read about you.</p>
+<p><b>Where does the data come from?</b> The business list is from the Overture Maps Foundation. The links are from Common Crawl's public map of the web for October to December 2026. We count websites that link to each business, then compare yours with others in the same trade, in your city first and then your province.</p>
+<p><b>What's missing?</b> Google, Yelp and Facebook hide or block their links, so they don't appear. Mentions without a link aren't counted either.</p>
+<p><b>Who is behind this?</b> Bilal Hussain, a software engineer in Toronto. Email collaboration@bilalhussain.dev.</p>
+</main>
+<footer>Business list: Overture Maps Foundation (CDLA-Permissive 2.0). Links: Common Crawl web graph, October to December 2026. Made by Bilal Hussain, Toronto.</footer>
+<script type="module">
+import { lookup } from "./view.js"; import { search } from "./app.js";
+const BUY = "https://buy.stripe.com/8x25kC34o7eN0a70WW6oo09", out = document.getElementById("out");
+search(document.getElementById("lookup"), (d, me, ref) => {
+  if (!me) return out.innerHTML = "";
+  out.innerHTML = lookup(d, me, `<p><a class="btn" id="buy" href="${BUY}?client_reference_id=${ref}">Get the full report, $49 CAD</a></p><span class="muted">One payment through Stripe. Opens right away. Full refund within 14 days if it has fewer than 25 websites.</span>`);
+  const b = document.getElementById("buy"); if (b) b.onclick = () => { try { localStorage.setItem("avr", ref); } catch {} };
+}, new URLSearchParams(location.search).get("t") || undefined);
+</script></body></html>

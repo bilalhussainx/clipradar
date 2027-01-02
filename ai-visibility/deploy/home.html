@@ -1,14 +1,12 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Visibility Report</title>
-<meta name="claude:search" content="Product page preview for a one-time report. Type a Canadian business name to see which websites link to its local competitors but not to it, browse the same ranking by trade and city, and read a full sample report. Green and white, with one search box at the top. Similar to a backlink gap or citation finder tool.">
-<meta name="description" content="See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 report."><link rel="stylesheet" href="s.css"></head><body>
-<p class="preview">Preview for Bilal. Nothing here is live or on sale.</p>
-<header><a class="logo" href="#home">AI Visibility <span>Report</span></a><nav><a href="#home">Lookup</a><a href="#cities">By city</a><a href="#sample">Sample</a></nav></header>
-<main id="home">
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI Visibility Report: see who mentions your competitors, but not you</title><meta name="description" content="See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 CAD report."><link rel="canonical" href="https://bilalhussain.dev/ai-visibility/"><meta property="og:title" content="AI Visibility Report: see who mentions your competitors, but not you"><meta property="og:description" content="See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 CAD report."><meta property="og:type" content="website"><meta property="og:url" content="https://bilalhussain.dev/ai-visibility/"><link rel="stylesheet" href="/ai-visibility/s.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"AI Visibility Report","description":"See which websites mention your local competitors but not you. Free lookup for 44,114 Canadian businesses, and a one-time $49 CAD report.","offers":{"@type":"Offer","price":"49","priceCurrency":"CAD","url":"https://bilalhussain.dev/ai-visibility/"}}</script></head><body>
+<header><a class="logo" href="/ai-visibility/">AI Visibility <span>Report</span></a><nav><a href="#lookup">Free lookup</a><a href="/ai-visibility/cities/">By city</a><a href="/ai-visibility/r/sample/">Sample</a></nav></header>
+<main>
 <h1>See who mentions your competitors, but not you</h1>
 <p class="lead">When people ask ChatGPT for a local business, it reads other websites as well as yours. Find the directories, associations and local sites that link to your peers and leave you out.</p>
-<div class="card" id="lookup"><div class="row"><label>Type of business<select id="trade"></select></label><label style="flex:2 1 300px">Business name or website<input id="q" placeholder="Start typing a name" autocomplete="off"></label></div><div id="results" aria-live="polite"></div><div id="out"></div></div>
+<div class="card" id="lookup"></div><div id="out"></div>
 <h2 id="report">The report</h2>
-<div class="grid3"><div class="card"><div class="price">$49 <span class="muted small">CAD, one time</span></div><p>For one business, ready as soon as you pay, at a private link.</p><p><a class="btn alt" href="#sample">Read a full sample</a></p></div>
+<div class="grid3"><div class="card"><div class="price">$49 <span class="muted small">CAD, one time</span></div><p>For one business. It opens as soon as you pay, at a private link. Look up your business above to buy.</p><p><a class="btn alt" href="/ai-visibility/r/sample/">Read a full sample</a></p></div>
 <div class="card"><b>What's inside</b><ul class="list small"><li>Up to 100 websites that link to your peers and not to you, best first</li><li>How many peers each one has, and which</li><li>What kind of site it is and how to get on it</li><li>Whether AI search can read your own site</li><li>A spreadsheet to work through</li></ul></div>
 <div class="card"><b>How it compares</b><p class="small">Free checkers from HubSpot and BrightLocal tell you whether AI names you. This tells you where to go next. Whitespark's citation finder does a similar job and keeps tracking, from US$33 a month. Big SEO suites include link comparisons from about US$129 a month.</p><p class="small"><b>Guarantee:</b> full refund within 14 days if your report has fewer than 25 websites.</p></div></div>
 <h2>Questions</h2>
@@ -17,33 +15,13 @@
 <p><b>What's missing?</b> Google, Yelp and Facebook hide or block their links, so they don't appear. Mentions without a link aren't counted either.</p>
 <p><b>Who is behind this?</b> Bilal Hussain, a software engineer in Toronto. Email collaboration@bilalhussain.dev.</p>
 </main>
-<main id="cities" hidden><h1>By trade and city</h1><p class="lead">The 10 websites that matter most for one trade in one city.</p><div class="card row"><label>Type of business<select id="ctrade"></select></label><label>City<select id="city"></select></label></div><div id="cout"></div></main>
-<main id="sample" hidden></main>
-<footer>Business list: Overture Maps Foundation (CDLA-Permissive 2.0). Links: Common Crawl web graph, October to December 2026.</footer>
+<footer>Business list: Overture Maps Foundation (CDLA-Permissive 2.0). Links: Common Crawl web graph, October to December 2026. Made by Bilal Hussain, Toronto.</footer>
 <script type="module">
-import { lookup, cityTable, esc } from "./view.js";
-const $ = i => document.getElementById(i), cache = {}, BUY = '<br><span class="pill">Not on sale yet</span>';
-const load = t => cache[t] ||= fetch(`data/${t}.json`).then(r => { if (!r.ok) throw 0; return r.json(); });
-const plain = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
-const trades = await fetch("data/trades.json").then(r => r.json());
-const opts = trades.map(t => `<option value="${esc(t[0])}">${esc(t[1][0].toUpperCase() + t[1].slice(1))}</option>`).join("");
-$("trade").innerHTML = $("ctrade").innerHTML = opts; $("trade").value = $("ctrade").value = "lawyers";
-let run = 0;
-async function search() {
-  const me = ++run, w = plain($("q").value.replace(/^https?:\/\/(www\.)?/i, "")).split(/[\s/]+/).filter(Boolean); $("out").innerHTML = "";
-  if (w.join("").length < 3) return $("results").innerHTML = "";
-  let d; try { d = await load($("trade").value); } catch { return $("results").textContent = "The list didn't load. Try again."; }
-  if (me !== run) return;
-  const hits = d.biz.filter(b => { const s = plain(b[0] + " " + b[1] + " " + b[2]); return w.every(x => s.includes(x)); }).slice(0, 8);
-  $("results").innerHTML = hits.length ? hits.map((b, i) => `<button class="item" data-i="${i}"><b>${esc(b[0])}</b> <span class="muted small">${esc(b[2])}, ${esc(b[3])} · ${esc(b[1])}</span></button>`).join("") : '<p class="muted">No match in our list. Try fewer words or another type of business.</p>';
-  $("results").querySelectorAll("button").forEach(e => e.onclick = () => { $("results").innerHTML = ""; $("out").innerHTML = lookup(d, hits[e.dataset.i], BUY); });
-}
-$("q").oninput = search; $("trade").onchange = search;
-async function city() { const t = trades.find(x => x[0] === $("ctrade").value), [c, p, n] = t[3][$("city").value || 0], d = await load(t[0]), r = cityTable(d, c, p); $("cout").innerHTML = `<h2>Websites that mention ${esc(t[1])} in ${esc(c)}</h2><p class="muted">${n} independent ${esc(t[1])} checked. ${r.total} websites link to at least two across the province.</p>${r.html}`; }
-const cities = () => { $("city").innerHTML = trades.find(x => x[0] === $("ctrade").value)[3].map((c, i) => `<option value="${i}">${esc(c[0])}, ${esc(c[1])}</option>`).join(""); city(); };
-$("ctrade").onchange = cities; $("city").onchange = city; cities();
-fetch("sample.html").then(r => r.text()).then(h => $("sample").innerHTML = '<p class="pill" style="margin-top:20px">Sample: a made-up Toronto firm that none of these sites link to. The websites and counts are real.</p>' + h);
-$("q").value = "isenberg and shuman"; search().then(() => $("results").querySelector("button")?.click());
-const view = () => { const v = ["cities", "sample"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "home"; for (const m of ["home", "cities", "sample"]) $(m).hidden = m !== v; scrollTo(0, 0); };
-addEventListener("hashchange", view); view();
+import { lookup } from "./view.js"; import { search } from "./app.js";
+const BUY = "__BUY__", out = document.getElementById("out");
+search(document.getElementById("lookup"), (d, me, ref) => {
+  if (!me) return out.innerHTML = "";
+  out.innerHTML = lookup(d, me, `<p><a class="btn" id="buy" href="${BUY}?client_reference_id=${ref}">Get the full report, $49 CAD</a></p><span class="muted">One payment through Stripe. Opens right away. Full refund within 14 days if it has fewer than 25 websites.</span>`);
+  const b = document.getElementById("buy"); if (b) b.onclick = () => { try { localStorage.setItem("avr", ref); } catch {} };
+}, new URLSearchParams(location.search).get("t") || undefined);
 </script></body></html>

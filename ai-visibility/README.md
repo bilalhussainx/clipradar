@@ -1,7 +1,16 @@
 # AI Visibility Report
 
 Free lookup: which websites link to a local business's competitors but not to it. Paid report: up to 100 of them, ranked.
-12 trades across Canada. Not live: nothing here is deployed or on sale.
+12 trades across Canada, at https://bilalhussain.dev/ai-visibility/. $49 CAD once.
+
+## How it runs
+
+The Cloudflare Worker `ai-visibility` (route `bilalhussain.dev/ai-visibility*`) serves `site/` from one pinned commit of this repo.
+The buy button passes the chosen business to Stripe as `client_reference_id`. After paying, Stripe sends the buyer to `/report/?s=<checkout id>`, and the page builds the report in the browser.
+Optional Worker secret `STRIPE_KEY` (restricted key, Checkout Sessions: read): with it, only a paid order opens a report.
+
+To publish: rebuild, commit, push, then `node deploy/bundle.mjs $(git rev-parse HEAD) plink_1UtJi8Cvx3JX9BYYM3i4bZsE` and paste the output into the Worker's editor.
+To fix one order by hand, open `/report/?s=<checkout id>&b=<trade>_<domain with _ for dots>` and send that link.
 
 ## Rebuild the data (about 10 minutes, 8 GB of disk, no API keys)
 
@@ -15,8 +24,8 @@ Free lookup: which websites link to a local business's competitors but not to it
     python pipeline/graph.py load $D
     python pipeline/gaps.py $D $D/out
     python pipeline/titles.py need.txt $D/titles.json CC-MAIN-2026-51   # one linking domain per line
-    node deploy/build.mjs $D/out $D/titles.json $D/site
-    node deploy/make-report.mjs $D/site lawyers example.ca report/      # one paid report
+    node deploy/build.mjs $D/out $D/titles.json site https://buy.stripe.com/8x25kC34o7eN0a70WW6oo09
+    node deploy/make-report.mjs site lawyers example.ca report/         # one report as files
 
 `titles.py` needs the crawl's `cluster.idx` saved as `/tmp/CC-MAIN-2026-51.idx`. Common Crawl answers 403 when asked too fast: wait, then continue.
 

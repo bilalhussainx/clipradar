@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Your AI Visibility Report</title><link rel="stylesheet" href="/ai-visibility/s.css"></head><body>
+<header><a class="logo" href="/ai-visibility/">AI Visibility <span>Report</span></a></header>
+<main><div id="msg" aria-live="polite"><h1>Opening your report</h1><p class="lead">This takes a few seconds.</p></div>
+<div id="pick" hidden><h1>Which business is the report for?</h1><p class="lead">Thank you, your order came through. Pick your business and the report opens here.</p><div class="card" id="lookup"></div></div>
+<div id="bar" class="card noprint" hidden><b>Save this page.</b> The address is your private link to the report, and it keeps working.<p><button class="btn" id="csv">Download the spreadsheet</button> <button class="btn alt" id="print">Print or save as PDF</button></p></div>
+<div id="rep"></div></main>
+<footer>Questions, a wrong business or a refund: collaboration@bilalhussain.dev. Business list: Overture Maps Foundation (CDLA-Permissive 2.0). Links: Common Crawl web graph, October to December 2026.</footer>
+<script type="module">
+import { report, csv, esc } from "./../view.js"; import { search, load, unref } from "./../app.js";
+const $ = i => document.getElementById(i), q = new URLSearchParams(location.search), s = q.get("s") || "";
+const say = (h, p) => { $("msg").hidden = false; $("msg").innerHTML = `<h1>${h}</h1><p class="lead">${p}</p>`; };
+const mail = 'Email <a href="mailto:collaboration@bilalhussain.dev">collaboration@bilalhussain.dev</a>';
+async function show(ref) {
+  const o = unref(ref); let d, me; if (o) try { d = await load(o[0]); me = d.biz.find(b => b[1] === o[1]); } catch { return say("The report didn't load", "Your order is fine. Reload this page in a minute."); }
+  if (!me) return pick();
+  q.set("b", ref); history.replaceState(null, "", "?" + q); $("pick").hidden = true; say("Checking your website", "This takes up to ten seconds.");
+  let own = null; try { const r = await fetch("/ai-visibility/check?" + new URLSearchParams({ s, site: me[1] })); if (r.ok) { const j = await r.json(); if (!j.error) own = j; } } catch {}
+  $("msg").hidden = true; $("rep").innerHTML = report(d, me, own); $("bar").hidden = false; document.title = "AI Visibility Report: " + me[0];
+  $("csv").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob(["\ufeff" + csv(d, me)], { type: "text/csv" })); a.download = "websites-to-get-on.csv"; a.click(); };
+  $("print").onclick = () => print();
+}
+function pick() { $("msg").hidden = true; $("pick").hidden = false; search($("lookup"), (d, me, ref) => ref && show(ref)); }
+let r; try { r = await fetch("/ai-visibility/order?" + new URLSearchParams({ s })); } catch {}
+if (r?.status === 200) { let saved; try { saved = localStorage.getItem("avr"); } catch {} const ref = (await r.json()).ref || q.get("b") || saved; ref ? show(ref) : pick(); }
+else if (r?.status === 402) say("Your payment is still going through", "Reload this page in a minute. " + mail + " if it doesn't change.");
+else if (r?.status === 404) say("We can't find that order", "Open the link from the page you saw after paying. " + mail + " if it's lost.");
+else say("The report didn't load", "Your order is fine. Reload this page in a minute.");
+</script></body></html>
