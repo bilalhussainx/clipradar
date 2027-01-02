@@ -54,7 +54,7 @@ Source: CRA T3010 open data, fiscal years ending 2023 to 2025. Food banks found 
 
 ## 3. "Where Toronto dentists are mentioned" (AI Visibility Report, 43.1 s) `dentists/out/final.mp4`
 
-**YouTube Shorts title:** How ChatGPT finds a dentist in Toronto (and the sites it reads)
+**YouTube Shorts title:** Which websites mention Toronto dentists? (Sources ChatGPT can draw on)
 **YouTube description:**
 When you ask ChatGPT for a local business, it doesn't only read business websites. In BrightLocal's study of 800 local searches in US cities (late 2024), 42% of the sources ChatGPT showed were directories and other sites that mention businesses. We mapped which websites link to 1,092 independent dental clinics in Toronto: 927 link to at least two clinics in Ontario, and DentistFind links to 43 in Toronto alone.
 See which sites mention your competitors but not you, free: https://bilalhussain.dev/ai-visibility/?ref=yt-dentists
@@ -68,10 +68,10 @@ In BrightLocal's study of 800 local searches (US cities, late 2024), 42% of the 
 
 So I mapped which websites link to 1,092 independent dental clinics in Toronto. 927 link to at least two clinics in Ontario. The top directory links to 43 Toronto clinics.
 
-If the clinics near you are on those sites and you aren't, that's the first fix. No tool can promise an AI will name you, but it gives it more to read.
+If the clinics near you are on those sites and you aren't, that's a place to start. Being listed doesn't guarantee an AI tool will name you; it only gives it more to draw on.
 
 Free check for 12 trades across Canada: https://bilalhussain.dev/ai-visibility/?ref=li-dentists
 
 #DentalPractice #LocalSEO #Toronto
 
-**TikTok / Instagram caption:** ChatGPT reads directories, not just your website. 927 sites link to Toronto dental clinics. Is yours on them? Free check at bilalhussain.dev/ai-visibility #dentist #toronto #chatgpt #localseo
+**TikTok / Instagram caption:** ChatGPT's sources include directories, not just clinic websites. 927 sites link to Toronto dental clinics. Is yours on them? No tool can promise AI will name you. Free check at bilalhussain.dev/ai-visibility #dentist #toronto #chatgpt #localseo
